@@ -1,0 +1,27 @@
+L’'''estimation des ressources quantiques''' (en anglais ''Quantum Resource Estimation'') désigne l’évaluation, avant exécution, des ressources nécessaires pour faire tourner un algorithme quantique : nombre de qubits physiques et logiques, nombre d’opérations, durée du calcul, et de plus en plus énergie consommée.
+
+== Pourquoi estimer ==
+
+Les machines capables d’exécuter les algorithmes les plus prometteurs n’existent pas encore. L’estimation permet de savoir quelle machine il faudrait, et si le jeu en vaut la chandelle. Des chercheurs de Microsoft ont ainsi montré qu’un avantage quantique pratique exigera des qubits de bien meilleure qualité et des opérations bien plus rapides qu’aujourd’hui, et que certains problèmes souvent cités ne présentent pas d’avantage réaliste<ref>[https://arxiv.org/abs/2211.07629 M. Beverland et al., « Assessing requirements to scale to practical quantum advantage », 2022]</ref>.
+
+Les estimations évoluent vite. Pour casser le chiffrement RSA-2048, elles sont passées d’environ 20 millions de qubits en 2019 à moins d’un million en 2025<ref>[https://arxiv.org/abs/2505.15917 C. Gidney, « How to factor 2048 bit RSA integers with less than a million noisy qubits », 2025]</ref>. Des outils logiciels d’estimation sont proposés par les fournisseurs de calcul quantique.
+
+== Enjeux pour le numérique responsable ==
+
+L’estimation des ressources est un outil de '''maîtrise des ressources''' :
+
+* '''Décider avant de construire''' : elle permet d’écarter tôt les usages où le quantique n’apportera pas d’avantage réaliste, et d’éviter des investissements inutiles.
+* '''Intégrer l’énergie''' : une estimation complète devrait inclure l’énergie et l’infrastructure, pas seulement les qubits et le temps, comme le propose l’approche [[Full-Stack_Quantum_Efficiency|full-stack]]<ref>[https://arxiv.org/abs/2209.05469 M. Fellous-Asiani et al., « Optimizing Resource Efficiencies for Scalable Full-Stack Quantum Computers », PRX Quantum, 2023]</ref>.
+* '''Comparer au classique''' : estimer les ressources d’un calcul quantique n’a de sens que face aux ressources du meilleur calcul classique équivalent (voir [[Energy-to-Solution]]).
+* '''Éclairer le débat public''' : elle remplace les promesses générales par des ordres de grandeur vérifiables.
+
+C’est la démarche d’[[Ecoconception|écoconception]] appliquée au quantique : évaluer l’impact d’un choix technique avant de le faire.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum_Error_Correction_Overhead|Quantum Error Correction Overhead]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

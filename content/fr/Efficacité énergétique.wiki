@@ -17,6 +17,8 @@ L'informatique d'un datacenter correspond en moyenne à 50% de la consommation �
 
 == Voir aussi ==
 
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Energy_Efficiency|Quantum Energy Efficiency]] · [[Energy-to-Solution]]
+
 === Liens externes ===
 * https://atee.fr/
 * https://www.ademe.fr/

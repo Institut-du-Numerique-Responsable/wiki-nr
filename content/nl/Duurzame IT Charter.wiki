@@ -1,37 +1,138 @@
-Het '''Duurzame IT Charter''' is een publieke verbintenis die het [https://institutnr.org Instituut voor Duurzame IT] aanbiedt aan organisaties die hun digitale praktijk op een houdbaar spoor willen zetten.
+Het '''Duurzame IT Charter''' is een vrijwillige, publieke verbintenis die het [https://institutnr.org Instituut voor Duurzame IT] aanbiedt aan organisaties die hun digitale praktijk soberder, inclusiever en ethischer willen maken. Bedrijven, verenigingen, kleine ondernemingen en overheidsorganisaties kunnen het kosteloos ondertekenen.
 
-Het charter is een tekst waarin de digitale verbintenissen van de ondertekenaar worden samengevat. Het is kosteloos en in meerdere talen beschikbaar op [https://charter.isit-europe.org/charte-numerique-responsable/?lang=nl_NL charter.isit-europe.org], en staat open voor bedrijven, verenigingen, kleine ondernemingen en overheidsorganisaties.
+== Definitie ==
+
+Het charter vat de digitale verbintenissen van de ondertekenende organisatie samen<ref name="charter">[https://charter.isit-europe.org/charte-numerique-responsable/?lang=nl_NL Instituut voor Duurzame IT, « Duurzame IT Charter »]</ref>. Het is een eerste stap: het certificeert geen bereikt niveau, maar legt een intentie en een koers vast. Het speelt tegelijk in op de klimaatcrisis en op vragen van sociale rechtvaardigheid die met digitalisering samenhangen.
+
+Het charter is in meerdere talen beschikbaar.
+
+De preambule vertrekt van een vaststelling: digitale technologie verandert organisaties razendsnel en kan een krachtig hulpmiddel zijn om nieuwe, duurzame waarden te creëren, die respectvoller zijn voor het milieu en ethischer tegenover de samenleving, op voorwaarde dat ze wordt ingekaderd en doordacht in termen van effecten<ref name="charter" />.
+
+== Dragende organisaties ==
+
+Het charter wordt gedragen door het Instituut voor Duurzame IT en zijn aangesloten organisaties, verenigd in het netwerk [https://isit-europe.org/ ISIT Europe]:
+
+{| class="wikitable"
+! Organisatie !! Gebied !! Opgericht !! Website
+|-
+| '''INR''' – Institut du Numérique Responsable || Frankrijk || 2018 || [https://institutnr.org/ institutnr.org]
+|-
+| '''ISIT-BE''' – Belgian Institute for Sustainable IT || België en Luxemburg || 2020 || [https://isit-be.org/ isit-be.org]
+|-
+| '''ISIT-CH''' – Swiss Institute for Sustainable IT || Zwitserland || 2021 || [https://isit-ch.org/ isit-ch.org]
+|}
+
+Elke organisatie begeleidt de ondertekenaars in haar gebied, in hun taal.
 
 == De vijf verbintenissen ==
 
-Het charter formuleert elke verbintenis in de wij-vorm. Daarmee bindt het de ondertekenende organisatie, in plaats van een algemene intentie te beschrijven.
+Het charter formuleert elke verbintenis in de wij-vorm. Daarmee bindt het de ondertekenende organisatie, in plaats van een algemene intentie te beschrijven. Elke verbintenis gaat vergezeld van een motivering en van actiepunten.
 
-; Milieu
-: « Wij streven naar optimalisering van digitale hulpmiddelen om hun impact en verbruik te beperken. »
-; Toegankelijkheid
-: « Wij zetten ons in voor de ontwikkeling van digitale diensten die voor iedereen toegankelijk, inclusief en duurzaam zijn. »
-; Ethiek
-: « Wij streven naar ethische en verantwoordelijke digitale praktijken. »
-; Weerbaarheid
-: « Wij zetten ons in voor Duurzame IT die essentieel is voor de veerkracht van organisaties. »
-; Waarden
-: « Wij zijn vastbesloten het ontstaan van nieuwe praktijken en waarden te stimuleren. »
+=== 1. Milieu ===
+
+'''« Wij streven naar optimalisering van digitale hulpmiddelen om hun impact en verbruik te beperken. »'''
+
+Het charter herinnert eraan dat digitale technologie bijdraagt aan broeikasgasemissies, uitputting van hulpbronnen en verlies aan biodiversiteit. Het roept op om:
+
+* rekening te houden met de volledige levenscyclus van apparatuur en software;
+* de levensduur van apparatuur te verlengen, ook voorbij de boekhoudkundige afschrijving;
+* digitale diensten op een verantwoorde manier te ontwerpen, in lijn met de Duurzame Ontwikkelingsdoelstellingen van de VN;
+* te kiezen voor toepassingen en praktijken die het verbruik van materiaal, hulpbronnen, energie en verbruiksgoederen beperken;
+* afval te beschouwen als een hulpbron en de verwerking ervan als een bron van banen, in de logica van de circulaire economie;
+* voorrang te geven aan hernieuwbare energiebronnen.
+
+=== 2. Toegankelijkheid ===
+
+'''« Wij zetten ons in voor de ontwikkeling van digitale diensten die voor iedereen toegankelijk, inclusief en duurzaam zijn. »'''
+
+Digitale diensten kunnen mensen uitsluiten, isoleren en apparatuur en software verouderd maken terwijl die nog werkt. Het charter roept op om:
+
+* een duurzame inkoopaanpak te hanteren, met sociale en milieuclausules;
+* applicaties te ontwerpen die voor iedereen toegankelijk zijn, ook voor mensen met een beperking, volgens het RGAA in Frankrijk of de WCAG in andere landen, die werken met een beperkte bandbreedte en geen apparatuur van de nieuwste generatie vereisen;
+* toepassingen te herbekijken vanuit de « 3 U’s »: nuttig, bruikbaar, gebruikt;
+* gebruikers te betrekken bij het ontwerp om overgedimensioneerde tools te vermijden.
+
+=== 3. Ethiek ===
+
+'''« Wij streven naar ethische en verantwoordelijke digitale praktijken. »'''
+
+De toekomst van organisaties hangt af van een transparant en geruststellend gebruik van digitale technologie. Het charter roept op om:
+
+* data en diensten doordacht te gebruiken, met aandacht voor de gevolgen voor milieu en mens;
+* enkel de gegevens te verzamelen die nuttig en noodzakelijk zijn, conform de Algemene Verordening Gegevensbescherming (AVG);
+* diversiteit bij aanwervingen en gelijkheid tussen vrouwen en mannen te bevorderen, in het bijzonder in digitale beroepen;
+* de arbeidsomstandigheden te verbeteren van wie in de digitale sector werkt, intern en bij leveranciers;
+* resoluut te kiezen voor algoritmische ethiek, vooral bij artificiële intelligentie;
+* de MVO-aanpak bij alle medewerkers uit te rollen en bekend te maken bij externe stakeholders.
+
+=== 4. Weerbaarheid ===
+
+'''« Wij zetten ons in voor Duurzame IT die essentieel is voor de veerkracht van organisaties. »'''
+
+Het charter verbindt duurzame IT met de continuïteit van de organisatie en vraagt om het digitale meetbaar, transparant en leesbaar te maken. Het roept op om:
+
+* gemeenschappelijke normen te volgen voor het verzamelen, analyseren en delen van gegevens over de effecten van informatie- en communicatietechnologie (ICT);
+* digitale diensten samen te ontwerpen en te evalueren, op basis van de werkelijke behoeften;
+* nieuwe tools voor het verzamelen en analyseren van data transparant in te zetten.
+
+=== 5. Waarden ===
+
+'''« Wij zijn vastbesloten het ontstaan van nieuwe praktijken en waarden te stimuleren. »'''
+
+Digitale technologie is ook een hefboom om waarde te creëren. Het charter roept op om:
+
+* sociale innovatie op te nemen in het ontwerp van digitale systemen en diensten;
+* interne initiatieven, transversale samenwerking en welzijn op het werk te stimuleren;
+* procedures te vereenvoudigen om het verbruik van hulpbronnen te verminderen, met voorrang voor kwaliteit en nieuwe banen;
+* stakeholders te betrekken bij gezamenlijke projecten rond werkgelegenheid, inclusie en welzijn;
+* prestatie- en conformiteitsindicatoren voor de MVO-doelstellingen op te volgen en verbeterpunten voor te stellen.
 
 == Waartoe het dient ==
 
-Het charter is een instap. Het vraagt geen voorafgaande meting en geen audit, maar een uitdrukkelijke, publieke verbintenis waaruit vervolgens toetsbare maatregelen voortvloeien. Het zet de ondertekenaar ertoe aan zich doorlopend te evalueren en te verbeteren.
+Het charter is een instap. Het vraagt geen voorafgaande meting en geen audit, maar een uitdrukkelijke, publieke verbintenis waaruit vervolgens toetsbare maatregelen voortvloeien. Het zet de ondertekenaar ertoe aan zich doorlopend te evalueren en te verbeteren<ref name="charter" />.
 
-Die volgorde is bewust gekozen. Wie met meten begint, blijft daar vaak steken. Wie zich eerst verbindt, beschikt intern over een mandaat om te handelen.
+Die volgorde is bewust gekozen. Wie met meten begint, blijft daar vaak steken. Wie zich eerst verbindt, beschikt intern over een mandaat om te handelen: de ondertekening geeft legitimiteit aan de teams die de aanpak dragen.
+
+Het charter laat de organisatie ook toe haar aanpak te communiceren aan klanten, leveranciers en medewerkers<ref name="charter" />.
 
 == Wat het niet is ==
 
-Geen certificering en geen keurmerk. Er wordt niets gecontroleerd en geen score toegekend. Voor een gestructureerde beoordeling heeft het instituut een keurmerk met een score op 1000, en voor het meten van de voetafdruk van het informatiesysteem de WeNR-campagne.
+Geen certificering en geen keurmerk. Er wordt niets gecontroleerd en geen score toegekend. Andere instrumenten nemen het over:
 
-Een charter behandelen als een keurmerk nodigt uit tot het terechte verwijt van greenwashing: de ondertekening benoemt een handelingsprincipe, geen resultaat.
+* het keurmerk van het instituut beoordeelt de aanpak met een score op 1000, twee niveaus van verbintenis en een externe controle;
+* [[WeNR]] laat een organisatie de maturiteit van haar praktijken beoordelen en de voetafdruk van haar informatiesysteem meten.
+
+De ondertekening voorstellen als bewijs van resultaten nodigt uit tot het terechte verwijt van greenwashing: de ondertekening benoemt een handelingsprincipe, geen resultaat.
+
+== Ondertekening en uitvoering ==
+
+De ondertekening gebeurt online. De organisatie geeft aan welke acties ze met voorrang wil uitvoeren en sluit zich aan bij een gemeenschap van geëngageerde organisaties.
+
+Het charter blijft algemeen en schrijft geen methode voor. Om het in acties om te zetten, kan een organisatie bijvoorbeeld:
+
+* een persoon of team aanstellen om de aanpak te sturen;
+* per verbintenis twee of drie prioritaire acties en eenvoudige indicatoren kiezen;
+* steunen op bestaande referentiekaders, zoals het [[RGESN]] voor ecodesign of de WCAG voor toegankelijkheid;
+* haar vertrekpunt meten met WeNR en het keurmerk nastreven zodra de aanpak matuur is.
+
+== AI-charter ==
+
+Het charter wordt aangevuld met het [[Verantwoorde AI Charter]], bedoeld voor organisaties die systemen van artificiële intelligentie ontwerpen of inzetten<ref>[https://charter.isit-europe.org/charte-ia/ Institut du Numérique Responsable, « Charte IA Responsable » (Frans)]</ref>.
 
 == Zie ook ==
 
-* [[Duurzame IT]] · [[Verantwoorde AI Charter]] · [[Digitale soberheid]] · [[Verantwoorde AI]]
+* [[Duurzame IT]] · [[Verantwoorde AI Charter]] · [[Verantwoorde AI]] · [[WeNR]] · [[Digitale soberheid]] · [[RGESN]]
+
+=== Referenties ===
+<references />
+
+=== Externe links ===
+
+* [https://charter.isit-europe.org/charte-numerique-responsable/?lang=nl_NL Tekst van het charter en ondertekening]
+* [https://isit-be.org/the-sustainable-it-charter ISIT-BE – het charter in België en Luxemburg]
+* [https://institutnr.org/ INR – Institut du Numérique Responsable (Frankrijk)]
+* [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Zwitserland)]
+* [https://isit-europe.org/ ISIT Europe – Europees netwerk van instituten]
 
 [[de:Charta für verantwortungsvolle Digitalisierung]]
 [[en:Sustainable IT Charter]]

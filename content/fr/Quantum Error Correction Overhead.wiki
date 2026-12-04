@@ -1,0 +1,23 @@
+Le '''Quantum Error Correction Overhead''' (en français : '''surcoût de la correction d’erreurs quantiques''') désigne les ressources supplémentaires nécessaires pour corriger les erreurs d’un ordinateur quantique : qubits physiques en plus, opérations répétées, électronique et calcul classique de décodage, donc énergie.
+
+== Le principe ==
+
+Les qubits physiques font des erreurs fréquentes. Pour obtenir un qubit fiable, dit '''qubit logique''', on encode l’information dans de nombreux qubits physiques et on mesure en permanence les erreurs pour les corriger. Avec les codes les plus étudiés, un qubit logique demande des centaines à des milliers de qubits physiques, selon la qualité des qubits et la précision visée.
+
+Les estimations pour casser le chiffrement RSA-2048 illustrent l’ampleur du surcoût : environ 20 millions de qubits physiques selon une estimation de 2019<ref>[https://arxiv.org/abs/1905.09749 C. Gidney et M. Ekerå, « How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits », 2019]</ref>, moins d’un million selon une estimation de 2025, au prix d’un calcul plus long<ref>[https://arxiv.org/abs/2505.15917 C. Gidney, « How to factor 2048 bit RSA integers with less than a million noisy qubits », 2025]</ref>. Des travaux ont estimé l’énergie nécessaire pour faire fonctionner une telle machine<ref>[https://arxiv.org/abs/2304.14344 « Estimating the Energy Requirements to Operate a Cryptanalytically Relevant Quantum Computer », arXiv, 2023]</ref>.
+
+== Enjeux pour le numérique responsable ==
+
+* '''Sobriété matérielle''' : chaque qubit logique mobilise des centaines de qubits physiques, avec leur câblage, leur électronique et leur part de refroidissement. Le surcoût de correction détermine largement la taille, donc l’empreinte matérielle et énergétique, des futures machines.
+* '''Calcul classique associé''' : le décodage des erreurs se fait en temps réel sur des processeurs classiques, dont la consommation entre dans le bilan (voir [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]).
+* '''Un levier de réduction''' : de meilleurs qubits et des codes plus efficaces réduisent fortement le surcoût. La baisse des estimations entre 2019 et 2025 montre l’ampleur des gains possibles par l’algorithmique.
+* '''Ne pas confondre''' avec l’[[Quantum_Error_Mitigation|atténuation des erreurs]], qui ne corrige pas les erreurs mais en réduit l’effet par des répétitions et un traitement statistique.
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Quantum_Error_Mitigation|Quantum Error Mitigation]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

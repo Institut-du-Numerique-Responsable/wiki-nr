@@ -1,0 +1,28 @@
+L’'''atténuation des erreurs quantiques''' (en anglais ''Quantum Error Mitigation'') regroupe des techniques qui réduisent l’effet des erreurs sur le résultat d’un calcul quantique, sans les corriger. Elles reposent sur des exécutions supplémentaires et un traitement statistique des mesures.
+
+== Principe ==
+
+Plutôt que d’encoder l’information dans de nombreux qubits comme la [[Quantum_Error_Correction_Overhead|correction d’erreurs]], l’atténuation exécute le circuit de nombreuses fois, parfois en amplifiant volontairement le bruit, puis extrapole ce que serait le résultat sans erreur. Ces méthodes ont été proposées en 2017 pour les circuits courts<ref>[https://arxiv.org/abs/1612.02058 K. Temme, S. Bravyi et J. Gambetta, « Error mitigation for short-depth quantum circuits », Physical Review Letters, 2017]</ref>. Elles sont aujourd’hui indispensables pour tirer des résultats exploitables des machines bruitées actuelles.
+
+== Un coût qui croît vite ==
+
+L’atténuation a un prix : le nombre d’exécutions nécessaires. Des travaux théoriques ont montré que ce surcoût croît de manière exponentielle avec la taille des circuits, pour une large famille de méthodes<ref>[https://arxiv.org/abs/2109.04457 R. Takagi et al., « Fundamental limits of quantum error mitigation », npj Quantum Information, 2022]</ref>. L’atténuation est donc une solution de transition, adaptée aux circuits de taille modeste, et non une alternative durable à la correction d’erreurs.
+
+== Enjeux pour le numérique responsable ==
+
+L’atténuation pose la question du '''coût des calculs supplémentaires''' :
+
+* chaque répétition consomme du temps machine, donc de l’énergie de refroidissement, d’électronique et de calcul classique ;
+* une [[Energy-to-Solution|énergie par solution]] honnête doit inclure toutes ces répétitions ;
+* une annonce de performance qui omet le nombre d’exécutions présente une image incomplète du coût réel.
+
+Le choix entre atténuation, correction d’erreurs et calcul classique relève d’un arbitrage de ressources que l’[[Quantum_Resource_Estimation|estimation des ressources]] doit éclairer.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum_Error_Correction_Overhead|Quantum Error Correction Overhead]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

@@ -1,0 +1,54 @@
+Le '''calcul quantique''' utilise les propriétés de la physique quantique, comme la superposition et l’intrication, pour traiter l’information. Son unité de base, le '''qubit''', peut se trouver dans une combinaison d’états. Pour certains problèmes précis, comme la simulation de molécules ou la factorisation de grands nombres, des algorithmes quantiques promettent des gains considérables sur le calcul classique.
+
+== État de la technologie ==
+
+Les machines actuelles comptent de quelques dizaines à quelques milliers de qubits physiques, encore trop bruités pour exécuter les algorithmes les plus prometteurs. Plusieurs technologies sont en concurrence : circuits supraconducteurs, ions piégés, atomes neutres, photons, spins dans le silicium. Elles diffèrent par leurs performances, mais aussi par leurs besoins en refroidissement, en lasers et en matériaux.
+
+La plupart des utilisateurs y accèdent à distance, par le cloud (voir [[Quantum-as-a-Service|Quantum-as-a-Service]]).
+
+== Pourquoi le numérique responsable s’y intéresse ==
+
+Le calcul quantique est souvent présenté comme une technologie de rupture, parfois comme une solution plus sobre que le calcul classique. Le numérique responsable invite à examiner ces promesses avec les mêmes questions que pour toute technologie :
+
+* '''Est-ce utile ?''' Pour quels problèmes le quantique apporte-t-il un avantage réel sur les meilleures méthodes classiques ?
+* '''Combien cela coûte-t-il ?''' Quelle énergie, quels matériaux, quelle infrastructure pour obtenir un résultat ?
+* '''Quels risques ?''' Que devient la sécurité des données le jour où les chiffrements actuels pourront être cassés ?
+
+Ces questions entrent dans les politiques publiques. Le Conseil européen de l’innovation a inscrit la « Quantum Energetics » parmi les défis de son programme de travail 2027<ref>[https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf Conseil européen de l’innovation, programme de travail 2027 (PDF)]</ref>, et l’IEEE prépare la norme P3329 sur l’efficacité énergétique du calcul quantique<ref>[https://standards.ieee.org/ieee/3329/11162/ IEEE, projet de norme P3329]</ref>. Ces travaux prolongent l’appel lancé en 2021 pour une « Quantum Energy Initiative »<ref>[https://arxiv.org/abs/2111.09241 A. Auffèves, « Quantum Technologies Need a Quantum Energy Initiative », PRX Quantum, 2022]</ref>.
+
+== Notions ==
+
+=== Énergie et empreinte ===
+
+* [[Quantum_Energetics|Quantum Energetics]] : l’étude des besoins énergétiques des technologies quantiques.
+* [[Energetic_Quantum_Advantage|Energetic Quantum Advantage]] : consommer moins qu’un calcul classique pour le même résultat.
+* [[Quantum_Energy_Efficiency|Quantum Energy Efficiency]] : l’efficacité énergétique et sa mesure.
+* [[Energy-to-Solution]] : l’énergie totale nécessaire pour obtenir un résultat.
+* [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] : l’efficacité de toute la chaîne de calcul.
+* [[Cryogenic_Footprint|Cryogenic Footprint]] : l’empreinte du refroidissement.
+* [[Quantum_Error_Correction_Overhead|Quantum Error Correction Overhead]] : le surcoût de la correction d’erreurs.
+* [[Green_Quantum_Computing|Green Quantum Computing]] : l’écoconception des systèmes quantiques.
+
+=== Pertinence et utilité ===
+
+* [[Quantum_Advantage|Quantum Advantage]] : faire mieux qu’une solution classique sur une tâche définie.
+* [[Quantum_Utility|Quantum Utility]] : produire des résultats utiles, sans forcément faire mieux.
+* [[Quantum_Supremacy|Quantum Supremacy]] : dépasser le classique, même sur une tâche sans utilité.
+* [[Quantum_Resource_Estimation|Quantum Resource Estimation]] : estimer les ressources avant d’exécuter.
+* [[Hybrid_Quantum-Classical_Computing|Hybrid Quantum-Classical Computing]] : associer quantique et classique.
+* [[Quantum-Inspired_Computing|Quantum-Inspired Computing]] : des algorithmes classiques inspirés du quantique.
+* [[Quantum_Error_Mitigation|Quantum Error Mitigation]] : atténuer les erreurs au prix de calculs supplémentaires.
+
+=== Sécurité et accès ===
+
+* [[Q-Day]] : le jour où le quantique pourrait casser les chiffrements actuels.
+* [[Quantum-as-a-Service|Quantum-as-a-Service]] : l’accès à distance aux machines quantiques.
+
+== Voir aussi ==
+
+* [[Sobriété_Numérique|Sobriété numérique]] · [[Efficacité_énergétique|Efficacité énergétique]] · [[Ecoconception]] · [[Systémique]] · [[Cybersécurité]] · [[Résilience_numérique|Résilience numérique]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

@@ -1,0 +1,34 @@
+L’'''Energetic Quantum Advantage''' (en français : '''avantage énergétique quantique''') désigne la situation où un ordinateur quantique obtient un résultat en consommant moins d’énergie qu’un ordinateur classique pour un résultat équivalent. Il se distingue de l’[[Quantum_Advantage|avantage quantique]] classique, qui porte sur la vitesse ou la faisabilité du calcul.
+
+== Origine ==
+
+La notion a été mise en avant par la Quantum Energy Initiative<ref>[https://arxiv.org/abs/2111.09241 A. Auffèves, « Quantum Technologies Need a Quantum Energy Initiative », PRX Quantum, 2022]</ref>. Une étude de 2023 a modélisé l’ensemble d’un ordinateur quantique, des qubits à la cryogénie et à l’électronique de contrôle. Elle conclut que l’avantage énergétique pourrait être atteint avant l’avantage de calcul, ce qui fournirait un argument supplémentaire en faveur du quantique<ref>[https://arxiv.org/abs/2209.05469 M. Fellous-Asiani et al., « Optimizing Resource Efficiencies for Scalable Full-Stack Quantum Computers », PRX Quantum, 2023]</ref>. Des industriels reprennent cet argument : l’avantage quantique ne se résumerait pas à la vitesse<ref>[https://www.quandela.com/resources/blog/quantum-advantage-is-not-only-about-speed/ Quandela, « Quantum advantage is not only about speed »]</ref>.
+
+== Conditions d’une comparaison honnête ==
+
+Un avantage énergétique n’a de sens que si la comparaison est rigoureuse :
+
+* '''même résultat''' : même problème, même précision, même taux de réussite ;
+* '''meilleure solution classique''' : comparer au meilleur algorithme classique connu sur un matériel efficace, pas à une méthode naïve ;
+* '''périmètre complet''' : inclure le refroidissement, l’électronique, les ordinateurs classiques associés et la [[Quantum_Error_Correction_Overhead|correction d’erreurs]] (voir [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]) ;
+* '''énergie totale''' : raisonner en [[Energy-to-Solution|énergie pour obtenir la solution]], répétitions comprises, et non en puissance instantanée.
+
+== Enjeux pour le numérique responsable ==
+
+L’avantage énergétique sert déjà de '''justification environnementale''' au calcul quantique. Le numérique responsable invite à la prudence :
+
+* il reste aujourd’hui '''théorique''' pour les problèmes utiles ; les démonstrations portent sur des tâches choisies pour avantager le quantique ;
+* il ne porte que sur l’'''énergie d’usage''' ; la fabrication, les matériaux et l’infrastructure doivent entrer dans le bilan ;
+* un calcul moins énergivore peut être lancé beaucoup plus souvent : l’[[Effet_Rebond|effet rebond]] peut annuler le gain unitaire ;
+* les algorithmes classiques progressent aussi, et l’avantage d’aujourd’hui peut disparaître demain (voir [[Quantum-Inspired_Computing|Quantum-Inspired Computing]]).
+
+Un argument environnemental non mesuré relève du [[Green_Washing|greenwashing]].
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Effet_Rebond|Effet rebond]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

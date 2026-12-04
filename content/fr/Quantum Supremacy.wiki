@@ -1,0 +1,26 @@
+La '''suprématie quantique''' (en anglais ''Quantum Supremacy'') désigne la démonstration qu’un ordinateur quantique accomplit un calcul hors de portée pratique des ordinateurs classiques, quel que soit l’intérêt de ce calcul.
+
+== Origine ==
+
+Le physicien John Preskill a proposé le terme en 2012 pour désigner le moment où les machines quantiques feraient ce que les machines classiques ne peuvent pas faire<ref>[https://arxiv.org/abs/1203.5813 J. Preskill, « Quantum computing and the entanglement frontier », 2012]</ref>. En 2019, Google a annoncé l’avoir atteinte avec son processeur Sycamore de 53 qubits : un calcul d’échantillonnage aléatoire réalisé en quelques minutes, que l’entreprise estimait demander des milliers d’années à un superordinateur<ref>[https://www.nature.com/articles/s41586-019-1666-5 F. Arute et al., « Quantum supremacy using a programmable superconducting processor », Nature, 2019]</ref>. IBM a contesté cette estimation, et des simulations classiques ont depuis fortement réduit l’écart.
+
+Le terme est aujourd’hui souvent remplacé par « avantage quantique », jugé plus juste et moins connoté.
+
+== Performance et utilité ==
+
+La tâche choisie par Google n’avait pas d’application pratique : elle était conçue pour être difficile à simuler. La suprématie quantique démontre une '''capacité''', pas une '''utilité'''. Elle se distingue de l’[[Quantum_Advantage|avantage quantique]] sur un problème utile et de l’[[Quantum_Utility|utilité quantique]].
+
+== Enjeux pour le numérique responsable ==
+
+* '''Distinguer performance et utilité''' : une prouesse technique ne justifie pas un usage. Le numérique responsable juge une technologie à ce qu’elle apporte, pas à ce qu’elle sait faire.
+* '''Se méfier des annonces''' : les comparaisons avec le classique reposent sur des hypothèses discutables et vieillissent vite. Elles nourrissent un récit de rupture qui peut pousser à des investissements prématurés.
+* '''Garder la mesure''' : comme pour toute technologie émergente, l’enthousiasme ne remplace pas l’évaluation des besoins, de l’empreinte et des alternatives.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum-Inspired_Computing|Quantum-Inspired Computing]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

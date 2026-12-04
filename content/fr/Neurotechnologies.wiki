@@ -1,0 +1,69 @@
+Les '''neurotechnologies''' regroupent les dispositifs et les méthodes qui mesurent, enregistrent, interprètent ou modifient l’activité du système nerveux, en particulier du cerveau. Elles vont de l’imagerie médicale aux implants cérébraux, en passant par les casques et bandeaux connectés grand public.
+
+== Définition et périmètre ==
+
+On distingue généralement :
+
+* les '''neurotechnologies non invasives''', placées à l’extérieur du corps : électroencéphalographie (EEG), imagerie par résonance magnétique fonctionnelle, stimulation magnétique transcrânienne, casques et écouteurs qui mesurent l’attention ou le stress ;
+* les '''neurotechnologies invasives''', implantées dans le corps : stimulation cérébrale profonde utilisée contre la maladie de Parkinson, implants cochléaires, implants rétiniens, électrodes de recherche ;
+* les '''interfaces cerveau-machine''', qui traduisent des signaux nerveux en commandes pour un ordinateur, une prothèse ou un fauteuil roulant.
+
+Longtemps réservées à la médecine et à la recherche, les neurotechnologies arrivent sur le marché grand public : bien-être, sommeil, méditation, jeux vidéo, suivi de la concentration au travail. Leur essor s’appuie sur l’[[Intelligence_Artificielle|intelligence artificielle]], qui décode des signaux de plus en plus fins.
+
+== Cadre éthique et réglementaire ==
+
+* L’'''OCDE''' a adopté en 2019 une recommandation sur l’innovation responsable en neurotechnologie, première norme internationale du domaine<ref>[https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457 OCDE, « Recommandation du Conseil sur l’innovation responsable dans le domaine des neurotechnologies », 2019]</ref>.
+* La '''France''' a présenté en novembre 2022 une charte de développement responsable des neurotechnologies, qui met en œuvre cette recommandation. Elle est pilotée depuis 2025 par l’Agence de la biomédecine<ref>[https://www.agence-biomedecine.fr/en/neurosciences/neurotechnologies-development-responsibility-charter Agence de la biomédecine, « Charter for the responsible development of neurotechnologies »]</ref>.
+* L’'''UNESCO''' a adopté en novembre 2025 une recommandation sur l’éthique des neurotechnologies, premier cadre mondial. Non contraignante, elle demande des garanties strictes pour les données neuronales, et l’interdiction de leur usage à des fins de manipulation, notamment dans les systèmes de recommandation et le marketing visant les enfants<ref>[https://news.un.org/en/story/2025/11/1166277 ONU Info, « Mind over machine: UN urges ethical guardrails for brain tech revolution », novembre 2025]</ref>.
+* En Europe, le [[RGPD]] s’applique aux données neuronales, souvent assimilables à des données de santé. Le Contrôleur européen de la protection des données a consacré une analyse à ces « neurodonnées »<ref>[https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata_en Contrôleur européen de la protection des données, « TechDispatch #1/2024 – Neurodata »]</ref>. L’[[AI_Act|AI Act]] interdit par ailleurs la reconnaissance des émotions sur le lieu de travail et dans les établissements d’enseignement, sauf raisons médicales ou de sécurité.
+
+== Pourquoi c’est un sujet de numérique responsable ==
+
+Les neurotechnologies sont des technologies numériques : capteurs, logiciels, algorithmes, stockage et transmission de données. Elles posent, sous une forme particulièrement aiguë, les questions que le [[Numérique_Responsable|numérique responsable]] adresse à tout le numérique.
+
+=== Éthique et données : la dernière frontière de la vie privée ===
+
+Les données neuronales peuvent révéler des états mentaux, des émotions, des pathologies ou des réactions que la personne ne contrôle pas et n’exprime pas. Elles touchent à la vie privée mentale et à la liberté de pensée. Leur collecte par des appareils grand public, souvent hors du cadre médical, relève des enjeux des [[Données_sensibles|données sensibles]] et du principe de minimisation de la [[Charte_Numérique_Responsable|Charte Numérique Responsable]] : ne collecter que les données utiles et nécessaires.
+
+Le risque de manipulation rejoint celui de l’[[Economie_de_l'attention|économie de l’attention]] et des [[Dark_pattern|dark patterns]] : mesurer directement l’attention ou l’émotion ouvre la voie au neuromarketing et à des interfaces conçues pour capter le cerveau.
+
+=== Inclusion : une promesse et un risque ===
+
+Les neurotechnologies médicales rendent des capacités : entendre grâce à un implant cochléaire, communiquer ou commander une prothèse par la pensée pour une personne paralysée. Elles relèvent alors de l’[[Accessibilité_Numérique|accessibilité]] et de l’[[Inclusion|inclusion]].
+
+Leur coût, leur complexité et leur accès inégal peuvent aussi creuser les écarts, entre pays et entre personnes. L’enjeu prolonge celui de la [[Fracture_Numérique|fracture numérique]].
+
+=== Durabilité et dépendance : quand le fournisseur disparaît ===
+
+Pour une personne implantée, l’appareil fait partie de son corps. Si le fabricant cesse son activité ou abandonne un produit, le dispositif peut ne plus être réparé ni mis à jour. Des patients porteurs d’implants rétiniens de la société Second Sight se sont ainsi retrouvés sans support technique après les difficultés financières de l’entreprise<ref>[https://spectrum.ieee.org/bionic-eye-obsolete IEEE Spectrum, « Their Bionic Eyes Are Now Obsolete and Unsupported », 2022]</ref>.
+
+L’exemple pousse à l’extrême les enjeux d’[[Obsolescence_Programmée|obsolescence]], de [[Réversibilité|réversibilité]] et de [[Vendor_lock-in|dépendance au fournisseur]] : maintenance garantie dans la durée, documentation ouverte, plan de continuité en cas de défaillance.
+
+=== Sécurité ===
+
+Un dispositif connecté au système nerveux doit être protégé contre les attaques : interception des données, modification des réglages d’un stimulateur. La [[Cybersécurité|cybersécurité]] devient une question de santé et d’intégrité physique.
+
+=== Empreinte environnementale ===
+
+Les appareils grand public ajoutent des [[Objets_connectés|objets connectés]] à courte durée de vie, avec batteries, capteurs et électronique, qui finiront en [[DEEE|déchets électroniques]]. Le décodage des signaux par l’IA mobilise des [[Inférence|inférences]] et du stockage dans des [[DataCenter|centres de données]]. Pour les usages de confort, la question de l’utilité se pose comme pour tout équipement : le bénéfice justifie-t-il la [[Fabrication|fabrication]] d’un appareil de plus ?
+
+=== Travail ===
+
+Des casques mesurant la fatigue ou la concentration sont proposés aux employeurs. Leur usage soulève des questions de surveillance, de consentement et de [[Qualité_de_Vie_au_Travail|qualité de vie au travail]], et se heurte à l’interdiction de la reconnaissance des émotions au travail prévue par l’AI Act.
+
+== Agir dans une démarche NR ==
+
+* Questionner l’utilité avant tout projet impliquant des données neuronales, en particulier hors du cadre médical.
+* Traiter les données neuronales comme des données sensibles : minimisation, consentement explicite, traitement local quand c’est possible, durée de conservation limitée.
+* Exiger des fournisseurs une maintenance garantie, une documentation ouverte et un plan de continuité.
+* Refuser les usages de surveillance des salariés ou de manipulation.
+* S’appuyer sur la charte française de développement responsable des neurotechnologies et sur la recommandation de l’UNESCO.
+
+== Voir aussi ==
+
+* [[Human_Augmentation|Human Augmentation]] · [[Éthique]] · [[Données_sensibles|Données sensibles]] · [[RGPD]] · [[AI_Act|AI Act]] · [[Accessibilité_Numérique|Accessibilité numérique]] · [[Objets_connectés|Objets connectés]] · [[IA_Responsable|IA responsable]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

@@ -1,42 +1,144 @@
 La '''cybersécurité''' vise à protéger les systèmes d'information ainsi que la confidentialité, l'intégrité et la disponibilité des données et des services. Dans une démarche de [[Numérique Responsable|numérique responsable]], les équipes examinent aussi les conséquences de leurs choix de sécurité sur la durée de vie des équipements, les ressources consommées et les personnes qui utilisent le service.
 
+Sécurité et numérique responsable sont souvent présentés comme des injonctions contradictoires : la sécurité ajouterait des couches, des copies et des contrôles, quand la sobriété cherche à en retirer. En pratique, les deux démarches partagent bien plus qu'elles n'opposent : anticiper dès la conception, ne garder que le nécessaire, connaître son système d'information, le maintenir longtemps et le démanteler proprement.
+
+== Pourquoi la cybersécurité est un enjeu de numérique responsable ==
+
+=== Résilience ===
+
+Une organisation dont les services s'arrêtent après une attaque ne peut plus servir ses usagers. La [[Charte_Numérique_Responsable|Charte Numérique Responsable]] fait de la résilience l'un de ses cinq engagements. La cybersécurité en est la condition : prévenir les incidents, en limiter les effets, et savoir reprendre l'activité. Voir [[Résilience_numérique|résilience numérique]].
+
+=== Environnement ===
+
+La sécurité agit sur la durée de vie des équipements, premier levier de réduction de l'empreinte du numérique, dont l'essentiel vient de la [[Fabrication|fabrication]]. Un équipement qui ne reçoit plus de mises à jour de sécurité devient dangereux à utiliser et finit souvent remplacé, même s'il fonctionne. À l'inverse, une maintenance longue permet de le garder en service. Un incident grave a aussi un coût matériel : reconstruction des systèmes, remplacement de matériel, restauration de volumes importants de données.
+
+=== Éthique et protection des données ===
+
+Protéger les données des personnes est une obligation légale et un engagement éthique. Une fuite expose des usagers à la fraude, à l'usurpation d'identité ou au chantage. La sécurité des traitements est exigée par le [[RGPD]], et la minimisation des données sert à la fois la vie privée, la sécurité et la sobriété.
+
+=== Inclusion et accessibilité ===
+
+Des mesures de sécurité mal conçues excluent : test visuel impossible à résoudre pour une personne aveugle, mot de passe complexe à mémoriser, double authentification qui suppose un smartphone récent. La sécurité doit rester utilisable par tous. Les personnes les moins à l'aise avec le numérique, concernées par l'[[Illectronisme|illectronisme]] ou la [[Fragilité_Numérique|fragilité numérique]], sont aussi les plus exposées aux arnaques et à l'hameçonnage.
+
+=== Souveraineté ===
+
+La maîtrise de l'hébergement, des fournisseurs et des chaînes d'approvisionnement relève à la fois de la sécurité, de la protection des données et de la [[Souveraineté_numérique|souveraineté numérique]]. Le dossier de la MiNumEco cite l'exemple des prestataires soumis à des lois extraterritoriales, même lorsqu'ils hébergent les données en France<ref name="syn">MiNumEco, [https://ecoresponsable.numerique.gouv.fr/publications/ecoconception-securite/synergies-et-divergences/ Synergies et divergences], 2022.</ref>.
+
 == Écoconception, sécurité et protection des données ==
 En 2022, la MiNumEco a publié une restitution d'atelier consacrée aux relations entre ces trois domaines, avec la participation notamment de la DINUM, de l'ANSSI, de la CNIL, de l'Université de Rennes, du Campus Cyber et de l'Institut du Numérique Responsable (INR). Le dossier décrit des pratiques communes et des tensions à examiner dans les projets.<ref name="minumeco">MiNumEco, [https://ecoresponsable.numerique.gouv.fr/publications/ecoconception-securite/ Écoconception, cybersécurité et protection des données, quelles synergies ?], 2022.</ref>
 
-Le [[RSSI]], le responsable du service, le délégué à la protection des données et les personnes chargées de l'écoconception ont intérêt à travailler ensemble dès la définition du besoin. Ils doivent partager une description du service, de ses utilisateurs, des informations à protéger et des ressources nécessaires. Ce dossier est une restitution de travaux collectifs, pas une certification ni un référentiel unique qui remplacerait les exigences de chaque discipline.
+Le [[RSSI]], le responsable du service, le délégué à la protection des données et les personnes chargées de l'écoconception ont intérêt à travailler ensemble dès la définition du besoin. Ils doivent partager une description du service, de ses utilisateurs, des informations à protéger et des ressources nécessaires. Ce dossier est une restitution de travaux collectifs, pas une certification ni un référentiel unique qui remplacerait les exigences de chaque discipline. Selon une formule du dossier : « Cloisonner les environnements, mais décloisonner les équipes »<ref name="syn" />.
 
-== Des décisions utiles aux trois démarches ==
-* '''Limiter les données et les fonctionnalités.''' Recueillir les informations nécessaires au service, retirer les fonctions inutilisées et les appels superflus à des tiers peut réduire les flux et le nombre de composants exposés. Les droits d'accès doivent correspondre aux tâches de chacun.
-* '''Tenir un inventaire.''' Recenser les équipements, applications, dépendances, espaces de stockage et responsables permet de repérer les logiciels sans support, les systèmes inutilisés et les copies oubliées.
+== Synergies ==
+
+Les trois démarches reposent sur des principes communs<ref name="syn" />.
+
+{| class="wikitable"
+! Principe !! Sécurité !! Protection des données !! Écoconception
+|-
+| '''Dès la conception''' || ''Security by design'' : identifier les vulnérabilités avant de construire || ''Privacy by design'' et ''by default'' (article 25 du RGPD) || Prendre en compte l'environnement avant même de concevoir, quitte à ne pas numériser
+|-
+| '''Minimisation''' || Moindre privilège : chacun n'a que les droits nécessaires || Moindre donnée : ne collecter que le nécessaire || Moindre fonctionnalité : ne développer que l'essentiel
+|-
+| '''Connaissance du système''' || Savoir ce qu'il faut protéger || Cartographier les traitements et les données || Repérer les équipements et services inutilisés
+|-
+| '''Cycle de vie''' || Corriger les failles, retirer les systèmes obsolètes || Fixer des durées de conservation || Allonger la durée de vie, décommissionner
+|}
+
+Concrètement, plusieurs décisions servent les trois démarches à la fois :
+
+* '''Limiter les données et les fonctionnalités.''' Recueillir les informations nécessaires au service, retirer les fonctions inutilisées et les appels superflus à des tiers peut réduire les flux et le nombre de composants exposés. Moins de fonctionnalités, c'est moins de code à maintenir et une [[Surface_d'attaque|surface d'attaque]] réduite. Les droits d'accès doivent correspondre aux tâches de chacun.
+* '''Tenir un inventaire.''' Recenser les équipements, applications, dépendances, espaces de stockage et responsables permet de repérer les logiciels sans support, les systèmes inutilisés et les copies oubliées. Les [[Dark_Data|dark data]] sont à la fois un gaspillage de ressources et un risque de sécurité. Une [[CMDB]] peut porter cet inventaire.
 * '''Prévoir une maintenance longue.''' Intégrer aux achats la disponibilité des mises à jour de sécurité et les possibilités de réparation. Prolonger la vie du matériel suppose un environnement logiciel maintenu : conserver un navigateur vulnérable sans correctifs n'est pas une stratégie d'écoconception.
-* '''Décommissionner jusqu'au bout.''' Vérifier les dépendances et les obligations de conservation, révoquer les accès et arrêter les ressources associées. Un serveur oublié peut rester exposé et consommer après l'abandon de son application.
+* '''Décommissionner jusqu'au bout.''' Vérifier les dépendances et les obligations de conservation, révoquer les accès et arrêter les ressources associées. Un serveur oublié peut rester exposé et consommer après l'abandon de son application. Voir [[Fin_de_Vie|fin de vie]].
+* '''Choisir des architectures simples.''' Un site statique, sans base de données exposée, réduit à la fois la surface d'attaque et les ressources consommées. Les briques libres et documentées facilitent la maintenance longue. Moins de services tiers, c'est moins de dépendances et moins de traceurs<ref name="syn" />.
+* '''Maîtriser la sous-traitance''' par des plans d'assurance sécurité et des clauses environnementales dans les contrats (voir [[Clausier_numérique_responsable|clausier numérique responsable]]).
+* '''Former les équipes''' aux trois domaines, en interne, plutôt que de s'en remettre à des outils ou des labels.
 
-Ces pratiques reprennent l'analyse du dossier sur la minimisation, la connaissance du système d'information, la maintenance et le décommissionnement.<ref>MiNumEco, [https://ecoresponsable.numerique.gouv.fr/publications/ecoconception-securite/synergies-et-divergences/ Synergies et divergences], 2022.</ref> Leur bénéfice environnemental dépend des ressources effectivement libérées et des achats qu'elles permettent de différer.
+Ces pratiques reprennent l'analyse du dossier sur la minimisation, la connaissance du système d'information, la maintenance et le décommissionnement<ref name="syn" />. Leur bénéfice environnemental dépend des ressources effectivement libérées et des achats qu'elles permettent de différer.
 
-== Dimensionner les protections ==
-Le chiffrement, la supervision, les sauvegardes et les infrastructures redondantes mobilisent des ressources. Les équipes doivent les dimensionner selon les risques et les besoins de continuité documentés. Une baisse du stockage ou de la consommation d'énergie ne justifie pas, à elle seule, l'affaiblissement d'une protection nécessaire. Le guide de sécurité de la CNIL couvre les mesures opérationnelles, dont le cloud, les API et l'IA.<ref name="cnil">CNIL, [https://www.cnil.fr/fr/node/165213 Guide de la sécurité des données personnelles, édition 2024], présentation et accès à la version anglaise et à la version française.</ref>
+== Divergences et arbitrages ==
+
+Certaines mesures de sécurité consomment des ressources. Le dossier de la MiNumEco les identifie clairement<ref name="syn" /> ; d'autres tensions apparaissent dans la pratique.
+
+{| class="wikitable"
+! Mesure de sécurité !! Effet sur les ressources ou les personnes !! Arbitrage possible
+|-
+| Défense en profondeur, logiciels de sécurité || Couches logicielles supplémentaires, consommation sur chaque poste et serveur || Dimensionner selon l'analyse de risques ; éviter les outils redondants
+|-
+| Chiffrement || Calculs supplémentaires || Généralement indispensable ; son coût est faible au regard du risque
+|-
+| Haute disponibilité, redondance, sauvegardes 3-2-1 || Duplication d'infrastructures et de données || Fixer des objectifs de reprise réalistes ; supprimer les copies sans utilité, garder les copies indépendantes nécessaires
+|-
+| Cloisonnement || Multiplication des environnements, contraire à la rationalisation || Cloisonner ce qui doit l'être ; mutualiser le reste après analyse de risques
+|-
+| Journalisation et supervision || Volumes de journaux importants, stockage || Définir les événements utiles et les durées de conservation
+|-
+| Fin de support d'un système d'exploitation || Remplacement de matériel encore fonctionnel || Mises à jour étendues, système alternatif maintenu, réemploi après effacement
+|-
+| Destruction physique systématique des disques || Empêche le réemploi des équipements || Effacement certifié selon la sensibilité des données
+|-
+| Tests visuels anti-robots, authentification complexe || Exclusion de personnes handicapées ou peu équipées || Méthodes d'authentification accessibles
+|}
+
+=== Dimensionner les protections ===
+Le chiffrement, la supervision, les sauvegardes et les infrastructures redondantes mobilisent des ressources. Les équipes doivent les dimensionner selon les risques et les besoins de continuité documentés. Une baisse du stockage ou de la consommation d'énergie ne justifie pas, à elle seule, l'affaiblissement d'une protection nécessaire. L'analyse de risques sert précisément à placer les mesures « au bon niveau et au bon coût financier mais aussi environnemental »<ref name="syn" />. Le guide de sécurité de la CNIL couvre les mesures opérationnelles, dont le cloud, les API et l'IA.<ref name="cnil">CNIL, [https://www.cnil.fr/fr/node/165213 Guide de la sécurité des données personnelles, édition 2024], présentation et accès à la version anglaise et à la version française.</ref>
 
 Par exemple, pour un service de prise de rendez-vous, le responsable métier peut définir les objectifs de reprise avec l'exploitation et la sécurité. L'équipe teste la restauration et recherche les duplications inutiles tout en conservant les copies de sauvegarde indépendantes nécessaires. Pour les journaux, elle précise les événements utiles à la détection, les personnes autorisées à les consulter et les durées de conservation, sans enregistrer de secrets ni tout conserver indéfiniment.
 
 La mutualisation des infrastructures demande aussi une analyse de risques. Elle peut réduire les capacités inutilisées, mais une concentration excessive peut aggraver les conséquences d'un incident. La comparaison doit porter sur des architectures répondant aux mêmes besoins de sécurité et de disponibilité.
 
+== Durée de vie des équipements et fin de support ==
+
+La fin du support de sécurité d'un logiciel est l'un des principaux déclencheurs du renouvellement de matériel. La fin du support de Windows 10, le 14 octobre 2025, l'a montré à grande échelle : de nombreux ordinateurs en état de marche ne remplissaient pas les conditions matérielles de Windows 11<ref>Microsoft, [https://support.microsoft.com/fr-fr/windows/fin-du-support-de-windows-10-le-14-octobre-2025-2ca8b313-1946-43d3-b55c-2b95b107f281 Fin du support de Windows 10 le 14 octobre 2025].</ref>.
+
+Une démarche responsable examine les options avant de remplacer : programme de mises à jour de sécurité étendues, migration vers un autre système d'exploitation maintenu, réaffectation à des usages moins exposés, ou [[Réemploi|réemploi]] après effacement. Le maintien d'un système sans correctifs n'est pas une option.
+
+À l'achat, la durée de support devient un critère aussi important que les performances. Le [[Cyber_Resilience_Act|Cyber Resilience Act]] oblige les fabricants de produits comportant des éléments numériques à annoncer une période de support pendant laquelle ils traitent les vulnérabilités ; son application générale intervient le 11 décembre 2027<ref>Commission européenne, [https://digital-strategy.ec.europa.eu/fr/policies/cyber-resilience-act Règlement sur la cyberrésilience].</ref>. Voir aussi [[Obsolescence_Programmée|obsolescence programmée]].
+
+== Une sécurité accessible ==
+
+Les mesures de sécurité doivent respecter l'[[Accessibilité_Numérique|accessibilité numérique]]. Les [[WCAG]] 2.2 ont introduit un critère dédié : l'authentification ne doit pas reposer uniquement sur un test cognitif, comme mémoriser ou retranscrire un code, sans alternative ou assistance, par exemple la possibilité de coller un mot de passe ou d'utiliser un gestionnaire de mots de passe<ref>W3C, [https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum)], en anglais.</ref>. En France, le [[RGAA]] s'applique aux services concernés.
+
+Prévoir plusieurs moyens d'authentification évite aussi d'imposer un smartphone récent pour accéder à un service, ce qui pousserait au renouvellement des équipements et exclurait une partie des usagers.
+
+La sensibilisation fait partie de l'inclusion : apprendre à reconnaître une tentative d'hameçonnage protège les personnes les plus vulnérables. Le dispositif national [https://www.cybermalveillance.gouv.fr/ Cybermalveillance.gouv.fr] accompagne les victimes et propose des ressources de prévention.
+
 == Réemploi et fin d'usage ==
-Avant une réaffectation ou un don, effacer les données selon une méthode adaptée au support et à leur sensibilité, puis vérifier le résultat. Le NIST SP 800-88 révision 2 fournit un cadre pour organiser cet assainissement des supports.<ref>NIST, [https://csrc.nist.gov/pubs/sp/800/88/r2/final Guidelines for Media Sanitization, SP 800-88 Rev. 2], 2025, en anglais.</ref> Cette procédure documentée aide à déterminer si le [[Réemploi|réemploi]] est possible ; une simple suppression de fichiers ne constitue pas une preuve suffisante.
+Avant une réaffectation ou un don, effacer les données selon une méthode adaptée au support et à leur sensibilité, puis vérifier le résultat. Le NIST SP 800-88 révision 2 fournit un cadre pour organiser cet assainissement des supports.<ref>NIST, [https://csrc.nist.gov/pubs/sp/800/88/r2/final Guidelines for Media Sanitization, SP 800-88 Rev. 2], 2025, en anglais.</ref> Cette procédure documentée aide à déterminer si le [[Réemploi|réemploi]] est possible ; une simple suppression de fichiers ne constitue pas une preuve suffisante. Une politique de destruction physique systématique, par précaution, empêche au contraire toute seconde vie de l'équipement.
+
+== Cadre réglementaire ==
+
+* Le [[RGPD]] impose la sécurité des traitements et la minimisation des données.
+* La directive [[NIS2]] étend les obligations de cybersécurité à de nombreuses entités essentielles et importantes.
+* Le [[Cyber_Resilience_Act|Cyber Resilience Act]] fixe des exigences de sécurité pour les produits comportant des éléments numériques, y compris la gestion des vulnérabilités pendant leur période de support.
+* Le [[RGESN]] de 2024 accompagne l'écoconception des services numériques ; il ne remplace pas l'analyse des risques de sécurité.<ref>Arcep, [https://en.arcep.fr/news/press-releases/view/n/environment-rgesn-170524.html Publication du référentiel général d'écoconception de services numériques], 2024, présentation anglaise avec lien vers le français.</ref>
+
+== Nouveaux enjeux ==
+
+* '''Intelligence artificielle''' : les assistants et agents d'IA ouvrent de nouvelles failles, comme l'[[Prompt_injection|injection de prompt]], et de nouveaux risques de fuite par les usages non encadrés du [[Shadow_AI|Shadow AI]]. La multiplication d'agents non inventoriés élargit la surface d'attaque.
+* '''Calcul quantique''' : la perspective du [[Q-Day]] impose de préparer la migration vers la cryptographie post-quantique. Concevoir des systèmes capables de changer d'algorithme évite un renouvellement prématuré du parc.
 
 == Suivre les résultats ==
 Une revue commune peut suivre les équipements encore couverts par un support, les services réellement arrêtés, les résultats des tests de restauration et les volumes de données conservés avec leur finalité. Des mesures de ressources peuvent compléter ce suivi. Une réduction en gigaoctets ne constitue pas, à elle seule, une réduction carbone mesurée.
 
-Le dossier de 2022 se lit avec des références plus récentes. Le [[RGESN]] de 2024 accompagne l'écoconception des services numériques ; il ne remplace pas l'analyse des risques de sécurité.<ref>Arcep, [https://en.arcep.fr/news/press-releases/view/n/environment-rgesn-170524.html Publication du référentiel général d'écoconception de services numériques], 2024, présentation anglaise avec lien vers le français.</ref>
+Le dossier de 2022 se lit avec des références plus récentes, en particulier le RGESN de 2024 et le guide de sécurité de la CNIL de 2024.
 
 == Voir aussi ==
 * [[Règlement Général sur la Protection des Données]]
 * [[Donnée personnelle]]
 * [[RSSI]]
+* [[Surface d'attaque]]
 * [[Shadow AI]]
 * [[Prompt injection]]
 * [[Dark Data]]
 * [[Résilience]]
+* [[Résilience numérique]]
 * [[Fin de Vie]]
+* [[Réemploi]]
+* [[Cyber Resilience Act]]
+* [[NIS2]]
+* [[Q-Day]]
 
 == Références ==
 <references />

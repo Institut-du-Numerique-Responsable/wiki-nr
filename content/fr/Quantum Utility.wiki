@@ -1,0 +1,26 @@
+L’'''utilité quantique''' (en anglais ''Quantum Utility'') désigne la capacité d’un ordinateur quantique à produire des résultats fiables et utiles pour un problème réel, à une échelle où la simulation classique exacte devient difficile, sans forcément démontrer qu’il fait mieux que toute méthode classique.
+
+== Origine ==
+
+IBM a popularisé le terme en 2023. Ses chercheurs ont publié dans ''Nature'' des calculs réalisés sur un processeur de 127 qubits, présentés comme une preuve de l’utilité du quantique avant la correction d’erreurs complète<ref>[https://www.nature.com/articles/s41586-023-06096-3 Y. Kim et al., « Evidence for the utility of quantum computing before fault tolerance », Nature, 2023]</ref>. Peu après, d’autres équipes ont reproduit ces résultats sur des ordinateurs classiques à l’aide de méthodes de réseaux de tenseurs<ref>[https://arxiv.org/abs/2306.14887 J. Tindall et al., « Efficient tensor network simulation of IBM's Eagle kicked Ising experiment », 2023]</ref>.
+
+L’épisode illustre le sens du terme : l’utilité quantique ne revendique pas la supériorité, mais la possibilité d’employer le quantique comme outil scientifique crédible. Elle se distingue de l’[[Quantum_Advantage|avantage quantique]].
+
+== Enjeux pour le numérique responsable ==
+
+L’utilité quantique pose la question de la '''valeur réelle''' du calcul :
+
+* '''Utile pour qui ?''' Un résultat scientifiquement intéressant n’est pas forcément utile à une organisation. La démarche [[Utile_Utilisable_Utilisé|utile, utilisable, utilisé]] s’applique aussi au quantique.
+* '''Utile à quel coût ?''' Si une méthode classique obtient le même résultat avec moins de ressources, l’utilité quantique ne justifie pas à elle seule le recours à une machine quantique.
+* '''Un terme marketing aussi''' : le mot est employé par des fournisseurs pour qualifier leurs offres. Il convient d’en demander la démonstration et le périmètre.
+
+Le terme a le mérite de déplacer le débat de la performance brute vers l’usage. C’est la question que pose le numérique responsable à toute technologie : à quoi sert-elle, et le bénéfice justifie-t-il l’empreinte ?
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum_Supremacy|Quantum Supremacy]] · [[Utile_Utilisable_Utilisé|Utile Utilisable Utilisé]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]
