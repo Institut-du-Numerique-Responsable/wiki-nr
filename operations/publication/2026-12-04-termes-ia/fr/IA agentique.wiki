@@ -1,0 +1,62 @@
+Une '''IA agentique''', ou '''agent intelligent''', est un système d’[[Intelligence_Artificielle|intelligence artificielle]] capable non seulement d’analyser ou de générer, mais aussi d’'''agir''' : planifier des tâches, appeler des outils, envoyer des messages, enchaîner des étapes sans validation intermédiaire.
+
+== Pourquoi en parler en numérique responsable ==
+
+Avec l’IA agentique, l’IA ne se contente plus de répondre : elle agit à la place d’une personne, dans les systèmes d’information d’une organisation. Ce passage de la réponse à l’action touche les trois piliers du [[Numérique Responsable|numérique responsable]].
+
+; Environnement
+: Une tâche confiée à un agent mobilise beaucoup plus de calcul qu’une question posée à un assistant. Chaque étape de raisonnement, chaque outil appelé et chaque nouvelle tentative déclenchent une [[Inférence|inférence]]. Anthropic indique que ses agents consomment environ 4 fois plus de ''tokens'' qu’une conversation, et ses systèmes multi-agents environ 15 fois plus<ref name="anthropic">[https://www.anthropic.com/engineering/multi-agent-research-system « How we built our multi-agent research system »], Anthropic, juin 2025.</ref>. L’automatisation facile de tâches entières crée aussi un risque d’[[Effet Rebond|effet rebond]] : on lance des agents pour des tâches qui ne le justifient pas.
+; Humain et société
+: Un agent prend des décisions et produit des effets réels : un courriel envoyé, une commande passée, un dossier modifié. Une erreur devient une action erronée, parfois irréversible, qui peut toucher des usagers. L’organisation doit garder la responsabilité de ce que fait l’agent, savoir l’expliquer ([[Explicabilité]]) et préserver le sens du travail des personnes dont il modifie les tâches ([[Qualité de Vie au Travail]]).
+; Économie et gouvernance
+: Les coûts d’usage d’un agent dépendent du nombre d’étapes qu’il enchaîne, ce qui les rend difficiles à prévoir. Les agents ouvrent aussi de nouveaux risques de sécurité : un agent qui lit des contenus externes peut être détourné par [[Prompt injection|injection d’instructions]]. Le ministère québécois de la Cybersécurité et du Numérique résume l’enjeu : plus un système d’IA peut agir et enchaîner des étapes de manière autonome, plus les exigences de gouvernance, de sécurité, de supervision humaine, de traçabilité et de contrôle des coûts doivent être élevées<ref name="qc">[https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Intelligence_artificielle/GU_IA_Agentique.pdf Guide sur l’utilisation responsable de l’intelligence artificielle agentique], ministère de la Cybersécurité et du Numérique du Québec, 2026.</ref>.
+
+== Ce qui change par rapport à un modèle génératif ==
+
+Une [[IA_générative|IA générative]] produit un contenu qu’un humain relit avant d’en faire quelque chose. Un agent exécute. La conséquence porte sur la nature du risque : une réponse erronée devient une action erronée.
+
+La conception doit alors changer :
+
+* la '''supervision humaine''' doit être placée avant l’action, et non après ;
+* les '''droits accordés''' à l’agent définissent l’étendue des dégâts possibles : un agent disposant d’un accès en écriture peut détruire ce qu’il était censé organiser. L’OWASP en fait un principe, celui de la « moindre autonomie » (''least agency'') : chaque capacité dont l’agent n’a pas besoin élargit la [[Surface d'attaque|surface d’attaque]]<ref name="owasp">[https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ OWASP Top 10 for Agentic Applications for 2026], OWASP GenAI Security Project, décembre 2025.</ref> ;
+* la '''traçabilité''' de chaque action devient indispensable pour reconstituer un enchaînement après coup ;
+* la '''capacité de retour au mode manuel''' doit être prévue, pour que le service continue si l’agent est arrêté<ref name="qc" />.
+
+== Bonnes pratiques ==
+
+* '''Vérifier l’utilité''' avant de déployer un agent : une tâche simple et répétitive se traite mieux par un script ou une automatisation classique, qui consomment beaucoup moins ([[Utile Utilisable Utilisé]]).
+* '''Choisir le plus petit modèle''' qui suffit à la tâche ([[SLM]]) et limiter le nombre d’étapes et de tentatives.
+* '''Limiter les accès''' aux seuls outils et données nécessaires, et exiger une validation humaine avant toute action irréversible.
+* '''Journaliser''' les actions et '''suivre les coûts''' et la consommation par tâche.
+* '''Cloisonner''' les contenus externes, qui ne doivent jamais avoir le statut d’une consigne (voir [[Prompt injection]]).
+
+Le guide québécois propose une autorisation en trois étapes et des exigences minimales avant tout pilote : finalité claire, valeur démontrable, responsabilités attribuées, accès limités, supervision humaine, journalisation, sécurité, protection des renseignements personnels, contrôle des coûts et retour au mode manuel<ref name="qc" />.
+
+== Cadre réglementaire ==
+
+L’[[AI_Act|AI Act]] ne vise pas les agents en tant que tels : il classe chaque système selon l’usage qui en est fait. Un agent utilisé dans un domaine listé comme à haut risque (recrutement, accès au crédit, accès aux services publics essentiels…) doit respecter les obligations correspondantes, dont le contrôle humain et la robustesse<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], articles 6, 14 et 15 et annexe III.</ref>.
+
+== Voir aussi ==
+
+=== Références ===
+<references />
+
+=== Articles connexes ===
+* [[IA_générative|IA générative]]
+* [[Inférence]]
+* [[Prompt injection]]
+* [[Effet Rebond]]
+* [[Gouvernance_de_l'IA|Gouvernance de l'IA]]
+* [[IA_Responsable|IA Responsable]]
+* [[AI_Act|AI Act]]
+* [[Shadow_AI|Shadow AI]]
+* [[Agent_sprawl|Agent sprawl]]
+
+=== Liens externes ===
+* [https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Intelligence_artificielle/GU_IA_Agentique.pdf Québec : guide sur l’utilisation responsable de l’IA agentique]
+* [https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ OWASP Top 10 for Agentic Applications]
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:Agentic AI]]
+[[es:IA agéntica]]

@@ -1,0 +1,30 @@
+L’'''Energy-to-Solution''' (en français : '''énergie pour obtenir la solution''') désigne la quantité totale d’énergie nécessaire pour résoudre un problème donné, du lancement du calcul jusqu’au résultat exploitable. Issue du calcul haute performance, la notion sert à comparer des technologies de calcul différentes, classiques ou quantiques.
+
+== Pourquoi cette métrique ==
+
+La puissance d’une machine (en watts) ou son efficacité par opération ne disent pas combien coûte un résultat. Une machine plus puissante peut finir plus vite et consommer moins au total ; une machine sobre peut exiger tant de répétitions qu’elle consomme davantage. L’énergie pour obtenir la solution tranche en mesurant ce qui compte : l’énergie d’un résultat.
+
+Pour le calcul quantique, elle doit inclure :
+
+* toutes les répétitions du circuit, car un calcul quantique est probabiliste et s’exécute des milliers de fois ;
+* les calculs supplémentaires liés à la [[Quantum_Error_Mitigation|mitigation]] ou à la [[Quantum_Error_Correction_Overhead|correction d’erreurs]] ;
+* le pré- et le post-traitement classiques, ainsi que la part de refroidissement et d’électronique (voir [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]) ;
+* pour les algorithmes hybrides, toutes les itérations entre ordinateur classique et quantique.
+
+Le projet de norme IEEE P3329 retient une approche proche : compter toute l’énergie, classique et quantique, consommée pendant la tâche<ref>[https://sagroups.ieee.org/qei IEEE P3329 Quantum Energy Initiative Working Group, ordres du jour et comptes rendus]</ref>.
+
+== Enjeux pour le numérique responsable ==
+
+* '''Comparer les technologies''' sur une base commune, à résultat équivalent, plutôt que sur des performances partielles.
+* '''Choisir la bonne technologie pour chaque problème''' : un calcul classique bien optimisé peut avoir une énergie par solution bien inférieure à celle d’un calcul quantique, et inversement.
+* '''Penser au besoin''' : l’énergie la plus faible reste celle du calcul qu’on ne lance pas. La métrique éclaire le « comment » ; la [[Sobriété_Numérique|sobriété]] interroge le « pourquoi ».
+* '''Compléter par l’empreinte de fabrication''' : l’énergie pour obtenir la solution ne couvre que l’usage.
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Quantum_Energy_Efficiency|Quantum Energy Efficiency]] · [[Energetic_Quantum_Advantage|Energetic Quantum Advantage]] · [[Efficacité_énergétique|Efficacité énergétique]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

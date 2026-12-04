@@ -1,0 +1,140 @@
+Die '''Charta für verantwortungsvolle Digitalisierung''' ist eine freiwillige, öffentliche Selbstverpflichtung, die das [https://institutnr.org Institut für verantwortungsvolle Digitalisierung] Organisationen anbietet, die ihren Umgang mit digitalen Technologien suffizienter, inklusiver und ethischer gestalten wollen. Unternehmen, Vereine, kleine Betriebe und öffentliche Stellen können sie kostenfrei unterzeichnen.
+
+== Definition ==
+
+Die Charta fasst die digitalen Verpflichtungen der unterzeichnenden Organisation zusammen<ref name="charta">[https://charter.isit-europe.org/charte-numerique-responsable/?lang=de_DE Institut für verantwortungsvolle Digitalisierung, « Charta für verantwortungsvolle Digitalisierung »]</ref>. Sie ist ein erster Schritt: Sie bescheinigt kein erreichtes Niveau, sondern hält eine Absicht und eine Richtung fest. Sie antwortet zugleich auf die Klimakrise und auf Fragen der sozialen Gerechtigkeit, die mit der Digitalisierung verbunden sind.
+
+Die Charta liegt in mehreren Sprachen vor.
+
+Ihre Präambel geht von einer Feststellung aus: Die Digitalisierung verändert Organisationen mit rasanter Geschwindigkeit und kann ein hervorragendes Instrument zur Schaffung neuer nachhaltiger Werte sein, die « umweltfreundlicher und ethischer gegenüber der Gesellschaft » sind, sofern sie hinsichtlich ihrer Auswirkungen durchdacht wird<ref name="charta" />.
+
+== Trägerorganisationen ==
+
+Die Charta wird vom Institut für verantwortungsvolle Digitalisierung und seinen angeschlossenen Organisationen getragen, die im Netzwerk [https://isit-europe.org/ ISIT Europe] zusammengeschlossen sind:
+
+{| class="wikitable"
+! Organisation !! Gebiet !! Gründung !! Website
+|-
+| '''INR''' – Institut du Numérique Responsable || Frankreich || 2018 || [https://institutnr.org/ institutnr.org]
+|-
+| '''ISIT-BE''' – Belgian Institute for Sustainable IT || Belgien und Luxemburg || 2020 || [https://isit-be.org/ isit-be.org]
+|-
+| '''ISIT-CH''' – Swiss Institute for Sustainable IT || Schweiz || 2021 || [https://isit-ch.org/ isit-ch.org]
+|}
+
+Jede Organisation begleitet die Unterzeichnenden in ihrem Gebiet und in ihrer Sprache.
+
+== Die fünf Säulen ==
+
+Die Charta formuliert jede Verpflichtung in der ersten Person Plural. Damit bindet sie die unterzeichnende Organisation, statt eine allgemeine Absicht zu beschreiben. Jede Verpflichtung wird begründet und mit Handlungsfeldern verbunden.
+
+=== 1. Umwelt ===
+
+'''Die Optimierung von digitalen Tools, um deren Auswirkungen und Verbrauch zu begrenzen.'''
+
+Die Charta erinnert daran, dass die Digitalisierung zu Treibhausgasemissionen, Ressourcenverknappung und Biodiversitätsverlust beiträgt. Sie ruft dazu auf:
+
+* den gesamten Lebenszyklus von Geräten und Software zu berücksichtigen (siehe [[Ökobilanz]]);
+* die Lebensdauer von Geräten zu verlängern, auch über ihre buchhalterische Abschreibung hinaus;
+* digitale Dienste verantwortungsbewusst zu gestalten, im Einklang mit den Zielen der Vereinten Nationen für nachhaltige Entwicklung;
+* Anwendungen und Praktiken zu fördern, die den Verbrauch von Material, Ressourcen, Energie und Verbrauchsmaterial begrenzen;
+* Abfälle als Ressource und ihre Verarbeitung als Quelle von Arbeitsplätzen zu betrachten, im Sinne der [[Kreislaufwirtschaft]];
+* erneuerbare Energiequellen bevorzugt zu nutzen.
+
+=== 2. Barrierefreiheit ===
+
+'''Die Entwicklung von digitalen Diensten, die für alle zugänglich, inklusiv und nachhaltig sind.'''
+
+Digitale Dienste können ausgrenzen, vereinzeln und noch funktionsfähige Hard- und Software veralten lassen. Die Charta ruft dazu auf:
+
+* eine verantwortungsvolle Beschaffung mit Sozial- und Umweltklauseln einzuführen;
+* Anwendungen zu entwickeln, die für alle [[Digitale Barrierefreiheit|barrierefrei]] sind, auch für Menschen mit Behinderungen, gemäß dem RGAA in Frankreich oder den WCAG in anderen Ländern, die mit begrenzter Bandbreite funktionieren und keine Geräte der neuesten Generation erfordern;
+* Anwendungen anhand der [[3U|3 U]] zu überarbeiten: nützlich, nutzbar, genutzt;
+* Nutzerinnen und Nutzer in die Entwicklung einzubeziehen, um überdimensionierte Tools zu vermeiden.
+
+=== 3. Ethik ===
+
+'''Die Anwendung von ethischen und verantwortungsbewussten digitalen Praktiken.'''
+
+Die Zukunft von Organisationen hängt von einer transparenten und vertrauenswürdigen Nutzung digitaler Technologien ab. Die Charta ruft dazu auf:
+
+* Daten und Dienste sinnvoll zu nutzen und dabei ihre Auswirkungen auf Umwelt und Bevölkerung zu bedenken;
+* nur Daten zu erheben, die nützlich und notwendig sind, gemäß der Datenschutz-Grundverordnung (DSGVO);
+* Vielfalt bei der Personalgewinnung und die Gleichstellung von Frauen und Männern zu fördern, insbesondere in digitalen Berufen;
+* die Arbeitsbedingungen der Beschäftigten im digitalen Bereich zu verbessern, intern wie bei Dienstleistern;
+* algorithmische Ethik konsequent umzusetzen, insbesondere bei künstlicher Intelligenz;
+* den CSR-Ansatz bei allen Mitarbeitenden einzuführen und externen Interessengruppen bekannt zu machen.
+
+=== 4. Resilienz ===
+
+'''Die Umsetzung einer verantwortungsvollen Digitalisierung, die für die Resilienz von Organisationen unerlässlich ist.'''
+
+Die Charta verknüpft verantwortungsvolle Digitalisierung mit dem Fortbestand der Organisation und verlangt, die Digitalisierung messbar, transparent und nachvollziehbar zu machen. Sie ruft dazu auf:
+
+* gemeinsame Standards für die Erhebung, Analyse und Weitergabe von Daten zu den Auswirkungen der Informations- und Kommunikationstechnologien (IKT) einzuhalten;
+* digitale Dienste kooperativ zu konzipieren und zu evaluieren, ausgerichtet an den tatsächlichen Bedürfnissen;
+* neue Instrumente zur Datenerhebung und -analyse transparent einzusetzen.
+
+=== 5. Werte ===
+
+'''Die Förderung von neuen Verhaltensweisen und Werten.'''
+
+Die Digitalisierung ist auch ein Hebel für Wertschöpfung. Die Charta ruft dazu auf:
+
+* soziale Innovation in die Gestaltung digitaler Systeme und Dienste einzubeziehen;
+* interne Initiativen, bereichsübergreifende Zusammenarbeit und das Wohlbefinden am Arbeitsplatz zu fördern;
+* Verfahren zu vereinfachen, um den Ressourcenverbrauch zu senken, bei gleichzeitiger Förderung von Qualität und neuen Arbeitsplätzen;
+* Stakeholder in gemeinsame Projekte zu Beschäftigung, Inklusion und Wohlbefinden einzubinden;
+* Leistungs- und Konformitätsindikatoren zu den CSR-Zielen zu verfolgen und Verbesserungen vorzuschlagen.
+
+== Wozu sie dient ==
+
+Die Charta ist ein Einstieg. Sie verlangt weder vorherige Messung noch Audit, sondern eine ausdrückliche, öffentliche Verpflichtung, aus der sich anschließend überprüfbare Maßnahmen ergeben. Sie regt die Organisation an, sich fortlaufend zu bewerten und zu verbessern<ref name="charta" />.
+
+Diese Reihenfolge ist gewollt. Wer mit der Messung beginnt, bleibt oft dort stehen. Wer sich zuerst verpflichtet, verfügt intern über ein Mandat zum Handeln: Die Unterzeichnung verleiht den Teams, die das Vorhaben tragen, Legitimität.
+
+Die Charta ermöglicht es außerdem, das Engagement gegenüber Kunden, Lieferanten und Mitarbeitenden zu kommunizieren<ref name="charta" />.
+
+== Was sie nicht ist ==
+
+Weder Zertifizierung noch Label. Nichts wird geprüft, keine Punktzahl vergeben. Andere Instrumente übernehmen diese Rolle:
+
+* das Label des Instituts bewertet das Vorgehen mit einer Punktzahl von bis zu 1000, zwei Verpflichtungsstufen und einer externen Prüfung;
+* [[WeNR]] ermöglicht es einer Organisation, den Reifegrad ihrer Praktiken zu bewerten und den Fußabdruck ihrer IT-Landschaft zu messen.
+
+Die Unterzeichnung als Ergebnisnachweis darzustellen, lädt zum berechtigten Vorwurf des Greenwashing ein: Die Unterschrift benennt ein Handlungsprinzip, keine Leistung.
+
+== Unterzeichnung und Umsetzung ==
+
+Die Unterzeichnung erfolgt online. Die Organisation gibt an, welche Maßnahmen sie vorrangig umsetzen will, und schließt sich einer Gemeinschaft engagierter Organisationen an.
+
+Die Charta bleibt allgemein und schreibt keine Methode vor. Um sie in Maßnahmen zu übersetzen, kann eine Organisation zum Beispiel:
+
+* eine Person oder ein Team mit der Steuerung beauftragen;
+* für jede Säule zwei oder drei vorrangige Maßnahmen und einfache Indikatoren festlegen;
+* sich auf bestehende Referenzrahmen stützen, etwa den [[RGESN]] für Ökodesign oder die WCAG für Barrierefreiheit;
+* ihre Ausgangslage mit WeNR messen und das Label anstreben, sobald das Vorgehen ausgereift ist.
+
+== KI-Charta ==
+
+Ergänzt wird die Charta durch die [[KI-Charta]] für Organisationen, die Systeme künstlicher Intelligenz entwickeln oder einsetzen<ref>[https://charter.isit-europe.org/charte-ia/ Institut du Numérique Responsable, « Charte IA Responsable » (Französisch)]</ref>.
+
+== Siehe auch ==
+
+* [[Verantwortungsvolle Digitalisierung]] · [[KI-Charta]] · [[WeNR]] · [[Digitale Suffizienz]] · [[Ökodesign]] · [[Digitale Barrierefreiheit]]
+
+=== Einzelnachweise ===
+<references />
+
+=== Weblinks ===
+
+* [https://charter.isit-europe.org/charte-numerique-responsable/?lang=de_DE Text der Charta und Unterzeichnung]
+* [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Schweiz)]
+* [https://isit-be.org/the-sustainable-it-charter ISIT-BE – die Charta in Belgien und Luxemburg]
+* [https://institutnr.org/ INR – Institut du Numérique Responsable (Frankreich)]
+* [https://isit-europe.org/ ISIT Europe – europäisches Netzwerk der Institute]
+
+[[en:Sustainable IT Charter]]
+[[es:Carta de TI Responsable]]
+[[fr:Charte Numérique Responsable]]
+[[nl:Duurzame IT Charter]]

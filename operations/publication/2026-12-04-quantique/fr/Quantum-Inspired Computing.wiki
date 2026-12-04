@@ -1,0 +1,26 @@
+Le '''calcul d’inspiration quantique''' (en anglais ''Quantum-Inspired Computing'') désigne des algorithmes et des matériels classiques qui reprennent des idées issues du calcul quantique, sans utiliser de qubits.
+
+== Origine ==
+
+L’exemple le plus célèbre est celui d’Ewin Tang. En 2018, encore étudiante, elle a conçu un algorithme classique de recommandation aussi rapide, à un facteur polynomial près, qu’un algorithme quantique qu’on pensait exponentiellement plus rapide<ref>[https://arxiv.org/abs/1807.04271 E. Tang, « A quantum-inspired classical algorithm for recommendation systems », 2018]</ref>. Ce travail a lancé la « déquantisation » : chercher, pour chaque algorithme quantique prometteur, un équivalent classique.
+
+D’autres méthodes classiques, comme les réseaux de tenseurs, simulent efficacement certains calculs quantiques. Elles ont permis de reproduire des résultats présentés comme des démonstrations quantiques (voir [[Quantum_Utility|Quantum Utility]]). Des matériels classiques spécialisés imitent par ailleurs le fonctionnement de machines quantiques pour résoudre des problèmes d’optimisation.
+
+== Enjeux pour le numérique responsable ==
+
+Le calcul d’inspiration quantique illustre la '''recherche d’alternatives''' :
+
+* '''Utiliser l’existant''' : une méthode classique efficace tourne sur des machines déjà fabriquées et installées, sans cryogénie ni hélium 3. C’est souvent l’option la plus sobre.
+* '''Garder l’avantage quantique sous contrôle''' : chaque déquantisation rappelle que l’[[Quantum_Advantage|avantage quantique]] doit être démontré face aux meilleures méthodes classiques, et peut disparaître.
+* '''Profiter des retombées''' : la recherche quantique produit des idées utiles au calcul classique, même quand la machine quantique ne l’emporte pas.
+
+Avant d’investir dans le quantique, le numérique responsable invite à explorer ces alternatives.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum_Supremacy|Quantum Supremacy]] · [[Low_Tech|Low tech]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

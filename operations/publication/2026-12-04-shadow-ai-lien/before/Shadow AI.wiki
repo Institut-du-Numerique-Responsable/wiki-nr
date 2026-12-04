@@ -1,0 +1,118 @@
+Le '''Shadow AI''' désigne l’usage d’outils d’[[Intelligence_Artificielle|intelligence artificielle]] au sein d’une organisation sans validation ni connaissance de la direction des systèmes d’information.
+
+Il prolonge la notion de ''shadow IT'', avec une différence de nature : le shadow IT concerne des outils qui stockent ou traitent des données ; le Shadow AI y ajoute la transmission de ces données à un tiers qui peut s’en servir pour entraîner ses modèles, et la production de contenus ou de décisions que personne n’a vérifiés.
+
+== Ampleur ==
+
+Le phénomène est massif. Selon une enquête de Microsoft et LinkedIn publiée en 2024, 78 % des personnes qui utilisent l’IA au travail y apportent leurs propres outils, une proportion qui atteint 80 % dans les petites et moyennes entreprises<ref>[https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part Microsoft et LinkedIn, « 2024 Work Trend Index Annual Report: AI at Work Is Here. Now Comes the Hard Part », mai 2024]</ref>. Ce chiffre, issu d’une enquête déclarative menée par un éditeur, donne un ordre de grandeur.
+
+En 2023, des ingénieurs de Samsung ont saisi du code source interne dans un assistant d’IA grand public. L’entreprise a ensuite restreint l’usage de ces outils sur ses équipements<ref>[https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ TechCrunch, « Samsung bans use of generative AI tools like ChatGPT after April internal data leak », 2 mai 2023]</ref>. L’épisode est devenu emblématique du risque de fuite.
+
+== Formes du Shadow AI ==
+
+* '''Assistants grand public''' utilisés depuis un navigateur avec un compte personnel, gratuit ou payé par la personne.
+* '''Extensions de navigateur''' et applications qui lisent les pages, les courriels ou les documents ouverts.
+* '''Fonctions d’IA intégrées''' aux logiciels déjà en place, activées par une mise à jour sans décision de l’organisation : résumé de réunions, rédaction assistée, transcription.
+* '''Clés d’API personnelles''' utilisées dans des scripts ou des outils internes.
+* '''Agents''' créés par des équipes pour automatiser des tâches, avec des accès aux outils de l’organisation, sans inventaire (voir ''agent sprawl'').
+* '''Modèles installés localement''' sur un poste, sans validation.
+
+Les fonctions intégrées sont les plus difficiles à repérer : l’outil est autorisé, mais son nouveau comportement ne l’est pas.
+
+== Pourquoi il s’installe ==
+
+Le Shadow AI résulte rarement d’une intention de contournement. Les causes habituelles :
+
+* aucun outil officiel n’est proposé, alors que le besoin existe ;
+* la procédure de validation est plus lente que le rythme de travail ;
+* l’outil est accessible depuis un navigateur, sans installation ni droits d’administration ;
+* la gratuité apparente supprime le passage par les achats ;
+* les outils proposés sont jugés moins performants que les outils grand public.
+
+L’interdiction pure et simple produit généralement l’effet inverse de celui recherché : l’usage se déplace vers les terminaux personnels, où il devient invisible.
+
+== Risques ==
+
+=== Fuite de données ===
+
+C’est le risque principal. Du code source, des données clients, des documents contractuels ou des [[Donnée_personnelle|données personnelles]] saisis dans un service grand public sortent du périmètre maîtrisé. Selon les conditions d’utilisation, ils peuvent être conservés, consultés à des fins de modération ou utilisés pour l’entraînement.
+
+=== Conformité ===
+
+Un traitement de données personnelles par un outil non recensé n’apparaît dans aucun registre. L’organisation ne peut ni documenter la base légale, ni garantir les durées de conservation, ni répondre à une demande d’exercice de droits. Voir [[Règlement_Général_sur_la_Protection_des_Données|RGPD]] et [[Commission_Nationale_de_l'Informatique_et_des_Libertés|CNIL]]<ref>[https://www.cnil.fr/fr/intelligence-artificielle/ia-comment-etre-en-conformite-avec-le-rgpd CNIL, « IA : comment être en conformité avec le RGPD ? »]</ref>.
+
+L’[[AI_Act|AI Act]] impose par ailleurs des obligations selon le niveau de risque de l’usage. Un système non recensé ne peut pas être classé, donc pas mis en conformité.
+
+=== Sécurité ===
+
+Les outils non validés échappent aux contrôles de sécurité. Une extension peut lire des données sensibles ; un agent disposant d’accès peut être détourné par [[Prompt_injection|injection de prompt]]. L’ANSSI a publié des recommandations de sécurité pour les systèmes d’IA générative, qui supposent de savoir quels systèmes sont utilisés<ref>[https://cyber.gouv.fr/publications/recommandations-de-securite-pour-un-systeme-dia-generative ANSSI, « Recommandations de sécurité pour un système d’IA générative »]</ref>. Voir [[Cybersécurité]] et [[Surface_d'attaque|surface d’attaque]].
+
+=== Qualité et responsabilité ===
+
+Une production non vérifiée peut alimenter une décision, un document contractuel ou un code livré, avec ses [[Hallucination|hallucinations]] et ses biais. La responsabilité reste celle de l’organisation, y compris lorsque l’outil n’était pas autorisé.
+
+== Analyse au regard du numérique responsable ==
+
+=== Empreinte environnementale non mesurée ===
+
+Les usages non recensés n’entrent dans aucun [[Bilan_Carbone|Bilan Carbone]] ni dans aucune démarche de [[Sobriété_Numérique|sobriété]]. S’y ajoute la redondance : plusieurs services équivalents utilisés en parallèle, chacun avec son coût d’[[Inférence|inférence]], sans qu’aucun arbitrage n’ait été fait sur l’utilité réelle du cas d’usage. Faute de choix collectif, chacun utilise le modèle le plus puissant disponible, même pour des tâches simples qu’un modèle plus sobre traiterait aussi bien.
+
+=== Données hors de contrôle ===
+
+Les contenus saisis et générés restent dans des comptes personnels et dans les historiques de conversation des fournisseurs, hors du système d’information. L’organisation ignore ce qu’ils contiennent et où ils se trouvent ; elle ne peut ni les protéger, ni les supprimer, ni les intégrer à ses règles de conservation. On parle parfois de ''shadow data''.
+
+Ce ne sont pas des [[Dark_Data|dark data]] au sens strict : celles-ci sont stockées par l’organisation elle-même, qui n’en connaît ni le contenu ni la valeur. Le Shadow AI en produit pourtant aussi : les fichiers générés puis déposés dans les espaces partagés, sans propriétaire ni règle de conservation, deviennent des données que personne ne qualifie et que l’on garde « au cas où ».
+
+=== Inclusion et équité ===
+
+Le Shadow AI crée des inégalités entre collègues : certains paient un abonnement personnel, d’autres n’ont pas les moyens, les compétences ou l’audace de le faire. Les écarts de productivité et d’évaluation qui en résultent relèvent de l’équité au travail et prolongent la [[Fracture_Numérique|fracture numérique]] à l’intérieur de l’organisation.
+
+=== Accessibilité ===
+
+Certaines personnes utilisent des outils d’IA comme aides techniques : transcription, synthèse vocale, reformulation, aide à la lecture. Une interdiction générale peut les priver d’un moyen de compenser un handicap. L’alternative officielle doit couvrir ces usages et respecter l’[[Accessibilité_Numérique|accessibilité numérique]].
+
+=== Souveraineté ===
+
+Les services grand public sont pour la plupart opérés par des acteurs extra-européens, et les données saisies peuvent être traitées hors de l’Union européenne. Le Shadow AI contourne les choix d’hébergement et de fournisseur faits par l’organisation pour des raisons de [[Souveraineté_numérique|souveraineté numérique]].
+
+== Traitement ==
+
+Recenser avant d’encadrer :
+
+# '''Mesurer''' l’usage réel : journaux du proxy ou du pare-feu, dépenses sur cartes bancaires professionnelles, inventaire des extensions et des fonctions d’IA activées dans les logiciels existants, entretiens avec les équipes ;
+# '''Comprendre''' les besoins auxquels ces outils répondent, plutôt que de les qualifier d’emblée comme des manquements ;
+# '''Proposer''' une alternative validée qui couvre ces besoins, avec un niveau de service comparable, y compris pour les usages d’accessibilité ;
+# '''Encadrer''' par une charte explicite : ce qui peut être saisi, ce qui ne le doit jamais, qui valide un nouvel outil et sous quel délai ;
+# '''Former''' aux limites des modèles, à la confidentialité et à la vérification des productions ;
+# '''Suivre''' dans la durée : part des usages passés sur les outils validés, nouveaux besoins remontés, délai de validation.
+
+Une classification simple des données aide à décider : informations publiques utilisables avec tout outil, informations internes réservées aux outils validés, informations sensibles ou personnelles exclues ou soumises à des conditions strictes.
+
+Réduire le délai de validation est souvent plus efficace qu’un contrôle renforcé : un processus rapide pour les usages à faible risque laisse moins de place aux contournements.
+
+L’AI Act traite aussi de la maîtrise de l’IA par le personnel des fournisseurs et des déployeurs (article 4), dont la portée a été revue dans le cadre de l’omnibus numérique<ref>[https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers Commission européenne, « AI Literacy – Questions & Answers »]</ref>. Former les équipes reste, en tout état de cause, la meilleure prévention.
+
+La [[Charte_IA_Responsable|Charte IA Responsable]] de l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] fournit un cadre pour cette démarche, en particulier sur la formation des équipes et la vérification de l’utilité des cas d’usage.
+
+== Voir aussi ==
+
+* [[Intelligence_Artificielle|Intelligence Artificielle]]
+* [[IA_Responsable|IA Responsable]]
+* [[Charte_IA_Responsable|Charte IA Responsable]]
+* [[Gouvernance_de_l'IA|Gouvernance de l’IA]]
+* [[AI_Act|AI Act]]
+* [[Donnée_personnelle|Donnée personnelle]]
+* [[Règlement_Général_sur_la_Protection_des_Données|Règlement Général sur la Protection des Données]]
+* [[Cybersécurité]]
+* [[Prompt_injection|Prompt injection]]
+* [[Dark_Data|Dark Data]]
+* [[Sobriété_Numérique|Sobriété Numérique]]
+* [[Bring_Your_Own_Device|Bring Your Own Device]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:Shadow AI]]
+[[es:Shadow AI]]

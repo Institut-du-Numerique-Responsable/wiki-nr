@@ -1,0 +1,113 @@
+Les '''dark data''' (en français : '''données obscures''' ou '''données dormantes''') désignent les données qu’une organisation collecte, traite et stocke dans le cours de ses activités sans les exploiter ensuite, et dont elle ignore le contenu comme la valeur. Elles occupent de l’espace, consomment des ressources et exposent à des risques, sans que personne ne sache si elles servent à quelque chose.
+
+== Définition ==
+
+Le cabinet Gartner les définit comme les actifs informationnels qu’une organisation collecte, traite et stocke dans ses activités courantes, mais qu’elle n’utilise généralement pas à d’autres fins, comme l’analyse ou la valorisation<ref>[https://web.archive.org/web/20260210093121/https://www.gartner.com/en/information-technology/glossary/dark-data Gartner, « Dark Data », glossaire (copie archivée)]</ref>.
+
+Ce qui caractérise les dark data, ce n’est pas leur mauvaise qualité ni leur inutilité : c’est l’'''absence de connaissance'''. Personne ne sait ce qu’elles contiennent, à qui elles appartiennent, ni si elles servent encore. La définition reste discutée et ses contours varient selon les auteurs.
+
+== À ne pas confondre ==
+
+Trois notions voisines sont souvent mélangées. Elles appellent des réponses différentes.
+
+{| class="wikitable"
+! Notion !! Ce que l’on sait de la donnée !! Problème !! Réponse
+|-
+| '''Dark data''' || Rien, ou presque : contenu, valeur et propriétaire inconnus || La donnée n’est pas qualifiée || '''Explorer et qualifier''', puis décider
+|-
+| '''Données ROT''' (''redundant, obsolete, trivial'') || Elle a été examinée et jugée redondante, obsolète ou sans intérêt || La donnée est connue et inutile || '''Supprimer''' selon les règles de conservation
+|-
+| '''Données de mauvaise qualité''' || Elle est connue et utilisée, mais erronée, incomplète ou incohérente || La donnée sert, mais mal || '''Corriger''' et fiabiliser à la source
+|}
+
+Les dark data ne sont donc pas des données ROT : les données ROT ont déjà été identifiées comme inutiles, alors que la valeur des dark data reste inconnue. Elles ne sont pas non plus des données de mauvaise qualité : celles-ci sont exploitées, et leur défaut se voit dans les résultats qu’elles produisent.
+
+Une fois qualifiées, les dark data se répartissent entre ces catégories. On y trouve des données ROT à supprimer, des données de mauvaise qualité à corriger, mais aussi des données utiles, voire critiques ou sensibles, que l’organisation ignorait détenir. C’est ce qui interdit de les supprimer en bloc sans les examiner.
+
+== Ordres de grandeur ==
+
+L’estimation la plus citée vient de l’éditeur de logiciels Veritas. Son enquête « Databerg » de 2016, menée auprès de plus de 2 500 responsables informatiques dans 22 pays, concluait qu’en moyenne 52 % des données stockées par les organisations étaient obscures et 33 % relevaient du ROT. Seules 15 % étaient jugées critiques pour l’activité<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, « Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT) », 15 mars 2016 (copie archivée)]</ref>.
+
+Ces chiffres reposent sur les déclarations des personnes interrogées, et non sur une mesure des données. Ils proviennent d’un éditeur qui vend des solutions de gestion des données. Ils donnent un ordre de grandeur : dans la plupart des organisations, la majorité des données stockées n’est pas qualifiée. L’enquête distingue bien les deux catégories : les dark data, de valeur inconnue, et le ROT, identifié comme inutile.
+
+== D’où viennent les dark data ==
+
+* '''Le stockage paraît gratuit''' : le coût d’un gigaoctet supplémentaire est invisible pour l’utilisateur, alors que trier demande du temps.
+* '''On garde « au cas où »''' : faute de règle claire, la conservation devient le choix par défaut.
+* '''Les copies se multiplient''' : pièces jointes, versions successives, synchronisations, sauvegardes et environnements de test dupliquent les mêmes fichiers.
+* '''Les machines produisent en continu''' : journaux techniques, capteurs, [[Objets_connectés|objets connectés]] et outils de supervision génèrent des volumes que personne ne lit.
+* '''Les projets s’arrêtent, pas leurs données''' : une application abandonnée laisse derrière elle bases, fichiers et sauvegardes.
+* '''Personne n’est responsable''' : sans propriétaire désigné, aucune donnée n’est jamais supprimée.
+
+L’[[Intelligence_Artificielle|intelligence artificielle]] amplifie le phénomène. Elle encourage la collecte massive dans l’espoir d’un usage futur, et produit elle-même de grands volumes : journaux d’agents, contenus générés, jeux de données intermédiaires.
+
+== Analyse au regard du numérique responsable ==
+
+=== Pourquoi les dark data comptent pour la sobriété ===
+
+La [[Sobriété_Numérique|sobriété numérique]] consiste à ajuster les ressources au besoin réel. Elle suppose de connaître ce besoin. Les dark data en sont l’angle mort : on ne peut ni réduire, ni justifier, ni arbitrer une ressource dont on ignore l’usage.
+
+Elles représentent souvent le gisement le plus important. Les données ROT, une fois repérées, se suppriment facilement ; les données de mauvaise qualité se signalent par leurs erreurs. Les dark data, elles, ne se signalent pas : elles grossissent en silence, d’année en année, et tirent vers le haut tous les dimensionnements.
+
+Elles sont aussi un révélateur. Une organisation qui accumule des dark data n’a pas de règle de conservation, pas de propriétaires désignés, pas de suivi des volumes. Traiter les dark data, c’est installer la gouvernance des données sans laquelle aucune démarche de sobriété ne tient dans la durée.
+
+=== Des coûts indirects importants ===
+
+Le coût d’un téraoctet stocké paraît faible. Mais une donnée stockée entraîne bien d’autres dépenses, qui pèsent davantage et que l’on attribue rarement aux données elles-mêmes :
+
+* '''Copies multiples''' : réplication, sauvegardes, archives et environnements de test multiplient le volume réellement stocké.
+* '''Achats anticipés''' : la croissance des volumes conduit à racheter des baies de stockage, des serveurs et des licences, et à agrandir les salles.
+* '''Sauvegardes plus longues''' : plus de volume, ce sont des fenêtres de sauvegarde et des temps de restauration plus longs, donc une reprise après incident plus lente.
+* '''Sécurité''' : chiffrement, analyse antivirus, surveillance et licences de sécurité facturées au volume s’appliquent aussi aux données inutiles.
+* '''Conformité''' : audits, réponses aux demandes des personnes, et risque de sanction pour des données personnelles conservées sans finalité.
+* '''Migrations''' : chaque changement d’outil ou de fournisseur oblige à transférer, contrôler et convertir les dark data, faute de savoir si on peut les abandonner.
+* '''Temps humain''' : recherche d’information dans des espaces encombrés, doublons à départager, hésitation à supprimer.
+* '''Facturation du cloud''' : stockage, transferts sortants et services de sauvegarde se paient au volume, mois après mois.
+* '''Renouvellement des terminaux''' : des postes et des téléphones saturés paraissent lents et sont remplacés plus tôt.
+
+Ces coûts indirects sont aussi des coûts environnementaux : chaque équipement acheté, chaque copie supplémentaire, chaque transfert mobilise du matériel et de l’énergie.
+
+=== Empreinte environnementale ===
+
+Une donnée stockée n’est pas immatérielle. Elle occupe des disques dans des [[DataCenter|centres de données]] ou sur des [[Terminal|terminaux]], qu’il faut fabriquer, alimenter, refroidir et remplacer. Elle est en général copiée plusieurs fois : réplication pour la disponibilité, sauvegardes, archives. Chaque donnée inutile multiplie ces coûts.
+
+L’impact d’un fichier isolé reste très faible, et il faut se méfier des estimations spectaculaires sur la « pollution » d’un courriel. L’enjeu tient à l’accumulation : des volumes qui croissent chaque année entraînent l’achat de nouvelles capacités de stockage. Comme la [[Fabrication|fabrication]] concentre l’essentiel de l’empreinte du numérique, '''ne pas avoir à acheter de nouveaux équipements''' est le principal gain d’une réduction des données.
+
+=== Données personnelles et conformité ===
+
+Le [[RGPD]] impose de ne collecter que les données nécessaires (minimisation) et de ne les conserver que pour une durée limitée et définie<ref>[https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 CNIL, RGPD, chapitre II, article 5 : principes relatifs au traitement des données à caractère personnel]</ref>. Des [[Donnée_personnelle|données personnelles]] oubliées sur un serveur sont, par nature, conservées sans finalité ni durée : elles placent l’organisation en infraction. L’organisation ne peut pas non plus répondre à une demande d’accès ou d’effacement portant sur des données dont elle ignore l’existence.
+
+=== Sécurité ===
+
+On ne protège pas ce qu’on ne connaît pas. Les dark data élargissent la [[Surface_d'attaque|surface d’attaque]] : fichiers non chiffrés, droits d’accès jamais revus, copies sur des espaces oubliés. En cas de fuite, elles alourdissent les conséquences, en particulier lorsqu’elles contiennent des [[Données_sensibles|données sensibles]]. Leur inventaire fait partie du travail du [[RSSI]] et de la [[Cybersécurité|cybersécurité]].
+
+=== Qualité et intelligence artificielle ===
+
+Des données non qualifiées dégradent les décisions et les modèles qui s’en nourrissent : c’est le principe du [[Garbage_in,_garbage_out|garbage in, garbage out]]. Entraîner un modèle d’IA sur des données dont on ignore l’origine et le contenu expose à des biais, des erreurs et des violations du droit des personnes. La sélection des [[Données_d'entraînement|données d’entraînement]] commence par la connaissance de ce que l’on détient.
+
+=== Coût et organisation ===
+
+Stocker, sauvegarder et sécuriser des données inutiles a un coût direct, que la facturation à l’usage du [[Cloud_computing|cloud]] rend plus visible. Les dark data compliquent aussi les migrations, la [[Réversibilité|réversibilité]] et le retrait des applications en [[Fin_de_Vie|fin de vie]] : on hésite à supprimer ce qu’on ne comprend pas. Elles constituent une forme de [[Dette_technique|dette technique]].
+
+== Agir dans une démarche NR ==
+
+* '''Qualifier avant d’agir''' : distinguer, dans les données inconnues, ce qui relève du ROT, des données à corriger et des données utiles ou sensibles.
+* '''Cartographier''' : inventorier les espaces de stockage, leurs volumes, leurs propriétaires et la date du dernier accès aux fichiers.
+* '''Désigner des responsables''' : chaque ensemble de données a un propriétaire chargé d’en décider la conservation ou la suppression.
+* '''Fixer des durées de conservation''' pour chaque type de données, et automatiser leur application. Pour les données personnelles, cette étape est une obligation.
+* '''Supprimer le ROT''' : doublons, versions intermédiaires, exports ponctuels, environnements de test abandonnés.
+* '''Archiver sur un support adapté''' les données à conserver mais rarement consultées, plutôt que de les garder sur un stockage rapide et répliqué.
+* '''Limiter la collecte''' à ce dont on a besoin, en particulier pour les journaux techniques et les données de capteurs.
+* '''Prévoir le sort des données''' dès la conception d’un projet et lors de son arrêt.
+* '''Sensibiliser''' les équipes, par exemple lors du [[Digital_Cleanup_Day|Digital Cleanup Day]] organisé chaque année en mars.
+
+Avant d’annoncer un gain environnemental, mesurer : volumes supprimés, capacités de stockage libérées, achats de matériel évités. Supprimer des fichiers sur un stockage déjà acheté ne réduit l’empreinte que s’il retarde ou évite l’achat de nouveaux équipements.
+
+== Voir aussi ==
+
+* [[Digital_Cleanup_Day|Digital Cleanup Day]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Dette_technique|Dette technique]] · [[Donnée_personnelle|Donnée personnelle]] · [[Règlement_Général_sur_la_Protection_des_Données|RGPD]] · [[Surface_d'attaque|Surface d’attaque]] · [[Garbage_in,_garbage_out|Garbage in, garbage out]] · [[Système_d'information|Système d’information]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

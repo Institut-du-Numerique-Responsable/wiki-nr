@@ -1,0 +1,28 @@
+La '''Full-Stack Quantum Efficiency''' (en français : '''efficacité du calcul quantique sur toute la chaîne''') désigne l’efficacité de l’ensemble d’un système de calcul quantique : qubits, électronique de contrôle, cryogénie ou lasers, ordinateurs classiques de pilotage et de décodage, logiciel et infrastructure du site.
+
+== Origine ==
+
+L’approche a été formalisée par des chercheurs de la Quantum Energy Initiative. Leur cadre « Metric-Noise-Resource » relie la performance visée, le bruit des qubits et les ressources consommées par toute la chaîne. Appliqué à un ordinateur supraconducteur, il montre que l’on peut réduire la consommation de plusieurs ordres de grandeur dans certains régimes, en optimisant conjointement les composants plutôt qu’un par un<ref>[https://arxiv.org/abs/2209.05469 M. Fellous-Asiani et al., « Optimizing Resource Efficiencies for Scalable Full-Stack Quantum Computers », PRX Quantum, 2023]</ref>.
+
+Le défi « Quantum Energetics » du Conseil européen de l’innovation retient cette approche pour son volet consacré au calcul quantique<ref>[https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf Conseil européen de l’innovation, programme de travail 2027, défi Pathfinder « Quantum Energetics » (PDF)]</ref>.
+
+== Ce que montre l’approche ==
+
+* Les qubits eux-mêmes consomment très peu ; l’énergie va à ce qui les entoure.
+* Le premier poste change avec la taille de la machine : la cryogénie domine sur les petits systèmes, mais l’électronique de contrôle pourrait la dépasser sur les grandes machines supraconductrices<ref>[https://arxiv.org/abs/2209.05469 M. Fellous-Asiani et al., « Optimizing Resource Efficiencies for Scalable Full-Stack Quantum Computers », PRX Quantum, 2023]</ref>.
+* Optimiser un composant isolément peut dégrader l’ensemble : des qubits plus nombreux mais plus bruités, par exemple, alourdissent la [[Quantum_Error_Correction_Overhead|correction d’erreurs]].
+
+== Enjeux pour le numérique responsable ==
+
+La Full-Stack Quantum Efficiency applique au quantique l’approche [[Systémique|systémique]] du numérique responsable. On retrouve le raisonnement qui a conduit à mesurer le [[Power_Usage_Effectiveness|PUE]] des centres de données : ce n’est pas le processeur seul qui compte, mais l’ensemble de l’installation.
+
+Elle protège contre les comparaisons trompeuses, qui opposent l’énergie d’un qubit à celle d’un serveur complet. Pour être complète, elle doit encore s’étendre au-delà de l’usage : fabrication, matériaux, durée de vie et fin de vie des équipements, que seule une [[Analyse_du_Cycle_de_Vie|analyse du cycle de vie]] couvre.
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Systémique]] · [[Power_Usage_Effectiveness|PUE]] · [[Hybrid_Quantum-Classical_Computing|Hybrid Quantum-Classical Computing]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

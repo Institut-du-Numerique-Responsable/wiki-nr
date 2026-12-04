@@ -1,0 +1,32 @@
+Le '''Quantum-as-a-Service''' ('''QaaS''') désigne l’accès à distance à des ordinateurs quantiques, généralement par le [[Cloud_computing|cloud]]. L’utilisateur soumet ses circuits ou ses problèmes par internet et récupère les résultats, sans posséder ni exploiter la machine.
+
+== Origine et offre ==
+
+IBM a ouvert en 2016 le premier accès public à un processeur quantique par le cloud<ref>[https://www.ibm.com/quantum/blog/quantum-five-years IBM, « Five years ago today, we put the first quantum computer on the cloud », 2021]</ref>. Les grands fournisseurs de cloud proposent depuis des plateformes qui donnent accès aux machines de plusieurs constructeurs<ref>[https://aws.amazon.com/braket/ Amazon Web Services, Amazon Braket]</ref>. C’est aujourd’hui le principal mode d’accès au calcul quantique pour les chercheurs et les entreprises.
+
+== Enjeux pour le numérique responsable ==
+
+=== Mutualisation : un atout ===
+
+Une machine quantique consomme en permanence pour son refroidissement et son électronique, qu’elle calcule ou non (voir [[Cryogenic_Footprint|Cryogenic Footprint]]). La partager entre de nombreux utilisateurs améliore son taux d’utilisation, donc son efficacité par calcul. Pour expérimenter ou se former, le QaaS évite d’acheter une machine peu utilisée : c’est l’option la plus sobre.
+
+=== Une empreinte invisible ===
+
+L’utilisateur ne voit ni la machine, ni son refroidissement, ni sa consommation. Les fournisseurs publient rarement l’énergie consommée par calcul. Sans cette information, impossible de comparer avec une solution classique ou d’intégrer le calcul dans un bilan carbone. Exiger des indicateurs, comme ceux que prépare la norme IEEE P3329, relève des [[Guide_des_Achats_Numériques_Responsables|achats numériques responsables]].
+
+=== Facilité d’accès et effet rebond ===
+
+Un accès en quelques clics favorise l’expérimentation, y compris pour des calculs qui n’ont pas besoin du quantique. L’[[Effet_Rebond|effet rebond]] guette, comme pour l’IA générative.
+
+=== Dépendance et souveraineté ===
+
+Les machines et les plateformes sont concentrées chez quelques acteurs, souvent extra-européens. Les données et les algorithmes transitent par leurs infrastructures. Les questions de [[Souveraineté_numérique|souveraineté numérique]], de [[Vendor_lock-in|verrouillage]] et de [[Réversibilité|réversibilité]] se posent comme pour tout service cloud.
+
+== Voir aussi ==
+
+* [[Cloud_computing|Cloud computing]] · [[Calcul_quantique|Calcul quantique]] · [[Hybrid_Quantum-Classical_Computing|Hybrid Quantum-Classical Computing]] · [[Souveraineté_numérique|Souveraineté numérique]] · [[Energy-to-Solution]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]
