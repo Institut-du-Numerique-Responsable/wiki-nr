@@ -1,0 +1,27 @@
+Le '''Green Quantum Computing''' (en français : '''calcul quantique écoconçu''' ou '''calcul quantique vert''') désigne la conception de systèmes de calcul quantique qui réduisent leurs impacts environnementaux sur l’ensemble de leur cycle de vie : fabrication, fonctionnement et fin de vie.
+
+== Leviers ==
+
+* '''Choix de la technologie de qubits''' : les qubits supraconducteurs exigent une cryogénie proche du zéro absolu ; d’autres technologies (ions piégés, atomes neutres, photons) reposent davantage sur les lasers, le vide ou une cryogénie moins poussée. Chacune a son propre profil de consommation et de matériaux.
+* '''Électronique de contrôle''' : pour les machines supraconductrices de grande taille, l’électronique de contrôle pourrait devenir le premier poste de consommation, devant la cryogénie. Son optimisation, y compris par une électronique cryogénique, est un levier majeur<ref>[https://arxiv.org/abs/2209.05469 M. Fellous-Asiani et al., « Optimizing Resource Efficiencies for Scalable Full-Stack Quantum Computers », PRX Quantum, 2023]</ref>.
+* '''Cryogénie''' : rendement des réfrigérateurs, réduction des pertes thermiques, recyclage de l’hélium (voir [[Cryogenic_Footprint|Cryogenic Footprint]]).
+* '''Correction d’erreurs''' : de meilleurs qubits et des codes plus efficaces réduisent le nombre de qubits physiques nécessaires (voir [[Quantum_Error_Correction_Overhead|Quantum Error Correction Overhead]]).
+* '''Logiciel''' : compilation et algorithmes qui réduisent le nombre d’opérations et de répétitions.
+* '''Mutualisation''' : accès partagé à distance plutôt que multiplication de machines peu utilisées.
+
+== Enjeux pour le numérique responsable ==
+
+Le Green Quantum Computing applique au quantique les principes de l’[[Ecoconception|écoconception]] des services numériques. Trois points méritent attention :
+
+* '''mesurer d’abord''' : les gains annoncés doivent s’appuyer sur des métriques reconnues, comme celles du projet de norme IEEE P3329<ref>[https://standards.ieee.org/ieee/3329/11162/ IEEE, projet de norme P3329, métriques d’efficacité énergétique du calcul quantique]</ref> ;
+* '''ne pas oublier la fabrication''' : salles blanches, matériaux supraconducteurs, hélium 3 et électronique spécialisée pèsent dans l’empreinte, comme la [[Fabrication|fabrication]] pèse dans celle des terminaux ;
+* '''questionner le besoin''' : la machine la plus sobre est celle qu’on ne construit pas si un calcul classique suffit.
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Green_IT|Green IT]] · [[Ecoconception]] · [[Analyse_du_Cycle_de_Vie|Analyse du cycle de vie]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

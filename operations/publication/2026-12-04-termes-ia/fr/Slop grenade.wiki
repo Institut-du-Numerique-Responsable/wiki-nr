@@ -1,0 +1,67 @@
+Une '''slop grenade''' (littéralement « grenade à bouillie ») désigne un contenu produit par une [[IA_générative|IA générative]] et transmis à d’autres personnes sans avoir été lu ni vérifié : courriel, message, compte rendu, document ou proposition de code. L’expéditeur gagne du temps ; les destinataires héritent du travail de lecture, de tri et de correction.
+
+== Origine ==
+
+Le terme dérive de l’[[AI_slop|AI slop]], qui désigne les contenus d’IA produits en masse, avec peu d’effort et peu de valeur. La slop grenade ne désigne pas le contenu lui-même, mais le geste de le lancer à quelqu’un d’autre.
+
+L’expression s’est diffusée en 2026 après que Tobi Lütke, dirigeant de Shopify, l’a employée lors d’un entretien avec Shane Parrish (Farnam Street)<ref>[https://fs.blog/slop-grenade/ Farnam Street, « Slop Grenade »]</ref>. La presse spécialisée l’a ensuite reprise pour décrire les effets de l’IA non relue sur le travail en équipe<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, « What Is a Slop Grenade? New AI Term Explained », septembre 2026]</ref>.
+
+== Formes courantes ==
+
+* Un courriel ou un message long et générique, là où deux phrases suffisaient.
+* Une réponse d’IA collée telle quelle dans une discussion, sans tri ni avis personnel.
+* Un compte rendu ou une note qui reprend des erreurs ou des [[Hallucination|hallucinations]] du modèle.
+* Une proposition de code générée et soumise à la relecture sans avoir été testée par son auteur.
+
+Le point commun : le coût de vérification passe de l’auteur, qui connaît le contexte, au destinataire, qui doit le reconstituer.
+
+== Analyse au regard du numérique responsable ==
+
+=== Un transfert de charge, pas un gain ===
+
+La slop grenade illustre un [[Effet_Rebond|effet rebond]] à l’échelle d’une équipe. Le gain de temps est réel pour l’expéditeur, mais il se paie en temps de lecture, en allers-retours et en corrections chez chaque destinataire. Plus le message circule, plus le coût total dépasse le temps économisé.
+
+=== Empreinte environnementale ===
+
+Le contenu a déjà coûté une [[Inférence|inférence]] à sa génération. Il en déclenche souvent d’autres : un destinataire demande à une IA de résumer le texte, un autre de reformuler la réponse. Des machines finissent par produire et lire des textes que personne ne lit vraiment.
+
+Ces contenus s’ajoutent ensuite aux messageries, aux espaces partagés et aux dépôts de code, où ils sont stockés, sauvegardés et indexés sans valeur d’usage. Faute de tri, ils grossissent les [[Dark_Data|dark data]] : des messages et fichiers conservés dont plus personne ne sait ce qu’ils contiennent ni s’ils servent encore. L’impact unitaire reste faible ; c’est la répétition à l’échelle d’une organisation qui compte, et elle se mesure mal.
+
+=== Infobésité et qualité de vie au travail ===
+
+La slop grenade aggrave l’[[Infobésité|infobésité]] : plus de messages, plus longs, avec moins de contenu. Elle fragmente l’attention et ajoute une charge mentale de tri. Elle use aussi la confiance : quand un destinataire ne sait plus si l’auteur a lu ce qu’il envoie, il relit tout avec méfiance. Ces effets relèvent de la [[Qualité_de_Vie_au_Travail|qualité de vie au travail]].
+
+=== Responsabilité et fiabilité ===
+
+Transmettre un contenu, c’est s’en porter garant. Une erreur relayée sans vérification engage l’expéditeur et l’organisation, en particulier dans un document contractuel, une réponse à un usager ou une décision. La pratique pose aussi une question de transparence : le destinataire doit savoir quelle part du contenu vient d’une IA. Ces enjeux rejoignent ceux de l’[[IA_Responsable|IA responsable]] et de l’[[Éthique|éthique]].
+
+=== Code et dette technique ===
+
+Une proposition de code non relue reporte sur le relecteur la compréhension du changement. Acceptée par lassitude, elle introduit du code que personne ne maîtrise et alourdit la [[Dette_technique|dette technique]].
+
+=== Inclusion ===
+
+Un texte long, verbeux et générique pénalise d’abord les personnes pour qui la lecture demande un effort : fatigue, troubles de l’attention ou de la lecture, langue non maternelle. Un message court et clair sert l’[[Accessibilité_Numérique|accessibilité]] mieux qu’un texte abondant.
+
+== Exemple ==
+
+Un chef de projet demande à une IA un compte rendu de réunion à partir de la transcription, et l’envoie aussitôt à quinze personnes. Le texte fait deux pages, attribue une décision à la mauvaise personne et omet l’échéance principale. Trois destinataires répondent pour corriger, deux demandent à leur propre IA de le résumer, et la réunion suivante commence par dix minutes de mise au point. Cinq lignes relues (décisions, responsables, échéances) auraient coûté quelques minutes à l’auteur et épargné le temps de quinze personnes.
+
+== Agir dans une démarche NR ==
+
+* Lire et vérifier tout contenu généré avant de le transmettre : l’auteur signe ce qu’il envoie.
+* Raccourcir : ne garder que ce que le destinataire doit savoir ou faire.
+* Indiquer quand une IA a produit l’essentiel d’un contenu et ce qui a été vérifié.
+* Pour le code, tester soi-même la proposition et savoir l’expliquer avant de demander une relecture.
+* Inscrire ces règles dans la [[Charte_IA_Responsable|charte IA responsable]] de l’organisation et les aborder lors des formations à l’IA.
+* Ne pas utiliser l’IA pour répondre à un contenu d’IA sans l’avoir lu.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[IA_générative|IA générative]] · [[Infobésité]] · [[Hallucination]] · [[Effet_Rebond|Effet rebond]] · [[Economie_de_l'attention|Économie de l’attention]] · [[AI_slop|AI slop]] · [[Verification_tax|Verification tax]] · [[Cognitive_surrender|Cognitive surrender]] · [[Charte_IA_Responsable|Charte IA responsable]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]

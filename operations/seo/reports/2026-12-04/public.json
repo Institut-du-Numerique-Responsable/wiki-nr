@@ -1,0 +1,2587 @@
+{
+  "checked_at": "2026-12-04T22:35:25.197010+00:00",
+  "sites": [
+    {
+      "language": "fr",
+      "articles": 237,
+      "sitemap_urls": 247,
+      "missing_from_sitemap": [],
+      "missing_from_llms": [
+        "Jihad butlérien",
+        "Calcul quantique",
+        "Cryogenic Footprint",
+        "Energetic Quantum Advantage",
+        "Energy-to-Solution",
+        "Full-Stack Quantum Efficiency",
+        "Green Quantum Computing",
+        "Hybrid Quantum-Classical Computing",
+        "Q-Day",
+        "Quantum Advantage",
+        "Quantum Energetics",
+        "Quantum Energy Efficiency",
+        "Quantum Error Correction Overhead",
+        "Quantum Error Mitigation",
+        "Quantum Resource Estimation",
+        "Quantum Supremacy",
+        "Quantum Utility",
+        "Quantum-Inspired Computing",
+        "Quantum-as-a-Service",
+        "Human Augmentation",
+        "Neurotechnologies",
+        "6G",
+        "AI slop",
+        "Agent sprawl",
+        "Cognitive surrender",
+        "Harness engineering",
+        "Intellectual debt",
+        "Prompt debt",
+        "Slop grenade",
+        "Verification tax"
+      ],
+      "llms_last_modified": "Fri, 04 Dec 2026 03:23:05 GMT",
+      "changed_today": 42,
+      "checks": [
+        {
+          "title": "5G",
+          "url": "https://fr.wiki.isit-europe.org/nr/5G",
+          "revision": "2026-12-04T22:02:40Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/5G"
+          ],
+          "description": "Ce qu’on désigne communément par « 5G » est la nouvelle génération des réseaux mobiles introduite par l’industrie des télécoms.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/5G"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/5G"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "5G",
+              "url": "https://fr.wiki.isit-europe.org/nr/5G",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/5G"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:02:40Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:02:40Z",
+          "in_llms": true,
+          "title_tag": [
+            "5G — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Dark Data",
+          "url": "https://fr.wiki.isit-europe.org/nr/Dark_Data",
+          "revision": "2026-12-04T21:40:46Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Dark_Data"
+          ],
+          "description": "Les dark data (en français&nbsp;: données obscures ou données dormantes) désignent les données qu’une organisation collecte, traite et stocke dans le cours de ses activités sans les exploiter ensuite, et dont elle ignore le contenu comme la valeur. Elles occupent de l’espace, consomment des ressources...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Dark_Data"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Dark_Data"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Dark Data",
+              "url": "https://fr.wiki.isit-europe.org/nr/Dark_Data",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Dark_Data"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:40:46Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:40:46Z",
+          "in_llms": true,
+          "title_tag": [
+            "Dark Data — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Efficacité énergétique",
+          "url": "https://fr.wiki.isit-europe.org/nr/Efficacit%C3%A9_%C3%A9nerg%C3%A9tique",
+          "revision": "2026-12-04T21:49:02Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Efficacit%C3%A9_%C3%A9nerg%C3%A9tique"
+          ],
+          "description": "L'efficacité énergétique est un ratio entre l'énergie investie dans un processus au regard de l'énergie utile.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Efficacit%C3%A9_%C3%A9nerg%C3%A9tique"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Efficacit%C3%A9_%C3%A9nerg%C3%A9tique"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Efficacité énergétique",
+              "url": "https://fr.wiki.isit-europe.org/nr/Efficacit%C3%A9_%C3%A9nerg%C3%A9tique",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Efficacit%C3%A9_%C3%A9nerg%C3%A9tique"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:02Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": true,
+          "title_tag": [
+            "Efficacité énergétique — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Guide des Achats Numériques Responsables",
+          "url": "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables",
+          "revision": "2026-12-04T22:30:47Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables"
+          ],
+          "description": "Le Guide pratique pour des achats numériques responsables (GANR) rassemble des fiches pratiques pour acheter du matériel et des services numériques plus responsables. L’Institut du Numérique Responsable (INR) est à son origine et l’a coécrit. La mission interministérielle Numérique écoresponsable (MiNumEco...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Guide des Achats Numériques Responsables",
+              "url": "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:30:47Z"
+            }
+          ],
+          "sitemap_lastmod": "2022-09-29T10:03:15Z",
+          "in_llms": true,
+          "title_tag": [
+            "Guide des Achats Numériques Responsables — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Infobésité",
+          "url": "https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9",
+          "revision": "2026-12-04T22:14:14Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9"
+          ],
+          "description": "On parle d'infobésité pour désigner toute situation de \"surcharge informationnelle\". Ce néologisme nous vient de la Belle Province (le Québec).",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Infobésité",
+              "url": "https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:14Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:14Z",
+          "in_llms": true,
+          "title_tag": [
+            "Infobésité — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Charte Numérique Responsable",
+          "url": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable",
+          "revision": "2026-12-04T21:56:09Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+          ],
+          "description": "La Charte Numérique Responsable est un engagement volontaire et public proposé aux organisations qui souhaitent inscrire leur usage du numérique dans une démarche plus sobre, plus inclusive et plus éthique. Entreprises, associations, TPE et PME ou acteurs publics peuvent la signer gratuitement.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "de",
+              "href": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "nl",
+              "href": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Charte Numérique Responsable",
+              "url": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:56:09Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:56:09Z",
+          "in_llms": true,
+          "title_tag": [
+            "Charte Numérique Responsable — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Shadow AI",
+          "url": "https://fr.wiki.isit-europe.org/nr/Shadow_AI",
+          "revision": "2026-12-04T22:15:22Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Shadow_AI"
+          ],
+          "description": "Le Shadow AI désigne l’usage d’outils d’intelligence artificielle au sein d’une organisation sans validation ni connaissance de la direction des systèmes d’information.\nIl prolonge la notion de shadow IT, avec une différence de nature&nbsp;: le shadow IT concerne des outils qui stockent ou traitent des...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Shadow_AI"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Shadow_AI"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Shadow_AI"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Shadow_AI"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Shadow AI",
+              "url": "https://fr.wiki.isit-europe.org/nr/Shadow_AI",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Shadow_AI"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:15:22Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:15:22Z",
+          "in_llms": true,
+          "title_tag": [
+            "Shadow AI — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "IA agentique",
+          "url": "https://fr.wiki.isit-europe.org/nr/IA_agentique",
+          "revision": "2026-12-04T22:14:14Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/IA_agentique"
+          ],
+          "description": "Une IA agentique, ou agent intelligent, est un système d’intelligence artificielle capable non seulement d’analyser ou de générer, mais aussi d’agir&nbsp;: planifier des tâches, appeler des outils, envoyer des messages, enchaîner des étapes sans validation intermédiaire.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/IA_agentique"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Agentic_AI"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/IA_ag%C3%A9ntica"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/IA_agentique"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "IA agentique",
+              "url": "https://fr.wiki.isit-europe.org/nr/IA_agentique",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/IA_agentique"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:14Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:14Z",
+          "in_llms": true,
+          "title_tag": [
+            "IA agentique — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Cybersécurité",
+          "url": "https://fr.wiki.isit-europe.org/nr/Cybers%C3%A9curit%C3%A9",
+          "revision": "2026-12-04T22:07:43Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Cybers%C3%A9curit%C3%A9"
+          ],
+          "description": "La cybersécurité vise à protéger les systèmes d'information ainsi que la confidentialité, l'intégrité et la disponibilité des données et des services. Dans une démarche de numérique responsable, les équipes examinent aussi les conséquences de leurs choix de sécurité sur la durée de vie des équipements...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Cybers%C3%A9curit%C3%A9"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Cybersecurity"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Ciberseguridad"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "de",
+              "href": "https://de.wiki.isit-europe.org/nr/Cybersicherheit"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "nl",
+              "href": "https://nl.wiki.isit-europe.org/nr/Cyberbeveiliging"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Cybers%C3%A9curit%C3%A9"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Cybersécurité",
+              "url": "https://fr.wiki.isit-europe.org/nr/Cybers%C3%A9curit%C3%A9",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Cybers%C3%A9curit%C3%A9"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:07:43Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:07:43Z",
+          "in_llms": true,
+          "title_tag": [
+            "Cybersécurité — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Dette technique",
+          "url": "https://fr.wiki.isit-europe.org/nr/Dette_technique",
+          "revision": "2026-12-04T22:14:13Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Dette_technique"
+          ],
+          "description": "La dette technique désigne l’accumulation de choix techniques provisoires ou sous-optimaux qui rendent les évolutions futures plus coûteuses.\nLa métaphore est financière&nbsp;: le raccourci d’aujourd’hui se rembourse avec intérêts, sous forme de temps de développement, d’incidents et de contournements...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Dette_technique"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Technical_debt"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Deuda_t%C3%A9cnica"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Dette_technique"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Dette technique",
+              "url": "https://fr.wiki.isit-europe.org/nr/Dette_technique",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Dette_technique"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:13Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:13Z",
+          "in_llms": true,
+          "title_tag": [
+            "Dette technique — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Prompt",
+          "url": "https://fr.wiki.isit-europe.org/nr/Prompt",
+          "revision": "2026-12-04T22:14:15Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Prompt"
+          ],
+          "description": "Un prompt est l’instruction transmise à une IA générative pour obtenir une réponse.\nSa formulation détermine largement la qualité du résultat&nbsp;: un prompt vague produit une réponse générique, et l’utilisateur relance, chaque itération consommant une inférence.\nBien formuler la demande relève donc...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Prompt"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Prompt"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Prompt",
+              "url": "https://fr.wiki.isit-europe.org/nr/Prompt",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Prompt"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:15Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:15Z",
+          "in_llms": true,
+          "title_tag": [
+            "Prompt — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "TIC",
+          "url": "https://fr.wiki.isit-europe.org/nr/TIC",
+          "revision": "2026-12-04T21:27:25Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/TIC"
+          ],
+          "description": "Les TIC (technologies de l’information et de la communication) désignent l’ensemble des techniques qui servent à produire, traiter, stocker et transmettre l’information&nbsp;: informatique, télécommunications, audiovisuel et internet. L’anglais emploie le sigle ICT (information and communication technologies...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/TIC"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/TIC"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "TIC",
+              "url": "https://fr.wiki.isit-europe.org/nr/TIC",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/TIC"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:27:25Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:27:25Z",
+          "in_llms": true,
+          "title_tag": [
+            "TIC — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Jihad butlérien",
+          "url": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien",
+          "revision": "2026-12-04T21:27:26Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien"
+          ],
+          "description": "Le Jihad butlérien (en anglais Butlerian Jihad) est une période de l’univers fictif de Dune, créé par l’écrivain américain Frank Herbert. Elle désigne la guerre que l’humanité mène contre les «&nbsp;machines pensantes&nbsp;», c’est-à-dire les ordinateurs et les intelligences artificielles.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Jihad butlérien",
+              "url": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:27:26Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:27:26Z",
+          "in_llms": false,
+          "title_tag": [
+            "Jihad butlérien — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Calcul quantique",
+          "url": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique",
+          "revision": "2026-12-04T21:49:01Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Calcul_quantique"
+          ],
+          "description": "Le calcul quantique utilise les propriétés de la physique quantique, comme la superposition et l’intrication, pour traiter l’information. Son unité de base, le qubit, peut se trouver dans une combinaison d’états. Pour certains problèmes précis, comme la simulation de molécules ou la factorisation de...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Calcul quantique",
+              "url": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:01Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Calcul quantique — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Cryogenic Footprint",
+          "url": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint",
+          "revision": "2026-12-04T21:49:01Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint"
+          ],
+          "description": "La Cryogenic Footprint (en français&nbsp;: empreinte cryogénique) désigne l’empreinte environnementale des infrastructures de refroidissement cryogénique nécessaires à certaines technologies quantiques&nbsp;: énergie, matériaux, fluides et équipements.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Cryogenic Footprint",
+              "url": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:01Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Cryogenic Footprint — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Energetic Quantum Advantage",
+          "url": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage",
+          "revision": "2026-12-04T21:49:02Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage"
+          ],
+          "description": "L’Energetic Quantum Advantage (en français&nbsp;: avantage énergétique quantique) désigne la situation où un ordinateur quantique obtient un résultat en consommant moins d’énergie qu’un ordinateur classique pour un résultat équivalent. Il se distingue de l’avantage quantique classique, qui porte sur...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Energetic Quantum Advantage",
+              "url": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:02Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Energetic Quantum Advantage — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Energy-to-Solution",
+          "url": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution",
+          "revision": "2026-12-04T21:49:03Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution"
+          ],
+          "description": "L’Energy-to-Solution (en français&nbsp;: énergie pour obtenir la solution) désigne la quantité totale d’énergie nécessaire pour résoudre un problème donné, du lancement du calcul jusqu’au résultat exploitable. Issue du calcul haute performance, la notion sert à comparer des technologies de calcul différentes...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Energy-to-Solution",
+              "url": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:03Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Energy-to-Solution — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Full-Stack Quantum Efficiency",
+          "url": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency",
+          "revision": "2026-12-04T21:49:03Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency"
+          ],
+          "description": "La Full-Stack Quantum Efficiency (en français&nbsp;: efficacité du calcul quantique sur toute la chaîne) désigne l’efficacité de l’ensemble d’un système de calcul quantique&nbsp;: qubits, électronique de contrôle, cryogénie ou lasers, ordinateurs classiques de pilotage et de décodage, logiciel et infrastructure...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Full-Stack Quantum Efficiency",
+              "url": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:03Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:02Z",
+          "in_llms": false,
+          "title_tag": [
+            "Full-Stack Quantum Efficiency — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Green Quantum Computing",
+          "url": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing",
+          "revision": "2026-12-04T21:49:03Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing"
+          ],
+          "description": "Le Green Quantum Computing (en français&nbsp;: calcul quantique écoconçu ou calcul quantique vert) désigne la conception de systèmes de calcul quantique qui réduisent leurs impacts environnementaux sur l’ensemble de leur cycle de vie&nbsp;: fabrication, fonctionnement et fin de vie.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Green Quantum Computing",
+              "url": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:03Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:02Z",
+          "in_llms": false,
+          "title_tag": [
+            "Green Quantum Computing — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Hybrid Quantum-Classical Computing",
+          "url": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing",
+          "revision": "2026-12-04T21:49:04Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing"
+          ],
+          "description": "Le calcul hybride quantique-classique (en anglais Hybrid Quantum-Classical Computing) associe un ordinateur quantique et des ordinateurs classiques dans un même calcul. Chaque partie traite ce qu’elle fait le mieux&nbsp;: le processeur quantique exécute de courts circuits, l’ordinateur classique prépare...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Hybrid Quantum-Classical Computing",
+              "url": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:04Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Hybrid Quantum-Classical Computing — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Q-Day",
+          "url": "https://fr.wiki.isit-europe.org/nr/Q-Day",
+          "revision": "2026-12-04T21:49:04Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Q-Day"
+          ],
+          "description": "Le Q-Day désigne le jour, encore hypothétique, où un ordinateur quantique sera assez puissant pour casser les algorithmes de chiffrement à clé publique utilisés aujourd’hui, comme RSA ou les courbes elliptiques. Ces algorithmes protègent les connexions web, les signatures électroniques, les mises à jour...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Q-Day"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Q-Day"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Q-Day",
+              "url": "https://fr.wiki.isit-europe.org/nr/Q-Day",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Q-Day"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:04Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:49:04Z",
+          "in_llms": false,
+          "title_tag": [
+            "Q-Day — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Advantage",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage",
+          "revision": "2026-12-04T21:49:05Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage"
+          ],
+          "description": "L’avantage quantique (en anglais Quantum Advantage) désigne la démonstration qu’un ordinateur quantique résout une tâche définie mieux qu’une solution classique&nbsp;: plus vite, à moindre coût ou avec une précision inaccessible autrement.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Advantage",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:05Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Advantage — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Energetics",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics",
+          "revision": "2026-12-04T21:49:05Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics"
+          ],
+          "description": "La Quantum Energetics (en français&nbsp;: énergétique quantique) désigne l’étude des besoins énergétiques des technologies quantiques&nbsp;: calcul, communication et capteurs. Elle cherche à mesurer ce que consomme réellement une machine quantique, à comprendre d’où viennent ces consommations et à les...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Energetics",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:05Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Energetics — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Energy Efficiency",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency",
+          "revision": "2026-12-04T21:49:05Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency"
+          ],
+          "description": "La Quantum Energy Efficiency (en français&nbsp;: efficacité énergétique du calcul quantique) désigne le rapport entre le travail utile accompli par un système quantique et l’énergie qu’il consomme. C’est la notion que les travaux de normalisation cherchent à rendre mesurable.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Energy Efficiency",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:05Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:49:05Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Energy Efficiency — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Error Correction Overhead",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead",
+          "revision": "2026-12-04T21:49:06Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead"
+          ],
+          "description": "Le Quantum Error Correction Overhead (en français&nbsp;: surcoût de la correction d’erreurs quantiques) désigne les ressources supplémentaires nécessaires pour corriger les erreurs d’un ordinateur quantique&nbsp;: qubits physiques en plus, opérations répétées, électronique et calcul classique de décodage...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Error Correction Overhead",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:06Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Error Correction Overhead — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Error Mitigation",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation",
+          "revision": "2026-12-04T21:49:06Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation"
+          ],
+          "description": "L’atténuation des erreurs quantiques (en anglais Quantum Error Mitigation) regroupe des techniques qui réduisent l’effet des erreurs sur le résultat d’un calcul quantique, sans les corriger. Elles reposent sur des exécutions supplémentaires et un traitement statistique des mesures.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Error Mitigation",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:06Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Error Mitigation — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Resource Estimation",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation",
+          "revision": "2026-12-04T21:49:06Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation"
+          ],
+          "description": "L’estimation des ressources quantiques (en anglais Quantum Resource Estimation) désigne l’évaluation, avant exécution, des ressources nécessaires pour faire tourner un algorithme quantique&nbsp;: nombre de qubits physiques et logiques, nombre d’opérations, durée du calcul, et de plus en plus énergie...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Resource Estimation",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:06Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:50:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Resource Estimation — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Supremacy",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy",
+          "revision": "2026-12-04T21:49:07Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy"
+          ],
+          "description": "La suprématie quantique (en anglais Quantum Supremacy) désigne la démonstration qu’un ordinateur quantique accomplit un calcul hors de portée pratique des ordinateurs classiques, quel que soit l’intérêt de ce calcul.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Supremacy",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:07Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:49:07Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Supremacy — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum Utility",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility",
+          "revision": "2026-12-04T21:49:07Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum_Utility"
+          ],
+          "description": "L’utilité quantique (en anglais Quantum Utility) désigne la capacité d’un ordinateur quantique à produire des résultats fiables et utiles pour un problème réel, à une échelle où la simulation classique exacte devient difficile, sans forcément démontrer qu’il fait mieux que toute méthode classique.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum Utility",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:07Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:49:07Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum Utility — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum-Inspired Computing",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing",
+          "revision": "2026-12-04T21:49:07Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing"
+          ],
+          "description": "Le calcul d’inspiration quantique (en anglais Quantum-Inspired Computing) désigne des algorithmes et des matériels classiques qui reprennent des idées issues du calcul quantique, sans utiliser de qubits.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum-Inspired Computing",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:07Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:49:07Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum-Inspired Computing — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Quantum-as-a-Service",
+          "url": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service",
+          "revision": "2026-12-04T21:49:08Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service"
+          ],
+          "description": "Le Quantum-as-a-Service (QaaS) désigne l’accès à distance à des ordinateurs quantiques, généralement par le cloud. L’utilisateur soumet ses circuits ou ses problèmes par internet et récupère les résultats, sans posséder ni exploiter la machine.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Quantum-as-a-Service",
+              "url": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:49:08Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:49:08Z",
+          "in_llms": false,
+          "title_tag": [
+            "Quantum-as-a-Service — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Human Augmentation",
+          "url": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation",
+          "revision": "2026-12-04T22:00:03Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Human_Augmentation"
+          ],
+          "description": "La Human Augmentation (en français&nbsp;: augmentation humaine ou amélioration humaine, en anglais aussi human enhancement) désigne l’usage de technologies pour restaurer ou dépasser les capacités physiques, sensorielles ou cognitives d’une personne.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Human Augmentation",
+              "url": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:00:03Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:10:01Z",
+          "in_llms": false,
+          "title_tag": [
+            "Human Augmentation — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Neurotechnologies",
+          "url": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies",
+          "revision": "2026-12-04T22:00:04Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Neurotechnologies"
+          ],
+          "description": "Les neurotechnologies regroupent les dispositifs et les méthodes qui mesurent, enregistrent, interprètent ou modifient l’activité du système nerveux, en particulier du cerveau. Elles vont de l’imagerie médicale aux implants cérébraux, en passant par les casques et bandeaux connectés grand public.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Neurotechnologies",
+              "url": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:00:04Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:00:04Z",
+          "in_llms": false,
+          "title_tag": [
+            "Neurotechnologies — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "6G",
+          "url": "https://fr.wiki.isit-europe.org/nr/6G",
+          "revision": "2026-12-04T22:02:39Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/6G"
+          ],
+          "description": "La 6G désigne la sixième génération de réseaux mobiles, qui doit succéder à la 5G à partir de 2030 environ. Encore en cours de normalisation, elle promet des débits et une réactivité accrus, mais aussi des fonctions nouvelles&nbsp;: détection de l’environnement par les ondes radio, intégration des satellites...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/6G"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/6G"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "6G",
+              "url": "https://fr.wiki.isit-europe.org/nr/6G",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/6G"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:02:39Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:02:39Z",
+          "in_llms": false,
+          "title_tag": [
+            "6G — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "AI slop",
+          "url": "https://fr.wiki.isit-europe.org/nr/AI_slop",
+          "revision": "2026-12-04T22:14:11Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/AI_slop"
+          ],
+          "description": "L’AI slop (de l’anglais slop, «&nbsp;bouillie&nbsp;», «&nbsp;pâtée&nbsp;») désigne les contenus numériques de faible qualité produits en masse par une IA générative&nbsp;: textes, images, vidéos ou musiques fabriqués avec peu d’effort, souvent sans demande réelle, et diffusés pour occuper l’espace plutôt...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/AI_slop"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/AI_slop"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "AI slop",
+              "url": "https://fr.wiki.isit-europe.org/nr/AI_slop",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/AI_slop"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:11Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:11Z",
+          "in_llms": false,
+          "title_tag": [
+            "AI slop — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Agent sprawl",
+          "url": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl",
+          "revision": "2026-12-04T22:14:12Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
+          ],
+          "description": "L’agent sprawl (en français&nbsp;: prolifération des agents) désigne la multiplication incontrôlée d’agents d’IA agentique dans une organisation, sans inventaire, sans responsable identifié ni gouvernance d’ensemble. Chaque équipe déploie ses propres agents pour automatiser une tâche, et plus personne...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Agent sprawl",
+              "url": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:12Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:12Z",
+          "in_llms": false,
+          "title_tag": [
+            "Agent sprawl — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Cognitive surrender",
+          "url": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender",
+          "revision": "2026-12-04T22:14:12Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
+          ],
+          "description": "Le cognitive surrender (que l’on peut traduire par reddition cognitive) désigne le fait d’adopter la réponse d’une intelligence artificielle à la place de son propre jugement, sans la vérifier et souvent sans se rendre compte de ce transfert. La personne présente ensuite cette réponse comme sa propre...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Cognitive surrender",
+              "url": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:12Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:12Z",
+          "in_llms": false,
+          "title_tag": [
+            "Cognitive surrender — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Harness engineering",
+          "url": "https://fr.wiki.isit-europe.org/nr/Harness_engineering",
+          "revision": "2026-12-04T22:14:13Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
+          ],
+          "description": "Le harness engineering (de l’anglais harness, «&nbsp;harnais&nbsp;») désigne la conception de l’environnement logiciel qui entoure un modèle d’IA pour qu’un agent travaille de façon fiable&nbsp;: instructions, outils, règles, tests et contrôles. La formule qui le résume&nbsp;: agent = modèle + harnais...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Harness engineering",
+              "url": "https://fr.wiki.isit-europe.org/nr/Harness_engineering",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:13Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:13Z",
+          "in_llms": false,
+          "title_tag": [
+            "Harness engineering — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Intellectual debt",
+          "url": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt",
+          "revision": "2026-12-04T22:14:14Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
+          ],
+          "description": "L’intellectual debt (en français&nbsp;: dette intellectuelle) désigne l’écart qui se creuse lorsqu’on utilise une solution qui fonctionne sans comprendre pourquoi elle fonctionne. On obtient la réponse tout de suite&nbsp;; l’explication est remise à plus tard, et parfois jamais acquise.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Intellectual debt",
+              "url": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:14Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:14Z",
+          "in_llms": false,
+          "title_tag": [
+            "Intellectual debt — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Prompt debt",
+          "url": "https://fr.wiki.isit-europe.org/nr/Prompt_debt",
+          "revision": "2026-12-04T22:14:15Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
+          ],
+          "description": "La prompt debt (en français&nbsp;: dette de prompt) désigne l’accumulation, dans un système fondé sur un LLM, de prompts et d’instructions ajoutés au fil de l’eau, sans propriétaire, sans tests ni documentation. Comme la dette technique, elle rend chaque évolution plus coûteuse&nbsp;: changer de modèle...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Prompt debt",
+              "url": "https://fr.wiki.isit-europe.org/nr/Prompt_debt",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:15Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:15Z",
+          "in_llms": false,
+          "title_tag": [
+            "Prompt debt — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Slop grenade",
+          "url": "https://fr.wiki.isit-europe.org/nr/Slop_grenade",
+          "revision": "2026-12-04T22:14:16Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
+          ],
+          "description": "Une slop grenade (littéralement «&nbsp;grenade à bouillie&nbsp;») désigne un contenu produit par une IA générative et transmis à d’autres personnes sans avoir été lu ni vérifié&nbsp;: courriel, message, compte rendu, document ou proposition de code. L’expéditeur gagne du temps&nbsp;; les destinataires...",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Slop grenade",
+              "url": "https://fr.wiki.isit-europe.org/nr/Slop_grenade",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:16Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:16Z",
+          "in_llms": false,
+          "title_tag": [
+            "Slop grenade — Wiki du Numérique Responsable"
+          ]
+        },
+        {
+          "title": "Verification tax",
+          "url": "https://fr.wiki.isit-europe.org/nr/Verification_tax",
+          "revision": "2026-12-04T22:14:17Z",
+          "status": 200,
+          "canonical": [
+            "https://fr.wiki.isit-europe.org/nr/Verification_tax"
+          ],
+          "description": "La verification tax (en français&nbsp;: taxe de vérification) désigne le temps et l’effort nécessaires pour relire, contrôler, corriger et parfois refaire un contenu produit par une IA générative. Elle réduit, voire annule, le gain de temps que l’outil promet.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Verification tax",
+              "url": "https://fr.wiki.isit-europe.org/nr/Verification_tax",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
+              },
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T22:14:17Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T22:14:17Z",
+          "in_llms": false,
+          "title_tag": [
+            "Verification tax — Wiki du Numérique Responsable"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "articles": 69,
+      "sitemap_urls": 74,
+      "missing_from_sitemap": [],
+      "missing_from_llms": [],
+      "llms_last_modified": "Fri, 04 Dec 2026 03:23:05 GMT",
+      "changed_today": 1,
+      "checks": [
+        {
+          "title": "Sustainable IT Charter",
+          "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter",
+          "revision": "2026-12-04T21:56:09Z",
+          "status": 200,
+          "canonical": [
+            "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+          ],
+          "description": "The Sustainable IT Charter is a voluntary, public commitment offered by the Institute for Sustainable IT to organisations that want to place their digital practices on a more sober, inclusive and ethical footing. Companies, associations, small businesses and public bodies can sign it free of charge.",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "de",
+              "href": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "nl",
+              "href": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Sustainable IT Charter",
+              "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+              },
+              "inLanguage": "en",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:56:09Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:56:09Z",
+          "in_llms": true,
+          "title_tag": [
+            "Sustainable IT Charter - Wiki for Sustainable IT"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "articles": 54,
+      "sitemap_urls": 54,
+      "missing_from_sitemap": [],
+      "missing_from_llms": [],
+      "llms_last_modified": "Fri, 04 Dec 2026 03:23:05 GMT",
+      "changed_today": 1,
+      "checks": [
+        {
+          "title": "Carta de TI Responsable",
+          "url": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable",
+          "revision": "2026-12-04T21:56:09Z",
+          "status": 200,
+          "canonical": [
+            "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+          ],
+          "description": "La Carta de TI Responsable (Charte Numérique Responsable en francés, Sustainable IT Charter en inglés) es un compromiso voluntario y público que el Instituto de TI Responsable propone a las organizaciones que desean orientar su uso de lo digital hacia prácticas más sobrias, inclusivas y éticas. Empresas…",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "de",
+              "href": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "nl",
+              "href": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Carta de TI Responsable",
+              "url": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+              },
+              "inLanguage": "es",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:56:09Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:56:09Z",
+          "in_llms": true,
+          "title_tag": [
+            "Carta de TI Responsable - Wiki de TI Responsable"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "articles": 38,
+      "sitemap_urls": 38,
+      "missing_from_sitemap": [],
+      "missing_from_llms": [],
+      "llms_last_modified": "Fri, 04 Dec 2026 03:23:05 GMT",
+      "changed_today": 1,
+      "checks": [
+        {
+          "title": "Charta für verantwortungsvolle Digitalisierung",
+          "url": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung",
+          "revision": "2026-12-04T21:56:10Z",
+          "status": 200,
+          "canonical": [
+            "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+          ],
+          "description": "Die Charta für verantwortungsvolle Digitalisierung ist eine freiwillige, öffentliche Selbstverpflichtung, die das Institut für verantwortungsvolle Digitalisierung Organisationen anbietet, die ihren Umgang mit digitalen Technologien suffizienter, inklusiver und ethischer gestalten wollen. Unternehmen…",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "de",
+              "href": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "nl",
+              "href": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Charta für verantwortungsvolle Digitalisierung",
+              "url": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+              },
+              "inLanguage": "de",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:56:10Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:56:10Z",
+          "in_llms": true,
+          "title_tag": [
+            "Charta für verantwortungsvolle Digitalisierung – Wiki der verantwortungsvollen Digitalisierung"
+          ]
+        }
+      ]
+    },
+    {
+      "language": "nl",
+      "articles": 15,
+      "sitemap_urls": 15,
+      "missing_from_sitemap": [],
+      "missing_from_llms": [],
+      "llms_last_modified": "Fri, 04 Dec 2026 03:23:05 GMT",
+      "changed_today": 1,
+      "checks": [
+        {
+          "title": "Duurzame IT Charter",
+          "url": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter",
+          "revision": "2026-12-04T21:56:10Z",
+          "status": 200,
+          "canonical": [
+            "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+          ],
+          "description": "Het Duurzame IT Charter is een vrijwillige, publieke verbintenis die het Instituut voor Duurzame IT aanbiedt aan organisaties die hun digitale praktijk soberder, inclusiever en ethischer willen maken. Bedrijven, verenigingen, kleine ondernemingen en overheidsorganisaties kunnen het kosteloos ondertekenen…",
+          "robots": "max-image-preview:standard",
+          "x_robots": null,
+          "h1": 1,
+          "hreflang": [
+            {
+              "rel": "alternate",
+              "hreflang": "nl",
+              "href": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "de",
+              "href": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "en",
+              "href": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "es",
+              "href": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "fr",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            },
+            {
+              "rel": "alternate",
+              "hreflang": "x-default",
+              "href": "https://fr.wiki.isit-europe.org/nr/Charte_Num%C3%A9rique_Responsable"
+            }
+          ],
+          "jsonld": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Duurzame IT Charter",
+              "url": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+              },
+              "inLanguage": "nl",
+              "isAccessibleForFree": true,
+              "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Institut du Numérique Responsable",
+                "url": "https://institutnr.org"
+              },
+              "dateModified": "2026-12-04T21:56:10Z"
+            }
+          ],
+          "sitemap_lastmod": "2026-12-04T21:56:10Z",
+          "in_llms": true,
+          "title_tag": [
+            "Duurzame IT Charter - Wiki van Duurzame IT"
+          ]
+        }
+      ]
+    }
+  ]
+}

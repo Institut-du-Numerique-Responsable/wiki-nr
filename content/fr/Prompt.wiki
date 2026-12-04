@@ -10,6 +10,6 @@ Le contenu d’un prompt sort du système d’information. Ce qui y est saisi pe
 
 == Voir aussi ==
 
-* [[Prompting_contextuel|Prompting contextuel]] · [[Prompt_injection|Prompt injection]] · [[IA_générative|IA générative]] · [[LLM]] · [[Inférence]] · [[Shadow_AI|Shadow AI]]
+* [[Prompting_contextuel|Prompting contextuel]] · [[Prompt_injection|Prompt injection]] · [[IA_générative|IA générative]] · [[LLM]] · [[Inférence]] · [[Shadow_AI|Shadow AI]] · [[Prompt_debt|Prompt debt]]
 
 [[Catégorie:Intelligence artificielle]]

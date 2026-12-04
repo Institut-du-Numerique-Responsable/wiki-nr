@@ -4,7 +4,7 @@
 [![Version](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/wiki-nr?sort=semver&label=instantan%C3%A9)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/releases/latest)
 [![Licence](https://img.shields.io/badge/licence-CC0%201.0-lightgrey?logo=creativecommons)](LICENSE)
 [![Langues](https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20DE%20%C2%B7%20NL-1d4ed8)](#consulter-les-contenus)
-[![Articles](https://img.shields.io/badge/articles-383-1b7a4a)](content/manifest.json)
+[![Articles](https://img.shields.io/badge/articles-413-1b7a4a)](content/manifest.json)
 [![Dernier commit](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/wiki-nr?label=mise%20%C3%A0%20jour)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/commits/main)
 [![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-8b5cf6)](docs/contribuer-via-github.md)
 [![INR](https://img.shields.io/badge/INR-Institut%20du%20Num%C3%A9rique%20Responsable-4CAF50)](https://institutnr.org/)
@@ -17,13 +17,13 @@ Le wiki en ligne reste la référence éditoriale. Ce dépôt conserve un instan
 
 | Langue | Articles | Fiches |
 |---|---:|---|
-| Français | 207 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
+| Français | 237 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
 | English | 69 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
 | Español | 54 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
 | Deutsch | 38 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
 | Nederlands | 15 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
 
-Instantané synchronisé avec le wiki en ligne le 17 octobre 2026.
+Instantané synchronisé avec le wiki en ligne le 17 octobre 2026, puis complété les 4 et 5 décembre 2026 par les 63 pages des lots publiés ces jours-là. Dix autres pages françaises ont changé en ligne depuis le 17 octobre et restent à resynchroniser.
 
 **Contribuer :** signalez une erreur, corrigez une fiche ou proposez une traduction depuis votre navigateur, sans installation. Suivez le [guide de contribution via GitHub](docs/contribuer-via-github.md).
 

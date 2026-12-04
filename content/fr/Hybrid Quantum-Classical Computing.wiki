@@ -1,0 +1,25 @@
+Le '''calcul hybride quantique-classique''' (en anglais ''Hybrid Quantum-Classical Computing'') associe un ordinateur quantique et des ordinateurs classiques dans un même calcul. Chaque partie traite ce qu’elle fait le mieux : le processeur quantique exécute de courts circuits, l’ordinateur classique prépare les données, optimise les paramètres et interprète les résultats.
+
+== Fonctionnement ==
+
+Les algorithmes variationnels en sont l’exemple le plus connu. L’ordinateur classique propose des paramètres, le processeur quantique exécute un circuit et renvoie une mesure, puis l’ordinateur classique ajuste les paramètres, et ainsi de suite jusqu’à convergence. Le solveur variationnel d’énergie propre (VQE), proposé en 2014 pour la chimie, a ouvert cette voie<ref>[https://arxiv.org/abs/1304.3061 A. Peruzzo et al., « A variational eigenvalue solver on a photonic quantum processor », Nature Communications, 2014]</ref>.
+
+Au-delà des algorithmes, l’hybridation est aussi une question d’architecture : des ordinateurs quantiques sont désormais installés dans des centres de calcul haute performance, pour servir d’accélérateurs aux supercalculateurs.
+
+== Enjeux pour le numérique responsable ==
+
+L’hybridation est une piste d’'''optimisation des architectures''' :
+
+* '''Le bon outil pour chaque étape''' : ne confier au quantique que ce qu’il fait mieux, et laisser au classique tout le reste, est la logique même de la sobriété.
+* '''Mais un coût caché''' : les algorithmes variationnels exigent de très nombreuses itérations et répétitions de circuits. Le calcul classique associé et les allers-retours entrent dans le bilan (voir [[Energy-to-Solution]]).
+* '''Mesurer l’ensemble''' : l’efficacité d’un calcul hybride ne se juge qu’à l’échelle du système complet (voir [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]).
+* '''Mutualiser''' : intégrer le quantique dans des centres de calcul existants permet de partager infrastructures, refroidissement et compétences, plutôt que de multiplier des installations isolées.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum-as-a-Service|Quantum-as-a-Service]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

@@ -1,0 +1,123 @@
+Le '''Guide pratique pour des achats numériques responsables''' ('''GANR''') rassemble des fiches pratiques pour acheter du matériel et des services numériques plus responsables. L’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] (INR) est à son origine et l’a coécrit. La mission interministérielle Numérique écoresponsable (MiNumEco) le publie sous licence ouverte Etalab 2.0<ref name="minumeco">[https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/ Mission interministérielle Numérique écoresponsable, « Guide pratique pour des achats numériques responsables », version bêta, 29 avril 2021]</ref>.
+
+Le guide s’adresse d’abord aux acheteurs de biens et de services numériques de l’État, mais aussi à tout agent public, à tout acheteur du secteur privé et aux particuliers.
+
+== Pourquoi l’achat est le premier levier ==
+
+La fabrication des équipements concentre l’essentiel des impacts environnementaux et sociaux du numérique : extraction des métaux, production des composants, assemblage, transport. Une fois l’équipement acheté, son empreinte de [[Fabrication|fabrication]] est acquise ; l’usage et la fin de vie ne peuvent plus que l’amortir sur une durée plus ou moins longue.
+
+L’acte d’achat décide donc de l’essentiel : combien d’équipements, lesquels, neufs ou reconditionnés, pour quelle durée de vie, avec quelles garanties de réparation et de reprise. C’est le moment où une organisation a le plus de prise sur son empreinte numérique<ref name="inr">[https://institutnr.org/guide-pratique-achats-numerique-responsabl Institut du Numérique Responsable, « Guide des achats numériques responsables (GANR) »]</ref>.
+
+== Origine et statut ==
+
+Le GANR est le premier livrable de la mission interministérielle Green Tech du programme Tech.Gouv, pilotée par la Direction interministérielle du numérique (DINUM) et le ministère de la Transition écologique. Il s’inscrit dans la feuille de route gouvernementale « Numérique et environnement »<ref name="inr" />.
+
+Ont participé à sa conception et à sa rédaction : la Direction des achats de l’État (DAE), l’INR, le ministère de la Transition écologique, la DINUM, la DSI de Pôle emploi et Informatique CDC, filiale de la Caisse des dépôts. Parmi les relecteurs figurent l’ADEME, l’UGAP, EcoInfo (CNRS), l’association HOP (Halte à l’obsolescence programmée), la Banque de France et plusieurs grandes entreprises<ref name="minumeco" />.
+
+Le guide a été soumis à une consultation publique jusqu’au 31 mai 2021. Il reste diffusé en '''version bêta''', dont la dernière mise à jour date du 29 avril 2021. La version 1, annoncée pour 2022, n’a pas été publiée. Certaines fiches sont incomplètes : la fiche Logiciels renvoie à cette version 1, et la fiche Infrastructures et cloud annonce une mise à jour<ref name="minumeco" />.
+
+== Les six segments d’achats ==
+
+{| class="wikitable"
+! Segment !! Exemples d’achats
+|-
+| '''Matériels bureautiques''' || Ordinateurs fixes et portables, écrans, tablettes
+|-
+| '''Solutions d’impression''' || Imprimantes, copieurs, consommables
+|-
+| '''Réseaux et télécoms''' || Téléphones, équipements réseau, abonnements
+|-
+| '''Infrastructures et cloud''' || Serveurs, stockage, hébergement, solutions hébergées
+|-
+| '''Prestations intellectuelles''' || Développement, conseil, maintenance
+|-
+| '''Logiciels''' || Logiciels installés et logiciels en tant que service (SaaS)
+|}
+
+Chaque fiche suit la même démarche : la réglementation applicable, les questions à poser aux fournisseurs avant la consultation, puis les critères, les labels mobilisables et les points de vigilance au moment du marché<ref name="inr" />.
+
+== La démarche proposée ==
+
+=== Commencer par le besoin ===
+
+Le premier achat responsable est celui qu’on évite. Avant de lancer une consultation, l’acheteur vérifie le besoin réel : nombre d’équipements, performances nécessaires, durée d’usage visée, possibilité de prolonger le parc existant ou de recourir au [[Reconditionnement|reconditionné]].
+
+=== Dialoguer avec le marché ===
+
+Le guide recommande un échange préalable avec quelques fournisseurs représentatifs, appelé '''sourçage''', avant d’introduire une exigence environnementale ou sociale. Selon le montant et la complexité de l’achat, il peut prendre la forme d’un questionnaire ou d’une rencontre d’une à deux heures. Il permet de vérifier que le marché peut répondre aux exigences envisagées<ref name="bureautique">[https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/fiches-pratiques/bureautique/ MiNumEco, « Matériels bureautiques : PC fixes, portables, écrans, tablettes », fiche pratique du GANR, 29 avril 2021]</ref>.
+
+Pour le matériel bureautique, la fiche propose des questions sur :
+
+* '''la durée de vie''' : durée de disponibilité des pièces détachées, garantie de la batterie, conséquences de l’ouverture de la machine sur la garantie ;
+* '''la réparabilité et la recyclabilité''' : démontabilité, composition des matériaux, revêtements incompatibles avec le recyclage ;
+* '''l’économie circulaire''' : offre de matériel reconditionné, part de matières recyclées ;
+* '''les labels''' : par exemple [[TCO_Certified|TCO Certified]] ou [[EPEAT]], avec leur niveau ;
+* '''la chaîne d’approvisionnement''' : nombre de sous-traitants, origine des minerais, prévention des « minerais de conflit », plan de vigilance au titre de la loi de 2017 sur le devoir de vigilance ;
+* '''l’inclusion''' : recours aux structures d’insertion par l’activité économique et aux entreprises adaptées ou ESAT<ref name="bureautique" />.
+
+=== Écrire le marché ===
+
+Le guide aide à comprendre les enjeux d’un segment et à préparer une stratégie d’achat. Pour rédiger la consultation et le contrat, l’INR publie le [[Clausier_numérique_écoresponsable|clausier numérique responsable]], qui fournit des critères de sélection et des clauses d’exécution prêtes à l’emploi<ref name="clausier">[https://institutnr.org/clausier-numerique-ecoresponsable Institut du Numérique Responsable, « Clausier numérique responsable »]</ref>. Le clausier est téléchargeable sur [https://institutnr.org/clausier-numerique-ecoresponsable le site de l’INR]. Le [[RGESN]] permet ensuite d’évaluer les services numériques livrés<ref name="inr" />.
+
+== Cadre juridique ==
+
+=== Les textes cités par le guide ===
+
+Les fiches de 2021 rappellent notamment :
+
+* la gestion des [[DEEE|déchets d’équipements électriques et électroniques]] et la responsabilité élargie des producteurs ;
+* les règlements européens REACH et RoHS sur les substances dangereuses ;
+* la loi relative à la lutte contre le gaspillage et à l’économie circulaire ('''loi AGEC''') de 2020. Elle oblige les acheteurs publics à acquérir une part minimale de biens issus du réemploi ou intégrant des matières recyclées. Le décret du 9 mars 2021 fixe cette part à 20 % pour les ordinateurs, les accessoires informatiques, le matériel d’impression, les consommables et les téléphones, entièrement issue du réemploi ou de la réutilisation ;
+* les obligations d’information du consommateur issues de la même loi : [[Indice_de_réparabilité|indice de réparabilité]], disponibilité des pièces détachées (au moins cinq ans selon la fiche) et part de matières recyclées<ref name="bureautique" />.
+
+=== Évolutions depuis la publication ===
+
+Le cadre s’est durci depuis 2021. En application de l’article 35 de la loi Climat et résilience, tout marché public dont la consultation est engagée depuis le 22 août 2026 doit comporter au moins un critère d’attribution qui tient compte des caractéristiques environnementales de l’offre, ainsi que des considérations environnementales dans ses conditions d’exécution, sauf exceptions. Le prix ne peut plus être le seul critère ; seul le [[Coût_total_de_possession|coût global]], fondé sur le cycle de vie, reste admis comme critère financier unique<ref>[https://www.banquedesterritoires.fr/criteres-environnementaux-des-marches-publics-quelles-sont-les-nouvelles-obligations Banque des Territoires, « Critères environnementaux des marchés publics : quelles sont les nouvelles obligations ? », 2026]</ref><ref>[https://entreprendre.service-public.gouv.fr/actualites/A19042 Service Public Entreprendre, « Les critères environnementaux des marchés publics évoluent le 21 août », 18 août 2026]</ref>.
+
+Cette obligation donne une portée nouvelle au GANR : les acheteurs publics doivent désormais formuler des critères environnementaux pour tous leurs achats numériques, et le guide en fournit la matière. Ses références juridiques datent toutefois de 2021 et doivent être vérifiées avant usage.
+
+== Analyse au regard du numérique responsable ==
+
+=== Environnement ===
+
+Le guide met l’accent sur ce qui compte le plus : la durée de vie des équipements, leur réparabilité et le recours au réemploi. Il dépasse la seule consommation électrique, longtemps le critère dominant des achats « verts », alors que la fabrication pèse davantage dans l’empreinte d’un terminal. Raisonner en [[Coût_total_de_possession|coût total de possession]] permet de valoriser un équipement plus durable, même s’il coûte plus cher à l’achat.
+
+=== Social et éthique ===
+
+Les questions sur la chaîne d’approvisionnement, l’origine des minerais et le devoir de vigilance rappellent que l’achat numérique engage des conditions de travail à l’autre bout du monde. Le recours aux structures d’insertion et aux entreprises du secteur adapté fait de l’achat un levier d’inclusion. Ces dimensions relèvent de la [[Responsabilité_Sociétale_des_Entreprises|responsabilité sociétale]] de l’acheteur.
+
+=== Accessibilité ===
+
+Le guide aborde peu l’accessibilité. Une démarche complète ajoute des exigences sur l’accessibilité des logiciels et des services achetés, au regard du [[RGAA]] ou des [[WCAG]], et sur la compatibilité des matériels avec les aides techniques.
+
+=== Limites ===
+
+* '''Une version bêta figée''' : le guide n’a pas été mis à jour depuis avril 2021, et les fiches Logiciels et Infrastructures et cloud restent incomplètes.
+* '''Des sujets récents absents''' : achats de services d’[[Intelligence_Artificielle|intelligence artificielle]], d’informatique en nuage à grande échelle, durée de support des logiciels exigée par le [[Cyber_Resilience_Act|Cyber Resilience Act]].
+* '''Le risque de l’achat « labellisé » sans réflexion sur le besoin''' : remplacer un parc encore fonctionnel par du matériel labellisé reste un renouvellement. Un label ne remplace pas l’allongement de la durée de vie.
+
+== Mettre en œuvre ==
+
+* Interroger le besoin avant chaque renouvellement et viser une durée d’usage explicite, par exemple cinq ans ou plus pour un ordinateur portable.
+* Mener un sourçage pour connaître l’offre de reconditionné, de pièces détachées et de garanties.
+* Utiliser les fiches du GANR pour préparer la stratégie, puis le [[Clausier_numérique_écoresponsable|clausier]] pour rédiger le marché.
+* Pondérer les critères environnementaux de façon significative, et les vérifier pendant l’exécution du marché.
+* Prévoir dès l’achat la [[Fin_de_Vie|fin de vie]] : reprise, [[Réemploi|réemploi]], effacement sécurisé des données.
+* Suivre des indicateurs : durée de vie moyenne du parc, part de reconditionné, taux de réemploi en fin d’usage.
+
+== Voir aussi ==
+
+* [[Clausier_numérique_écoresponsable|Clausier numérique responsable]] · [[Coût_total_de_possession|Coût total de possession]] · [[Reconditionnement]] · [[Réemploi]] · [[Indice_de_réparabilité|Indice de réparabilité]] · [[TCO_Certified|TCO Certified]] · [[EPEAT]] · [[Ecolabel]] · [[RGESN]] · [[Fin_de_Vie|Fin de vie]] · [[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]]
+
+=== Références ===
+<references />
+
+=== Liens externes ===
+
+* [https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/ Le guide en ligne (MiNumEco)]
+* [https://ecoresponsable.numerique.gouv.fr/docs/2021/guide-achats-numeriques-responsables-version-beta-avril-2021.pdf Le guide au format PDF, version bêta d’avril 2021]
+* [https://www.data.gouv.fr/fr/datasets/guide-pratique-pour-des-achats-numeriques-responsables/ Le guide sur data.gouv.fr]
+* [https://institutnr.org/guide-pratique-achats-numerique-responsabl Présentation du guide par l’INR]
+* [https://institutnr.org/clausier-numerique-ecoresponsable Clausier numérique responsable, sur le site de l’INR]
+
+[[Catégorie:Référentiels et méthodes]]

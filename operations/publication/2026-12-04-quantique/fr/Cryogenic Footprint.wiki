@@ -1,0 +1,28 @@
+La '''Cryogenic Footprint''' (en français : '''empreinte cryogénique''') désigne l’empreinte environnementale des infrastructures de refroidissement cryogénique nécessaires à certaines technologies quantiques : énergie, matériaux, fluides et équipements.
+
+== Pourquoi refroidir ==
+
+Les qubits sont très sensibles aux perturbations. Les qubits supraconducteurs fonctionnent à une dizaine de millikelvins, soit quelques millièmes de degré au-dessus du zéro absolu. On les refroidit dans des '''réfrigérateurs à dilution''', qui utilisent un mélange d’hélium 3 et d’hélium 4. D’autres technologies ont des besoins moindres ou différents, mais leurs détecteurs ou composants exigent souvent aussi des basses températures.
+
+== Composantes de l’empreinte ==
+
+* '''Électricité''' : les compresseurs et pompes fonctionnent en continu, que la machine calcule ou non. Le refroidissement est souvent présenté comme le premier poste de consommation ; pour les grandes machines supraconductrices, l’électronique de contrôle pourrait toutefois le dépasser<ref>[https://arxiv.org/abs/2209.05469 M. Fellous-Asiani et al., « Optimizing Resource Efficiencies for Scalable Full-Stack Quantum Computers », PRX Quantum, 2023]</ref>.
+* '''Hélium 3''' : cet isotope rare provient surtout de la désintégration du tritium des armes nucléaires. Un réfrigérateur à dilution en contient typiquement une vingtaine de litres, recyclés en circuit fermé ; une revue de 2026 anticipe une demande très supérieure à l’offre<ref>[https://arxiv.org/abs/2605.12285 « Cryogenic Systems for Quantum Photonic Technologies: A Practical Review », arXiv, mai 2026]</ref>.
+* '''Capacité de refroidissement''' : la montée en taille des machines pourrait être limitée par la capacité cryogénique, la disponibilité de l’hélium 3 et l’infrastructure de refroidissement<ref>[https://www.csis.org/analysis/building-quantum-ready-infrastructure-preparing-physical-demands-quantum-computing CSIS, « Building Quantum-Ready Infrastructure: Preparing for the Physical Demands of Quantum Computing »]</ref>.
+* '''Fabrication''' : réfrigérateurs, câblages et blindages sont des équipements spécialisés, à forte intensité matière.
+
+== Enjeux pour le numérique responsable ==
+
+* '''Énergie''' : la consommation de base est permanente. Une machine peu utilisée a une très mauvaise efficacité par calcul ; la mutualisation et le taux d’utilisation comptent.
+* '''Ressources''' : l’hélium 3 est une ressource critique et non renouvelable à l’échelle humaine, comme d’autres matériaux du numérique (voir [[Ressources_primaires|ressources primaires]]).
+* '''Infrastructure''' : salles dédiées, alimentation, refroidissement des compresseurs : l’empreinte rejoint celle des [[DataCenter|centres de données]].
+* '''Mesure''' : l’empreinte cryogénique doit entrer dans toute comparaison avec le calcul classique (voir [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]).
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Green_Quantum_Computing|Green Quantum Computing]] · [[Ressources_primaires|Ressources primaires]] · [[Terres_Rares|Terres rares]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

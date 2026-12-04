@@ -1,39 +1,138 @@
-La '''Carta de TI Responsable''' (''Sustainable IT Charter'') es un compromiso público propuesto por el [[Instituto de TI Responsable]] a las organizaciones que desean situar sus prácticas digitales en una trayectoria de sostenibilidad.
+La '''Carta de TI Responsable''' (''Charte Numérique Responsable'' en francés, ''Sustainable IT Charter'' en inglés) es un compromiso voluntario y público que el [[Instituto de TI Responsable]] propone a las organizaciones que desean orientar su uso de lo digital hacia prácticas más sobrias, inclusivas y éticas. Empresas, asociaciones, pymes y entidades públicas pueden firmarla de forma gratuita.
 
-Está disponible en varios idiomas y de forma gratuita en [https://charter.isit-europe.org/charte-numerique-responsable/ charter.isit-europe.org], y la pueden firmar empresas, asociaciones, pymes y entidades públicas.
+== Definición ==
+
+La carta resume los compromisos digitales que asume la organización firmante<ref name="carta">[https://charter.isit-europe.org/charte-numerique-responsable/ Institut du Numérique Responsable, « Charte Numérique Responsable » (en francés)]</ref>. Es un primer paso: no certifica un nivel alcanzado, sino que formaliza una intención y un rumbo. Responde a la vez a la emergencia climática y a los retos de justicia social vinculados a lo digital.
+
+Está disponible en varios idiomas; no existe todavía una versión oficial en español, por lo que las citas de esta ficha se traducen de la versión francesa.
+
+Su preámbulo parte de una constatación: lo digital transforma rápidamente las organizaciones y puede convertirse en una herramienta de creación de valores duraderos, más respetuosos con el medio ambiente y más éticos con la sociedad, siempre que se encuadre y se piense en términos de impactos<ref name="carta" />.
+
+== Organizaciones promotoras ==
+
+La carta la impulsan el Instituto de TI Responsable y sus organizaciones afiliadas, reunidas en la red [https://isit-europe.org/ ISIT Europe]:
+
+{| class="wikitable"
+! Organización !! Territorio !! Creación !! Sitio web
+|-
+| '''INR''' – Institut du Numérique Responsable || Francia || 2018 || [https://institutnr.org/ institutnr.org]
+|-
+| '''ISIT-BE''' – Belgian Institute for Sustainable IT || Bélgica y Luxemburgo || 2020 || [https://isit-be.org/ isit-be.org]
+|-
+| '''ISIT-CH''' – Swiss Institute for Sustainable IT || Suiza || 2021 || [https://isit-ch.org/ isit-ch.org]
+|}
+
+Cada organización acompaña a las entidades firmantes de su territorio, en su idioma.
 
 == Los cinco compromisos ==
 
-La carta formula cada compromiso en primera persona del plural, lo que vincula a la organización firmante en lugar de describir una intención general.
+La carta formula cada compromiso en primera persona del plural, lo que vincula a la organización firmante en lugar de describir una intención general. Cada compromiso va acompañado de una justificación y de líneas de acción.
 
-; Medio ambiente
-: optimizar las herramientas digitales para limitar su impacto y su consumo.
-; Accesibilidad
-: desarrollar servicios digitales accesibles a todas las personas, inclusivos y sostenibles.
-; Ética
-: adoptar prácticas digitales éticas y responsables.
-; Resiliencia
-: avanzar hacia una TI sostenible, condición de la resiliencia de las organizaciones.
-; Valores
-: favorecer la aparición de nuevos comportamientos y valores.
+=== 1. Medio ambiente ===
+
+'''Nos comprometemos a optimizar las herramientas digitales para limitar su impacto y su consumo.'''
+
+La carta recuerda que lo digital contribuye a las emisiones de gases de efecto invernadero, al agotamiento de los recursos y a la pérdida de biodiversidad. Propone:
+
+* tener en cuenta el ciclo de vida completo de los equipos y del software (véase [[Análisis del Ciclo de Vida]]);
+* alargar la vida útil de los equipos, más allá de su amortización contable;
+* diseñar los servicios digitales de forma responsable, en coherencia con los Objetivos de Desarrollo Sostenible de la ONU;
+* fomentar los usos que limitan el consumo de material, recursos, energía y consumibles;
+* considerar los residuos como un recurso y su tratamiento como una fuente de empleo, en una lógica de [[Economía Circular|economía circular]];
+* dar prioridad a las energías renovables.
+
+=== 2. Accesibilidad ===
+
+'''Nos comprometemos a desarrollar servicios digitales accesibles para todas las personas, inclusivos y sostenibles.'''
+
+Los servicios digitales pueden excluir, aislar y volver obsoletos equipos y programas que todavía funcionan. La carta propone:
+
+* generalizar las compras responsables, con cláusulas sociales y medioambientales;
+* diseñar aplicaciones accesibles para todas las personas, incluidas las personas con discapacidad, conforme al RGAA en Francia o a las pautas WCAG en otros países, que funcionen con conexiones de bajo caudal y no exijan equipos de última generación;
+* revisar las aplicaciones según las «3 U»: útiles, utilizables, utilizadas;
+* asociar a las personas usuarias al diseño para evitar herramientas sobredimensionadas.
+
+=== 3. Ética ===
+
+'''Nos comprometemos con prácticas digitales éticas y responsables.'''
+
+El futuro de las organizaciones pasa por un uso de lo digital transparente y que inspire confianza. La carta propone:
+
+* desarrollar usos razonados de los datos y los servicios, teniendo en cuenta sus efectos en el medio ambiente y en las personas;
+* recoger solo los datos útiles y necesarios, conforme al Reglamento General de Protección de Datos (RGPD);
+* fomentar la diversidad en la contratación y la igualdad profesional entre mujeres y hombres, especialmente en los oficios digitales;
+* mejorar las condiciones laborales de quienes trabajan en lo digital, en la propia organización y en sus proveedores;
+* comprometerse con la ética algorítmica, en particular en materia de inteligencia artificial;
+* desplegar el enfoque de responsabilidad social corporativa (RSC) entre la plantilla y darlo a conocer a las partes interesadas externas.
+
+=== 4. Resiliencia ===
+
+'''Nos comprometemos con una TI responsable, indispensable para garantizar la resiliencia de las organizaciones.'''
+
+La carta vincula la TI responsable con la continuidad de la organización y pide que lo digital sea medible, transparente y legible. Propone:
+
+* respetar normas comunes para recoger, analizar y compartir datos sobre los impactos de las tecnologías de la información y la comunicación (TIC);
+* diseñar y evaluar los servicios digitales de forma colaborativa, en función de las necesidades reales;
+* utilizar nuevas herramientas de recogida y análisis de datos, con transparencia.
+
+=== 5. Valores ===
+
+'''Nos comprometemos a favorecer la aparición de nuevos comportamientos y valores.'''
+
+Lo digital es también una palanca de creación de valor. La carta propone:
+
+* integrar la innovación social en el diseño de sistemas y servicios digitales;
+* poner en valor las iniciativas internas, la colaboración transversal y el bienestar en el trabajo;
+* simplificar los procedimientos para reducir el consumo de recursos, dando prioridad a la calidad y a la creación de empleo;
+* asociar a las partes interesadas a proyectos comunes sobre empleo, inclusión y bienestar;
+* seguir indicadores de desempeño y de conformidad vinculados a los objetivos de RSC y proponer vías de mejora.
 
 == Para qué sirve ==
 
-La carta es un punto de entrada. No exige medición previa ni auditoría: pide un compromiso explícito y público, del que se derivan después acciones verificables, e insta a la organización firmante a evaluarse y mejorar de forma continua.
+La carta es un punto de entrada. No exige medición previa ni auditoría: pide un compromiso explícito y público, del que se derivan después acciones verificables, e insta a la organización firmante a evaluarse y mejorar de forma continua<ref name="carta" />.
 
-Este orden es deliberado. Una organización que empieza por la medición se detiene a menudo en ella. Una organización que se compromete primero dispone de un mandato interno para actuar.
+Este orden es deliberado. Una organización que empieza por la medición se detiene a menudo en ella. Una organización que se compromete primero dispone de un mandato interno para actuar: la firma da legitimidad a los equipos que impulsan el proceso.
 
-El texto remite a indicadores de desempeño y de conformidad vinculados a los objetivos de responsabilidad social, sin imponer un método concreto.
+La carta permite además comunicar el compromiso a clientes, proveedores y plantilla<ref name="carta" />.
 
 == Lo que la carta no es ==
 
-No es una certificación ni una etiqueta. No se controla y no otorga puntuación. Para una evaluación estructurada existe la etiqueta del Instituto, con puntuación sobre 1000, y para una medición de la huella del sistema de información, la campaña WeNR.
+No es una certificación ni una etiqueta. No prevé auditoría ni control y no otorga puntuación. Otros dispositivos toman el relevo:
 
-Confundir una carta con una etiqueta expone a una crítica legítima de blanqueo ecológico: la firma es un principio de acción, no un resultado.
+* la etiqueta del Instituto evalúa el enfoque con una puntuación sobre 1000, dos niveles de compromiso y un control externo;
+* [[WeNR]] permite a una organización evaluar la madurez de sus prácticas y medir la huella de su sistema de información.
+
+Presentar la firma como una prueba de resultados expone a una crítica legítima de blanqueo ecológico (''greenwashing''): la firma es un principio de acción, no un resultado.
+
+== Firma y puesta en práctica ==
+
+La firma se realiza en línea. La organización indica las acciones que piensa priorizar y se une a una comunidad de organizaciones comprometidas.
+
+La carta es general y no impone ningún método. Para traducirla en acciones, una organización puede, por ejemplo:
+
+* designar a una persona o un equipo encargado de dirigir el proceso;
+* elegir, para cada compromiso, dos o tres acciones prioritarias e indicadores sencillos;
+* apoyarse en referenciales existentes, como el [[RGESN]] para el ecodiseño o las pautas WCAG para la accesibilidad;
+* medir su punto de partida con WeNR y aspirar a la etiqueta cuando el proceso esté maduro.
+
+== Carta de IA ==
+
+La carta se completa con la [[Carta de IA Responsable]], destinada a las organizaciones que diseñan o despliegan sistemas de inteligencia artificial<ref>[https://charter.isit-europe.org/charte-ia/ Institut du Numérique Responsable, « Charte IA Responsable » (en francés)]</ref>.
 
 == Véase también ==
 
-* [[Instituto de TI Responsable]] · [[TI Responsable]] · [[Carta de IA Responsable]] · [[Ecodiseño]]
+* [[Instituto de TI Responsable]] · [[TI Responsable]] · [[Carta de IA Responsable]] · [[WeNR]] · [[Sobriedad Digital]] · [[Ecodiseño]]
+
+=== Referencias ===
+<references />
+
+=== Enlaces externos ===
+
+* [https://charter.isit-europe.org/charte-numerique-responsable/ Texto de la carta y firma (en francés y otros idiomas)]
+* [https://institutnr.org/ INR – Institut du Numérique Responsable (Francia)]
+* [https://isit-be.org/the-sustainable-it-charter ISIT-BE – la carta en Bélgica y Luxemburgo]
+* [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Suiza)]
+* [https://isit-europe.org/ ISIT Europe – red europea de institutos]
 
 [[Categoría:Referenciales]]
 

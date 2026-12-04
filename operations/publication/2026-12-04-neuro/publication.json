@@ -1,0 +1,30 @@
+[
+  {
+    "language": "fr",
+    "title": "Augmentation humaine",
+    "file": "fr/Augmentation humaine.wiki",
+    "base_revision": 0,
+    "sha256": "3b0a010213a61390758334e7be85c55c990cbfb913ba0ef7f38650eebd07f2fc"
+  },
+  {
+    "language": "fr",
+    "title": "Human Augmentation",
+    "file": "fr/Human Augmentation.wiki",
+    "base_revision": 0,
+    "sha256": "81b714a117caac1c4397525212551e93adb9ddc57ec7747d9dbe1ee0bc0fe044"
+  },
+  {
+    "language": "fr",
+    "title": "Neurotechnologie",
+    "file": "fr/Neurotechnologie.wiki",
+    "base_revision": 0,
+    "sha256": "76376dfbce7954cbea82ca60f146e3084817bc8458b59f4cfba2a7561b7d36fd"
+  },
+  {
+    "language": "fr",
+    "title": "Neurotechnologies",
+    "file": "fr/Neurotechnologies.wiki",
+    "base_revision": 0,
+    "sha256": "6de71211f2d0e5b62125ef7157a7b168128e778ce041b23c3721178b81f01ecb"
+  }
+]

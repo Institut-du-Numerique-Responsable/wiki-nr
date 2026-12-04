@@ -1,0 +1,16 @@
+[
+  {
+    "language": "fr",
+    "title": "6G",
+    "file": "fr/6G.wiki",
+    "base_revision": 0,
+    "sha256": "e16fd833a86b9b065c281c6a6b9d5520075e81069d0e607e7023416267eb70d3"
+  },
+  {
+    "language": "fr",
+    "title": "5G",
+    "file": "fr/5G.wiki",
+    "base_revision": 8,
+    "sha256": "84e8dc3a2b5627aa41613f0e154e0c1768ec2aa096a21e838533bf37ecf1b7ee"
+  }
+]

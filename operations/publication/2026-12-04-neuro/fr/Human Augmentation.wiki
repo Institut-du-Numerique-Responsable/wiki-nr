@@ -1,0 +1,61 @@
+La '''Human Augmentation''' (en français : '''augmentation humaine''' ou '''amélioration humaine''', en anglais aussi ''human enhancement'') désigne l’usage de technologies pour restaurer ou dépasser les capacités physiques, sensorielles ou cognitives d’une personne.
+
+== Définition et périmètre ==
+
+La notion recouvre des technologies très différentes :
+
+* '''physiques''' : exosquelettes, prothèses robotisées ;
+* '''sensorielles''' : implants cochléaires et rétiniens, lunettes de réalité augmentée ;
+* '''cognitives''' : [[Neurotechnologies|neurotechnologies]], interfaces cerveau-machine, assistants d’[[Intelligence_Artificielle|IA]] utilisés comme prolongement de la mémoire ou du raisonnement ;
+* '''biologiques''' : médicaments de performance, édition génétique.
+
+Une distinction traverse tout le débat : '''réparer''' (rendre une capacité perdue ou absente) ou '''augmenter''' (dépasser les capacités humaines ordinaires). La frontière est floue et dépend des normes sociales. Une étude réalisée pour le Parlement européen en 2009 identifiait trois attitudes possibles pour l’Union : une approche favorable mais raisonnée, une approche restrictive et une approche au cas par cas<ref>[https://www.itas.kit.edu/downloads/etag_coua09a.pdf C. Coenen et al., « Human Enhancement », étude STOA pour le Parlement européen, 2009]</ref>.
+
+== Exemple : les exosquelettes au travail ==
+
+Des entreprises équipent des salariés d’exosquelettes pour réduire l’effort lors de manutentions ou de travaux en hauteur. L’INRS rappelle qu’ils ne sont pas une solution de prévention en soi : ils peuvent déplacer les contraintes vers d’autres parties du corps et ne dispensent pas de revoir l’organisation du travail<ref>[https://www.inrs.fr/risques/exosquelettes/ce-qu-il-faut-retenir.html INRS, « Exosquelettes. Ce qu’il faut retenir »]</ref>. L’exemple illustre une règle générale : augmenter l’humain ne remplace pas l’adaptation du travail à l’humain.
+
+== Pourquoi c’est un sujet de numérique responsable ==
+
+L’augmentation humaine passe de plus en plus par le numérique : capteurs, logiciels, connectivité, IA. Elle pose au numérique responsable des questions de fond.
+
+=== Utilité et sobriété ===
+
+Réparer un handicap et augmenter des personnes en bonne santé n’ont pas la même justification. Pour le numérique responsable, la question de l’utilité vient d’abord : quel besoin réel l’augmentation sert-elle, et ce bénéfice justifie-t-il les équipements, les données et les ressources mobilisés ? La démarche [[Utile_Utilisable_Utilisé|utile, utilisable, utilisé]] s’applique pleinement.
+
+=== Inclusion et égalité ===
+
+Les technologies de réparation sont des outils d’[[Accessibilité_Numérique|accessibilité]] et d’[[Inclusion|inclusion]]. Les technologies d’augmentation, coûteuses, risquent au contraire de créer une nouvelle inégalité entre personnes « augmentées » et « non augmentées », au travail comme dans la société. Elles peuvent aussi exercer une pression : si l’augmentation devient la norme, la refuser devient un handicap.
+
+=== Données et autonomie ===
+
+Un dispositif d’augmentation collecte en permanence des données sur le corps, les gestes, l’attention ou l’environnement. Ces données relèvent souvent des [[Données_sensibles|données sensibles]] et du [[RGPD]]. L’autonomie de la personne est en jeu : qui contrôle le dispositif, ses réglages et ses mises à jour ?
+
+=== Dépendance et durabilité ===
+
+Plus un dispositif est intégré au corps, plus sa défaillance ou son abandon par le fabricant est grave. Les porteurs d’implants rétiniens Second Sight en ont fait l’expérience<ref>[https://spectrum.ieee.org/bionic-eye-obsolete IEEE Spectrum, « Their Bionic Eyes Are Now Obsolete and Unsupported », 2022]</ref>. Maintenance de long terme, [[Réversibilité|réversibilité]] et documentation ouverte sont des conditions d’un usage responsable.
+
+=== Empreinte environnementale ===
+
+Les dispositifs d’augmentation ajoutent des équipements électroniques, des batteries, des matériaux rares et des services numériques associés. Leur [[Fabrication|fabrication]] et leur [[Fin_de_Vie|fin de vie]] pèsent, comme pour tout équipement numérique. L’augmentation par l’IA mobilise en outre des [[Inférence|inférences]] permanentes.
+
+=== Augmentation cognitive par l’IA ===
+
+L’usage d’assistants d’IA pour penser, écrire ou décider est une forme d’augmentation cognitive. Elle comporte le risque inverse de celui recherché : déléguer au point de perdre ses propres capacités, ce que décrit le [[Cognitive_surrender|cognitive surrender]].
+
+== Agir dans une démarche NR ==
+
+* Distinguer les projets de réparation et d’accessibilité, prioritaires, des projets d’augmentation de performance.
+* Évaluer le besoin, les alternatives organisationnelles et l’empreinte avant de déployer un dispositif.
+* Garantir le libre choix des personnes concernées, en particulier au travail.
+* Protéger les données collectées comme des données sensibles.
+* Exiger des fournisseurs une maintenance de long terme et un plan de continuité.
+
+== Voir aussi ==
+
+* [[Neurotechnologies]] · [[Accessibilité_Numérique|Accessibilité numérique]] · [[Inclusion]] · [[Éthique]] · [[Objets_connectés|Objets connectés]] · [[IA_Responsable|IA responsable]] · [[Qualité_de_Vie_au_Travail|Qualité de vie au travail]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

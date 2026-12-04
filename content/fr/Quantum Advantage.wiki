@@ -1,0 +1,33 @@
+L’'''avantage quantique''' (en anglais ''Quantum Advantage'') désigne la démonstration qu’un ordinateur quantique résout une tâche définie mieux qu’une solution classique : plus vite, à moindre coût ou avec une précision inaccessible autrement.
+
+== Une notion à préciser à chaque fois ==
+
+L’expression recouvre des réalités différentes. Il faut toujours préciser :
+
+* '''sur quelle tâche''' : un problème utile, ou un problème conçu pour démontrer la capacité de la machine ;
+* '''face à quelle solution classique''' : le meilleur algorithme connu sur le meilleur matériel, ou une méthode de référence choisie ;
+* '''selon quel critère''' : temps de calcul, coût, précision ou énergie (voir [[Energetic_Quantum_Advantage|Energetic Quantum Advantage]]).
+
+Le physicien John Preskill a décrit l’ère actuelle comme celle des machines « NISQ » (''Noisy Intermediate-Scale Quantum'') : quelques dizaines à quelques centaines de qubits bruités, sans correction d’erreurs complète. Il soulignait que leur avantage pour des problèmes utiles restait à démontrer<ref>[https://arxiv.org/abs/1801.00862 J. Preskill, « Quantum Computing in the NISQ era and beyond », Quantum, 2018]</ref>. La notion se distingue de la [[Quantum_Supremacy|suprématie quantique]], qui ne vise pas l’utilité, et de l’[[Quantum_Utility|utilité quantique]], qui ne vise pas la supériorité.
+
+== Un avantage provisoire ==
+
+Un avantage quantique se mesure face aux meilleures méthodes classiques du moment. Or celles-ci progressent : plusieurs annonces ont été remises en cause par de nouveaux algorithmes classiques (voir [[Quantum-Inspired_Computing|Quantum-Inspired Computing]]). L’avantage est une frontière mouvante, pas un acquis.
+
+== Enjeux pour le numérique responsable ==
+
+L’avantage quantique pose la question de la '''pertinence technologique''' : le quantique est-il le bon outil pour ce problème ?
+
+* Un calcul quantique ne se justifie que s’il apporte un avantage réel sur une tâche utile ; sinon, il ajoute une infrastructure lourde sans bénéfice.
+* L’avantage doit se mesurer à périmètre complet, en incluant le refroidissement, l’électronique et la [[Quantum_Error_Correction_Overhead|correction d’erreurs]].
+* Un avantage de vitesse n’implique pas un avantage environnemental. La comparaison en [[Energy-to-Solution|énergie par solution]] et en empreinte complète reste nécessaire.
+* La plupart des besoins des organisations sont couverts par le calcul classique. La [[Sobriété_Numérique|sobriété]] commence par ne pas chercher un outil quantique là où il n’apporte rien.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Quantum_Advantage|Quantum Advantage]] · [[Quantum_Utility|Quantum Utility]] · [[Quantum_Resource_Estimation|Quantum Resource Estimation]] · [[Energy-to-Solution]] · [[Quantum_Supremacy|Quantum Supremacy]] · [[Energetic_Quantum_Advantage|Energetic Quantum Advantage]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

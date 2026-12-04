@@ -1,42 +1,138 @@
-La '''Charte Numérique Responsable''' est un engagement volontaire proposé aux organisations publiques et privées souhaitant inscrire leur usage du numérique dans une démarche plus sobre, plus inclusive et plus éthique.
+La '''Charte Numérique Responsable''' est un engagement volontaire et public proposé aux organisations qui souhaitent inscrire leur usage du numérique dans une démarche plus sobre, plus inclusive et plus éthique. Entreprises, associations, TPE et PME ou acteurs publics peuvent la signer gratuitement.
 
 == Définition ==
 
-La charte constitue une première étape d’engagement : elle ne certifie pas un niveau atteint, elle formalise une intention et un cap. Elle répond conjointement à l’urgence climatique et aux enjeux de justice sociale liés au numérique.
+La charte résume les engagements pris par l’organisation signataire en matière de numérique<ref name="charte">[https://charter.isit-europe.org/charte-numerique-responsable/ Institut du Numérique Responsable, « Charte Numérique Responsable »]</ref>. Elle constitue une première étape : elle ne certifie pas un niveau atteint, elle formalise une intention et un cap. Elle répond conjointement à l’urgence climatique et aux enjeux de justice sociale liés au numérique.
 
-Elle est portée par l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] et ses organisations affiliées : INR France (2018), ISIT-BE pour la Belgique et le Luxembourg (2020) et ISIT Suisse (2021).
+Elle existe en plusieurs langues.
+
+Son préambule part d’un constat : le numérique transforme rapidement les organisations et peut devenir un outil de création de valeurs durables, « plus respectueuses de l’environnement et plus éthiques envers la société », à condition d’être encadré et pensé en termes d’impacts<ref name="charte" />.
+
+== Organisations porteuses ==
+
+La charte est portée par l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] et ses organisations affiliées, réunies dans le réseau [https://isit-europe.org/ ISIT Europe] :
+
+{| class="wikitable"
+! Organisation !! Territoire !! Création !! Site
+|-
+| '''INR''' – Institut du Numérique Responsable || France || 2018 || [https://institutnr.org/ institutnr.org]
+|-
+| '''ISIT-BE''' – Belgian Institute for Sustainable IT || Belgique et Luxembourg || 2020 || [https://isit-be.org/ isit-be.org]
+|-
+| '''ISIT-CH''' – Swiss Institute for Sustainable IT || Suisse || 2021 || [https://isit-ch.org/ isit-ch.org]
+|}
+
+Chaque organisation accompagne les signataires de son territoire, dans leur langue.
 
 == Les cinq engagements ==
 
-# '''Environnement''' : optimiser les outils numériques pour limiter leurs impacts
-# '''Accessibilité''' : développer des services numériques inclusifs et durables
-# '''Éthique''' : garantir des pratiques responsables
-# '''Résilience''' : contribuer à la pérennité de l’organisation
-# '''Valeurs''' : faire émerger de nouveaux comportements et principes
+Chaque engagement est formulé à la première personne du pluriel, ce qui engage l’organisation signataire plutôt que de décrire une intention générale. Il s’accompagne d’une justification et de pistes d’action.
 
-== Signature et portée ==
+=== 1. Environnement ===
 
-La signature s’effectue en ligne, l’organisation indiquant les actions qu’elle entend mener en priorité. Elle rejoint alors une communauté d’organisations engagées.
+'''« Nous nous engageons à optimiser les outils numériques pour limiter leurs impacts et consommation. »'''
 
-La charte repose sur la confiance : elle ne prévoit ni audit ni contrôle obligatoire. Son intérêt tient à l’engagement public qu’elle représente et à la dynamique collective qu’elle crée.
+La charte rappelle que le numérique contribue aux émissions de [[Gaz_à_Effet_de_Serre|gaz à effet de serre]], à l’épuisement des ressources et à l’érosion de la biodiversité. Elle invite à :
 
-Elle est complétée par la '''Charte IA''' pour les organisations déployant des systèmes d’[[IA_Responsable|intelligence artificielle]].
+* prendre en compte le [[Cycle_de_vie|cycle de vie]] complet des équipements et des logiciels ;
+* allonger la durée de vie des équipements, au-delà de leur amortissement comptable ;
+* concevoir les services numériques de manière responsable, en cohérence avec les [[Objectif_du_Développement_Durable|objectifs de développement durable]] de l’ONU ;
+* favoriser les usages qui limitent la consommation de matériel, de ressources, d’énergie et de consommables ;
+* considérer les déchets comme une ressource et leur traitement comme une source d’emplois, dans une logique d’[[Economie_Circulaire|économie circulaire]] ;
+* privilégier les énergies renouvelables.
+
+=== 2. Accessibilité ===
+
+'''« Nous nous engageons à développer des services numériques accessibles à toutes et tous, inclusifs et durables. »'''
+
+Les services numériques peuvent exclure, isoler et rendre obsolètes des équipements et des logiciels encore utilisables. La charte invite à :
+
+* généraliser les [[Guide_des_Achats_Numériques_Responsables|achats responsables]], avec des clauses sociales et environnementales (voir [[Clausier_numérique_responsable|clausier numérique responsable]]) ;
+* concevoir des applications [[Accessibilité_Numérique|accessibles]] à toutes et tous, y compris aux personnes en situation de handicap, conformément au [[RGAA]] en France ou aux [[WCAG]] ailleurs, qui fonctionnent avec un débit limité et n’exigent pas d’équipement récent ;
+* revoir les applications selon les « 3 U » : [[Utile_Utilisable_Utilisé|utiles, utilisables, utilisées]] ;
+* associer les utilisateurs à la conception pour éviter les outils surdimensionnés.
+
+=== 3. Éthique ===
+
+'''« Nous nous engageons pour des pratiques numériques éthiques et responsables. »'''
+
+L’avenir des organisations passe par un usage du numérique transparent et rassurant. La charte invite à :
+
+* développer des usages raisonnés des données et des services, au regard de leurs effets sur l’environnement et les populations ;
+* ne collecter que les données utiles et nécessaires, conformément au [[RGPD]] ;
+* favoriser la diversité des recrutements et l’égalité professionnelle entre femmes et hommes, en particulier dans les métiers du numérique ;
+* améliorer les conditions de travail des personnes qui travaillent dans le numérique, en interne comme chez les prestataires ;
+* s’inscrire dans une démarche d’éthique algorithmique, notamment pour l’[[Intelligence_Artificielle|intelligence artificielle]] ;
+* déployer la démarche [[Responsabilité_Sociétale_des_Entreprises|RSE]] auprès des collaborateurs et la faire connaître aux parties prenantes externes.
+
+=== 4. Résilience ===
+
+'''« Nous nous engageons vers un numérique responsable, indispensable pour assurer la résilience des organisations. »'''
+
+La charte lie le numérique responsable à la pérennité de l’organisation et demande de rendre le numérique mesurable, transparent et lisible. Elle invite à :
+
+* respecter des normes communes pour collecter, analyser et partager les données sur les impacts des [[TIC]] ;
+* concevoir et évaluer les services numériques de façon collaborative, en fonction des besoins réels ;
+* recourir à de nouveaux outils de collecte et d’analyse des données, avec transparence.
+
+=== 5. Valeurs ===
+
+'''« Nous nous engageons à favoriser l’émergence de nouveaux comportements et valeurs. »'''
+
+Le numérique est aussi un levier de création de valeur. La charte invite à :
+
+* intégrer l’innovation sociale dans la conception des systèmes et services numériques ;
+* valoriser les initiatives internes, la collaboration transversale et la [[Qualité_de_Vie_au_Travail|qualité de vie au travail]] ;
+* simplifier les procédures pour réduire la consommation de ressources, en privilégiant la qualité et la création d’emplois ;
+* associer les parties prenantes à des projets communs sur l’emploi, l’inclusion et le bien-être ;
+* suivre des indicateurs de performance et de conformité liés aux objectifs RSE, et proposer des axes d’amélioration.
+
+== À quoi sert la charte ==
+
+La charte est une porte d’entrée. Elle n’exige ni mesure préalable ni audit. Elle demande un engagement explicite et public, dont découlent ensuite des actions vérifiables, et elle pousse l’organisation à s’évaluer et à s’améliorer en continu<ref name="charte" />.
+
+Cet ordre est voulu. Une organisation qui commence par la mesure s’y arrête souvent. Une organisation qui s’engage d’abord dispose d’un mandat interne pour agir : la signature donne une légitimité aux équipes qui portent la démarche.
+
+La charte permet aussi de communiquer sur la démarche auprès des clients, des fournisseurs et des collaborateurs<ref name="charte" />.
+
+== Ce que la charte n’est pas ==
+
+La charte n’est ni une certification ni un label. Elle ne prévoit ni audit ni contrôle, et n’attribue aucune note. D’autres dispositifs prennent le relais :
+
+* le [[Label_NR|Label Numérique Responsable]] évalue la démarche par une notation sur 1 000, avec deux niveaux d’engagement et un contrôle externe ;
+* [[WeNR]] permet à une organisation d’évaluer la maturité de ses pratiques et de mesurer l’empreinte de son système d’information.
+
+Présenter la signature de la charte comme une preuve de résultat expose à un reproche légitime de [[Green_Washing|greenwashing]]. La signature énonce un principe d’action, pas une performance.
+
+== Signature et mise en œuvre ==
+
+La signature s’effectue en ligne. L’organisation indique les actions qu’elle entend mener en priorité et rejoint une communauté d’organisations engagées.
+
+La charte reste générale et ne prescrit pas de méthode. Pour la traduire en actions, une organisation peut par exemple :
+
+* désigner une personne ou une équipe chargée de piloter la démarche ;
+* choisir, pour chaque engagement, deux ou trois actions prioritaires et des indicateurs simples ;
+* s’appuyer sur des référentiels existants : [[RGESN]] pour l’écoconception, [[RGAA]] pour l’accessibilité, [[GR491]] pour une approche globale, [[Guide_des_Achats_Numériques_Responsables|guide des achats numériques responsables]] pour les achats ;
+* mesurer sa situation avec WeNR, puis viser le Label NR lorsque la démarche est mûre.
+
+== Charte IA ==
+
+La charte est complétée par la [[Charte_IA_Responsable|Charte IA Responsable]], destinée aux organisations qui conçoivent ou déploient des systèmes d’[[IA_Responsable|intelligence artificielle]]<ref>[https://charter.isit-europe.org/charte-ia/ Institut du Numérique Responsable, « Charte IA Responsable »]</ref>.
 
 == Voir aussi ==
 
-* [[Numérique_Responsable|Numérique Responsable]]
-* [[IA_Responsable|IA Responsable]]
-* [[Charte IA Responsable]]
-* [[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]]
-* [[Label_NR|Label NR]]
-* [[WeNR]]
-* [[Responsabilité_Sociétale_des_Entreprises|Responsabilité Sociétale des Entreprises]]
+* [[Numérique_Responsable|Numérique Responsable]] · [[Charte_IA_Responsable|Charte IA Responsable]] · [[Label_NR|Label NR]] · [[WeNR]] · [[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] · [[Responsabilité_Sociétale_des_Entreprises|Responsabilité Sociétale des Entreprises]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Ecoconception]]
 
-=== Références externes ===
+=== Références ===
+<references />
 
-* [https://charter.isit-europe.org/charte-numerique-responsable/ Charte Numérique Responsable, INR]
-* [https://charter.isit-europe.org/charte-ia/ Charte IA Responsable, INR]
-* [https://institutnr.org/ Institut du Numérique Responsable]
+=== Liens externes ===
+
+* [https://charter.isit-europe.org/charte-numerique-responsable/ Charte Numérique Responsable : texte et signature]
+* [https://institutnr.org/ INR – Institut du Numérique Responsable (France)]
+* [https://isit-be.org/the-sustainable-it-charter ISIT-BE – la charte en Belgique et au Luxembourg]
+* [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Suisse)]
+* [https://isit-europe.org/ ISIT Europe – réseau européen des instituts]
 
 [[Catégorie:Référentiels et méthodes]]
 

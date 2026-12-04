@@ -1,15 +1,45 @@
-Les '''TIC''' (technologies de l’information et de la communication) désignent l’ensemble des techniques permettant de traiter et de transmettre l’information : informatique, télécommunications, audiovisuel, internet.
+Les '''TIC''' (technologies de l’information et de la communication) désignent l’ensemble des techniques qui servent à produire, traiter, stocker et transmettre l’information : informatique, télécommunications, audiovisuel et internet. L’anglais emploie le sigle '''ICT''' (''information and communication technologies'').
 
-Le terme, courant dans les textes institutionnels, tend à être remplacé par « numérique » dans l’usage courant.
+== Origine et usage du terme ==
 
-== Portée ==
+Le sigle se diffuse dans les années 1980 et 1990, souvent sous la forme '''NTIC''' (« nouvelles technologies de l’information et de la communication »). Le qualificatif « nouvelles » a disparu à mesure que ces outils se banalisaient. L’enseignement emploie aussi '''TICE''' (TIC pour l’enseignement).
 
-La notion de TIC recouvre les trois niveaux dont l’empreinte se mesure séparément : les '''terminaux''' des utilisateurs, les '''réseaux''' de transport et les '''[[DataCenter|centres de données]]'''.
+Le terme reste courant dans les textes institutionnels, les statistiques publiques et les documents internationaux. Dans l’usage courant, le mot « numérique » l’a largement remplacé.
 
-La répartition entre ces trois postes est constante dans les études d’impact : les terminaux dominent, du fait de leur [[Fabrication|fabrication]] et de leur nombre.
+== Composantes ==
+
+Les études d’impact découpent les TIC en trois ensembles, dont l’empreinte se mesure séparément :
+
+* les '''[[Terminal|terminaux]]''' des utilisateurs : ordinateurs, [[Smartphone|smartphones]], tablettes, téléviseurs, [[Objets_connectés|objets connectés]] ;
+* les '''[[Réseau|réseaux]]''' : réseaux fixes et mobiles, dorsales, équipements d’accès ;
+* les '''[[DataCenter|centres de données]]''' : hébergement, calcul et stockage des données.
+
+== Empreinte environnementale ==
+
+En France, l’étude de l’[[ADEME]] et de l’[[Arcep]] sur les données de 2020 estimait l’empreinte carbone du numérique à 2,5 % de l’empreinte nationale. Les terminaux en représentaient 79 %, les centres de données 16 % et les réseaux 5 %. La [[Fabrication|fabrication]] des équipements concentrait l’essentiel de ces émissions<ref>[https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/etude-ademe-arcep-empreinte-environnemental-numerique-2020-2030-2050.html ADEME et Arcep, « Évaluation de l’impact environnemental du numérique en France et analyse prospective »]</ref>.
+
+La mise à jour publiée en janvier 2025 porte cette part à 4,4 % pour l’année 2022, soit 29,5 Mt CO<sub>2</sub>e<ref>[https://www.vie-publique.fr/en-bref/298347-numerique-des-emissions-de-gaz-effet-de-serre-en-hausse Vie-publique.fr, « Numérique : des émissions de gaz à effet de serre en hausse »]</ref>. Elle intègre les émissions importées et les centres de données situés à l’étranger qui servent des usages en France. Les terminaux pèsent alors environ 50 % de l’empreinte et les centres de données 46 %<ref>[https://next.ink/165870/les-terminaux-representeraient-50-de-lempreinte-carbone-du-numerique/ Next, « Les terminaux représenteraient 50 % de l’empreinte carbone du numérique »]</ref>. Les deux évaluations reposent sur des périmètres différents : leurs répartitions ne se comparent pas directement.
+
+Deux constats demeurent. Les terminaux restent le premier poste, et leur fabrication pèse plus que leur usage : allonger leur durée de vie par la réparation et le [[Réemploi|réemploi]] reste le levier le plus efficace. La part des centres de données progresse avec le [[Cloud_computing|cloud]] et l’[[IA_générative|IA générative]]<ref>[https://www.banquedesterritoires.fr/lempreinte-environnementale-du-numerique-progresse-sous-limpulsion-de-lia Banque des Territoires, « L’empreinte environnementale du numérique progresse sous l’impulsion de l’IA »]</ref>.
+
+Le carbone ne résume pas l’empreinte des TIC. Leur fabrication mobilise des métaux et des [[Terres_Rares|terres rares]], consomme de l’eau et produit des [[DEEE|déchets électroniques]] en fin de vie. L’[[Analyse_du_Cycle_de_Vie|analyse du cycle de vie]] permet de tenir compte de ces impacts.
+
+== TIC et numérique responsable ==
+
+Le [[Numérique_Responsable|numérique responsable]] aborde les TIC sous deux angles :
+
+* le '''[[Green_IT|Green IT]]''' réduit l’empreinte des TIC elles-mêmes, par l’[[Ecoconception|écoconception]], la [[Sobriété_Numérique|sobriété]] et l’allongement de la durée d’usage ;
+* l’'''[[IT_for_Green|IT for Green]]''' met les TIC au service de la transition écologique d’autres secteurs : pilotage énergétique, [[Smart_grid|réseaux électriques intelligents]], optimisation logistique.
+
+Les gains de l’IT for Green ne sont pas acquis d’avance. Les [[Effet_Rebond|effets rebond]] peuvent les annuler, et l’empreinte des outils déployés doit entrer dans le bilan.
+
+Les TIC posent aussi des questions sociales. L’accès aux équipements et la maîtrise des usages restent inégaux : c’est l’objet des travaux sur la [[Fracture_Numérique|fracture numérique]], l’[[Illectronisme|illectronisme]] et l’[[IT_for_Social|IT for Social]].
 
 == Voir aussi ==
 
-* [[Numérique_Responsable|Numérique Responsable]] · [[Système_d'information|Système d'information]] · [[DataCenter]] · [[Fracture_Numérique|Fracture Numérique]] · [[Empreinte_Carbone|Empreinte Carbone]]
+* [[Numérique_Responsable|Numérique Responsable]] · [[Système_d'information|Système d'information]] · [[Terminal]] · [[Réseau]] · [[DataCenter]] · [[Empreinte_Carbone|Empreinte Carbone]] · [[Fracture_Numérique|Fracture Numérique]]
+
+=== Références ===
+<references />
 
 [[Catégorie:Concepts]]

@@ -1,0 +1,73 @@
+La '''prompt debt''' (en français : '''dette de prompt''') désigne l’accumulation, dans un système fondé sur un [[LLM]], de [[Prompt|prompts]] et d’instructions ajoutés au fil de l’eau, sans propriétaire, sans tests ni documentation. Comme la [[Dette_technique|dette technique]], elle rend chaque évolution plus coûteuse : changer de modèle, corriger un comportement ou simplement comprendre pourquoi le système répond ainsi.
+
+== Origine et définitions ==
+
+La notion prolonge les travaux de Google sur la dette cachée des systèmes d’apprentissage automatique<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., « Hidden Technical Debt in Machine Learning Systems », NeurIPS, 2015]</ref>. Deux usages coexistent.
+
+* En recherche, Ahmed Aljohani et Hyunsook Do ont étudié la dette que les développeurs signalent eux-mêmes dans des projets open source utilisant des LLM. La conception et la configuration des prompts y ressortent comme la première source de dette propre à ces systèmes<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani et H. Do, « PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects », arXiv, septembre 2025]</ref>.
+* Chez les praticiens, Drew Breunig a popularisé l’expression pour désigner les coûts cachés qu’une équipe accumule lorsqu’elle lutte contre les comportements appris du modèle au lieu de s’appuyer sur eux<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, « The Problem Is Prompt Debt », O’Reilly Radar, juillet 2026]</ref>.
+
+La définition n’est pas encore stabilisée. Le terme reste peu employé en français.
+
+== Symptômes ==
+
+* Un prompt système qui s’allonge à chaque incident, avec des consignes redondantes ou contradictoires.
+* Des instructions qui compensaient les défauts d’un ancien modèle et dégradent les réponses du suivant.
+* Des prompts dispersés dans le code, les outils et les postes de travail, sans version ni responsable.
+* L’absence de jeu de tests : personne ne sait si une modification améliore ou dégrade le service.
+* Un prompt que plus personne n’ose modifier, faute d’en connaître les effets.
+
+== Analyse au regard du numérique responsable ==
+
+=== Empreinte environnementale ===
+
+Chaque requête retraite le prompt système en plus de la question. Un prompt alourdi augmente donc le nombre de tokens traités à chaque [[Inférence|inférence]], sur des volumes qui peuvent atteindre des millions d’appels. Le phénomène rappelle l’[[Obésiciel|obésiciel]] : des couches successives ajoutées sans jamais retirer les anciennes.
+
+La relation entre longueur du prompt et consommation d’énergie n’est pas linéaire et dépend du modèle, de l’infrastructure et de la mise en cache des préfixes répétés, que proposent plusieurs fournisseurs. Comme pour la dette technique, il faut mesurer avant de conclure à un gain : le nombre de tokens par requête et le taux de relance donnent un premier indicateur.
+
+La dette de prompt a aussi un effet indirect. Des réponses dégradées poussent l’utilisateur à reformuler, ce qui multiplie les inférences. Elle conduit enfin à surdimensionner : faute de pouvoir démêler les instructions, l’équipe choisit un modèle plus gros plutôt qu’un [[Small_Language_Model|petit modèle]] suffisant pour la tâche.
+
+=== Empreinte matérielle ===
+
+Un prompt alourdi, envoyé des millions de fois, augmente la charge de calcul et, à grande échelle, les capacités de serveurs à mobiliser. Le surdimensionnement du modèle, autre effet de la dette, a le même résultat. Ces inférences s’exécutent sur des serveurs équipés de processeurs graphiques, dans des [[Centre_de_données|centres de données]] de plus en plus dédiés à l’IA. Or l’essentiel de l’empreinte du numérique vient de la [[Fabrication|fabrication]] des équipements : extraction des métaux, production des puces, assemblage. Les processeurs graphiques sont remplacés à un rythme rapide, et leur refroidissement mobilise de l’électricité et de l’eau (voir [[Empreinte_Eau|empreinte eau]]). Chaque usage superflu contribue à justifier de nouvelles capacités, donc de nouveaux équipements à fabriquer. Voir [[Infrastructure_d'IA|infrastructure d’IA]].
+
+=== Dépendance et réversibilité ===
+
+Un prompt ajusté pendant des mois pour un modèle donné en reproduit les particularités. Changer de fournisseur ou de version oblige à tout réécrire et retester. La dette de prompt renforce ainsi le [[Vendor_lock-in|verrouillage fournisseur]] et réduit la [[Réversibilité|réversibilité]] du service.
+
+=== Gouvernance et sécurité ===
+
+Des prompts dispersés et non documentés échappent au contrôle de l’organisation, comme le [[Shadow_AI|Shadow AI]]. Un prompt opaque se relit mal : il complique la détection des failles d’[[Prompt_injection|injection]], l’[[Explicabilité|explicabilité]] des réponses et la [[Gouvernance_de_l'IA|gouvernance de l’IA]].
+
+=== Inclusion et accessibilité ===
+
+Les consignes accumulées pour corriger des incidents ciblent souvent les cas les plus fréquents. Elles peuvent dégrader les réponses pour des demandes moins courantes : formulations simples, fautes d’orthographe, langue non maternelle, usage d’une synthèse vocale. Un jeu de tests qui inclut ces cas protège l’[[Accessibilité_Numérique|accessibilité]] du service à chaque modification du prompt.
+
+=== Dimension humaine ===
+
+La connaissance du comportement réel du système repose souvent sur une ou deux personnes. Leur départ laisse un service que personne ne sait faire évoluer, ni décommissionner proprement en [[Fin_de_Vie|fin de vie]].
+
+== Exemple ==
+
+Le prompt système d’un assistant de service client compte 300 mots au lancement. Dix-huit mois plus tard, après une quarantaine d’incidents corrigés chacun par une consigne de plus, il en compte 4 000 ; plusieurs consignes se contredisent et d’autres visaient un modèle remplacé depuis. L’équipe repart d’un prompt minimal, le passe dans un jeu de 200 questions réelles, et ne réintroduit que les consignes qui améliorent les résultats. Le prompt final tient en 900 mots, et un modèle plus petit passe les mêmes tests.
+
+== Agir dans une démarche NR ==
+
+* Traiter les prompts comme du code : versionnés, relus, attribués à un responsable.
+* Constituer un jeu de tests qui mesure la qualité des réponses avant et après chaque modification.
+* À chaque changement de modèle, partir du prompt minimal et ne réintroduire que les consignes dont les tests prouvent l’utilité.
+* Suivre le nombre de tokens par requête et le taux de reformulation comme indicateurs de sobriété.
+* Préférer le modèle le plus petit qui satisfait les tests, et un [[RAG|RAG]] à un prompt qui embarque toute la documentation.
+* Inventorier les prompts utilisés dans l’organisation, y compris hors des outils officiels.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+Ces mesures relèvent de l’[[Ecoconception|écoconception]] des services d’IA. Elles améliorent la maintenabilité ; leur effet sur l’empreinte reste à mesurer au cas par cas.
+
+== Voir aussi ==
+
+* [[Dette_technique|Dette technique]] · [[Intellectual_debt|Intellectual debt]] · [[Prompt]] · [[Prompting_contextuel|Prompting contextuel]] · [[Prompt_injection|Prompt injection]] · [[Inférence]] · [[Obésiciel]] · [[IA_Responsable|IA responsable]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]

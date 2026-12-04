@@ -1,0 +1,27 @@
+Le '''Jihad butlérien''' (en anglais ''Butlerian Jihad'') est une période de l’univers fictif de ''Dune'', créé par l’écrivain américain Frank Herbert. Elle désigne la guerre que l’humanité mène contre les « machines pensantes », c’est-à-dire les ordinateurs et les [[Intelligence_Artificielle|intelligences artificielles]].
+
+== Dans l’univers de ''Dune'' ==
+
+Le glossaire du roman ''Dune'' (1965) définit le Jihad butlérien comme la croisade contre les ordinateurs, les machines pensantes et les robots conscients. Elle se déroule environ dix mille ans avant l’intrigue du roman.
+
+La victoire humaine laisse un interdit religieux, inscrit dans la Bible catholique orange : « Tu ne feras point de machine à l’esprit de l’homme semblable » (''Thou shalt not make a machine in the likeness of a human mind'').
+
+Cet interdit façonne toute la société de ''Dune''. Faute d’ordinateurs, des humains entraînés remplissent leurs fonctions : les Mentats pour le calcul et l’analyse, les navigateurs de la Guilde spatiale pour le pilotage interstellaire, les Bene Gesserit pour la maîtrise du corps et de l’esprit.
+
+Frank Herbert évoque le Jihad sans le raconter. ''The Dune Encyclopedia'' (1984), puis la trilogie ''Legends of Dune'' de Brian Herbert et Kevin J. Anderson (2002-2004), en ont proposé des récits détaillés.
+
+== Origine du nom ==
+
+Le nom renvoie à l’écrivain britannique Samuel Butler. Dans « Darwin among the Machines » (1863) puis dans le roman ''Erewhon'' (1872), Butler imagine que les machines pourraient évoluer jusqu’à supplanter l’humanité. Les habitants d’''Erewhon'' ont détruit leurs machines pour prévenir ce danger.
+
+== Usage dans les débats sur l’IA ==
+
+L’expression revient régulièrement dans les débats publics sur l’intelligence artificielle. Elle sert à désigner, souvent avec ironie, un rejet radical de l’IA ou une interdiction de certains systèmes.
+
+Le récit d’Herbert ne porte pas sur l’empreinte environnementale des machines. Il interroge la place qu’une société laisse à la délégation de la pensée humaine aux machines. Ces questions rejoignent celles de la [[Gouvernance_de_l'IA|gouvernance de l’IA]], de l’[[Explicabilité|explicabilité]] et de l’[[IA_Responsable|IA responsable]], qui cherchent à encadrer les usages plutôt qu’à les interdire en bloc.
+
+== Voir aussi ==
+
+* [[Intelligence_Artificielle|Intelligence artificielle]] · [[IA_Responsable|IA responsable]] · [[Gouvernance_de_l'IA|Gouvernance de l’IA]] · [[AI_Act|AI Act]] · [[Éthique]]
+
+[[Catégorie:Intelligence artificielle]]

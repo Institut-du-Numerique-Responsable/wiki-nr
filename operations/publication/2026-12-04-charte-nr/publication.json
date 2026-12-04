@@ -1,0 +1,37 @@
+[
+  {
+    "language": "fr",
+    "title": "Charte Numérique Responsable",
+    "file": "fr/Charte Numérique Responsable.wiki",
+    "base_revision": 875,
+    "sha256": "42320a5f2ce9e161f2f72cc26dc97d56ee0c8c15c4f8f3672c7cb872c9a34f8e"
+  },
+  {
+    "language": "en",
+    "title": "Sustainable IT Charter",
+    "file": "en/Sustainable IT Charter.wiki",
+    "base_revision": 110,
+    "sha256": "a7e2b3941c3fb4f049379ab2fdf79087b20c8fa4275c882e6c3e8745514f8ac1"
+  },
+  {
+    "language": "es",
+    "title": "Carta de TI Responsable",
+    "file": "es/Carta de TI Responsable.wiki",
+    "base_revision": 65,
+    "sha256": "6815fad5675efcb58ca44fd97740f4be821fd401943a871b3589791daf95a468"
+  },
+  {
+    "language": "de",
+    "title": "Charta für verantwortungsvolle Digitalisierung",
+    "file": "de/Charta für verantwortungsvolle Digitalisierung.wiki",
+    "base_revision": 76,
+    "sha256": "6dd8751bd31037d7ba035730ed4a9ff11d3f86c46fb655ed6436a7e6921f6253"
+  },
+  {
+    "language": "nl",
+    "title": "Duurzame IT Charter",
+    "file": "nl/Duurzame IT Charter.wiki",
+    "base_revision": 35,
+    "sha256": "3ec5da38068a0a28dc8c3aab3e0b48a8303ac79b9a2d1e5e3f45aaa6be43d153"
+  }
+]

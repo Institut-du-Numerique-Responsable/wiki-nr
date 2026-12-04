@@ -1,0 +1,31 @@
+Le '''Q-Day''' désigne le jour, encore hypothétique, où un ordinateur quantique sera assez puissant pour casser les algorithmes de chiffrement à clé publique utilisés aujourd’hui, comme RSA ou les courbes elliptiques. Ces algorithmes protègent les connexions web, les signatures électroniques, les mises à jour logicielles et une grande partie des échanges numériques.
+
+== Une échéance incertaine ==
+
+L’algorithme de Shor, publié en 1994, permettrait à un ordinateur quantique suffisamment grand et fiable de casser ces protections. Aucune machine actuelle n’en est capable. Les estimations des ressources nécessaires baissent cependant : pour RSA-2048, elles sont passées d’environ 20 millions de qubits physiques en 2019 à moins d’un million en 2025<ref>[https://arxiv.org/abs/2505.15917 C. Gidney, « How to factor 2048 bit RSA integers with less than a million noisy qubits », 2025]</ref>. Personne ne peut dater le Q-Day, mais les autorités le jugent assez probable pour agir dès maintenant.
+
+== « Récolter maintenant, déchiffrer plus tard » ==
+
+Le risque est déjà présent. Un attaquant peut intercepter et stocker aujourd’hui des données chiffrées pour les déchiffrer le jour où il disposera d’une machine quantique. Les données qui doivent rester confidentielles longtemps, comme les secrets d’État, les données de santé ou la propriété industrielle, sont donc exposées dès aujourd’hui.
+
+== La réponse : la cryptographie post-quantique ==
+
+La cryptographie post-quantique repose sur des algorithmes classiques, exécutables sur les ordinateurs actuels, et résistants aux attaques quantiques connues. Le NIST américain a publié en août 2024 ses trois premières normes (FIPS 203, 204 et 205)<ref>[https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved NIST, « Post-Quantum Cryptography FIPS Approved », août 2024]</ref>. En France, l’ANSSI recommande une migration progressive, en combinant algorithmes classiques et post-quantiques dans une phase hybride<ref>[https://cyber.gouv.fr/publications/avis-de-lanssi-sur-la-migration-vers-la-cryptographie-post-quantique ANSSI, « Avis de l’ANSSI sur la migration vers la cryptographie post-quantique »]</ref>. L’Union européenne a adopté en 2025 une feuille de route coordonnée pour cette transition<ref>[https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography Commission européenne, « A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography », 2025]</ref>.
+
+== Enjeux pour le numérique responsable ==
+
+Le Q-Day relève de la '''résilience numérique''' :
+
+* '''Inventorier''' : on ne migre que ce que l’on connaît. L’inventaire des usages cryptographiques rejoint celui des données et des systèmes (voir [[Dark_Data|Dark Data]], [[CMDB]]).
+* '''Prioriser''' les données à longue durée de confidentialité et les équipements à longue durée de vie : objets connectés, systèmes industriels, infrastructures critiques.
+* '''Allonger la durée de vie sans créer de faille''' : des équipements non mis à jour devront être remplacés s’ils ne peuvent pas recevoir la cryptographie post-quantique. Concevoir dès maintenant des systèmes capables d’évoluer, c’est l’'''agilité cryptographique''', évite un renouvellement massif et prématuré du parc, à fort impact environnemental.
+* '''Éviter la panique''' : le Q-Day ne justifie ni le remplacement anticipé de matériel fonctionnel, ni des achats précipités. Une migration planifiée est plus sûre et plus sobre.
+
+== Voir aussi ==
+
+* [[Cybersécurité]] · [[Résilience_numérique|Résilience numérique]] · [[Robustesse_numérique|Robustesse numérique]] · [[NIS2]] · [[Cyber_Resilience_Act|Cyber Resilience Act]] · [[Calcul_quantique|Calcul quantique]] · [[RSSI]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

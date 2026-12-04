@@ -1,0 +1,63 @@
+L’'''intellectual debt''' (en français : '''dette intellectuelle''') désigne l’écart qui se creuse lorsqu’on utilise une solution qui fonctionne sans comprendre pourquoi elle fonctionne. On obtient la réponse tout de suite ; l’explication est remise à plus tard, et parfois jamais acquise.
+
+== Origine ==
+
+Le juriste Jonathan Zittrain, professeur à Harvard, a formulé la notion en 2019 dans le ''New Yorker'', puis dans un essai plus long publié par le Berkman Klein Center<ref>[https://medium.com/berkman-klein-center/from-technical-debt-to-intellectual-debt-in-ai-e05ac56a502c J. Zittrain, « Intellectual Debt: With Great Power Comes Great Ignorance », Berkman Klein Center, juillet 2019]</ref><ref>[https://cyber.harvard.edu/story/2019-07/hidden-costs-automated-thinking J. Zittrain, « The Hidden Costs of Automated Thinking », The New Yorker, 23 juillet 2019]</ref>.
+
+Il part de la [[Dette_technique|dette technique]] : un raccourci pris aujourd’hui oblige chaque choix ultérieur à en tenir compte. La dette intellectuelle fonctionne de la même façon, mais porte sur la connaissance. Zittrain prend l’exemple de médicaments efficaces dont on ignore encore le mécanisme d’action. Chaque dette prise isolément peut être raisonnable ; le danger vient de leur accumulation.
+
+L’[[Apprentissage_automatique|apprentissage automatique]] accélère ce phénomène. Un modèle produit des prédictions utiles à partir de corrélations que personne n’a formulées ni vérifiées. On s’en sert parce que les résultats sont bons, sans pouvoir dire pourquoi ils le sont, ni quand ils cesseront de l’être.
+
+== Pourquoi la dette s’alourdit ==
+
+* '''Elle se cumule''' : des systèmes opaques s’appuient sur d’autres systèmes opaques, et leurs interactions deviennent imprévisibles.
+* '''Elle cache des failles''' : un modèle dont on ignore la logique peut être trompé par des données conçues pour le piéger, sans qu’on comprenne la faille.
+* '''Elle se révèle tard''' : le modèle continue de répondre avec assurance quand le contexte change, jusqu’à l’erreur visible.
+* '''Elle ne se rembourse pas seule''' : rien n’incite à chercher l’explication tant que le résultat satisfait.
+
+Zittrain propose de tenir une sorte de « bilan comptable » de la dette intellectuelle : savoir où l’organisation s’appuie sur des systèmes qu’elle ne comprend pas, et permettre aux chercheurs de les examiner.
+
+== Analyse au regard du numérique responsable ==
+
+=== Explicabilité et contrôle ===
+
+La dette intellectuelle est le revers de l’[[Explicabilité|explicabilité]]. Une décision fondée sur une [[Boîte_noire|boîte noire]] ne se justifie ni auprès des personnes concernées ni devant un juge. L’[[AI_Act|AI Act]] impose transparence et contrôle humain pour les systèmes à haut risque, et le [[RGPD]] encadre les décisions entièrement automatisées. Ces exigences obligent à rembourser une partie de la dette avant de déployer.
+
+=== Biais ===
+
+Ce qu’on ne comprend pas, on ne le corrige pas. Un modèle peut reproduire des discriminations contenues dans ses [[Données_d'entraînement|données d’entraînement]] sans que personne ne sache sur quel critère il s’appuie. La dette intellectuelle rend les [[Biais_algorithmique|biais algorithmiques]] plus difficiles à détecter.
+
+=== Résilience ===
+
+Un système dont on ne connaît pas les ressorts tombe en panne de façon imprévisible et se répare mal. Quand il disparaît, son fournisseur avec lui, il laisse un service que personne ne sait reconstruire. La dette intellectuelle fragilise la [[Résilience_numérique|résilience numérique]] et renforce la dépendance aux fournisseurs de modèles.
+
+=== Sobriété ===
+
+On optimise mal ce qu’on ne comprend pas. Faute de savoir quelles données ou quelles capacités du modèle comptent vraiment, on garde tout : le plus gros modèle, toutes les données, tous les traitements. La dette intellectuelle pousse au surdimensionnement, à l’opposé de la [[Sobriété_Numérique|sobriété numérique]]. Une solution comprise peut souvent être remplacée par une règle simple, un calcul classique ou un [[Small_Language_Model|petit modèle]].
+
+=== Compétences ===
+
+À l’échelle individuelle, la dette intellectuelle prend la forme du [[Cognitive_surrender|cognitive surrender]] : adopter la réponse de l’IA sans la comprendre. À l’échelle d’une organisation, elle se traduit par des savoir-faire qui disparaissent parce que la machine les exerce à la place des équipes.
+
+== Exemple ==
+
+Un organisme utilise depuis plusieurs années un modèle qui classe les dossiers à traiter en priorité. Les résultats semblaient bons ; personne ne sait sur quelles variables il s’appuie. Lorsque le formulaire de demande change, la qualité du tri se dégrade sans alerte, et des dossiers urgents attendent des semaines. L’analyse montre que le modèle s’appuyait surtout sur la longueur des réponses libres. Une règle explicite, fondée sur trois critères documentés, donne des résultats comparables et peut être contrôlée et expliquée aux usagers.
+
+== Agir dans une démarche NR ==
+
+* Recenser les décisions et les processus qui reposent sur des modèles que l’organisation ne sait pas expliquer.
+* Réserver les modèles opaques aux usages où une erreur reste sans gravité et facile à corriger.
+* Préférer, à performance comparable, la méthode la plus simple et la plus explicable.
+* Documenter ce qu’on sait d’un modèle, ce qu’on ignore et dans quelles conditions il a été testé.
+* Prévoir une procédure de repli si le modèle devient indisponible ou se dégrade.
+* Maintenir en interne les compétences nécessaires pour vérifier les résultats.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[Dette_technique|Dette technique]] · [[Prompt_debt|Prompt debt]] · [[Cognitive_surrender|Cognitive surrender]] · [[Explicabilité]] · [[Boîte_noire|Boîte noire]] · [[Biais_algorithmique|Biais algorithmique]] · [[IA_Responsable|IA responsable]] · [[Gouvernance_de_l'IA|Gouvernance de l’IA]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]

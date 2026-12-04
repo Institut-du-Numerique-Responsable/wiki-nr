@@ -18,7 +18,7 @@ Consigner chaque élément de dette, ses conséquences, la correction proposée 
 
 == Voir aussi ==
 
-* [[Ecoconception]] · [[Obésiciel]] · [[Dark_Data|Dark Data]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l'IA]] · [[Sobriété_Numérique|Sobriété Numérique]]
+* [[Ecoconception]] · [[Obésiciel]] · [[Dark_Data|Dark Data]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l'IA]] · [[Sobriété_Numérique|Sobriété Numérique]] · [[Prompt_debt|Prompt debt]]
 
 [[Catégorie:Concepts]]
 

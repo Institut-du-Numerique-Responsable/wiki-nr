@@ -1,0 +1,212 @@
+[
+  {
+    "language": "fr",
+    "title": "Atténuation des erreurs quantiques",
+    "file": "fr/Atténuation des erreurs quantiques.wiki",
+    "base_revision": 0,
+    "sha256": "59b54e3979553bb52b634653babc987c5f228bbc230075e3017b8d20c132af29"
+  },
+  {
+    "language": "fr",
+    "title": "Avantage quantique",
+    "file": "fr/Avantage quantique.wiki",
+    "base_revision": 0,
+    "sha256": "7942a6ee941a5d000c19f0872ee4d96f192f68a758e057c60bdeb1a311d421fa"
+  },
+  {
+    "language": "fr",
+    "title": "Avantage énergétique quantique",
+    "file": "fr/Avantage énergétique quantique.wiki",
+    "base_revision": 0,
+    "sha256": "4b699fa9893a25c06887f0f59f333980544d079b9c86050e5e4bc44af31fe0f0"
+  },
+  {
+    "language": "fr",
+    "title": "Calcul hybride quantique-classique",
+    "file": "fr/Calcul hybride quantique-classique.wiki",
+    "base_revision": 0,
+    "sha256": "57f7688ec36cd821efafd34da5aaf7fd611f51d6abc46b2a65ee172c2f1eaf53"
+  },
+  {
+    "language": "fr",
+    "title": "Calcul quantique",
+    "file": "fr/Calcul quantique.wiki",
+    "base_revision": 0,
+    "sha256": "44e6c0e97fd83ed6b68e8e761c4f66531622df81326a2863c1ed872352d2f822"
+  },
+  {
+    "language": "fr",
+    "title": "Cryogenic Footprint",
+    "file": "fr/Cryogenic Footprint.wiki",
+    "base_revision": 0,
+    "sha256": "d15f79380aa45468fb6d89f526c3fd939d340280a13548c0a9171647d0537e3b"
+  },
+  {
+    "language": "fr",
+    "title": "Cryptographie post-quantique",
+    "file": "fr/Cryptographie post-quantique.wiki",
+    "base_revision": 0,
+    "sha256": "50de4dcae2995e4655117dc326844908b8aab688de6a55aba83a20b81196719b"
+  },
+  {
+    "language": "fr",
+    "title": "Cybersécurité",
+    "file": "fr/Cybersécurité.wiki",
+    "base_revision": 881,
+    "sha256": "1d29be1102ef3068b6c33865e625c93061a9675060b9ea9a12f5bada328e3ff7"
+  },
+  {
+    "language": "fr",
+    "title": "Efficacité énergétique",
+    "file": "fr/Efficacité énergétique.wiki",
+    "base_revision": 416,
+    "sha256": "3d2cc54986086b1e0cdb1374bfa129cdf7fb98c073a8f95aacac9b7df8d476fe"
+  },
+  {
+    "language": "fr",
+    "title": "Empreinte cryogénique",
+    "file": "fr/Empreinte cryogénique.wiki",
+    "base_revision": 0,
+    "sha256": "9ccd4c0585af38a1bcc83b8a40384469272242ba97640c00aa23237bdb161419"
+  },
+  {
+    "language": "fr",
+    "title": "Energetic Quantum Advantage",
+    "file": "fr/Energetic Quantum Advantage.wiki",
+    "base_revision": 0,
+    "sha256": "787e914077bc7c08f133ac58e36f76be2dcf56bd5a0a1daab5f5b4b6e9af5048"
+  },
+  {
+    "language": "fr",
+    "title": "Energy-to-Solution",
+    "file": "fr/Energy-to-Solution.wiki",
+    "base_revision": 0,
+    "sha256": "aecb2b71e945f50b815efb157096f2cb9ad32a43c26cbc80ca7d6cc6800f8034"
+  },
+  {
+    "language": "fr",
+    "title": "Full-Stack Quantum Efficiency",
+    "file": "fr/Full-Stack Quantum Efficiency.wiki",
+    "base_revision": 0,
+    "sha256": "7097184a13a7e4268090f5a24d83f76d7fd81e881f305905e55148440d1a9946"
+  },
+  {
+    "language": "fr",
+    "title": "Green Quantum Computing",
+    "file": "fr/Green Quantum Computing.wiki",
+    "base_revision": 0,
+    "sha256": "a046e7c7dd356cd5bd529ef2645ad72835f289002a723f160cc54c61780a3b1e"
+  },
+  {
+    "language": "fr",
+    "title": "Hybrid Quantum-Classical Computing",
+    "file": "fr/Hybrid Quantum-Classical Computing.wiki",
+    "base_revision": 0,
+    "sha256": "c6ea60cb19fa3e7cae0c3ffd0d741f6df8bd8886b8fa2eddc5dcb74083ecd24a"
+  },
+  {
+    "language": "fr",
+    "title": "Q-Day",
+    "file": "fr/Q-Day.wiki",
+    "base_revision": 0,
+    "sha256": "00325116bf149f907b610e4cb2f349964b160edb7f7f52e3a46dd5db40d51699"
+  },
+  {
+    "language": "fr",
+    "title": "QaaS",
+    "file": "fr/QaaS.wiki",
+    "base_revision": 0,
+    "sha256": "e5312017870dd21ea8a2db18318f910d993d020efba78fc93467945581c8eb1f"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Advantage",
+    "file": "fr/Quantum Advantage.wiki",
+    "base_revision": 0,
+    "sha256": "7d6e5aac92fd9d457c32f64f8bcd7f369b143b4f4d6f730af3543590a92ec7e4"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Energetics",
+    "file": "fr/Quantum Energetics.wiki",
+    "base_revision": 0,
+    "sha256": "5c9b4785a25b2cdf8b9038ec17150c47a12652c744bc4bd1ac039551c0f2ea69"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Energy Efficiency",
+    "file": "fr/Quantum Energy Efficiency.wiki",
+    "base_revision": 0,
+    "sha256": "f0f286a8a7679a815f8b59dec4bea2f4d9fb2b6b36f0643cde1db7cc7ef5f68d"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Error Correction Overhead",
+    "file": "fr/Quantum Error Correction Overhead.wiki",
+    "base_revision": 0,
+    "sha256": "479cec739ca25b2972361d4b1cd7b0942a1fca9c8f2df18714cdde82261f71ce"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Error Mitigation",
+    "file": "fr/Quantum Error Mitigation.wiki",
+    "base_revision": 0,
+    "sha256": "b8d3674fcf223bbf41244bb4477eba0bfd77c00ed72a60647d3d66f6e0ee17e7"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Resource Estimation",
+    "file": "fr/Quantum Resource Estimation.wiki",
+    "base_revision": 0,
+    "sha256": "f3d5b91fecb00045d67f109be4443d490a7a84aa80fb50a564447348879bd4db"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Supremacy",
+    "file": "fr/Quantum Supremacy.wiki",
+    "base_revision": 0,
+    "sha256": "a46bcb424ad5baf36bb9074143d04e7e832d4f2aa317c561ac5c85e2f0edfe8d"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Utility",
+    "file": "fr/Quantum Utility.wiki",
+    "base_revision": 0,
+    "sha256": "41748a1dc6bb09eacf0e21164c9e8d99b920a9f5d759142d2fcefbfbef50286f"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum-Inspired Computing",
+    "file": "fr/Quantum-Inspired Computing.wiki",
+    "base_revision": 0,
+    "sha256": "9bdf8df07fc7d1d8900f35e07de1f670e71159abf164b1d13b70035552dee76b"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum-as-a-Service",
+    "file": "fr/Quantum-as-a-Service.wiki",
+    "base_revision": 0,
+    "sha256": "cfa8b1bda791d7c77be1ed16de1bcb580905f97255fedea2fdf2cb91cd2fbaee"
+  },
+  {
+    "language": "fr",
+    "title": "Suprématie quantique",
+    "file": "fr/Suprématie quantique.wiki",
+    "base_revision": 0,
+    "sha256": "5925a500e9eb0d1231f7b95cfa7c5dfb1c9910b81ec69cbf520f834e9e729c7b"
+  },
+  {
+    "language": "fr",
+    "title": "Utilité quantique",
+    "file": "fr/Utilité quantique.wiki",
+    "base_revision": 0,
+    "sha256": "ea5b0cf0929e1864261ad4ee336ff623fd9344de2c9e6a71e3e5cf4571e02226"
+  },
+  {
+    "language": "fr",
+    "title": "Énergétique quantique",
+    "file": "fr/Énergétique quantique.wiki",
+    "base_revision": 0,
+    "sha256": "e35f3c174015e0c8e7d990455a939c141e6b6ee9367feec92d15e9617aa201cc"
+  }
+]

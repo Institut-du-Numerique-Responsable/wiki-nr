@@ -1,0 +1,30 @@
+La '''Quantum Energy Efficiency''' (en français : '''efficacité énergétique du calcul quantique''') désigne le rapport entre le travail utile accompli par un système quantique et l’énergie qu’il consomme. C’est la notion que les travaux de normalisation cherchent à rendre mesurable.
+
+== Une métrique en construction ==
+
+Il n’existe pas encore de métrique de référence. Le projet de norme '''IEEE P3329''', approuvé en 2023, vise à définir des métriques d’efficacité énergétique pour les différentes formes de calcul quantique : à base de portes, par recuit quantique ou par simulation quantique. Il compare la performance du calcul à son énergie consommée<ref>[https://standards.ieee.org/ieee/3329/11162/ IEEE, projet de norme P3329, métriques d’efficacité énergétique du calcul quantique]</ref>.
+
+Les comptes rendus du groupe de travail montrent les choix en discussion<ref>[https://sagroups.ieee.org/qei IEEE P3329 Quantum Energy Initiative Working Group, ordres du jour et comptes rendus]</ref> :
+
+* compter toute l’énergie, classique et quantique, consommée pendant l’exécution de la tâche ;
+* exclure l’énergie nécessaire à la construction de la machine ;
+* répartir sur les calculs les coûts périodiques, comme l’étalonnage des qubits ;
+* rester indépendant des technologies de qubits.
+
+Le défi « Quantum Energetics » du Conseil européen de l’innovation demande lui aussi aux projets de contribuer à un cadre prénormatif de mesure<ref>[https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf Conseil européen de l’innovation, programme de travail 2027, défi Pathfinder « Quantum Energetics » (PDF)]</ref>.
+
+== Enjeux pour le numérique responsable ==
+
+* '''Une métrique commune''' permet de comparer les technologies et les fournisseurs, et d’éviter des annonces invérifiables.
+* '''Le périmètre décide du résultat''' : une métrique qui ignore le refroidissement ou les ordinateurs classiques associés surestime l’efficacité (voir [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]]).
+* '''L’efficacité n’est pas la sobriété''' : une machine plus efficace peut consommer davantage au total si on l’utilise plus. L’[[Efficacité_énergétique|efficacité énergétique]] doit s’accompagner d’une réflexion sur les usages.
+* '''L’énergie d’usage ne suffit pas''' : en excluant la construction, la future norme laissera de côté la fabrication. Une [[Analyse_du_Cycle_de_Vie|analyse du cycle de vie]] reste nécessaire pour l’empreinte complète.
+
+== Voir aussi ==
+
+* [[Quantum_Energetics|Quantum Energetics]] · [[Energy-to-Solution]] · [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] · [[Cryogenic_Footprint|Cryogenic Footprint]] · [[Calcul_quantique|Calcul quantique]] · [[Power_Usage_Effectiveness|PUE]] · [[Efficacité_énergétique|Efficacité énergétique]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

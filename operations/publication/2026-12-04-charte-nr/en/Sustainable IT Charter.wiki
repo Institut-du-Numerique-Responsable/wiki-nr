@@ -1,0 +1,146 @@
+The '''Sustainable IT Charter''' is a voluntary, public commitment offered by the [https://institutnr.org Institute for Sustainable IT] to organisations that want to place their digital practices on a more sober, inclusive and ethical footing. Companies, associations, small businesses and public bodies can sign it free of charge.
+
+== Definition ==
+
+The charter summarises the digital commitments made by the signing organisation<ref name="charter">[https://charter.isit-europe.org/charte-numerique-responsable/?lang=en_GB Institute for Sustainable IT, « Sustainable IT Charter »]</ref>. It is a first step: it does not certify a level reached, it sets out an intention and a direction. It responds both to the climate emergency and to the social justice issues raised by digital technology.
+
+It is available in several languages.
+
+Its preamble starts from an observation: digital technology is transforming organisations at breakneck speed, and it can be a great tool for creating new values that are « more respectful of the environment and more ethical to society », provided it is framed and thought through in terms of impacts<ref name="charter" />.
+
+== Supporting organisations ==
+
+The charter is run by the Institute for Sustainable IT and its affiliated organisations, brought together in the [https://isit-europe.org/ ISIT Europe] network:
+
+{| class="wikitable"
+! Organisation !! Territory !! Founded !! Website
+|-
+| '''INR''' – Institut du Numérique Responsable || France || 2018 || [https://institutnr.org/ institutnr.org]
+|-
+| '''ISIT-BE''' – Belgian Institute for Sustainable IT || Belgium and Luxembourg || 2020 || [https://isit-be.org/ isit-be.org]
+|-
+| '''ISIT-CH''' – Swiss Institute for Sustainable IT || Switzerland || 2021 || [https://isit-ch.org/ isit-ch.org]
+|}
+
+Each organisation supports the signatories in its own territory, in their language.
+
+== The five commitments ==
+
+The charter states each commitment in the first person plural, which binds the signing organisation rather than describing a general intention. Each commitment comes with a rationale and lines of action.
+
+=== 1. Environment ===
+
+'''« We are committed to optimising digital tools to limit their impact and consumption. »'''
+
+The charter recalls that digital technology contributes to greenhouse gas emissions, resource depletion and biodiversity loss. It calls on signatories to:
+
+* take into account the complete life cycle of equipment and software (see [[Life cycle assessment]]);
+* extend the life of equipment, even beyond its accounting depreciation;
+* design digital services responsibly, in line with the UN Sustainable Development Goals;
+* promote uses and practices that limit the consumption of materials, resources, energy and consumables;
+* treat waste as a resource and its treatment as a source of jobs, as part of the [[Circular economy|circular economy]];
+* favour renewable energy sources.
+
+=== 2. Accessibility ===
+
+'''« We are committed to the development of digital services that are accessible to all, inclusive and sustainable. »'''
+
+Digital services can exclude people, isolate them, and make hardware and software obsolete while it still works. The charter calls on signatories to:
+
+* generalise responsible purchasing, with social and environmental clauses;
+* design applications that are [[Digital accessibility|accessible]] to all, including people with disabilities, in line with the [[RGAA]] in France or the [[WCAG]] in other countries, that work on limited-bandwidth connections and do not require the latest equipment;
+* revisit applications around the « 3 U »: useful, usable, used;
+* involve users in design to avoid oversized tools.
+
+=== 3. Ethics ===
+
+'''« We are committed to ethical and responsible digital practices. »'''
+
+The future of organisations depends on a transparent and reassuring use of digital technology. The charter calls on signatories to:
+
+* develop reasoned uses of data and services, considering their effects on the environment and on people;
+* collect only the data that is useful and necessary, in accordance with the General Data Protection Regulation (GDPR) in the European Union, or its principles elsewhere;
+* promote diversity in recruitment and professional equality between women and men, particularly in digital professions;
+* improve the working conditions of digital workers, both internally and at suppliers;
+* commit to algorithmic ethics, particularly for artificial intelligence;
+* roll out the corporate social responsibility (CSR) approach to all employees and share it with external stakeholders.
+
+=== 4. Resilience ===
+
+'''« We are committed towards a Sustainable IT, that is essential for the resilience of organisations. »'''
+
+The charter links sustainable IT to the long-term survival of the organisation and asks for digital technology to be made measurable, transparent and readable. It calls on signatories to:
+
+* follow common standards to collect, analyse and share data on the impacts of information and communication technologies (ICT);
+* design and evaluate digital services collaboratively, based on real needs;
+* use new tools to collect and analyse data, transparently.
+
+=== 5. Values ===
+
+'''« We are committed to fostering the emergence of new behaviours and values. »'''
+
+Digital technology is also a lever for creating value. The charter calls on signatories to:
+
+* include social innovation in the design of digital systems and services;
+* highlight internal initiatives, cross-functional collaboration and well-being at work;
+* streamline procedures to reduce resource consumption, while prioritising quality and job creation;
+* involve stakeholders in joint projects on employment, inclusion and well-being;
+* monitor performance and compliance indicators tied to CSR objectives, and propose areas for improvement.
+
+== What it is for ==
+
+The charter is an entry point. It requires neither prior measurement nor audit. It asks for an explicit, public commitment, from which verifiable actions then follow, and it presses the signatory to assess and improve itself continuously<ref name="charter" />.
+
+That order is deliberate. An organisation that starts with measurement often stops there. An organisation that commits first holds an internal mandate to act: signing gives legitimacy to the teams who lead the work.
+
+The charter also allows the organisation to communicate about its approach to customers, suppliers and employees<ref name="charter" />.
+
+== What it is not ==
+
+It is neither a certification nor a label. Nothing is audited and no score is awarded. Other schemes take over:
+
+* the Institute's Sustainable IT Label assesses the approach with a score out of 1,000, two levels of commitment and an external review;
+* [[WeNR]] lets an organisation assess the maturity of its practices and measure the footprint of its information system.
+
+Presenting a signature as proof of results invites a fair charge of [[Greenwashing|greenwashing]]. Signing states a principle of action, not a performance.
+
+== Signing and putting it into practice ==
+
+Organisations sign online. They state the actions they intend to prioritise and join a community of committed organisations.
+
+The charter remains general and prescribes no method. To turn it into action, an organisation can for example:
+
+* appoint a person or a team to lead the approach;
+* choose two or three priority actions and simple indicators for each commitment;
+* rely on existing frameworks: [[RGESN]] for ecodesign, [[RGAA]] or [[WCAG]] for accessibility, [[GR491]] for an overall approach;
+* measure its starting point with WeNR, then aim for the label once the approach has matured.
+
+== AI charter ==
+
+The charter is complemented by the [[Responsible AI Charter]], intended for organisations that design or deploy artificial intelligence systems<ref>[https://charter.isit-europe.org/charte-ia/ Institute for Sustainable IT, « Responsible AI Charter »]</ref>.
+
+== A note on the English term ==
+
+The French ''numérique responsable'' is rendered in English as '''sustainable IT''', not as « responsible IT ». The charter follows that usage, as does this wiki.
+
+== See also ==
+
+* [[Sustainable IT]] · [[Responsible AI Charter]] · [[WeNR]] · [[Digital sobriety]] · [[Ecodesign]] · [[Digital accessibility]] · [[Digital resilience]]
+
+=== References ===
+<references />
+
+=== External links ===
+
+* [https://charter.isit-europe.org/charte-numerique-responsable/?lang=en_GB Sustainable IT Charter: text and signature]
+* [https://institutnr.org/ INR – Institut du Numérique Responsable (France)]
+* [https://isit-be.org/the-sustainable-it-charter ISIT-BE – the charter in Belgium and Luxembourg]
+* [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Switzerland)]
+* [https://isit-europe.org/ ISIT Europe – European network of Sustainable IT institutes]
+
+[[Category:Frameworks and methods]]
+
+[[de:Charta für verantwortungsvolle Digitalisierung]]
+[[es:Carta de TI Responsable]]
+[[fr:Charte Numérique Responsable]]
+[[nl:Duurzame IT Charter]]

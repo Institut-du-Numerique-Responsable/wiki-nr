@@ -1,0 +1,118 @@
+La '''6G''' désigne la sixième génération de réseaux mobiles, qui doit succéder à la [[5G]] à partir de 2030 environ. Encore en cours de normalisation, elle promet des débits et une réactivité accrus, mais aussi des fonctions nouvelles : détection de l’environnement par les ondes radio, intégration des satellites, intelligence artificielle au cœur du réseau. Elle pose au numérique responsable une question centrale : comment éviter qu’une nouvelle génération de réseau ne relance une vague de consommation, alors que l’efficacité par donnée transportée s’améliore ?
+
+== Définition et calendrier ==
+
+L’Union internationale des télécommunications (UIT) a fixé en 2023 le cadre de la 6G, sous le nom d’'''IMT-2030''' (recommandation UIT-R M.2160)<ref>[https://www.itu.int/rec/R-REC-M.2160 UIT, recommandation UIT-R M.2160, « Cadre et objectifs généraux du développement futur des IMT à l’horizon 2030 et au-delà »]</ref>. Ce cadre décrit six scénarios d’usage et quatre principes transversaux : la '''durabilité''', la '''connexion des populations non connectées''', la '''sécurité et la résilience''', et l’intelligence omniprésente<ref name="itu">[https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/Pages/default.aspx UIT, « IMT-2030 (6G) »]</ref>.
+
+L’organisme de normalisation 3GPP a approuvé ses premières études sur la 6G et prévoit les premières spécifications dans sa version 21, autour de 2028-2029<ref>[https://www.3gpp.org/news-events/3gpp-news/6g-38914 3GPP, « First 6G RAN study approved »]</ref>. L’UIT reçoit les propositions de technologies entre 2027 et 2029. Les premiers déploiements commerciaux sont attendus vers 2030.
+
+En Europe, la recherche est coordonnée par l’entreprise commune '''Smart Networks and Services''' (SNS JU), qui a financé notamment les projets Hexa-X et Hexa-X-II<ref>[https://smart-networks.europa.eu/ Smart Networks and Services Joint Undertaking (SNS JU)]</ref>.
+
+== Ce que promet la 6G ==
+
+* '''Des performances accrues''' : débits plus élevés, latence plus faible, fiabilité renforcée, densité de connexions encore supérieure.
+* '''De nouvelles fréquences''' : bandes dites « moyennes supérieures », entre 7 et 15 GHz environ, et, à plus long terme, fréquences très élevées proches du térahertz, à faible portée.
+* '''La détection par le réseau''' (''integrated sensing and communication'') : le réseau utiliserait ses ondes pour détecter la présence, le mouvement ou la position d’objets et de personnes, comme un radar.
+* '''L’intégration des satellites''' : réseaux terrestres et constellations en orbite basse combinés pour une couverture continue.
+* '''L’IA native''' : l’intelligence artificielle pilote le réseau, optimise ses ressources et sert de plateforme à des services.
+* '''Des usages nouveaux''' : communication immersive (réalité étendue, hologrammes), jumeaux numériques, robots et véhicules connectés.
+
+== Impacts négatifs au regard du numérique responsable ==
+
+=== Sobriété : l’effet rebond comme risque principal ===
+
+Chaque génération de réseau a amélioré l’efficacité énergétique par donnée transportée d’un facteur dix ou plus. Pourtant, la consommation totale des réseaux mobiles a augmenté, car les usages ont crû plus vite que l’efficacité<ref name="tradeoffs">[https://arxiv.org/abs/2601.04817 « Towards Sustainable 6G: A Holistic View of Trade-offs and Enablers », arXiv, 2026]</ref>. C’est l’[[Effet_Rebond|effet rebond]], illustration du [[Paradoxe_de_Jevons|paradoxe de Jevons]].
+
+La 6G reproduit ce schéma si elle est d’abord conçue pour stimuler de nouveaux usages très consommateurs : vidéo immersive, hologrammes, flux permanents de capteurs. Le groupe de travail sur la durabilité de la SNS JU relève lui-même que les projets se concentrent sur l’efficacité énergétique, plus facile à mesurer, au risque de favoriser l’effet rebond<ref name="sns">[https://smart-networks.europa.eu/wp-content/uploads/2025/05/sns_ju_sustainabilitytf_whp_june2025_v1.0-1.pdf SNS JU, groupe de travail Durabilité, livre blanc, juin 2025 (PDF)]</ref>.
+
+=== Renouvellement des terminaux et des équipements ===
+
+L’essentiel de l’empreinte du numérique vient de la [[Fabrication|fabrication]] des équipements, en premier lieu des [[Terminal|terminaux]]. Pour la 5G, le Haut Conseil pour le climat estimait en 2020 que le déploiement pouvait augmenter sensiblement l’empreinte carbone du numérique en France, surtout par le renouvellement des terminaux et des équipements de réseau importés<ref>[https://www.hautconseilclimat.fr/wp-content/uploads/2020/12/rapport-5g_haut-conseil-pour-le-climat.pdf Haut Conseil pour le climat, « Maîtriser l’impact carbone de la 5G », décembre 2020 (PDF)]</ref>. La 6G expose au même risque : une incitation commerciale à changer de téléphone, d’objets connectés et d’équipements de réseau encore fonctionnels, qui accélère l’[[Obsolescence_Programmée|obsolescence]] et produit des [[DEEE|déchets électroniques]].
+
+=== Densification des infrastructures ===
+
+Les fréquences élevées portent moins loin et traversent mal les obstacles. Elles exigent davantage d’antennes et de petites cellules, donc plus de matériel, d’énergie, de [[Terres_Rares|métaux]] et de sites. S’y ajoutent les constellations de satellites, dont la fabrication, le lancement et la courte durée de vie ont leur propre empreinte. Enfin, les générations successives coexistent longtemps : la 6G s’ajoute aux réseaux existants avant de les remplacer.
+
+=== Données, surveillance et vie privée ===
+
+La détection par le réseau transforme l’infrastructure de communication en capteur de l’environnement. Détecter des présences ou des mouvements sans appareil porté pose des questions inédites de consentement, de surveillance et de protection des [[Donnée_personnelle|données personnelles]]. Le [[RGPD]] s’applique, mais ses modalités pour des personnes qui ne portent aucun terminal restent à préciser.
+
+=== Complexité et sécurité ===
+
+Un réseau plus logiciel, piloté par l’IA et ouvert à de nombreux acteurs élargit la [[Surface_d'attaque|surface d’attaque]]. Les décisions automatisées du réseau doivent rester explicables et contrôlables. La [[Cybersécurité|cybersécurité]] devient d’autant plus critique que des services essentiels dépendront du réseau.
+
+=== Concentration et dépendances ===
+
+Les équipements de réseau sont produits par un petit nombre de fournisseurs mondiaux, et les composants électroniques dépendent de chaînes d’approvisionnement très concentrées. L’intégration du cloud et de l’IA dans le cœur de réseau peut renforcer le poids de quelques grands acteurs. Ces dépendances fragilisent la [[Souveraineté_numérique|souveraineté numérique]].
+
+=== Inclusion : le risque d’un réseau à deux vitesses ===
+
+Les déploiements commencent toujours par les zones denses et rentables. Sans obligations, les territoires ruraux et les populations modestes accèdent plus tard aux nouvelles générations, alors que les services publics et privés supposent de plus en plus une connexion performante. Le coût des terminaux récents creuse aussi la [[Fracture_Numérique|fracture numérique]].
+
+== Impacts positifs possibles au regard du numérique responsable ==
+
+Ces bénéfices ne sont pas automatiques. Ils dépendent des choix de conception, de régulation et d’usage.
+
+=== Sobriété : une efficacité intégrée dès la conception ===
+
+Pour la première fois, la durabilité figure parmi les principes fondateurs du cadre de l’UIT<ref name="itu" />. Le projet européen Hexa-X visait une réduction de 90 % de l’énergie consommée par donnée transportée, et la recherche travaille sur la mise en veille fine des équipements quand le trafic est faible<ref>[https://arxiv.org/abs/2307.06636 « Towards a 6G embedding sustainability », arXiv, 2023]</ref>. Des travaux proposent d’aller plus loin : mesurer la consommation absolue et l’énergie par service, et pas seulement par bit<ref name="tradeoffs" />. Une 6G qui intégrerait ces indicateurs permettrait de piloter réellement la sobriété des réseaux.
+
+=== Contribution à la transition d’autres secteurs ===
+
+La 6G peut servir l’[[IT_for_Green|IT for Green]] : [[Smart_grid|réseaux électriques intelligents]], pilotage fin de l’énergie dans les bâtiments et l’industrie, agriculture de précision, optimisation des transports. La détection par le réseau pourrait remplacer certains capteurs dédiés, et donc des équipements supplémentaires. Ces gains restent à démontrer et à mettre en regard de l’empreinte du réseau lui-même.
+
+=== Inclusion : connecter les non-connectés ===
+
+La connexion des populations non connectées est un principe du cadre IMT-2030<ref name="itu" />. L’intégration des satellites et des réseaux terrestres promet une couverture des zones blanches, rurales, montagneuses ou maritimes, où le déploiement d’antennes n’est pas rentable. Bien régulée, la 6G pourrait réduire la fracture territoriale au lieu de l’accentuer.
+
+=== Accessibilité ===
+
+Une latence très faible et une connectivité fiable peuvent soutenir des services d’assistance : télé-assistance, sous-titrage et traduction en temps réel, aides à la navigation pour les personnes aveugles ou malvoyantes, téléconsultation. L’[[Accessibilité_Numérique|accessibilité]] dépend toutefois des services et des interfaces, pas du réseau : la 6G est une condition, jamais une garantie.
+
+=== Résilience ===
+
+La combinaison de liaisons terrestres et satellitaires peut maintenir les communications lorsque des antennes sont détruites ou privées d’électricité : catastrophes naturelles, crises, conflits. La sécurité et la résilience font partie des principes du cadre de l’UIT<ref name="itu" />. Un réseau conçu pour se dégrader progressivement plutôt que de tomber en panne d’un bloc renforce la [[Résilience_numérique|résilience numérique]] des services essentiels.
+
+=== Souveraineté ===
+
+L’Europe dispose d’industriels majeurs des équipements de réseau et participe activement à la normalisation. La 6G est l’occasion de peser sur les normes, d’y inscrire des exigences de durabilité, de sécurité et de protection des données, et de diversifier les fournisseurs grâce à des interfaces ouvertes. Le programme européen de connectivité sécurisée par satellite '''IRIS²''' s’inscrit dans cette logique d’[[Autonomie_stratégique|autonomie stratégique]]<ref>[https://defence-industry-space.ec.europa.eu/eu-space/iris2-secure-connectivity_en Commission européenne, « IRIS² – Secure Connectivity »]</ref>.
+
+== Synthèse ==
+
+{| class="wikitable"
+! Enjeu NR !! Risques !! Opportunités
+|-
+| '''Sobriété''' || Effet rebond, usages immersifs, densification des antennes, renouvellement des terminaux || Efficacité dès la conception, veille des équipements, indicateurs de consommation absolue
+|-
+| '''Environnement''' || Fabrication, métaux, satellites, déchets électroniques || IT for Green : énergie, bâtiments, agriculture, transports
+|-
+| '''Inclusion''' || Réseau à deux vitesses, coût des terminaux || Couverture des zones blanches par les satellites
+|-
+| '''Accessibilité''' || Services pensés pour des terminaux récents || Services d’assistance en temps réel
+|-
+| '''Éthique''' || Détection et surveillance sans terminal || Protection des données inscrite dans les normes
+|-
+| '''Résilience''' || Dépendance accrue des services essentiels, complexité || Redondance terrestre et satellitaire
+|-
+| '''Souveraineté''' || Concentration des fournisseurs et des composants || Normalisation, industriels européens, IRIS²
+|}
+
+== Questions à poser dans une démarche NR ==
+
+* '''Quel besoin ?''' Quels usages exigent réellement la 6G, et lesquels sont déjà servis par la 4G, la 5G ou la fibre ?
+* '''Quel bilan complet ?''' L’efficacité par donnée suffit-elle, ou la consommation totale et l’empreinte de fabrication augmentent-elles ?
+* '''Quels terminaux ?''' Les équipements existants restent-ils utilisables ? Les opérateurs et fabricants évitent-ils d’inciter au renouvellement ?
+* '''Pour qui ?''' Le déploiement réduit-il ou creuse-t-il les écarts entre territoires et entre personnes ?
+* '''Quelles données ?''' Comment la détection par le réseau est-elle encadrée ?
+* '''Qui maîtrise ?''' Quelles dépendances envers les fournisseurs d’équipements, de composants et de cloud ?
+
+Pour une organisation, la démarche [[Sobriété_Numérique|sobre]] reste la même qu’avec la 5G : allonger la durée de vie des terminaux, ne pas renouveler un parc pour suivre une génération de réseau, et réserver les technologies les plus récentes aux usages qui en ont vraiment besoin.
+
+== Voir aussi ==
+
+* [[5G]] · [[Réseau]] · [[Terminal]] · [[Effet_Rebond|Effet rebond]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Fracture_Numérique|Fracture numérique]] · [[Souveraineté_numérique|Souveraineté numérique]] · [[Résilience_numérique|Résilience numérique]] · [[Edge_Computing|Edge computing]] · [[Objets_connectés|Objets connectés]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

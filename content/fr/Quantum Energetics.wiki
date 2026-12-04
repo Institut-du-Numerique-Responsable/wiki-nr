@@ -1,0 +1,38 @@
+La '''Quantum Energetics''' (en français : '''énergétique quantique''') désigne l’étude des besoins énergétiques des technologies quantiques : calcul, communication et capteurs. Elle cherche à mesurer ce que consomme réellement une machine quantique, à comprendre d’où viennent ces consommations et à les réduire.
+
+== Origine ==
+
+La physicienne Alexia Auffèves (CNRS) a appelé en 2021 à lancer une « Quantum Energy Initiative », un champ de recherche réunissant thermodynamique quantique, physique et sciences de l’information<ref>[https://arxiv.org/abs/2111.09241 A. Auffèves, « Quantum Technologies Need a Quantum Energy Initiative », PRX Quantum, 2022]</ref>. L’initiative internationale QEI fédère depuis des chercheurs et des industriels autour de cette question<ref>[https://quantum-energy-initiative.org/ Quantum Energy Initiative (QEI)]</ref>.
+
+Le sujet entre aujourd’hui dans les politiques publiques et la normalisation :
+
+* le '''Conseil européen de l’innovation''' (EIC) a inscrit la « Quantum Energetics » parmi les défis Pathfinder de son programme de travail 2027. Les projets doivent rendre plus sobres le calcul quantique, la communication quantique ou les capteurs quantiques, et contribuer à un cadre prénormatif de mesure de la consommation<ref>[https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf Conseil européen de l’innovation, programme de travail 2027, défi Pathfinder « Quantum Energetics » (PDF)]</ref> ;
+* l’'''IEEE''' prépare la norme P3329, qui définira des métriques d’efficacité énergétique pour le calcul quantique<ref>[https://standards.ieee.org/ieee/3329/11162/ IEEE, projet de norme P3329, métriques d’efficacité énergétique du calcul quantique]</ref>.
+
+== Pourquoi la question se pose ==
+
+Les opérations quantiques elles-mêmes dissipent très peu d’énergie. Mais un ordinateur quantique est entouré d’une infrastructure classique lourde : refroidissement cryogénique, électronique de contrôle, lasers, vide, ordinateurs classiques de pilotage et de correction d’erreurs. C’est elle qui consomme l’essentiel de l’énergie. La consommation dépend fortement de la technologie de qubits (supraconducteurs, ions piégés, atomes neutres, photons, spins) et croît avec la taille de la machine.
+
+== Enjeux pour le numérique responsable ==
+
+* '''Anticiper plutôt que corriger''' : le calcul quantique est encore en développement. Intégrer l’énergie dès la conception coûte moins cher que d’optimiser une technologie installée, ce qu’a montré l’histoire des centres de données.
+* '''Mesurer avant d’affirmer''' : les promesses d’un calcul quantique « plus sobre » doivent s’appuyer sur des mesures comparables, d’où l’importance des travaux de normalisation.
+* '''Ne pas s’arrêter à l’énergie''' : l’empreinte d’une machine quantique comprend aussi sa [[Fabrication|fabrication]], ses matériaux rares comme l’hélium 3, et son infrastructure. Seule une [[Analyse_du_Cycle_de_Vie|analyse du cycle de vie]] en donne une vue complète.
+* '''Questionner l’usage''' : la sobriété porte d’abord sur le besoin. Un calcul quantique ne se justifie que s’il apporte un résultat inaccessible ou beaucoup plus coûteux autrement.
+
+== Notions associées ==
+
+* [[Energetic_Quantum_Advantage|Energetic Quantum Advantage]] : le quantique consomme-t-il moins qu’un calcul classique pour le même résultat ?
+* [[Quantum_Energy_Efficiency|Quantum Energy Efficiency]] et [[Energy-to-Solution]] : comment mesurer.
+* [[Full-Stack_Quantum_Efficiency|Full-Stack Quantum Efficiency]] : mesurer toute la chaîne, pas seulement les qubits.
+* [[Cryogenic_Footprint|Cryogenic Footprint]] et [[Quantum_Error_Correction_Overhead|Quantum Error Correction Overhead]] : les principaux postes de consommation.
+* [[Green_Quantum_Computing|Green Quantum Computing]] : l’écoconception des systèmes quantiques.
+
+== Voir aussi ==
+
+* [[Calcul_quantique|Calcul quantique]] · [[Efficacité_énergétique|Efficacité énergétique]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Ecoconception]] · [[Systémique]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

@@ -1,14 +1,16 @@
 # État et exploitation
 
-État du 17 octobre 2026.
+État du 4 décembre 2026.
 
 ## État des contenus
 
 L’instantané `content/` correspond au wiki en ligne au 17 octobre 2026 : un nouvel export public de 500 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
+Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. L’export public du même jour compte 547 pages. Il diffère de l’instantané sur dix pages françaises modifiées en ligne depuis le 17 octobre, hors de ces lots : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR. Elles restent à intégrer après relecture du diff. La page IA agentique, qui faisait partie de cette liste, est désormais à jour grâce au lot `2026-12-04-termes-ia`.
+
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
-| Français | 207 | 102 | 309 |
+| Français | 237 | 119 | 356 |
 | English | 69 | 7 | 76 |
 | Español | 54 | 1 | 55 |
 | Deutsch | 38 | 5 | 43 |
@@ -30,8 +32,21 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-09-11-language-links` | 19 corrections de liens multilingues | publié |
 | `2026-10-09-en-es` | Agentic AI, IA agéntica, GHG Protocol, Shadow AI, Low tech | publié |
 | `2026-10-17-language-links` | Liens de langue réciproques sur 52 pages (25 groupes FR/EN/ES/DE) | publié |
+| `2026-12-04-tic` | Fiche TIC enrichie et nouvelle fiche Jihad butlérien (FR) | publié |
+| `2026-12-04-quantique` | Calcul quantique : 30 pages sur l’énergie, la pertinence et la cybersécurité (FR) | publié |
+| `2026-12-04-dark-data` | Fiche Dark Data reprise : distinction avec les données ROT et de mauvaise qualité (FR) | publié |
+| `2026-12-04-charte-nr` | Charte Numérique Responsable complétée et traduite (FR, EN, ES, DE, NL) | publié |
+| `2026-12-04-neuro` | Neurotechnologies et augmentation humaine (FR) | publié |
+| `2026-12-04-6g` | Nouvelle fiche 6G et lien depuis la fiche 5G (FR) | publié |
+| `2026-12-04-cyber` | Cybersécurité : regard numérique responsable, synergies et divergences (FR) | publié |
+| `2026-12-04-shadow-ai` | Fiche Shadow AI enrichie (FR) | publié |
+| `2026-12-04-termes-ia` | Huit termes de l’IA générative et agentique, redirections et liens (FR) | publié |
+| `2026-12-04-shadow-ai-dark-data` | Shadow AI : distinction entre shadow data et dark data (FR) | publié |
+| `2026-12-04-shadow-ai-lien` | Shadow AI : lien vers Agent sprawl (FR) | publié |
+| `2026-12-04-ganr` | Guide des Achats Numériques Responsables repris (FR) | publié |
+| `2026-12-05-ganr-clausier` | Guide des Achats Numériques Responsables : lien vers le clausier de l’INR (FR) | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 17 octobre 2026.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 4 décembre 2026.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 
@@ -40,6 +55,23 @@ Les contrôles de rendu vérifient les liens internes d’articles et les erreur
 ## SEO
 
 Contrôle public du 17 octobre 2026 (`operations/seo/verify.py`) : URL canonique, hreflang, absence de noindex, règles robots et sitemaps valides dans les cinq langues ; sitemaps régénérés le jour même.
+
+### Audit et correction du 4 décembre 2026
+
+L’audit du 4 décembre (`operations/seo/reports/2026-12-04/`) a inventorié les 413 articles non redirigés : aucun ne manque dans le sitemap de sa langue. Il a contrôlé en HTML les 46 articles modifiés ce jour-là : HTTP 200, URL canonique, description, un seul H1, hreflang, JSON-LD `Article`, absence de noindex. Les robots.txt autorisent les articles aux moteurs et aux agents IA de recherche (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot) et excluent les API.
+
+L’audit a relevé des entités doublement échappées (`&nbsp;` littéral) dans 27 descriptions. Le correctif `operations/seo/2026-12-04-fix/` corrige le provider Remex de l’extension Description2, avec un test avant et après et une sauvegarde serveur protégée. Les caches de rendu des 413 articles ont ensuite été purgés, puis les sitemaps et `llms.txt` régénérés. Lors d’une mise à jour de Description2, vérifier si l’amont corrige le défaut et rejouer le test avant de conserver ou retirer le patch.
+
+Un nouvel audit public, le 5 décembre à 0 h 22 CET, confirme ces résultats. Seul écart : le sitemap affichait encore pour le Guide des Achats Numériques Responsables la date de la révision 1015, et non celle de la révision 1016 publiée à 0 h 21. La tâche horaire suivante corrige ce type de décalage.
+
+Les sitemaps se régénèrent à la minute 17 de chaque heure et `llms.txt` chaque jour à 4 h 23. Après un lot de publications important, lancer les deux générateurs sans attendre :
+
+```sh
+sudo -u www-data2 /usr/local/bin/wiki-refresh-sitemaps
+sudo -u www-data2 /usr/local/bin/wiki-generate-llms
+```
+
+Ces contrôles établissent l’explorabilité des pages. Ils ne mesurent ni l’indexation effective ni les citations par les moteurs d’IA : la Search Console et Bing Webmaster Tools n’ont pas été consultés.
 
 ### Corrections déployées le 11 septembre 2026
 
