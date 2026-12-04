@@ -9,7 +9,7 @@ Pages modifiées :
 
 La fiche TIC gagne une section sur l’origine du terme (NTIC, TICE, ICT), une présentation des trois composantes et une section sur l’empreinte environnementale. Cette dernière cite l’étude ADEME-Arcep sur les données 2020 et sa mise à jour de janvier 2025, en signalant que leurs périmètres diffèrent. La phrase qui présentait la répartition entre terminaux, réseaux et centres de données comme constante a été retirée.
 
-La fiche Jihad butlérien décrit la guerre contre les machines pensantes dans l’univers de *Dune* (Frank Herbert, 1965), l’origine du nom chez Samuel Butler et l’emploi de l’expression dans les débats sur l’IA. Elle ne cite aucune source en ligne : une relecture sur une édition française de *Dune* reste souhaitable, notamment pour la traduction du commandement.
+La fiche Jihad butlérien décrit la guerre contre les machines pensantes dans l’univers de *Dune* (Frank Herbert, 1965), l’origine du nom chez Samuel Butler et l’emploi de l’expression dans les débats sur l’IA. Elle ne cite aucune source en ligne. L’administrateur du wiki a validé la citation et la traduction du commandement le 5 décembre 2026.
 
 Avant publication, l’API du wiki a prévisualisé chaque page : aucune erreur de parsing, aucun lien rouge. Les quatre URL citées dans la fiche TIC répondaient.
 

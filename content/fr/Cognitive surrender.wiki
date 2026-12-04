@@ -40,6 +40,8 @@ L’effet est indirect. Le réflexe de tout soumettre à l’IA, y compris des q
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Une gestionnaire de ressources humaines demande à un assistant d’IA si un salarié a droit à un congé particulier. La réponse est claire, assurée et cite un article de loi. Elle la transmet telle quelle. L’article cité existe, mais la convention collective de l’entreprise prévoit un régime plus favorable, que l’IA ignorait. Formuler d’abord sa propre hypothèse (« il faut vérifier la convention collective ») et exiger la source applicable aurait suffi à repérer l’erreur.
 
 == Agir dans une démarche NR ==
@@ -60,3 +62,5 @@ Une gestionnaire de ressources humaines demande à un assistant d’IA si un sal
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Cognitive surrender]]

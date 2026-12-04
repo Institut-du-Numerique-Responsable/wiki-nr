@@ -1,0 +1,69 @@
+The '''Sustainable IT Purchasing Guide''' (in French ''Guide pratique pour des achats numériques responsables'', '''GANR''') is a set of practical sheets for buying more responsible digital equipment and services. The Institut du Numérique Responsable (INR) initiated and co-wrote it. The French interministerial mission for eco-responsible digital technology (MiNumEco) publishes it under the Etalab 2.0 open licence<ref name="minumeco">[https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/ Mission interministérielle Numérique écoresponsable, "Guide pratique pour des achats numériques responsables", beta version, 29 April 2021 (in French)]</ref>.
+
+It is aimed first at public buyers of digital goods and services, but also at any public servant, private-sector buyer or citizen.
+
+== Why purchasing comes first ==
+
+[[Manufacturing]] concentrates most of the environmental and social impacts of digital technology. Once a device is bought, its manufacturing footprint is fixed; use and end of life can only spread it over a longer or shorter lifetime. The purchase decides how many devices, which ones, new or refurbished, for how long, and with what repair and take-back guarantees<ref name="inr">[https://institutnr.org/guide-pratique-achats-numerique-responsabl Institut du Numérique Responsable, "Guide des achats numériques responsables (GANR)" (in French)]</ref>.
+
+== Origin and status ==
+
+The guide is the first deliverable of the interministerial Green Tech mission of the Tech.Gouv programme, led by the French interministerial digital directorate (DINUM) and the Ministry for the Ecological Transition<ref name="inr" />. The State purchasing directorate (DAE), INR, the Ministry, DINUM, Pôle emploi's IT department and Informatique CDC wrote it; reviewers included ADEME, UGAP, EcoInfo (CNRS) and the HOP association.
+
+It went through public consultation until 31 May 2021 and remains a '''beta version''', last updated on 29 April 2021. Version 1, announced for 2022, was never published, and the Software and the Infrastructure and cloud sheets remain incomplete<ref name="minumeco" />.
+
+== Six purchasing segments ==
+
+{| class="wikitable"
+! Segment !! Examples
+|-
+| Office equipment || Desktop and laptop computers, screens, tablets
+|-
+| Printing || Printers, copiers, consumables
+|-
+| Networks and telecoms || Phones, network equipment, subscriptions
+|-
+| Infrastructure and cloud || Servers, storage, hosting
+|-
+| Intellectual services || Development, consulting, maintenance
+|-
+| Software || Installed software and SaaS
+|}
+
+Each sheet covers applicable regulation, questions to ask suppliers before tendering, then criteria, usable labels and points of attention.
+
+== The approach ==
+
+* '''Start with the need''': number of devices, required performance, target lifetime, extending the current fleet or buying refurbished.
+* '''Talk to the market''': a pre-tender dialogue with a few representative suppliers checks that the market can meet the planned requirements. For office equipment the sheet suggests questions on spare-part availability, battery warranty, repairability, refurbished offers, labels such as TCO Certified or EPEAT, mineral sourcing and due diligence, and use of social-inclusion enterprises<ref>[https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/fiches-pratiques/bureautique/ MiNumEco, "Matériels bureautiques", GANR practical sheet, 29 April 2021 (in French)]</ref>.
+* '''Write the contract''' with the [https://institutnr.org/clausier-numerique-ecoresponsable responsible IT contract clause library] published by INR, then assess delivered digital services with the [[RGESN]]<ref name="inr" />.
+
+== Legal framework ==
+
+The 2021 sheets cite the WEEE rules and extended producer responsibility, the EU REACH and RoHS rules, and the French anti-waste and circular economy law (AGEC, 2020). Under a decree of 9 March 2021, French public buyers must acquire a minimum share of 20% of computers, IT accessories, printing equipment, consumables and phones from reuse or with recycled content.
+
+Since 22 August 2026, under Article 35 of the French Climate and Resilience Act, every public contract must include at least one award criterion that takes account of the environmental characteristics of the offer, and environmental conditions in its performance, with exceptions. Price alone is no longer allowed; only life-cycle cost remains acceptable as a sole financial criterion<ref>[https://www.banquedesterritoires.fr/criteres-environnementaux-des-marches-publics-quelles-sont-les-nouvelles-obligations Banque des Territoires, "Critères environnementaux des marchés publics : quelles sont les nouvelles obligations ?", 2026 (in French)]</ref>. The guide's legal references date from 2021 and must be checked before use.
+
+== Sustainable IT analysis ==
+
+* '''Environment''': the guide stresses device lifetime, repairability and reuse rather than electricity consumption alone. Reasoning in [[Total cost of ownership|total cost of ownership]] favours a more durable device even if it costs more upfront.
+* '''Social and ethics''': questions on supply chains, mineral origin and due diligence, and use of inclusion enterprises, make purchasing a lever of responsibility.
+* '''Accessibility''': the guide says little about it. A complete approach adds requirements on the accessibility of purchased software and services, under [[RGAA]] or [[WCAG]].
+* '''Limits''': a frozen beta; no coverage of AI services or of software support periods required by the [[Cyber Resilience Act]]; and the risk of "labelled" purchases that still replace a working fleet. A label does not replace a longer lifetime.
+
+== See also ==
+
+* [[Total cost of ownership]] · [[Circular economy]] · [[End of life]] · [[RGESN]] · [[Sustainable IT]] · [[Sustainable IT Charter]]
+
+=== References ===
+<references />
+
+=== External links ===
+
+* [https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/ The guide online (MiNumEco, in French)]
+* [https://ecoresponsable.numerique.gouv.fr/docs/2021/guide-achats-numeriques-responsables-version-beta-avril-2021.pdf The guide as PDF, beta version of April 2021]
+* [https://institutnr.org/clausier-numerique-ecoresponsable INR responsible IT contract clause library]
+
+[[Category:Frameworks and methods]]
+
+[[fr:Guide des Achats Numériques Responsables]]

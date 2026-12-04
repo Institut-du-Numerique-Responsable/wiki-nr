@@ -1,50 +1,114 @@
-'''WeNR''' est un outil d’auto-évaluation et de mesure développé par l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] et ses organisations affiliées, permettant à une organisation d’évaluer la maturité de ses pratiques de [[Numérique_Responsable|numérique responsable]].
+'''WeNR''' est un outil d’auto-évaluation et de mesure développé par l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] (INR) et ses organisations affiliées. Il permet à une organisation d’estimer l’[[Empreinte_Carbone|empreinte carbone]] de son [[Système d'information|système d’information]] et d’évaluer la maturité de ses pratiques de [[Numérique_Responsable|numérique responsable]]<ref name="site">[https://wenr.isit-europe.org/ WeNR], INR et ISIT.</ref>.
 
-== Définition ==
+== Pourquoi mesurer ==
 
-WeNR permet à une organisation de situer ses pratiques, de mesurer l’empreinte de son système d’information et de se comparer à des structures similaires. L’outil est porté conjointement par l’INR (France), ISIT-BE (Belgique) et ISIT-CH (Suisse).
+On ne réduit bien que ce que l’on mesure. Une organisation qui veut engager une démarche de numérique responsable a besoin de savoir où se situent ses principaux impacts pour choisir ses priorités et bâtir un plan d’action. WeNR lui donne cette photographie, et la situe par rapport à des organisations comparables<ref>[https://wenr.isit-europe.org/tool-standard/ WeNR Standard], INR et ISIT.</ref>.
 
-Les partenaires académiques sont La Rochelle Université et l’UCLouvain. La démarche bénéficie du soutien de l’[[Agence_de_la_Transition_Écologique|ADEME]] et de la DINUM.
+Les premiers résultats ont déplacé les priorités : sur les organisations mesurées en 2021, près de neuf dixièmes des émissions du système d’information provenaient de la [[Fabrication|fabrication]] des équipements. Le premier levier d’action est donc l’allongement de la durée de vie du matériel, avant la sobriété d’usage<ref name="methodo">[https://wenr.isit-europe.org/methodologie/ Méthodologie WeNR], INR et ISIT.</ref>.
+
+== Qui porte WeNR ==
+
+L’outil est porté conjointement par l’INR (France), [https://isit-be.org ISIT-BE] (Belgique) et [https://isit-ch.org ISIT-CH] (Suisse), réunis au sein d’[https://isit-europe.org ISIT Europe]. Les partenaires académiques sont La Rochelle Université et l’UCLouvain. La démarche bénéficie du soutien de l’[[Agence_de_la_Transition_Écologique|ADEME]] et de la DINUM.
+
+WeNR est ouvert à toute organisation : entreprises de toutes tailles, entreprises de services numériques, écoles et universités, collectivités, établissements publics, associations. Remplir l’ensemble du questionnaire demande toutefois une forte implication<ref>[https://wenr.isit-europe.org/faq/ FAQ WeNR], INR et ISIT.</ref>.
+
+== Ce que WeNR mesure ==
+
+WeNR exprime l’empreinte en '''kilogrammes d’[[Equivalent carbone|équivalent CO₂]] par an''' (kgCO₂e/an), pour l’année en cours. Son périmètre est organisationnel : il couvre les biens possédés ou loués par l’organisation, y compris des services qu’elle ne détient pas physiquement, comme le stockage en ligne<ref name="methodo" />.
+
+{| class="wikitable"
+! Pris en compte !! Hors périmètre
+|-
+|
+* fabrication des équipements de bureau ([[Terminal|terminaux]], écrans, imprimantes…)
+* utilisation des équipements
+* fabrication des centres de données de l’organisation
+* stockage en ligne et ''[[Cloud computing|cloud]]''
+|
+* transmission par les [[Réseau|réseaux]]
+* centres de données externes à l’organisation
+* transport des collaborateurs
+* impacts autres que les gaz à effet de serre
+|}
+
+Ces exclusions sont assumées. Il n’existe pas aujourd’hui de méthode publique et partagée pour attribuer à une organisation sa part des réseaux et des [[DataCenter|centres de données]] externes ; les inclure sur des hypothèses non partagées rendrait les résultats incomparables. De même, WeNR se limite aux [[Gaz_à_Effet_de_Serre|gaz à effet de serre]], car les données publiques sur l’eau, les [[Abiotique|ressources abiotiques]] ou la biodiversité n’ont pas encore la même qualité<ref name="methodo" />.
 
 == Méthodologie ==
 
-La méthode s’appuie sur les travaux de thèse de Guillaume Bourgeois (Université de La Rochelle) et a fait l’objet d’une revue critique indépendante.
+=== Cadre normatif ===
+La méthode suit la recommandation '''L.1450''' de l’Union internationale des télécommunications, qui décrit l’évaluation de l’empreinte du secteur des technologies de l’information. WeNR en transpose les étapes à l’échelle d’une organisation : définir le but et le périmètre, choisir l’unité de référence, collecter et analyser les données, calculer l’empreinte par catégorie d’équipement en distinguant fabrication et utilisation, puis interpréter les résultats<ref name="methodo" />.
 
-L’auto-déclaration fait la force et la limite de l’exercice : elle rend la participation peu coûteuse et la comparaison possible, mais elle ne vérifie pas les chiffres.
+=== Sources de données ===
+WeNR n’établit pas ses propres facteurs d’émission. Il s’appuie sur des bases ouvertes, ce qui permet à un tiers de refaire les calculs<ref name="methodo" /> :
+* la Base Carbone de l’ADEME pour la fabrication ;
+* ENERGY STAR pour la consommation en phase d’utilisation ;
+* les déclarations environnementales des constructeurs ;
+* Boavizta, base ouverte sur l’impact des équipements numériques ;
+* Our World in Data et Ember pour le mix électrique de chaque pays, complétés par des données européennes pour les vingt-sept États membres.
 
-L’évaluation repose sur un questionnaire renseigné par l’organisation, portant à la fois sur des éléments qualitatifs (gouvernance, politiques internes, sensibilisation) et quantitatifs (parc d’équipements, durées d’usage, hébergement).
+Le pays d’usage pèse lourd dans le résultat : un kilowattheure n’émet pas la même quantité de gaz à effet de serre en France et en Allemagne. Le questionnaire demande donc où sont utilisés les équipements, et pas seulement combien il y en a.
 
-== Les trois niveaux ==
+=== Deux analyses complémentaires ===
+; Analyse quantitative
+: calcule l’empreinte carbone du système d’information, en séparant fabrication et utilisation.
+; Analyse qualitative
+: évalue la maturité de l’organisation : gouvernance, sensibilisation, achats, gestion de [[Fin de Vie|fin de vie]]. Une empreinte faible obtenue faute d’équipement ne traduit pas la même démarche qu’une empreinte comparable obtenue par des choix délibérés<ref name="methodo" />.
+
+=== Validation et fondements scientifiques ===
+La méthode repose sur la thèse de Guillaume Bourgeois, ''Analyse et modélisation de l’impact environnemental du système d’information'', soutenue en décembre 2023 à La Rochelle Université sous la direction de Vincent Courboulay et Benjamin Duthil<ref>G. Bourgeois, [https://theses.hal.science/tel-04470070v1 ''Analyse et modélisation de l’impact environnemental du système d’information''], thèse de doctorat, La Rochelle Université, 2023.</ref>.
+
+De janvier à juillet 2023, la Coopérative Carbone a mené à la demande de La Rochelle Université une revue critique de la méthode et des bases de données. Elle a reproduit la chaîne de calcul à partir de cinq bases ouvertes et conclu que WeNR mesure l’impact carbone des systèmes d’information avec les meilleures données publiques disponibles, sur le périmètre des terminaux possédés par l’organisation. La revue n’a pas vérifié l’automatisation des traitements<ref name="methodo" />.
+
+== Les outils ==
 
 ; MyImpact
-: Calculateur d’auto-évaluation rapide, accessible toute l’année et disponible en plusieurs langues.
-
+: calculatrice d’auto-évaluation rapide de son impact numérique professionnel, disponible toute l’année.
 ; WeNR Standard
-: Évaluation qualitative et quantitative complète, permettant la comparaison entre organisations.
+: évaluation qualitative et quantitative complète, restituée dans un rapport d’une quinzaine de pages et permettant la comparaison entre organisations.
+; WeNR ESR
+: déclinaison pour les établissements d’enseignement supérieur et de recherche, attendue en 2027. Elle tiendra compte de leurs spécificités : parcs mutualisés, calcul intensif, infrastructures de campus, hébergement des données de recherche<ref>[https://wenr.isit-europe.org/wenr-esr/ WeNR Établissement Enseignement et Recherche], INR et ISIT.</ref>.
 
-; WeNR Enseignement supérieur
-: Déclinaison adaptée aux établissements d’enseignement supérieur, en cours de développement.
+== Campagnes ==
 
-== Campagnes et résultats ==
+WeNR fonctionne par campagnes annuelles. Pendant la campagne, l’organisation télécharge le questionnaire (un fichier tableur), le renseigne puis le dépose sur le portail ; chaque dépôt est horodaté. Elle reçoit ensuite un rapport individuel.
 
-Pendant la période de campagne, l’organisation télécharge un fichier tableur, le renseigne et le dépose sur le portail ; chaque dépôt est horodaté et renommé au nom de l’organisation. Un rapport public agrégeant les résultats a été publié pour l’édition 2021.
+La campagne 2026, ouverte en juin jusqu’à la mi-novembre, introduit un nouvel outil et un onglet de bonnes pratiques consacré à l’[[IA_Responsable|intelligence artificielle]]<ref name="site" />. Les questions de cet onglet portent par exemple sur la part des projets d’IA ayant fait l’objet d’une analyse d’impact humain, d’un audit de cybersécurité ou d’une évaluation de leur empreinte environnementale.
 
-La campagne 2026 s’ouvre en juin et introduit de nouveaux indicateurs consacrés à l’[[IA_Responsable|intelligence artificielle]] et sera accompagnée d’un rapport comparatif.
+== Rapports ==
+* Un rapport public a présenté les résultats agrégés de l’édition 2021<ref>[https://wenr.isit-europe.org/assets/pdfs/wenr2021-rapport-public.pdf Rapport public WeNR 2021], INR.</ref>.
+* Un rapport de synthèse comparatif, attendu début 2027, croisera les campagnes 2022 à 2025 pour faire apparaître les tendances : ce qui progresse, ce qui stagne et les écarts entre secteurs et tailles d’organisation. C’est la raison pour laquelle les rapports déposés sont conservés trois ans<ref>[https://wenr.isit-europe.org/rapports/ Rapports de synthèse WeNR], INR et ISIT.</ref>.
 
-La participation est ouverte à toute organisation.
+== Limites ==
+* '''Auto-déclaration''' : elle rend la participation peu coûteuse et la comparaison possible, mais personne ne vérifie les chiffres saisis.
+* '''Incertitude''' : selon l’ADEME, les données d’impact du numérique comportent une incertitude de l’ordre de 50 %. Les résultats se lisent comme des ordres de grandeur, utiles pour situer le numérique dans le [[Bilan_Carbone|bilan carbone]] de l’organisation et suivre son évolution<ref name="methodo" />.
+* '''Valeurs normées''' : ENERGY STAR attribue la même consommation à un poste bureautique et à un poste utilisé pour du calcul intensif ou l’entraînement de modèles d’IA.
+* '''Périmètre''' : les réseaux, les centres de données externes et le ''cloud'' massif restent imparfaitement couverts.
+
+== Évolutions ==
+L’ADEME, l’Inria et le CNRS ont publié en novembre 2024 une mise à jour du référentiel méthodologique d’évaluation environnementale des systèmes d’information (RCP SI). Des travaux sont en cours pour l’intégrer aux prochaines versions de WeNR, sans calendrier arrêté<ref name="methodo" /><ref>[https://ecoresponsable.numerique.gouv.fr/docs/2024/RCP-Systeme-information-2024-FR.pdf Référentiel par catégorie de produits : système d’information], ADEME, Inria, CNRS, novembre 2024.</ref>.
 
 == Voir aussi ==
 
+=== Références ===
+<references />
+
+=== Articles connexes ===
 * [[Numérique_Responsable|Numérique Responsable]]
 * [[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]]
 * [[Charte_Numérique_Responsable|Charte Numérique Responsable]]
-* [[Empreinte_Carbone|Empreinte Carbone]]
-* [[Analyse_du_Cycle_de_Vie|Analyse du Cycle de Vie]]
 * [[Label_NR|Label NR]]
+* [[Empreinte_Carbone|Empreinte Carbone]]
+* [[Bilan_Carbone|Bilan Carbone]]
+* [[ISO 14064]]
+* [[GHG Protocol]]
+* [[Analyse_du_Cycle_de_Vie|Analyse du Cycle de Vie]]
+* [[Système d'information]]
 
-=== Références externes ===
-
-* [https://wenr.isit-europe.org/ WeNR : Institut du Numérique Responsable]
+=== Liens externes ===
+* [https://wenr.isit-europe.org/ WeNR : site officiel]
+* [https://wenr.isit-europe.org/methodologie/ Méthodologie WeNR]
+* [https://wenr.isit-europe.org/assets/pdfs/note-methodologique.pdf Note méthodologique]
+* [https://wenr.isit-europe.org/assets/pdfs/revue-critique.pdf Revue critique indépendante]
 
 [[Catégorie:Référentiels et méthodes]]
 

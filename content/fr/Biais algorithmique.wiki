@@ -1,28 +1,79 @@
-Un '''biais algorithmique''' est une distorsion produite par un système d’[[Intelligence_Artificielle|intelligence artificielle]] lorsqu’il reproduit ou amplifie les biais présents dans ses [[Données_d'entraînement|données d’entraînement]].
+Un '''biais algorithmique''' est une distorsion produite par un système d’[[Intelligence_Artificielle|intelligence artificielle]] lorsqu’il reproduit ou amplifie les biais présents dans ses [[Données_d'entraînement|données d’entraînement]], ou dans les choix de ceux qui l’ont conçu.
 
-Ces biais peuvent être culturels, sociaux, genrés, raciaux, géographiques ou générationnels.
+Ces biais peuvent être culturels, sociaux, genrés, raciaux, géographiques ou générationnels. Le Défenseur des droits et la [[Commission Nationale de l'Informatique et des Libertés|CNIL]] rappellent qu’un algorithme n’a rien de neutre : il reflète les pratiques humaines qui ont produit ses données et fixé ses objectifs<ref name="ddd">[https://www.defenseurdesdroits.fr/sites/default/files/2023-07/ddd_rapport_algorithmes_2020_20200531.pdf « Algorithmes : prévenir l’automatisation des discriminations »], Défenseur des droits et CNIL, mai 2020.</ref>.
 
 == Origines ==
 
 * '''Données non représentatives''' : une population sous-représentée dans l’entraînement est moins bien traitée par le modèle ;
-* '''Reproduction de discriminations passées''' : un modèle entraîné sur des décisions historiques en apprend les préjugés ;
+* '''Reproduction de discriminations passées''' : un modèle entraîné sur des décisions historiques en apprend les préjugés ([[Garbage in, garbage out]]) ;
 * '''Choix de conception''' : la variable optimisée, les seuils retenus, la définition même de la réussite encodent des valeurs ;
-* '''Amplification''' : un modèle a tendance à accentuer les régularités qu’il détecte, y compris les plus contestables.
+* '''Variables indirectes''' : un code postal, un prénom ou un établissement scolaire peuvent servir de substitut à une origine ou à un genre, même quand le concepteur a retiré ces [[Données sensibles|données sensibles]] ;
+* '''Amplification''' : un modèle accentue les régularités qu’il détecte, y compris les plus contestables ;
+* '''Boucle de rétroaction''' : quand les décisions du système produisent les données de son prochain entraînement, le biais se renforce à chaque cycle.
+
+== Exemples ==
+
+* En 2016, ProPublica montre que l’outil COMPAS, utilisé par des tribunaux américains pour estimer le risque de récidive, classe à tort les prévenus noirs comme futurs récidivistes presque deux fois plus souvent que les prévenus blancs<ref>[https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing « Machine Bias »], ProPublica, mai 2016.</ref>.
+* En France, le Défenseur des droits et la CNIL citent Parcoursup : la prise en compte du lycée d’origine dans le classement des candidats peut désavantager les élèves de certains établissements<ref name="ddd" />.
+* Aux Pays-Bas, l’administration fiscale a utilisé un modèle de détection de fraude aux allocations de garde d’enfants qui utilisait la nationalité comme facteur de risque. Des milliers de familles ont été accusées à tort de fraude ; l’affaire (''toeslagenaffaire'') a conduit à la démission du gouvernement en janvier 2021<ref>[https://www.amnesty.org/fr/documents/eur35/4686/2021/fr/ « Xenophobic machines »], Amnesty International, octobre 2021.</ref>.
+
+== Méthodes d’évaluation ==
+
+Plusieurs méthodes aident les équipes à repérer les biais avant et pendant le déploiement. Elles se complètent : les unes organisent la délibération, les autres outillent la mesure.
+
+=== Méthodes de délibération ===
+; DEDA (''Data Ethics Decision Aid'')
+: Créée en 2016 par la Data School de l’université d’Utrecht (Aline Franzke, Mirko Tobias Schäfer) avec les analystes de données de la ville d’Utrecht. DEDA réunit l’équipe projet autour d’une fiche de travail, d’un questionnaire interactif et d’un manuel, pour délibérer des valeurs en jeu dans un projet de données ou d’IA avant qu’il soit lancé. La version 4.0 du manuel date de février 2026<ref>[https://deda.dataschool.nl/en/ Data Ethics Decision Aid (DEDA)], Utrecht Data School. Voir aussi A. Franzke, I. Muis, M. T. Schäfer, [https://link.springer.com/article/10.1007/s10676-020-09577-5 « Data Ethics Decision Aid (DEDA): a dialogical framework for ethical inquiry of AI and data projects in the Netherlands »], ''Ethics and Information Technology'', 2021.</ref>.
+; IAMA (''Impact Assessment Mensenrechten en Algoritmes'')
+: Analyse d’impact sur les droits fondamentaux, conçue en 2021 par l’université d’Utrecht (Janneke Gerards, Mirko Tobias Schäfer, Arthur Vankan, Iris Muis) pour le ministère néerlandais de l’Intérieur. Les parties prenantes répondent ensemble aux questions avant de décider de développer, ou non, un algorithme. Sa version anglaise s’appelle FRAIA. En 2023-2024, des communes et l’administration fiscale l’ont appliquée à 15 algorithmes<ref>[https://mtschaefer.net/entry/impact-assessment-mensenrechten-algoritmen-iama/ Impact Assessment Mensenrechten en Algoritmes (IAMA)], M. T. Schäfer ; [https://www.rijksoverheid.nl/documenten/2024/06/20/iama-in-actie-lessons-learned-van-15-iama-trajecten-bij-nederlandse-overheidsorganisaties « IAMA in actie »], Rijksoverheid, juin 2024.</ref>.
+; ALTAI (''Assessment List for Trustworthy Artificial Intelligence'')
+: Liste d’auto-évaluation publiée en 2020 par le groupe d’experts de haut niveau sur l’IA de la Commission européenne. Une section porte sur la diversité, la non-discrimination et l’équité<ref>[https://digital-strategy.ec.europa.eu/fr/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment Assessment List for Trustworthy Artificial Intelligence (ALTAI)], Commission européenne, juillet 2020.</ref>.
+; Analyse d’impact sur les droits fondamentaux (FRIA)
+: L’article 27 de l’[[AI_Act|AI Act]] l’impose à certains déployeurs de systèmes à haut risque, en particulier les organismes publics. Elle complète l’[[Analyse d’Impact relative à la Protection des Données|analyse d’impact relative à la protection des données]] du [[Règlement Général sur la Protection des Données|RGPD]]<ref name="aiact">[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], articles 10 et 27.</ref>.
+
+=== Documentation ===
+; ''Datasheets for Datasets''
+: Fiche qui décrit l’origine, la composition, la collecte et les usages prévus d’un jeu de données, pour que ses utilisateurs en connaissent les manques<ref>T. Gebru et al., [https://arxiv.org/abs/1803.09010 « Datasheets for Datasets »], 2018.</ref>.
+; ''Model Cards''
+: Fiche qui accompagne un [[Modèle d'intelligence artificielle|modèle]] et publie ses performances par sous-groupe de population (genre, âge, origine…)<ref>M. Mitchell et al., [https://arxiv.org/abs/1810.03993 « Model Cards for Model Reporting »], 2019.</ref>.
+
+=== Outils de mesure ===
+* '''Fairlearn''' (bibliothèque libre initiée par Microsoft) et '''AI Fairness 360''' (bibliothèque libre initiée par IBM) calculent des métriques d’équité par sous-groupe et proposent des algorithmes de [[Débiaisage|débiaisage]]<ref>[https://fairlearn.org Fairlearn] ; [https://github.com/Trusted-AI/AIF360 AI Fairness 360].</ref>.
+* Ces outils mesurent des écarts statistiques. Ils ne disent pas quelle définition de l’équité retenir : ce choix appartient à l’organisation (voir [[Débiaisage]]).
+
+=== Référentiels ===
+* '''ISO/IEC TR 24027:2021''' : rapport technique sur les biais dans les systèmes d’IA et l’aide à la décision, couvrant tout le [[Cycle de vie de l'IA|cycle de vie]], de la collecte des données à l’utilisation<ref>[https://www.iso.org/standard/77607.html ISO/IEC TR 24027:2021, ''Bias in AI systems and AI aided decision making''], ISO/IEC JTC 1/SC 42, novembre 2021.</ref>.
+* '''NIST SP 1270''' : guide du NIST américain qui traite le biais comme un problème socio-technique, au-delà de la seule statistique<ref>[https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence « Towards a Standard for Identifying and Managing Bias in Artificial Intelligence »], NIST SP 1270, mars 2022.</ref>.
 
 == Traitement ==
 
-Le biais ne se corrige pas seulement au niveau du modèle. Il suppose d’examiner la constitution des jeux de données, de tester les résultats par sous-populations, de documenter les écarts constatés et d’organiser une voie de recours pour les personnes concernées.
+Le biais ne se corrige pas seulement au niveau du modèle. Il suppose d’examiner la constitution des jeux de données, de tester les résultats par sous-populations, de documenter les écarts constatés et d’organiser une voie de recours pour les personnes concernées. L’[[Explicabilité|explicabilité]] et la [[Transparence|transparence]] du système rendent ce recours possible.
 
-La Charte IA de l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] et l’[[AI_Act|AI Act]] imposent l’un et l’autre ce travail pour les usages touchant à des décisions individuelles.
+Le Défenseur des droits et la CNIL recommandent de former les équipes techniques, de renforcer les obligations de transparence et de mener des études d’impact avant la mise en service<ref name="ddd" />.
+
+La [[Charte IA Responsable]] de l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] et l’[[AI_Act|AI Act]] imposent l’un et l’autre ce travail pour les usages touchant à des décisions individuelles. Pour les systèmes à haut risque, l’article 10 de l’AI Act exige d’examiner les données d’entraînement pour détecter et corriger les biais susceptibles de porter atteinte aux droits fondamentaux<ref name="aiact" />.
 
 == Voir aussi ==
 
+=== Références ===
+<references />
+
+=== Articles connexes ===
+* [[Débiaisage]]
 * [[Données_d'entraînement|Données d'entraînement]]
+* [[Explicabilité]]
+* [[Boîte noire]]
+* [[Gouvernance_de_l'IA|Gouvernance de l'IA]]
 * [[IA_Responsable|IA Responsable]]
 * [[AI_Act|AI Act]]
+* [[Éthique]]
 * [[Acceptabilité]]
 * [[Inclusion]]
 * [[Accessibilité_Numérique|Accessibilité Numérique]]
+
+=== Liens externes ===
+* [https://deda.dataschool.nl/en/ DEDA, Utrecht Data School]
+* [https://www.defenseurdesdroits.fr/sites/default/files/2023-07/ddd_rapport_algorithmes_2020_20200531.pdf Défenseur des droits et CNIL : prévenir l’automatisation des discriminations (2020)]
 
 [[Catégorie:Intelligence artificielle]]
 

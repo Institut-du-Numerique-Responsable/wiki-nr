@@ -44,6 +44,8 @@ Une organisation peut produire de l’AI slop sans le vouloir : articles de blog
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Une entreprise décide d’alimenter son blog par un article généré chaque jour, illustré d’une image générée, pour améliorer son référencement. En un an, elle publie 365 articles que peu de personnes lisent, dont certains contiennent des erreurs sur ses propres produits. Chaque article est stocké, sauvegardé, indexé et servi aux robots des moteurs de recherche. Une démarche NR inverse la logique : quelques articles par mois, écrits ou relus par une personne qui connaît le sujet, illustrés par des images existantes, et un tri annuel des contenus qui ne sont plus consultés.
 
 == Agir dans une démarche NR ==
@@ -64,3 +66,5 @@ Une entreprise décide d’alimenter son blog par un article généré chaque jo
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:AI slop]]

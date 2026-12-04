@@ -45,6 +45,8 @@ Un texte long, verbeux et générique pénalise d’abord les personnes pour qui
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Un chef de projet demande à une IA un compte rendu de réunion à partir de la transcription, et l’envoie aussitôt à quinze personnes. Le texte fait deux pages, attribue une décision à la mauvaise personne et omet l’échéance principale. Trois destinataires répondent pour corriger, deux demandent à leur propre IA de le résumer, et la réunion suivante commence par dix minutes de mise au point. Cinq lignes relues (décisions, responsables, échéances) auraient coûté quelques minutes à l’auteur et épargné le temps de quinze personnes.
 
 == Agir dans une démarche NR ==
@@ -65,3 +67,5 @@ Un chef de projet demande à une IA un compte rendu de réunion à partir de la 
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Slop grenade]]

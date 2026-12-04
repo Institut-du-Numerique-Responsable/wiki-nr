@@ -1,17 +1,17 @@
 # État et exploitation
 
-État du 4 décembre 2026.
+État du 5 décembre 2026.
 
 ## État des contenus
 
-L’instantané `content/` correspond au wiki en ligne au 17 octobre 2026 : un nouvel export public de 500 pages est identique, fichier par fichier, à la copie suivie dans Git.
+L’instantané `content/` correspond au wiki en ligne au 5 décembre 2026 : un nouvel export public de 556 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
-Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. L’export public du même jour compte 547 pages. Il diffère de l’instantané sur dix pages françaises modifiées en ligne depuis le 17 octobre, hors de ces lots : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR. Elles restent à intégrer après relecture du diff. La page IA agentique, qui faisait partie de cette liste, est désormais à jour grâce au lot `2026-12-04-termes-ia`.
+Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. Le 5 décembre, le lot `2026-12-05-suivi` a ajouté neuf pages anglaises et mis à jour dix pages françaises. Le même jour, l’instantané a intégré dix pages françaises enrichies en ligne le 12 novembre 2026 par le compte de l’administrateur, après relecture des différences : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR.
 
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
 | Français | 237 | 119 | 356 |
-| English | 69 | 7 | 76 |
+| English | 78 | 7 | 85 |
 | Español | 54 | 1 | 55 |
 | Deutsch | 38 | 5 | 43 |
 | Nederlands | 15 | 2 | 17 |
@@ -45,6 +45,7 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-04-shadow-ai-lien` | Shadow AI : lien vers Agent sprawl (FR) | publié |
 | `2026-12-04-ganr` | Guide des Achats Numériques Responsables repris (FR) | publié |
 | `2026-12-05-ganr-clausier` | Guide des Achats Numériques Responsables : lien vers le clausier de l’INR (FR) | publié |
+| `2026-12-05-suivi` | Neuf pages anglaises (huit termes IA, guide des achats), liens de langue, exemples signalés comme illustratifs, fréquences retirées de la fiche 6G (FR, EN) | publié |
 
 Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 4 décembre 2026.
 

@@ -1,0 +1,70 @@
+L’'''AI slop''' (de l’anglais ''slop'', « bouillie », « pâtée ») désigne les contenus numériques de faible qualité produits en masse par une [[IA_générative|IA générative]] : textes, images, vidéos ou musiques fabriqués avec peu d’effort, souvent sans demande réelle, et diffusés pour occuper l’espace plutôt que pour informer.
+
+== Origine ==
+
+Le mot circule depuis 2022 sur les forums et réseaux sociaux, et se répand en 2024 pour nommer le flot de contenus générés qui envahit les moteurs de recherche et les fils d’actualité. Le dictionnaire américain Merriam-Webster a désigné « slop » mot de l’année 2025, avec la définition suivante : contenu numérique de faible qualité, produit généralement en grande quantité au moyen de l’intelligence artificielle. Le dictionnaire australien Macquarie a retenu la même année l’expression « AI slop »<ref>[https://techcrunch.com/2025/12/15/merriam-webster-names-slop-the-word-of-the-year/ TechCrunch, « Merriam-Webster names "slop" the word of the year », 15 décembre 2025]</ref>.
+
+Le terme a un ton moqueur plutôt qu’inquiet. Il se distingue de la [[Slop_grenade|slop grenade]], qui désigne le geste de transmettre à un collègue un contenu d’IA non relu.
+
+== Formes courantes ==
+
+* Sites de contenus générés à la chaîne pour capter le trafic des moteurs de recherche et les revenus publicitaires.
+* Images et vidéos virales fabriquées pour l’engagement sur les réseaux sociaux.
+* Livres, guides et avis de consommateurs générés automatiquement sur les plateformes de vente.
+* Commentaires et publications professionnelles produits en série pour entretenir une présence en ligne.
+* Musiques générées publiées en masse sur les plateformes d’écoute.
+
+== Analyse au regard du numérique responsable ==
+
+=== Empreinte environnementale ===
+
+Chaque contenu généré a coûté une [[Inférence|inférence]]. Toutes ne se valent pas : une étude de Hugging Face et de l’université Carnegie Mellon a mesuré qu’en moyenne la génération d’images consomme plus de 60 fois plus d’énergie que la génération de texte, soit 2,9 kWh contre 0,047 kWh pour 1 000 générations, avec de fortes variations selon les modèles et la taille des images<ref name="luccioni">[https://arxiv.org/abs/2311.16863 A. S. Luccioni, Y. Jernite et E. Strubell (Hugging Face, Carnegie Mellon University), « Power Hungry Processing: Watts Driving the Cost of AI Deployment? », ACM FAccT, 2024]</ref>. La vidéo, qui n’était pas mesurée dans cette étude, enchaîne des dizaines d’images par seconde. L’AI slop ajoute ensuite des coûts tout au long de sa vie : stockage, réplication dans les [[DataCenter|centres de données]], indexation par les moteurs, diffusion par les [[Réseau|réseaux]], affichage sur les [[Terminal|terminaux]]. Le tout pour des contenus dont la valeur d’usage est faible ou nulle.
+
+Le phénomène illustre l’[[Effet_Rebond|effet rebond]] : quand produire un contenu ne coûte presque plus rien, on en produit beaucoup plus. La baisse du coût unitaire se traduit par une explosion des volumes. Dans une organisation, ces contenus finissent souvent conservés sans tri. Une fois identifiés comme inutiles, ils relèvent des données ROT (redondantes, obsolètes, triviales) et peuvent être supprimés ; laissés sans examen ni propriétaire, ils grossissent les [[Dark_Data|dark data]], dont plus personne ne connaît le contenu ni la valeur.
+
+=== Empreinte matérielle ===
+
+L’AI slop se produit en masse : des millions d’images, de vidéos et de textes générés chaque jour. Ces inférences s’exécutent sur des serveurs équipés de processeurs graphiques, dans des [[Centre_de_données|centres de données]] de plus en plus dédiés à l’IA. Or l’essentiel de l’empreinte du numérique vient de la [[Fabrication|fabrication]] des équipements : extraction des métaux, production des puces, assemblage. Les processeurs graphiques sont remplacés à un rythme rapide, et leur refroidissement mobilise de l’électricité et de l’eau (voir [[Empreinte_Eau|empreinte eau]]). Chaque usage superflu contribue à justifier de nouvelles capacités, donc de nouveaux équipements à fabriquer. Voir [[Infrastructure_d'IA|infrastructure d’IA]].
+
+=== Pollution informationnelle ===
+
+L’AI slop aggrave l’[[Infobésité|infobésité]] et prospère dans l’[[Economie_de_l'attention|économie de l’attention]], qui récompense le volume et l’engagement plutôt que la qualité. Il noie les sources fiables, rend la recherche d’information plus longue et brouille la frontière entre information vérifiée et fabrication. Les erreurs et [[Hallucination|hallucinations]] des modèles s’y diffusent sans contrôle.
+
+=== Dégradation des modèles eux-mêmes ===
+
+Les modèles d’IA s’entraînent sur des données collectées sur le web. Plus le web contient de contenus générés, plus les modèles suivants apprennent à partir de productions d’IA. Des chercheurs ont montré qu’un entraînement répété sur des données générées dégrade les modèles, qui perdent la diversité des données d’origine<ref>[https://www.nature.com/articles/s41586-024-07566-y I. Shumailov et al., « AI models collapse when trained on recursively generated data », Nature, juillet 2024]</ref>. La qualité des [[Données_d'entraînement|données d’entraînement]] devient un bien commun à préserver.
+
+=== Dimension sociale ===
+
+L’AI slop concurrence les créateurs, rédacteurs et artistes, souvent avec des modèles entraînés sur leurs propres œuvres. Il érode la confiance dans les contenus en ligne, au point que des contenus authentiques sont soupçonnés d’être générés. Les publics les moins familiers du numérique, concernés par la [[Fragilité_Numérique|fragilité numérique]], sont les plus exposés aux contenus trompeurs.
+
+=== Responsabilité des organisations ===
+
+Une organisation peut produire de l’AI slop sans le vouloir : articles de blog générés pour le référencement, publications automatisées, documentation gonflée. Ces pratiques consomment des ressources, dégradent l’image de l’organisation et contredisent une démarche de [[Sobriété_Numérique|sobriété numérique]]. Publier moins mais mieux relève aussi de la [[Responsabilité_Sociétale_des_Entreprises|responsabilité sociétale]].
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Une entreprise décide d’alimenter son blog par un article généré chaque jour, illustré d’une image générée, pour améliorer son référencement. En un an, elle publie 365 articles que peu de personnes lisent, dont certains contiennent des erreurs sur ses propres produits. Chaque article est stocké, sauvegardé, indexé et servi aux robots des moteurs de recherche. Une démarche NR inverse la logique : quelques articles par mois, écrits ou relus par une personne qui connaît le sujet, illustrés par des images existantes, et un tri annuel des contenus qui ne sont plus consultés.
+
+== Agir dans une démarche NR ==
+
+* Ne publier un contenu généré que s’il répond à un besoin identifié et après relecture humaine.
+* Préférer un contenu court et vérifié à plusieurs contenus générés.
+* Signaler la part de l’IA dans les contenus publiés.
+* Éviter la génération d’images et de vidéos quand une ressource existante ou un texte suffit.
+* Faire le tri régulier des contenus publiés et supprimer ceux qui ne servent plus.
+* Inscrire ces principes dans la [[Charte_IA_Responsable|charte IA responsable]] et la politique éditoriale de l’organisation.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[Slop_grenade|Slop grenade]] · [[Infobésité]] · [[Economie_de_l'attention|Économie de l’attention]] · [[Effet_Rebond|Effet rebond]] · [[IA_générative|IA générative]] · [[Hallucination]] · [[Verification_tax|Verification tax]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:AI slop]]

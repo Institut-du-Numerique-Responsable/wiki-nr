@@ -49,6 +49,8 @@ La connaissance du comportement réel du système repose souvent sur une ou deux
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Le prompt système d’un assistant de service client compte 300 mots au lancement. Dix-huit mois plus tard, après une quarantaine d’incidents corrigés chacun par une consigne de plus, il en compte 4 000 ; plusieurs consignes se contredisent et d’autres visaient un modèle remplacé depuis. L’équipe repart d’un prompt minimal, le passe dans un jeu de 200 questions réelles, et ne réintroduit que les consignes qui améliorent les résultats. Le prompt final tient en 900 mots, et un modèle plus petit passe les mêmes tests.
 
 == Agir dans une démarche NR ==
@@ -71,3 +73,5 @@ Ces mesures relèvent de l’[[Ecoconception|écoconception]] des services d’I
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Prompt debt]]

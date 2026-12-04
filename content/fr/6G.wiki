@@ -11,7 +11,7 @@ En Europe, la recherche est coordonnée par l’entreprise commune '''Smart Netw
 == Ce que promet la 6G ==
 
 * '''Des performances accrues''' : débits plus élevés, latence plus faible, fiabilité renforcée, densité de connexions encore supérieure.
-* '''De nouvelles fréquences''' : bandes dites « moyennes supérieures », entre 7 et 15 GHz environ, et, à plus long terme, fréquences très élevées proches du térahertz, à faible portée.
+* '''De nouvelles fréquences''' : des bandes plus élevées que celles de la 5G, dont l’attribution est en cours d’étude à l’UIT.
 * '''La détection par le réseau''' (''integrated sensing and communication'') : le réseau utiliserait ses ondes pour détecter la présence, le mouvement ou la position d’objets et de personnes, comme un radar.
 * '''L’intégration des satellites''' : réseaux terrestres et constellations en orbite basse combinés pour une couverture continue.
 * '''L’IA native''' : l’intelligence artificielle pilote le réseau, optimise ses ressources et sert de plateforme à des services.

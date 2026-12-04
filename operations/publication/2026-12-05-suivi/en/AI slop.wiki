@@ -1,0 +1,60 @@
+'''AI slop''' refers to low-quality digital content mass-produced with [[Generative AI|generative AI]]: text, images, video or music made with little effort, often with no real demand, and published to fill space rather than to inform.
+
+== Origin ==
+
+The word circulated on forums from 2022 and spread in 2024 to name the flood of generated content in search results and social feeds. Merriam-Webster named "slop" its word of the year for 2025, defined as low-quality digital content usually produced in quantity by means of artificial intelligence. Australia's Macquarie Dictionary chose "AI slop" the same year<ref>[https://techcrunch.com/2025/12/15/merriam-webster-names-slop-the-word-of-the-year/ TechCrunch, "Merriam-Webster names 'slop' the word of the year", 15 December 2025]</ref>.
+
+AI slop names the content itself. A [[Slop grenade|slop grenade]] names the act of passing unreviewed AI content to a colleague.
+
+== Common forms ==
+
+* Content farms generated to capture search traffic and advertising revenue.
+* Viral images and videos made for engagement.
+* Automatically generated books, guides and product reviews on marketplaces.
+* Serial posts and comments that keep up an online presence.
+* Generated music uploaded in bulk to streaming platforms.
+
+== Sustainable IT analysis ==
+
+=== Energy and hardware ===
+
+Each piece of generated content cost an [[Inference|inference]], and modalities differ widely. A study by Hugging Face and Carnegie Mellon University measured that image generation uses on average more than 60 times more energy than text generation: 2.9 kWh against 0.047 kWh per 1,000 generations, with wide variation between models and image sizes<ref>[https://arxiv.org/abs/2311.16863 A. S. Luccioni, Y. Jernite and E. Strubell, "Power Hungry Processing: Watts Driving the Cost of AI Deployment?", ACM FAccT, 2024]</ref>. The study did not measure video, which chains dozens of images per second.
+
+These inferences run on GPU servers in [[Data centre|data centres]] increasingly dedicated to AI. Most of the footprint of digital technology comes from the [[Manufacturing|manufacturing]] of equipment, and needless use helps justify new capacity. Slop then adds storage, replication, indexing, network transfer and display, for content with little or no use value. When producing content costs almost nothing, people produce far more of it: a textbook [[Rebound effect|rebound effect]].
+
+=== Information pollution ===
+
+AI slop drowns reliable sources, lengthens searches and blurs the line between verified information and fabrication. Model errors and [[Hallucination|hallucinations]] spread unchecked. Models trained repeatedly on generated data degrade and lose the diversity of the original data<ref>[https://www.nature.com/articles/s41586-024-07566-y I. Shumailov et al., "AI models collapse when trained on recursively generated data", Nature, July 2024]</ref>.
+
+=== Social dimension ===
+
+Slop competes with writers and artists, often using models trained on their own work, and erodes trust in online content. People least familiar with digital tools are the most exposed to misleading content.
+
+=== Organisations ===
+
+An organisation can produce slop without meaning to: generated blog posts for search ranking, automated posts, padded documentation. Once identified as useless, such content is ROT data (redundant, obsolete, trivial) and can be deleted; left unreviewed and unowned, it adds to dark data whose content and value nobody knows.
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+A company publishes one generated article a day, each with a generated image, to improve its search ranking. After a year it has 365 articles that few people read, some with errors about its own products, all stored, backed up and served to crawlers. A sustainable approach reverses the logic: a few articles a month, written or reviewed by someone who knows the subject, existing images, and a yearly clean-up.
+
+== Acting responsibly ==
+
+* Publish generated content only to meet an identified need, after human review.
+* Prefer one short, verified piece to several generated ones.
+* Disclose the part played by AI.
+* Avoid generating images and video when existing material or text will do.
+* Use the [[RGESN]] and [[GR491]] to build these rules into service design.
+
+== See also ==
+
+* [[Slop grenade]] · [[Verification tax]] · [[Generative AI]] · [[Hallucination]] · [[Rebound effect]] · [[Digital sobriety]] · [[Data centre]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:AI slop]]

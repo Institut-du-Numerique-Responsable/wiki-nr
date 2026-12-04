@@ -40,6 +40,8 @@ Pour vérifier, il faut savoir faire. Si l’IA prend en charge l’apprentissag
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Un cabinet teste un outil d’IA pour rédiger des notes de synthèse juridiques. La rédaction passe de trois heures à dix minutes. Mais chaque note cite en moyenne douze décisions de justice, dont certaines inexistantes ou mal rapportées : la vérification prend deux heures et demie. Le gain réel est d’environ vingt minutes, pas de deux heures cinquante. Le cabinet réserve finalement l’outil à la reformulation de passages déjà vérifiés, où la relecture est rapide.
 
 == Agir dans une démarche NR ==
@@ -60,3 +62,5 @@ Un cabinet teste un outil d’IA pour rédiger des notes de synthèse juridiques
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Verification tax]]
