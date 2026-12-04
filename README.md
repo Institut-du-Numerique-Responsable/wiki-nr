@@ -23,7 +23,7 @@ Le wiki en ligne reste la référence éditoriale. Ce dépôt conserve un instan
 | Deutsch | 38 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
 | Nederlands | 15 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
 
-Instantané synchronisé avec le wiki en ligne le 17 octobre 2026, puis complété le 4 décembre 2026 par les 62 pages des lots publiés ce jour-là. Dix autres pages françaises ont changé en ligne depuis le 17 octobre et restent à resynchroniser.
+Instantané synchronisé avec le wiki en ligne le 17 octobre 2026, puis complété les 4 et 5 décembre 2026 par les 63 pages des lots publiés ces jours-là. Dix autres pages françaises ont changé en ligne depuis le 17 octobre et restent à resynchroniser.
 
 **Contribuer :** signalez une erreur, corrigez une fiche ou proposez une traduction depuis votre navigateur, sans installation. Suivez le [guide de contribution via GitHub](docs/contribuer-via-github.md).
 

@@ -6,7 +6,7 @@
 
 L’instantané `content/` correspond au wiki en ligne au 17 octobre 2026 : un nouvel export public de 500 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
-Le 4 décembre 2026, onze lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-04-shadow-ai-lien`. L’instantané contient les 62 pages qu’ils ont créées ou modifiées, dans leur version publiée. L’export public du même jour compte 547 pages. Il diffère de l’instantané sur dix pages françaises modifiées en ligne depuis le 17 octobre, hors de ces lots : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR. Elles restent à intégrer après relecture du diff. La page IA agentique, qui faisait partie de cette liste, est désormais à jour grâce au lot `2026-12-04-termes-ia`.
+Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. L’export public du même jour compte 547 pages. Il diffère de l’instantané sur dix pages françaises modifiées en ligne depuis le 17 octobre, hors de ces lots : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR. Elles restent à intégrer après relecture du diff. La page IA agentique, qui faisait partie de cette liste, est désormais à jour grâce au lot `2026-12-04-termes-ia`.
 
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
@@ -43,6 +43,8 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-04-termes-ia` | Huit termes de l’IA générative et agentique, redirections et liens (FR) | publié |
 | `2026-12-04-shadow-ai-dark-data` | Shadow AI : distinction entre shadow data et dark data (FR) | publié |
 | `2026-12-04-shadow-ai-lien` | Shadow AI : lien vers Agent sprawl (FR) | publié |
+| `2026-12-04-ganr` | Guide des Achats Numériques Responsables repris (FR) | publié |
+| `2026-12-05-ganr-clausier` | Guide des Achats Numériques Responsables : lien vers le clausier de l’INR (FR) | publié |
 
 Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 4 décembre 2026.
 
