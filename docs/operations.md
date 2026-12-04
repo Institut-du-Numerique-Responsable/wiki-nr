@@ -1,14 +1,16 @@
 # État et exploitation
 
-État du 17 octobre 2026.
+État du 4 décembre 2026.
 
 ## État des contenus
 
 L’instantané `content/` correspond au wiki en ligne au 17 octobre 2026 : un nouvel export public de 500 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
+Le 4 décembre 2026, onze lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-04-shadow-ai-lien`. L’instantané contient les 62 pages qu’ils ont créées ou modifiées, dans leur version publiée. L’export public du même jour compte 547 pages. Il diffère de l’instantané sur dix pages françaises modifiées en ligne depuis le 17 octobre, hors de ces lots : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR. Elles restent à intégrer après relecture du diff. La page IA agentique, qui faisait partie de cette liste, est désormais à jour grâce au lot `2026-12-04-termes-ia`.
+
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
-| Français | 207 | 102 | 309 |
+| Français | 237 | 119 | 356 |
 | English | 69 | 7 | 76 |
 | Español | 54 | 1 | 55 |
 | Deutsch | 38 | 5 | 43 |
@@ -30,8 +32,19 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-09-11-language-links` | 19 corrections de liens multilingues | publié |
 | `2026-10-09-en-es` | Agentic AI, IA agéntica, GHG Protocol, Shadow AI, Low tech | publié |
 | `2026-10-17-language-links` | Liens de langue réciproques sur 52 pages (25 groupes FR/EN/ES/DE) | publié |
+| `2026-12-04-tic` | Fiche TIC enrichie et nouvelle fiche Jihad butlérien (FR) | publié |
+| `2026-12-04-quantique` | Calcul quantique : 30 pages sur l’énergie, la pertinence et la cybersécurité (FR) | publié |
+| `2026-12-04-dark-data` | Fiche Dark Data reprise : distinction avec les données ROT et de mauvaise qualité (FR) | publié |
+| `2026-12-04-charte-nr` | Charte Numérique Responsable complétée et traduite (FR, EN, ES, DE, NL) | publié |
+| `2026-12-04-neuro` | Neurotechnologies et augmentation humaine (FR) | publié |
+| `2026-12-04-6g` | Nouvelle fiche 6G et lien depuis la fiche 5G (FR) | publié |
+| `2026-12-04-cyber` | Cybersécurité : regard numérique responsable, synergies et divergences (FR) | publié |
+| `2026-12-04-shadow-ai` | Fiche Shadow AI enrichie (FR) | publié |
+| `2026-12-04-termes-ia` | Huit termes de l’IA générative et agentique, redirections et liens (FR) | publié |
+| `2026-12-04-shadow-ai-dark-data` | Shadow AI : distinction entre shadow data et dark data (FR) | publié |
+| `2026-12-04-shadow-ai-lien` | Shadow AI : lien vers Agent sprawl (FR) | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 17 octobre 2026.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 4 décembre 2026.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 
