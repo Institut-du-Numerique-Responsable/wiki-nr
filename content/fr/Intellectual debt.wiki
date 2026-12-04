@@ -41,6 +41,8 @@ On optimise mal ce qu’on ne comprend pas. Faute de savoir quelles données ou 
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Un organisme utilise depuis plusieurs années un modèle qui classe les dossiers à traiter en priorité. Les résultats semblaient bons ; personne ne sait sur quelles variables il s’appuie. Lorsque le formulaire de demande change, la qualité du tri se dégrade sans alerte, et des dossiers urgents attendent des semaines. L’analyse montre que le modèle s’appuyait surtout sur la longueur des réponses libres. Une règle explicite, fondée sur trois critères documentés, donne des résultats comparables et peut être contrôlée et expliquée aux usagers.
 
 == Agir dans une démarche NR ==
@@ -61,3 +63,5 @@ Un organisme utilise depuis plusieurs années un modèle qui classe les dossiers
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Intellectual debt]]

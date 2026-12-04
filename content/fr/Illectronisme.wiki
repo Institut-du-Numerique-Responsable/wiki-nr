@@ -1,4 +1,48 @@
-La notion d’« illectronisme » est une contraction entre illettrisme et électronique. Le néologisme transpose la notion d’illettrisme dans le domaine de l’information électronique. La définition du concept a été donnée par Elisabeth Noël, de l’[https://www.enssib.fr École Nationale Supérieure des Sciences de l’Information et des Bibliothèques] : l’illectronisme correspond à « un manque de connaissance des clés nécessaires à l’utilisation des ressources numériques ». « C’est le fait de ne pas maîtriser les outils numériques », selon Hervé Fernandez, directeur de l’[http://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme], « les personnes peuvent savoir lire, écrire, mais bloquent devant un ordinateur ».
+== Définition ==
+La notion d’« illectronisme » est une contraction entre illettrisme et électronique. Le néologisme transpose l’illettrisme au domaine de l’information électronique.
 
+Elisabeth Noël, de l’[https://www.enssib.fr École Nationale Supérieure des Sciences de l’Information et des Bibliothèques], en a donné la définition : l’illectronisme correspond à « un manque de connaissance des clés nécessaires à l’utilisation des ressources numériques ». « C’est le fait de ne pas maîtriser les outils numériques », selon Hervé Fernandez, directeur de l’[http://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme], « les personnes peuvent savoir lire, écrire, mais bloquent devant un ordinateur »<ref>[https://www.senat.fr/presse/cp20200519a.html Communiqué de presse], Sénat, 19 mai 2020.</ref>.
 
-Sources : [https://www.senat.fr/presse/cp20200519a.html Senat]
+=== Définition statistique ===
+L’Insee considère qu’une personne est en situation d’illectronisme lorsqu’elle n’a pas utilisé Internet au cours des trois derniers mois, ou lorsqu’elle l’utilise sans disposer des compétences numériques de base<ref name="insee2023">[https://insee.fr/fr/statistiques/7633654 « 15 % de la population est en situation d’illectronisme en 2021 »], ''Insee Première'' n° 1953, juin 2023.</ref>. L’Insee tire cette mesure de son enquête « Technologies de l’information et de la communication » ([[TIC]]) auprès des ménages, harmonisée au niveau européen.
+
+== Ampleur en France ==
+* En 2021, '''15,4 %''' des personnes de 15 ans ou plus vivant en France sont en situation d’illectronisme : 13,9 % n’ont pas utilisé Internet dans les trois derniers mois et 1,5 % l’utilisent sans les compétences de base<ref name="insee2023" />.
+* En 2023, la part atteint '''15,7 %''' des personnes de 15 ans ou plus<ref name="insee2025">[https://www.insee.fr/fr/statistiques/8616801 « Compétences numériques de la population »], ''Insee Références'', octobre 2025.</ref>.
+* L’âge est le premier facteur : en 2021, 62 % des 75 ans ou plus sont concernés, contre 2 % des 15-24 ans<ref name="insee2023" />. Le diplôme et les revenus pèsent ensuite.
+
+Le Crédoc réalise chaque année le [https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique] pour l’[[Arcep]], le Conseil général de l’économie et l’Agence nationale de la cohésion des territoires (ANCT). L’édition 2025 place le manque de maîtrise en tête des freins aux usages numériques<ref>[https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique, édition 2025], Arcep, CGE, ANCT, Crédoc, mars 2025. Données ouvertes sur [https://www.data.gouv.fr/fr/datasets/barometre-du-numerique/ data.gouv.fr].</ref>.
+
+== Conséquences ==
+L’illectronisme est une cause majeure de la [[Fracture Numérique|fracture numérique]]. Quand l’administration dématérialise ses démarches, une personne en situation d’illectronisme peut renoncer à ses droits. Dans son rapport de 2022, le Défenseur des droits constate que la dématérialisation bloque toujours l’accès aux services publics, en premier lieu pour les personnes âgées, peu diplômées, en situation de handicap ou en difficulté avec l’écrit<ref>[https://www.vie-publique.fr/files/rapport/pdf/283832.pdf « Dématérialisation des services publics : trois ans après, où en est-on ? »], Défenseur des droits, février 2022.</ref>.
+
+== Politiques publiques ==
+En 2020, la mission d’information du Sénat sur la lutte contre l’illectronisme et pour l’inclusion numérique a formulé 45 propositions. Elle demandait de faire de l’inclusion numérique une priorité nationale, dotée d’un fonds d’un milliard d’euros<ref>[https://www.senat.fr/presse/cp20200918b.html Rapport d’information n° 711 (2019-2020)], mission d’information « Lutte contre l’illectronisme et pour l’inclusion numérique », Sénat, septembre 2020.</ref>.
+
+L’État agit par l’ANCT, les espaces France Services, les conseillers numériques et l’[https://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] (ANLCI). Les associations de médiation numérique complètent ce dispositif.
+
+== Dans le cadre du numérique responsable ==
+Le [[Numérique Responsable|numérique responsable]] agit sur l’illectronisme par son volet social ([[IT for Human]]) :
+* concevoir des services simples et [[Accessibilité Numérique|accessibles]] ([[RGAA]]), qui demandent peu de compétences ;
+* garder des alternatives non numériques aux démarches en ligne ;
+* financer la formation et la médiation numérique au service de l’[[Inclusion|inclusion]].
+
+Les collectivités repèrent les territoires les plus exposés à l’illectronisme grâce à l’[[Fragilité Numérique|indice de fragilité numérique]].
+
+== Voir aussi ==
+
+=== Références ===
+<references />
+
+=== Articles connexes ===
+* [[Fracture Numérique|Fracture numérique]]
+* [[Fragilité Numérique|Fragilité numérique]]
+* [[Inclusion]]
+* [[Accessibilité Numérique|Accessibilité numérique]]
+
+=== Liens externes ===
+* [https://insee.fr/fr/statistiques/7633654 Insee Première n° 1953 : l’illectronisme en 2021]
+* [https://www.insee.fr/fr/statistiques/8616801 Insee Références : compétences numériques de la population (2025)]
+* [https://www.senat.fr/presse/cp20200918b.html Sénat : mission d’information sur l’illectronisme (2020)]
+
+[[Catégorie:Concepts]]

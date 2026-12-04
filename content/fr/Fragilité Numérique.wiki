@@ -1,3 +1,46 @@
-La fragilité numérique est un indice identifié sur des critères liés à l’[[Accessibilité Numérique|accès au numérique]] et sur le niveau de compétences de chacune et chacun.
+== Définition ==
+La fragilité numérique désigne le risque, pour une personne ou un territoire, d'être mis à l'écart des usages numériques. Un indice la mesure à partir de critères liés à l'[[Accessibilité Numérique|accès au numérique]] et sur le niveau de compétences de chacune et chacun<ref name="inr">[https://institutnr.org/indice-national-de-fragilite-numerique Indice National de Fragilité Numérique], Institut du Numérique Responsable.</ref>.
 
-[https://institutnr.org/indice-national-de-fragilite-numerique Indice National de Fragilité Numérique - INR]
+La fragilité numérique objective la [[Fracture Numérique|fracture numérique]] : elle exprime une probabilité de difficulté, calculée à partir de données statistiques. Les collectivités et les acteurs de la médiation s'en servent pour choisir les zones où concentrer l'effort d'[[Inclusion|inclusion numérique]].
+
+== Indice National de Fragilité Numérique ==
+L'[[Institut du Numérique Responsable]] a conçu l'Indice National de Fragilité Numérique avec l'Agence nouvelle des solidarités actives (ANSA) et la coopérative [https://lamednum.coop La MedNum]. La Communauté d'agglomération de La Rochelle a coordonné le projet et La Rochelle Université en a assuré le développement technique. L'IncubO du SGAR Occitanie a accueilli les travaux, financés par le Fonds de transformation de l'action publique<ref name="inr" />.
+
+L'indice s'appuie sur des données publiques de l'Insee et de [https://www.data.gouv.fr data.gouv.fr] ([[Open Data|données ouvertes]]) et attribue un score à chaque territoire. La MedNum en diffuse une cartographie en accès libre sur [https://fragilite-numerique.fr fragilite-numerique.fr].
+
+=== Quatre dimensions ===
+Les déclinaisons locales de l'indice (métropole de Lyon, Eurométropole de Strasbourg, Angers…) s'organisent autour de quatre dimensions<ref name="lyon">[https://www.urbalyon.org/sites/default/storage_files/productions/2025-12/Indice%20de%20fragilit%C3%A9%20num%C3%A9rique%20de%20la%20m%C3%A9tropole%20de%20Lyon%20-%202025.pdf Indice de fragilité numérique de la métropole de Lyon], UrbaLyon, 2025.</ref><ref>[https://www.sig.strasbourg.eu/cartotheque/indice_de_risque_de_fragilite_numerique/fiche_indicateur_fragilite_numerique.pdf Fiche indicateur : indice de risque de fragilité numérique], Eurométropole de Strasbourg.</ref> :
+* '''Accéder aux interfaces numériques''' : disposer d'un équipement ([[Terminal|terminal]], [[Smartphone|smartphone]]) et d'une connexion. Les indicateurs portent sur les revenus et les conditions de logement.
+* '''Accéder à l'information''' : savoir où trouver l'information et l'aide utiles.
+* '''Avoir des compétences administratives''' : pouvoir mener seul ses démarches en ligne ([[Service numérique|services numériques]] publics).
+* '''Avoir des compétences numériques''' : savoir utiliser les outils. Les indicateurs retiennent l'âge et le niveau de diplôme, les deux premiers facteurs de l'[[Illectronisme|illectronisme]].
+
+La méthode découpe chaque variable en déciles, attribue un score à chaque IRIS (îlot statistique de l'Insee), puis additionne les scores<ref name="lyon" />.
+
+=== Limites ===
+L'indice produit des '''projections de risque'''<ref name="lyon" />. Il s'appuie sur des recensements anciens de plusieurs années et sur des indicateurs indirects (revenus, âge, diplôme). Les collectivités le croisent avec des enquêtes de terrain et avec le retour des médiateurs numériques.
+
+== Dans le cadre du numérique responsable ==
+Réduire la fragilité numérique relève du volet social du [[Numérique Responsable|numérique responsable]] ([[IT for Human]]). Les concepteurs de services et les organisations disposent de quatre leviers :
+* concevoir des services [[Accessibilité Numérique|accessibles]], conformes au [[RGAA]] et aux [[WCAG]] ;
+* pratiquer l'[[Ecoconception|écoconception]] ([[RGESN]]) pour que les services restent utilisables sur des appareils anciens et avec une connexion faible ;
+* allonger la durée de vie des équipements et faciliter l'accès à du matériel abordable par le [[Réemploi|réemploi]] et le [[Reconditionnement|reconditionnement]] et lutter contre l'[[Obsolescence Programmée|obsolescence]] ;
+* conserver des alternatives non numériques (accueil physique, téléphone) aux démarches en ligne.
+
+== Voir aussi ==
+
+=== Références ===
+<references />
+
+=== Articles connexes ===
+* [[Fracture Numérique|Fracture numérique]]
+* [[Illectronisme]]
+* [[Inclusion]]
+* [[Accessibilité Numérique|Accessibilité numérique]]
+* [[Numérique Responsable|Numérique responsable]]
+
+=== Liens externes ===
+* [https://institutnr.org/indice-national-de-fragilite-numerique Indice National de Fragilité Numérique - INR]
+* [https://fragilite-numerique.fr Cartographie de la fragilité numérique - La MedNum]
+
+[[Catégorie:Concepts]]

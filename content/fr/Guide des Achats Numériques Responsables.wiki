@@ -121,3 +121,5 @@ Le guide aborde peu l’accessibilité. Une démarche complète ajoute des exige
 * [https://institutnr.org/clausier-numerique-ecoresponsable Clausier numérique responsable, sur le site de l’INR]
 
 [[Catégorie:Référentiels et méthodes]]
+
+[[en:Sustainable IT Purchasing Guide]]

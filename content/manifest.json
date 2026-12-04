@@ -532,10 +532,10 @@
     "title": "Biais algorithmique",
     "pageid": 210,
     "namespace": 0,
-    "revision": 916,
-    "timestamp": "2026-10-17T20:52:42Z",
+    "revision": 944,
+    "timestamp": "2026-11-12T21:55:09Z",
     "file": "fr/Biais algorithmique.wiki",
-    "sha256": "eac3f736dacedf9ef121f0112a3351f08b26c1b77d9104e7675abd4d31a67fda",
+    "sha256": "405fb3232274f6e5adeecd5f33d9cb4671d48915c4177b42e0efa6310a95244c",
     "url": "https://fr.wiki.isit-europe.org/nr/Biais_algorithmique"
   },
   {
@@ -587,10 +587,10 @@
     "title": "Bring Your Own Device",
     "pageid": 20,
     "namespace": 0,
-    "revision": 809,
-    "timestamp": "2026-08-06T06:35:59Z",
+    "revision": 946,
+    "timestamp": "2026-11-12T22:04:06Z",
     "file": "fr/Bring Your Own Device.wiki",
-    "sha256": "e2de0443132b5cf87aa0b47d1b3aec21ae49b5c865eeca5560817529b4fb7b68",
+    "sha256": "692c64246f376381e334288981ebfece6c87aa5deb56eb116887d75dc9bed7be",
     "url": "https://fr.wiki.isit-europe.org/nr/Bring_Your_Own_Device"
   },
   {
@@ -1698,10 +1698,10 @@
     "title": "Fragilité Numérique",
     "pageid": 60,
     "namespace": 0,
-    "revision": 387,
-    "timestamp": "2022-09-29T09:59:28Z",
+    "revision": 942,
+    "timestamp": "2026-11-12T21:51:35Z",
     "file": "fr/Fragilité Numérique.wiki",
-    "sha256": "f289ef5e01c7bf2b614392e73f62386ab3b6b92e4dda85f9c9e0a848ba3f5561",
+    "sha256": "6a45aedef3267f5e9a4d17880bf771ea7890bfab8cf53c7f65627a8806843ee7",
     "url": "https://fr.wiki.isit-europe.org/nr/Fragilit%C3%A9_Num%C3%A9rique"
   },
   {
@@ -1874,10 +1874,10 @@
     "title": "Guide des Achats Numériques Responsables",
     "pageid": 64,
     "namespace": 0,
-    "revision": 1016,
-    "timestamp": "2026-12-04T23:21:50Z",
+    "revision": 1021,
+    "timestamp": "2026-12-04T23:31:34Z",
     "file": "fr/Guide des Achats Numériques Responsables.wiki",
-    "sha256": "e81a0acf22af43da13034fdbaf492e9ccc211d43a67e3a1a6dc7a189502eb615",
+    "sha256": "36cb1ec008c59854ff655bb5c5d759bae6f7fefc6a83437352f08c63d92091d1",
     "url": "https://fr.wiki.isit-europe.org/nr/Guide_des_Achats_Num%C3%A9riques_Responsables"
   },
   {
@@ -1918,10 +1918,10 @@
     "title": "IA Responsable",
     "pageid": 185,
     "namespace": 0,
-    "revision": 840,
-    "timestamp": "2026-08-06T18:33:17Z",
+    "revision": 948,
+    "timestamp": "2026-11-12T22:13:00Z",
     "file": "fr/IA Responsable.wiki",
-    "sha256": "78d68078ae69bac03c6fc337383adb050b7e4c07c69aa5e6ba7c0c8c1dc4bb7c",
+    "sha256": "de5c1e1676166966561707a9b7435321545b0aad4bf84f842e1a861c5c9d13fd",
     "url": "https://fr.wiki.isit-europe.org/nr/IA_Responsable"
   },
   {
@@ -1940,10 +1940,10 @@
     "title": "IA générative",
     "pageid": 217,
     "namespace": 0,
-    "revision": 923,
-    "timestamp": "2026-10-17T20:52:47Z",
+    "revision": 950,
+    "timestamp": "2026-11-12T22:18:23Z",
     "file": "fr/IA générative.wiki",
-    "sha256": "478013c4d3b6a7f01ef9611df88030e27ede30a98db1a5dafee7666ace42e405",
+    "sha256": "60af2e8a34ae59c2e34b7e0656e645befb337c08ab6d3cea636a7bf66cb5b2b7",
     "url": "https://fr.wiki.isit-europe.org/nr/IA_g%C3%A9n%C3%A9rative"
   },
   {
@@ -1973,10 +1973,10 @@
     "title": "ISO 14064",
     "pageid": 199,
     "namespace": 0,
-    "revision": 927,
-    "timestamp": "2026-10-17T20:52:49Z",
+    "revision": 952,
+    "timestamp": "2026-11-12T22:24:08Z",
     "file": "fr/ISO 14064.wiki",
-    "sha256": "deb6f207c9137137676d670de2a1ff97fb878caa58a80bc12a6f02d416bfe3e1",
+    "sha256": "f75add79d3902b8fe509e10c21062d2c2a3fb1e303faed77ef60f001428f5640",
     "url": "https://fr.wiki.isit-europe.org/nr/ISO_14064"
   },
   {
@@ -2028,10 +2028,10 @@
     "title": "Illectronisme",
     "pageid": 69,
     "namespace": 0,
-    "revision": 140,
-    "timestamp": "2022-09-06T15:17:59Z",
+    "revision": 943,
+    "timestamp": "2026-11-12T21:51:35Z",
     "file": "fr/Illectronisme.wiki",
-    "sha256": "511179c9da1815dc9c1a64c88ebef743dc3417606665e16654a2d55fe3e77d53",
+    "sha256": "9716df26912af08de8a04b303e66a5f98a66bb684d6276ef3fdba1d5187be9c5",
     "url": "https://fr.wiki.isit-europe.org/nr/Illectronisme"
   },
   {
@@ -2292,10 +2292,10 @@
     "title": "Modèle d'intelligence artificielle",
     "pageid": 219,
     "namespace": 0,
-    "revision": 901,
-    "timestamp": "2026-09-11T18:48:48Z",
+    "revision": 951,
+    "timestamp": "2026-11-12T22:20:35Z",
     "file": "fr/Modèle d'intelligence artificielle.wiki",
-    "sha256": "7e6d17cc80ef02d1da7616114c9e68698dade0d2c164d9e66e2fd06a18bddabc",
+    "sha256": "4d0ae64400d05e865af13cd57a2057f074c1013d7c4d2401594cac07a12a2672",
     "url": "https://fr.wiki.isit-europe.org/nr/Mod%C3%A8le_d%27intelligence_artificielle"
   },
   {
@@ -2501,10 +2501,10 @@
     "title": "Prompt injection",
     "pageid": 220,
     "namespace": 0,
-    "revision": 933,
-    "timestamp": "2026-10-17T20:52:52Z",
+    "revision": 945,
+    "timestamp": "2026-11-12T21:58:33Z",
     "file": "fr/Prompt injection.wiki",
-    "sha256": "aecd1637b080efd391645a30cc513445ea7466d4ad2133e64649b79acaa71793",
+    "sha256": "3b61bea90e553112e0fc539b7c81f6aaacd36a7253e97950f37a9ea0a9f3910f",
     "url": "https://fr.wiki.isit-europe.org/nr/Prompt_injection"
   },
   {
@@ -3249,10 +3249,10 @@
     "title": "WeNR",
     "pageid": 187,
     "namespace": 0,
-    "revision": 826,
-    "timestamp": "2026-08-06T18:22:48Z",
+    "revision": 953,
+    "timestamp": "2026-11-12T22:27:19Z",
     "file": "fr/WeNR.wiki",
-    "sha256": "c60e025e6a3047aa403bab19ccf80ae5c684028f16f6c46eb9b65850ef18875e",
+    "sha256": "0d066b9458f6f411c30e25d60b871e9f373d7eac0fd4a553d1e7e096be713d21",
     "url": "https://fr.wiki.isit-europe.org/nr/WeNR"
   },
   {
@@ -3766,10 +3766,10 @@
     "title": "6G",
     "pageid": 355,
     "namespace": 0,
-    "revision": 992,
-    "timestamp": "2026-12-04T22:02:39Z",
+    "revision": 1017,
+    "timestamp": "2026-12-04T23:31:32Z",
     "file": "fr/6G.wiki",
-    "sha256": "edbe3bcc6b21bbd0ece8ce330fefd9e0f36bd87b094c8f308e35fc0eaf9bab74",
+    "sha256": "0e14b6df475903d33330acdab9f08304d808c280114eaae1c211c0468c6568d6",
     "url": "https://fr.wiki.isit-europe.org/nr/6G"
   },
   {
@@ -3777,10 +3777,10 @@
     "title": "AI slop",
     "pageid": 356,
     "namespace": 0,
-    "revision": 996,
-    "timestamp": "2026-12-04T22:14:11Z",
+    "revision": 1018,
+    "timestamp": "2026-12-04T23:31:33Z",
     "file": "fr/AI slop.wiki",
-    "sha256": "2f494982ad0bdecc95e7ec5a227a9ab091df16d1b2e5dd09cd05ac1aa99c0a9b",
+    "sha256": "6f9005aa873a85c136adaf2fada0ea7d04d9ff45d1998debe2ce45010c8db469",
     "url": "https://fr.wiki.isit-europe.org/nr/AI_slop"
   },
   {
@@ -3788,10 +3788,10 @@
     "title": "Agent sprawl",
     "pageid": 357,
     "namespace": 0,
-    "revision": 997,
-    "timestamp": "2026-12-04T22:14:12Z",
+    "revision": 1019,
+    "timestamp": "2026-12-04T23:31:33Z",
     "file": "fr/Agent sprawl.wiki",
-    "sha256": "6ef5fd7902a862081541012750ca6b44b48a22bbac7a1dd1ef9a6faa72bc8d77",
+    "sha256": "d9792184649054b4336ff0a246557d3c52f4e78f4901a113d4576fbde78321ef",
     "url": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
   },
   {
@@ -3799,10 +3799,10 @@
     "title": "Cognitive surrender",
     "pageid": 358,
     "namespace": 0,
-    "revision": 998,
-    "timestamp": "2026-12-04T22:14:12Z",
+    "revision": 1020,
+    "timestamp": "2026-12-04T23:31:33Z",
     "file": "fr/Cognitive surrender.wiki",
-    "sha256": "27965645c538ae2f326e5c61555b8ff802e893534a1abc8090217663e242c93d",
+    "sha256": "2abe40fe1a4ad43ac35a88aadc1c785154e588ac9b51b86f63d5e64da671f1be",
     "url": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
   },
   {
@@ -3832,10 +3832,10 @@
     "title": "Harness engineering",
     "pageid": 361,
     "namespace": 0,
-    "revision": 1002,
-    "timestamp": "2026-12-04T22:14:13Z",
+    "revision": 1022,
+    "timestamp": "2026-12-04T23:31:34Z",
     "file": "fr/Harness engineering.wiki",
-    "sha256": "cd2860574f0555ef737aceed3e6ca7dec53ea21c6122c1de2cff51014b3d5440",
+    "sha256": "de76615bfc599ceeff3c078d08eddc83bcbe44c9159e4d6aa662fd41685a2df3",
     "url": "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
   },
   {
@@ -3843,10 +3843,10 @@
     "title": "Intellectual debt",
     "pageid": 362,
     "namespace": 0,
-    "revision": 1005,
-    "timestamp": "2026-12-04T22:14:14Z",
+    "revision": 1023,
+    "timestamp": "2026-12-04T23:31:34Z",
     "file": "fr/Intellectual debt.wiki",
-    "sha256": "67ef43dd1e94358ae7e7bc375af3fadf305542c89fc383f87e6923c424833b1e",
+    "sha256": "093c8331927b1ed93c47582fe77af0f81cefab11ade4c63635cda50cc9e6fd2b",
     "url": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
   },
   {
@@ -3865,10 +3865,10 @@
     "title": "Prompt debt",
     "pageid": 364,
     "namespace": 0,
-    "revision": 1007,
-    "timestamp": "2026-12-04T22:14:15Z",
+    "revision": 1024,
+    "timestamp": "2026-12-04T23:31:35Z",
     "file": "fr/Prompt debt.wiki",
-    "sha256": "91114fdb9072be461512c25388e6ed1bd41e25395ebcda29ecfa6b6619a69137",
+    "sha256": "9dc48250644d89ad03ad697e119835312a480dbd3cbffc276148f894d995b44c",
     "url": "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
   },
   {
@@ -3887,10 +3887,10 @@
     "title": "Slop grenade",
     "pageid": 366,
     "namespace": 0,
-    "revision": 1010,
-    "timestamp": "2026-12-04T22:14:16Z",
+    "revision": 1025,
+    "timestamp": "2026-12-04T23:31:35Z",
     "file": "fr/Slop grenade.wiki",
-    "sha256": "afeebe6fcdefc57b0b2ca739a80039e80275a45aa2c1ead71aac8a599e908ecf",
+    "sha256": "bc1010d42e43200317a8166be53fd7f4a7788c361ccda63f5173926d5a42632b",
     "url": "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
   },
   {
@@ -3909,10 +3909,10 @@
     "title": "Verification tax",
     "pageid": 368,
     "namespace": 0,
-    "revision": 1012,
-    "timestamp": "2026-12-04T22:14:17Z",
+    "revision": 1026,
+    "timestamp": "2026-12-04T23:31:36Z",
     "file": "fr/Verification tax.wiki",
-    "sha256": "9a32ec9b696316818d7c1f24c19cd95cb8f3f99c905f27973ddb8eee0b27cf4f",
+    "sha256": "88793503f681d3ae702721a9c748532d0e96cb0f403e6e5c285bb6d9f8bb75a0",
     "url": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
   },
   {
@@ -4750,6 +4750,105 @@
     "file": "en/Category-Regulation.wiki",
     "sha256": "13b0c5f79fa91d14ed3172d8928f6db80287598db3041a98f404dd9e0ed83dc8",
     "url": "https://en.wiki.isit-europe.org/nr/Category%3ARegulation"
+  },
+  {
+    "language": "en",
+    "title": "AI slop",
+    "pageid": 83,
+    "namespace": 0,
+    "revision": 202,
+    "timestamp": "2026-12-04T23:31:36Z",
+    "file": "en/AI slop.wiki",
+    "sha256": "818b81f42a233e3ee00f798f064f218cffaf1ab4cb1c82c8640fae2b96d0faa8",
+    "url": "https://en.wiki.isit-europe.org/nr/AI_slop"
+  },
+  {
+    "language": "en",
+    "title": "Agent sprawl",
+    "pageid": 84,
+    "namespace": 0,
+    "revision": 203,
+    "timestamp": "2026-12-04T23:31:36Z",
+    "file": "en/Agent sprawl.wiki",
+    "sha256": "44db95e137b26830d0521d3be87926fa755e410c5103ba8a32ef194be39f6564",
+    "url": "https://en.wiki.isit-europe.org/nr/Agent_sprawl"
+  },
+  {
+    "language": "en",
+    "title": "Cognitive surrender",
+    "pageid": 85,
+    "namespace": 0,
+    "revision": 204,
+    "timestamp": "2026-12-04T23:31:37Z",
+    "file": "en/Cognitive surrender.wiki",
+    "sha256": "1b150e7b697e6ee944a2ab479754a548647c11ac60a90fca768ecc2b949130ab",
+    "url": "https://en.wiki.isit-europe.org/nr/Cognitive_surrender"
+  },
+  {
+    "language": "en",
+    "title": "Harness engineering",
+    "pageid": 86,
+    "namespace": 0,
+    "revision": 205,
+    "timestamp": "2026-12-04T23:31:37Z",
+    "file": "en/Harness engineering.wiki",
+    "sha256": "796821a3b57128b6eae1f11cc12bc236e0d19eac4e0b204fe32f8f413d3245ee",
+    "url": "https://en.wiki.isit-europe.org/nr/Harness_engineering"
+  },
+  {
+    "language": "en",
+    "title": "Intellectual debt",
+    "pageid": 87,
+    "namespace": 0,
+    "revision": 206,
+    "timestamp": "2026-12-04T23:31:37Z",
+    "file": "en/Intellectual debt.wiki",
+    "sha256": "16f139cbe932a7187aa0dce8aa38608694eec73400cfb22684b4cca4c94b3d46",
+    "url": "https://en.wiki.isit-europe.org/nr/Intellectual_debt"
+  },
+  {
+    "language": "en",
+    "title": "Prompt debt",
+    "pageid": 88,
+    "namespace": 0,
+    "revision": 207,
+    "timestamp": "2026-12-04T23:31:38Z",
+    "file": "en/Prompt debt.wiki",
+    "sha256": "051bd3865c88b554cfe26a7d3e58c3540eb4d083ca0ff566f1ba32dade7958e7",
+    "url": "https://en.wiki.isit-europe.org/nr/Prompt_debt"
+  },
+  {
+    "language": "en",
+    "title": "Slop grenade",
+    "pageid": 89,
+    "namespace": 0,
+    "revision": 208,
+    "timestamp": "2026-12-04T23:31:38Z",
+    "file": "en/Slop grenade.wiki",
+    "sha256": "20700e70c06aa85df6160c89435cd24f01d5517cb6f52579b9ed5bd9afe4b96c",
+    "url": "https://en.wiki.isit-europe.org/nr/Slop_grenade"
+  },
+  {
+    "language": "en",
+    "title": "Sustainable IT Purchasing Guide",
+    "pageid": 90,
+    "namespace": 0,
+    "revision": 209,
+    "timestamp": "2026-12-04T23:31:38Z",
+    "file": "en/Sustainable IT Purchasing Guide.wiki",
+    "sha256": "82e181f17b57b1b7e6810f5e09be8bf5f01e5df7817631db5f7949fbe158adb1",
+    "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Purchasing_Guide"
+  },
+  {
+    "language": "en",
+    "title": "Verification tax",
+    "pageid": 91,
+    "namespace": 0,
+    "revision": 210,
+    "timestamp": "2026-12-04T23:31:39Z",
+    "file": "en/Verification tax.wiki",
+    "sha256": "42bd26b23239c45b05fb02b7d7cadbfd965e1be1557cb3eff940d9468d9059dc",
+    "url": "https://en.wiki.isit-europe.org/nr/Verification_tax"
   },
   {
     "language": "es",

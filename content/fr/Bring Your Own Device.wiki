@@ -1,49 +1,89 @@
 == Définition ==
-'''BYOD''' est l'acronyme de '''B'''ring '''Y'''our '''O'''wn '''D'''evice. Cette pratique consistant à utiliser ses équipements personnels ([[smartphone]], ordinateur portable, tablette etc.) dans un contexte professionnel. Ce terme peut être mis en opposition au [[Corporate Owned, Personally Enabled|COPE.]] 
+'''BYOD''' est l'acronyme de '''B'''ring '''Y'''our '''O'''wn '''D'''evice (« apportez votre équipement personnel », parfois traduit par AVEC, « apportez votre équipement personnel de communication »). Cette pratique consiste à utiliser ses équipements personnels ([[Smartphone|smartphone]], ordinateur portable, tablette…) dans un contexte professionnel, avec l'accord de l'employeur.
 
-== Dans le cadre du numérique responsable ==
-Dans le cadre de cette pratique, l'employeur permet à l'employé d'utiliser son équipement électronique pour remplir sa mission professionnelle. La pratique présente deux avantages apparents : elle limite la multiplication des terminaux et tend à allonger leur durée de vie. Un terminal choisi par son utilisateur répond mieux à ses attentes, et il en prend davantage soin. Le BYOD soulève toutefois des questions en termes de mise en place de possibles inégalités sociales, mais également sur le droit à la déconnexion avec l'équilibre entre vie privée et vie professionnelle qui peut en souffrir.
+Le BYOD s'oppose aux modèles où l'employeur fournit l'équipement : [[Choose Your Own Device|CYOD]], [[Corporate Owned, Personally Enabled|COPE]] et COBO (''Corporate Owned, Business Only'').
 
-== Comparaison des trois modèles ==
+== Comparaison des modèles ==
 
 {| class="wikitable"
-! Modèle !! Propriété !! Choix de l’équipement !! Effet sur le nombre de terminaux
+! Modèle !! Propriété !! Choix de l’équipement !! Usage personnel autorisé !! Nombre de terminaux par salarié
 |-
-| '''BYOD''' || salarié || salarié || réduit, un seul terminal pour les deux usages
+| '''BYOD''' || salarié || salarié || oui || un seul, pour les deux usages
 |-
-| '''[[Choose_Your_Own_Device|CYOD]]''' || employeur || salarié, dans un catalogue || neutre
+| '''[[Choose_Your_Own_Device|CYOD]]''' || employeur || salarié, dans un catalogue || selon la politique || un ou deux
 |-
-| '''[[Corporate_Owned,_Personally_Enabled|COPE]]''' || employeur || employeur || augmente, terminaux personnels et professionnels distincts
+| '''[[Corporate_Owned,_Personally_Enabled|COPE]]''' || employeur || employeur || oui || un seul, pour les deux usages
+|-
+| '''COBO''' || employeur || employeur || non || deux : un professionnel, un personnel
 |}
 
-== Ce que le BYOD change réellement ==
+La mutualisation d'un terminal pour les deux usages n'est donc pas propre au BYOD : le COPE l'obtient aussi, l'employeur gardant la maîtrise de l'équipement.
 
-L’argument environnemental du BYOD tient à la mutualisation : un terminal au lieu de deux. Il se vérifie à deux conditions.
+== Intérêts au regard du numérique responsable ==
 
-'''La durée d’usage doit augmenter, pas diminuer.''' Un salarié qui renouvelle son téléphone personnel tous les deux ans annule le bénéfice d’avoir évité un second appareil. Le gain vient de l’allongement de la durée de vie, pas du seul comptage des terminaux.
+; Moins de terminaux à fabriquer
+: Les [[Terminal|terminaux]] concentrent l'essentiel de l'impact environnemental du numérique en France, et leur [[Fabrication|fabrication]] en est la première cause. L'étude ADEME-[[Arcep]] de 2022 attribue aux terminaux 79 % de l'[[Empreinte Carbone|empreinte carbone]] du numérique et à la phase de fabrication 78 % (données 2020)<ref name="ademe">[https://www.arcep.fr/actualites/les-communiques-de-presse/detail/n/environnement-190122.html Évaluation de l'impact environnemental du numérique en France], ADEME et Arcep, janvier 2022.</ref>. Éviter un second téléphone par salarié réduit donc directement l'empreinte.
+; Un équipement mieux entretenu
+: Un salarié qui utilise son propre appareil peut en prendre davantage soin et le garder plus longtemps.
+; Moins de déchets
+: Moins d'appareils en circulation, c'est moins de [[Déchets d’Équipements Électriques et Électroniques|DEEE]] à collecter et à traiter en [[Fin de Vie|fin de vie]].
 
-'''Le transfert de charge doit être assumé.''' Le BYOD déplace le coût d’achat et de renouvellement vers le salarié. Sans prise en charge par l’employeur, il crée une inégalité entre ceux qui peuvent s’équiper correctement et les autres, un effet contraire à la dimension sociale du [[Numérique_Responsable|numérique responsable]].
+== Limites au regard du numérique responsable ==
 
-== Contraintes de sécurité et de droit ==
+=== Le gain environnemental n'est pas garanti ===
+'''La durée d’usage doit augmenter.''' Un salarié qui renouvelle son téléphone personnel tous les deux ans annule le bénéfice d’avoir évité un second appareil. Le gain vient de l’allongement de la durée de vie, et non du seul comptage des terminaux<ref name="ademe" />.
 
-Le BYOD suppose un cadre écrit, généralement une charte annexée au règlement intérieur, précisant :
+'''L'employeur perd la main sur le cycle de vie.''' Il ne peut plus imposer des critères d'achat responsable ([[Indice de réparabilité|indice de réparabilité]], [[Ecolabel|écolabels]], [[Reconditionnement|matériel reconditionné]]), ni organiser le [[Réemploi|réemploi]] ou la collecte des appareils en fin d'usage, comme le recommande le [[Guide des Achats Numériques Responsables]].
 
-* la séparation des données professionnelles et personnelles, souvent par conteneurisation ;
-* les conditions d’effacement à distance, limitées à la partie professionnelle ;
-* la prise en charge financière, totale ou partielle ;
-* les modalités du droit à la déconnexion.
+'''Le risque d'[[Effet Rebond|effet rebond]].''' Un salarié qui utilise son téléphone pour travailler peut choisir un modèle plus puissant, ou le renouveler plus tôt, pour suivre les exigences des applications professionnelles.
 
-L’employeur reste responsable des [[Donnée_personnelle|données personnelles]] traitées sur l’équipement au titre du [[Règlement_Général_sur_la_Protection_des_Données|RGPD]], y compris lorsqu’il n’en est pas propriétaire.
+=== Inégalités et transfert de charge ===
+Le BYOD déplace le coût d’achat et de renouvellement vers le salarié. Sans prise en charge par l’employeur, il crée une inégalité entre ceux qui peuvent s’équiper correctement et les autres, un effet contraire à la dimension sociale du [[Numérique_Responsable|numérique responsable]] et à l'[[Inclusion|inclusion]]. Il peut aussi creuser la [[Fracture Numérique|fracture numérique]] au sein d'une même équipe.
 
-L’effacement à distance de l’ensemble d’un terminal personnel, incluant les données privées du salarié, expose l’employeur à un contentieux. La séparation technique des espaces est donc une condition, pas une option.
+=== Vie privée et droit à la déconnexion ===
+Un seul appareil pour la vie privée et le travail brouille la frontière entre les deux. Les notifications professionnelles arrivent le soir et le week-end, ce qui fragilise le droit à la déconnexion prévu par l'article L. 2242-17 du Code du travail et pèse sur la [[Qualité de Vie au Travail|qualité de vie au travail]].
+
+=== Sécurité ===
+L'employeur ne maîtrise ni la configuration, ni les mises à jour, ni les applications installées sur un appareil personnel. Le BYOD élargit la [[Surface d'attaque|surface d'attaque]] du [[Système d'information|système d'information]]. L'ANSSI consacre un guide aux risques du travail nomade et aux mesures pour s'en protéger<ref>[https://cyber.gouv.fr/publications/recommandations-sur-le-nomadisme-numerique Recommandations sur le nomadisme numérique], ANSSI (ANSSI-PA-054).</ref>. Un BYOD non encadré tourne au ''shadow IT'' : des outils échappent au contrôle de l'organisation.
+
+== Cadre juridique et bonnes pratiques ==
+
+La CNIL n'interdit pas le BYOD mais rappelle que l’employeur reste responsable de la sécurité des [[Donnée_personnelle|données personnelles]] de son entreprise, y compris lorsqu'elles sont stockées sur un appareil qu'il ne possède pas ([[Règlement_Général_sur_la_Protection_des_Données|RGPD]])<ref name="cnil">[https://www.cnil.fr/fr/byod-quelles-sont-les-bonnes-pratiques « BYOD : quelles sont les bonnes pratiques ? »], CNIL.</ref>. Elle recommande de :
+* évaluer les risques avant d'autoriser la pratique, et la subordonner à une autorisation préalable ;
+* cloisonner la partie professionnelle de l'appareil dans une « bulle de sécurité » ;
+* imposer une authentification robuste, le chiffrement des flux, le verrouillage de l'appareil et un antivirus à jour ;
+* prévoir une procédure en cas de perte ou de panne, avec un équipement de remplacement et l'effacement à distance des seules données professionnelles ;
+* formaliser ces règles dans une charte qui a valeur contraignante<ref name="cnil" />.
+
+L'employeur ne peut ni accéder aux éléments privés de l'appareil (photos, agenda, historique de navigation), ni en restreindre l'usage personnel au nom de la sécurité<ref name="cnil" />. L’effacement à distance de l’ensemble d’un terminal personnel, données privées comprises, l'expose à un contentieux. La séparation technique des espaces est une condition du BYOD.
+
+Pour rester cohérente avec le numérique responsable, la charte précise aussi :
+* la prise en charge financière, totale ou partielle, de l'équipement et de l'abonnement ;
+* les modalités du droit à la déconnexion ;
+* une durée d'usage minimale attendue et la possibilité de recourir à du matériel reconditionné.
 
 == Voir aussi ==
 
+=== Références ===
+<references />
+
+=== Articles connexes ===
 * [[Choose_Your_Own_Device|Choose Your Own Device]]
 * [[Corporate_Owned,_Personally_Enabled|Corporate Owned, Personally Enabled]]
-* [[Fin_de_Vie|Fin de Vie]]
+* [[Terminal]]
+* [[Obsolescence Programmée]]
+* [[Reconditionnement]]
 * [[Réemploi]]
+* [[Fin_de_Vie|Fin de Vie]]
+* [[Effet Rebond]]
+* [[Cybersécurité]]
 * [[Donnée_personnelle|Donnée personnelle]]
 * [[Règlement_Général_sur_la_Protection_des_Données|Règlement Général sur la Protection des Données]]
 * [[Fracture_Numérique|Fracture Numérique]]
 * [[Qualité_de_Vie_au_Travail|Qualité de Vie au Travail]]
+
+=== Liens externes ===
+* [https://www.cnil.fr/fr/byod-quelles-sont-les-bonnes-pratiques CNIL : BYOD, quelles sont les bonnes pratiques ?]
+* [https://cyber.gouv.fr/publications/recommandations-sur-le-nomadisme-numerique ANSSI : recommandations sur le nomadisme numérique]
+
+[[Catégorie:Cycle de vie des équipements]]

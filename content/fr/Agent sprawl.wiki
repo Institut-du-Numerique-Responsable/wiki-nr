@@ -50,6 +50,8 @@ Créer un agent prend quelques minutes ; personne ne prévoit de le retirer. La 
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Dans une collectivité, trois services créent chacun un agent qui résume la presse locale chaque matin. Un quatrième agent, créé par un stagiaire parti depuis, envoie toutes les heures un rapport sur les tickets d’assistance que plus personne ne lit, avec un accès en lecture à toute la messagerie du service. Un inventaire révèle les doublons et l’agent orphelin : la collectivité garde un seul agent de revue de presse, partagé, et supprime l’autre après avoir révoqué ses accès. Le nombre d’exécutions quotidiennes passe de plus de vingt-cinq à une.
 
 == Agir dans une démarche NR ==
@@ -70,3 +72,5 @@ Dans une collectivité, trois services créent chacun un agent qui résume la pr
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Agent sprawl]]

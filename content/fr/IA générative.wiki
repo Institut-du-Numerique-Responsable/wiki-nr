@@ -1,4 +1,15 @@
-Une '''IA générative''' est un système d’[[Intelligence_Artificielle|intelligence artificielle]] capable de produire de nouveaux contenus, textes, images, sons, vidéos, code, à partir des régularités apprises sur un large ensemble d’exemples.
+Une '''IA générative''' est un système d’[[Intelligence_Artificielle|intelligence artificielle]] capable de produire de nouveaux contenus, textes, images, sons, vidéos, code, à partir des régularités apprises sur un large ensemble d’exemples. Les grands modèles de langage ([[LLM]]) en sont la forme la plus répandue.
+
+== Pourquoi en parler en numérique responsable ==
+
+L’IA générative est entrée dans les usages courants en quelques années : en France, 48 % de la population l’utilise en 2025, soit 15 points de plus en un an<ref>[https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/equipements-et-usages-du-numerique-090226.html Baromètre du numérique 2026], Arcep, CGE, ANCT, Crédoc, février 2026.</ref>. Cette diffusion de masse touche les trois piliers du [[Numérique Responsable|numérique responsable]].
+
+; Environnement
+: L’IA générative n’a rien d’immatériel. L’entraînement d’un grand modèle mobilise des milliers de processeurs pendant des mois, et chaque réponse déclenche une [[Inférence|inférence]] dans un centre de données ([[DataCenter]]). Rapporté à une requête, l’impact paraît faible ; multiplié par des milliards de requêtes, il devient significatif. L’[[Arcep]] souligne que les centres de données structurent les impacts de l’IA générative, et cite l’Agence internationale de l’énergie, selon laquelle leur consommation d’électricité mondiale pourrait doubler entre 2024 et 2030<ref name="arcep">[https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html « Intelligence artificielle générative : quels défis environnementaux ? »], Arcep, mai 2026.</ref>. La facilité d’usage favorise l’[[Effet Rebond|effet rebond]] : on génère pour des tâches qu’une recherche simple ou un outil classique traiteraient à moindre coût.
+; Humain et société
+: Un modèle génératif produit des contenus plausibles mais parfois faux ([[Hallucination]]), reproduit les [[Biais algorithmique|biais]] de ses données et permet de fabriquer des contenus trompeurs ([[Deepfake interne|hypertrucages]]). Il pose aussi des questions de droits d’auteur, de protection des données personnelles et de transformation du travail.
+; Économie et gouvernance
+: Les salariés adoptent ces outils plus vite que les organisations ne les encadrent ([[Shadow AI]]). Le marché se concentre autour de quelques fournisseurs, pour la plupart extra-européens, ce qui pose des questions de [[Souveraineté numérique|souveraineté]] et de dépendance ([[Vendor lock-in]]).
 
 == Fonctionnement et limites ==
 
@@ -6,23 +17,55 @@ Le modèle ne consulte pas une base de connaissances : il produit la suite la pl
 
 '''La plausibilité n’est pas l’exactitude.''' Une production fausse peut être parfaitement bien formulée. La vérification reste à la charge de l’utilisateur.
 
-'''Il n’y a pas de source.''' Le modèle ne peut pas, par construction, indiquer d’où vient une affirmation, sauf dispositif complémentaire de recherche documentaire.
+'''Il n’y a pas de source.''' Le modèle ne peut pas, par construction, indiquer d’où vient une affirmation, sauf dispositif complémentaire de recherche documentaire ([[RAG]]).
+
+== Ordres de grandeur environnementaux ==
+
+Les fournisseurs publient peu de données, et l’Arcep estime que ce manque de transparence limite l’évaluation de l’empreinte de l’entraînement comme de l’inférence<ref name="arcep" />. Quelques publications donnent toutefois des repères :
+
+* '''Mistral AI''' a publié en juillet 2025 l’analyse du cycle de vie de son modèle Mistral Large 2, réalisée avec Carbone 4 et l’[[Agence de la Transition Écologique|ADEME]]. L’entraînement aurait émis environ 20 400 tonnes équivalent CO₂ et consommé 281 000 m³ d’eau ; une réponse de 400 ''tokens'' représenterait environ 1,14 g équivalent CO₂ et 45 mL d’eau<ref>[https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai « Our contribution to a global environmental standard for AI »], Mistral AI, juillet 2025.</ref>.
+* '''Google''' annonce en août 2025, pour une requête texte médiane de Gemini, 0,24 Wh, 0,03 g équivalent CO₂ et 0,26 mL d’eau. Ce périmètre exclut l’entraînement, le réseau et l’appareil de l’utilisateur, et aucun tiers indépendant ne l’a vérifié<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference « Measuring the environmental impact of AI inference »], Google Cloud, août 2025 ; [https://arxiv.org/abs/2508.15734 article méthodologique] (arXiv 2508.15734).</ref>.
+* Les tests de l’Arcep et du PEReN montrent que les plus grands modèles consomment le plus d’énergie, alors que certains modèles plus petits donnent des réponses comparables<ref name="arcep" /><ref>[https://www.arcep.fr/fileadmin/user_upload/grands_dossiers/intelligence-artificielle/etude-IA-environnement-PEReN.pdf Étude IA et environnement], PEReN pour l’Arcep, 2026.</ref>.
+
+Ces chiffres ne se comparent pas directement : les périmètres (fabrication des serveurs, eau indirecte, entraînement) diffèrent d’une étude à l’autre. Ils montrent surtout que la taille du modèle et le nombre de requêtes pèsent le plus.
 
 == Enjeux ==
 
-* '''Confidentialité''' : ce qui est saisi peut être conservé ou réutilisé par le fournisseur (voir [[Shadow_AI|Shadow AI]]) ;
-* '''Droits''' : sur les [[Données_d'entraînement|données d’entraînement]] comme sur les contenus produits ;
-* '''Transparence''' : l’[[AI_Act|AI Act]] impose d’informer qu’un contenu a été généré ;
-* '''Ressources''' : chaque génération est une [[Inférence|inférence]], dont le coût varie fortement selon la taille du modèle sollicité.
+* '''Confidentialité''' : ce qui est saisi peut être conservé ou réutilisé par le fournisseur (voir [[Shadow_AI|Shadow AI]]). Le [[Règlement Général sur la Protection des Données|RGPD]] s’applique aux [[Donnée personnelle|données personnelles]] transmises ;
+* '''Droits''' : sur les [[Données_d'entraînement|données d’entraînement]] comme sur les contenus produits. L’[[AI_Act|AI Act]] oblige les fournisseurs de modèles à usage général à publier un résumé des contenus utilisés pour l’entraînement ;
+* '''Transparence''' : l’AI Act impose de marquer les contenus générés et d’informer le public des hypertrucages<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], articles 50 et 53.</ref> ;
+* '''Sécurité''' : un modèle qui lit des contenus externes peut être détourné ([[Prompt injection]]) ;
+* '''Ressources''' : chaque génération est une [[Inférence|inférence]], dont le coût dépend de la taille du modèle sollicité et de la longueur de la réponse.
+
+== Bonnes pratiques ==
+
+* '''Se demander si l’IA générative est utile''' pour la tâche : un moteur de recherche, un modèle de document ou un script peuvent suffire ([[Utile Utilisable Utilisé]]).
+* '''Choisir le plus petit modèle''' adapté à la tâche ([[SLM]]) plutôt que le plus puissant par défaut.
+* '''Formuler des demandes précises''' ([[Prompt]]) pour limiter les allers-retours et les réponses inutilement longues.
+* '''Vérifier''' les contenus produits et en citer les sources.
+* '''Comparer''' les modèles et leur impact : le comparateur public [https://comparia.beta.gouv.fr compar:IA] (ministère de la Culture, DINUM) affiche une estimation de l’énergie consommée calculée avec la méthode [https://ecologits.ai EcoLogits].
+* '''Encadrer les usages''' dans l’organisation par une politique claire et des outils validés, en s’appuyant sur les principes de l’[[IA_Responsable|IA responsable]].
 
 == Voir aussi ==
 
+=== Références ===
+<references />
+
+=== Articles connexes ===
 * [[IA_agentique|IA agentique]]
+* [[LLM]]
+* [[SLM]]
 * [[Inférence]]
+* [[Hallucination]]
 * [[Données_d'entraînement|Données d'entraînement]]
+* [[Biais algorithmique]]
 * [[Deepfake_interne|Deepfake interne]]
 * [[Prompt_injection|Prompt injection]]
 * [[IA_Responsable|IA Responsable]]
+
+=== Liens externes ===
+* [https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html Arcep : IA générative, quels défis environnementaux ?]
+* [https://comparia.beta.gouv.fr compar:IA]
 
 [[Catégorie:Intelligence artificielle]]
 

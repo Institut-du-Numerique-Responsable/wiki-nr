@@ -47,6 +47,8 @@ Un harnais fondé sur des pratiques ouvertes (tests, conventions, documentation 
 
 == Exemple ==
 
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
 Une équipe confie à un agent la correction de petites anomalies sur son application. Sans consignes, l’agent explore tout le dépôt à chaque tâche, propose des modifications qui cassent les tests et recommence jusqu’à cinq fois. L’équipe ajoute un fichier d’instructions (architecture, commandes de test, conventions), un linter et un test d’accessibilité exécutés automatiquement après chaque modification. Les tâches aboutissent en général du premier coup, avec beaucoup moins d’appels au modèle, et un modèle de taille moyenne suffit là où l’équipe utilisait le plus gros disponible.
 
 == Agir dans une démarche NR ==
@@ -67,3 +69,5 @@ Une équipe confie à un agent la correction de petites anomalies sur son applic
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Harness engineering]]

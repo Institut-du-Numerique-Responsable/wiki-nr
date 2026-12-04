@@ -2,25 +2,67 @@ Un '''modèle d’intelligence artificielle''' est une structure mathématique, 
 
 Il est '''entraîné''' à partir de [[Données_d'entraînement|jeux de données]] pour réaliser une tâche déterminée : classer, prédire, générer, traduire.
 
+== Pourquoi en parler en numérique responsable ==
+
+Le modèle est le cœur d’un système d’IA, et son choix engage la plupart des impacts du système sur tout son [[Cycle de vie de l'IA|cycle de vie]].
+
+; Environnement
+: La taille du modèle détermine la puissance de calcul nécessaire pour l’entraîner puis pour l’exploiter à chaque [[Inférence|inférence]]. Une étude de Hugging Face et de l’université Carnegie Mellon montre que, pour une même tâche (classer un texte, résumer, répondre à une question), un modèle génératif polyvalent consomme bien plus d’énergie qu’un modèle spécialisé, parfois plusieurs ordres de grandeur de plus<ref name="luccioni">A. S. Luccioni, Y. Jernite, E. Strubell, [https://arxiv.org/abs/2311.16863 « Power Hungry Processing: Watts Driving the Cost of AI Deployment? »], ACM FAccT, 2024.</ref>. L’[[Arcep]] et le PEReN constatent de leur côté que certains petits modèles donnent des réponses comparables à celles des plus grands<ref name="arcep">[https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html « Intelligence artificielle générative : quels défis environnementaux ? »], Arcep, mai 2026.</ref>.
+; Humain et société
+: Le modèle hérite des [[Biais algorithmique|biais]] de ses données d’entraînement et peut produire des erreurs ([[Hallucination]]). Son fonctionnement interne reste difficile à expliquer ([[Boîte noire]]), ce qui complique les recours des personnes concernées par une décision.
+; Économie et gouvernance
+: Un modèle fourni par un tiers crée une dépendance ([[Vendor lock-in]]). Ses conditions d’usage, sa documentation et son ouverture déterminent ce que l’organisation peut contrôler, adapter et réutiliser ([[Souveraineté numérique]]).
+
 == Ce qu’un modèle n’est pas ==
 
-Un modèle n’est ni une base de connaissances, ni un programme dont on pourrait lire les règles. Ses paramètres, souvent des milliards, résultent de l’entraînement et ne s’interprètent pas individuellement. C’est ce qui rend l’explication d’une décision difficile, et pourquoi l’[[AI_Act|AI Act]] impose des obligations spécifiques d’explicabilité pour les usages à risque élevé.
+Un modèle n’est ni une base de connaissances, ni un programme dont on pourrait lire les règles. Ses paramètres, souvent des milliards, résultent de l’entraînement et ne s’interprètent pas individuellement. C’est ce qui rend l’[[Explicabilité|explication]] d’une décision difficile. Pour les systèmes à haut risque, l’[[AI_Act|AI Act]] impose de fournir aux utilisateurs des informations claires sur le fonctionnement et les limites du système, et donne aux personnes concernées le droit d’obtenir une explication des décisions prises à leur égard<ref name="aiact">[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle].</ref>.
+
+Un modèle n’est pas non plus un système d’IA : le système assemble le modèle avec une interface, des données, des règles et des outils. L’AI Act distingue les deux.
 
 == Types courants ==
 
 ; Modèle spécialisé
 : entraîné pour une tâche précise, plus petit, moins coûteux en [[Inférence|inférence]]
+; Petit modèle de langage ([[SLM]])
+: modèle de langage de taille réduite, qui peut tourner sur un serveur modeste ou sur l’appareil de l’utilisateur
 ; Modèle de fondation ou à usage général
-: entraîné sur un très large corpus, adaptable à de nombreuses tâches, coûteux à entraîner comme à exploiter
+: entraîné sur un très large corpus, adaptable à de nombreuses tâches, coûteux à entraîner comme à exploiter. Les grands modèles de langage ([[LLM]]) en font partie
 
-Le choix entre les deux est un arbitrage entre polyvalence et sobriété, rarement instruit explicitement.
+Le choix entre ces types est un arbitrage entre polyvalence et sobriété, rarement instruit explicitement. Les mesures montrent que le modèle le plus polyvalent n’est pas le plus adapté quand la tâche est connue d’avance<ref name="luccioni" />.
+
+== Modèles ouverts et fermés ==
+
+Un modèle '''fermé''' n’est accessible qu’à travers le service de son fournisseur. Un modèle '''à poids ouverts''' (''open weights'') peut être téléchargé, hébergé et adapté. L’Open Source Initiative a publié en 2024 une définition de l’IA ''open source'', qui exige aussi l’accès au code et à une description suffisante des données d’entraînement<ref>[https://opensource.org/ai/open-source-ai-definition The Open Source AI Definition 1.0], Open Source Initiative, octobre 2024.</ref>.
+
+Du point de vue du numérique responsable, un modèle ouvert présente plusieurs avantages : il se réutilise et s’adapte par [[Fine-tuning|ajustement]] au lieu d’être réentraîné, il peut être hébergé au plus près des besoins, et il réduit la dépendance à un fournisseur. Il ne garantit pas pour autant la sobriété : un grand modèle ouvert reste coûteux à exploiter.
+
+== Choisir un modèle sobre ==
+
+* '''Partir du besoin''' : définir la tâche avant de choisir le modèle ([[Utile Utilisable Utilisé]]).
+* '''Préférer le plus petit modèle suffisant''', spécialisé si la tâche est connue d’avance.
+* '''Réutiliser''' un modèle existant et l’ajuster plutôt que d’en entraîner un nouveau.
+* '''Réduire le coût d’exploitation''' par des techniques comme la quantification (réduire la précision des calculs) ou la distillation (transférer les capacités d’un grand modèle vers un petit).
+* '''Comparer la consommation''' des modèles : l’AI Energy Score, lancé en février 2025 par Hugging Face avec Salesforce, Cohere et l’université Carnegie Mellon, attribue de une à cinq étoiles aux modèles selon leur efficacité énergétique pour une tâche donnée<ref>[https://huggingface.co/blog/sasha/announcing-ai-energy-score « Announcing AI Energy Score Ratings »], Hugging Face, février 2025 ; [https://huggingface.github.io/AIEnergyScore/ AI Energy Score].</ref>.
+* '''Exiger la documentation''' du modèle (fiche descriptive ou ''model card'', données d’entraînement, performances, consommation).
+
+== Cadre réglementaire ==
+
+L’AI Act impose aux fournisseurs de '''modèles d’IA à usage général''' de tenir une documentation technique, de la transmettre aux intégrateurs, de mettre en place une politique de respect du droit d’auteur et de publier un résumé des contenus utilisés pour l’entraînement. Les modèles présentant un risque systémique, présumé au-delà de 10<sup>25</sup> opérations de calcul pour l’entraînement, ont des obligations supplémentaires d’évaluation et de sécurité<ref name="aiact" />. Un [[Codes de conduite et de bonnes pratiques IA|code de bonnes pratiques]] aide les fournisseurs à démontrer leur conformité.
 
 == Voir aussi ==
 
+=== Références ===
+<references />
+
+=== Articles connexes ===
 * [[Apprentissage_automatique|Apprentissage automatique]]
 * [[Apprentissage_profond|Apprentissage profond]]
+* [[LLM]]
+* [[SLM]]
+* [[Fine-tuning]]
 * [[Inférence]]
 * [[Données_d'entraînement|Données d'entraînement]]
+* [[Infrastructure d'IA]]
 * [[AI_Act|AI Act]]
 * [[IA_Responsable|IA Responsable]]
 
