@@ -56,6 +56,23 @@ Les contrôles de rendu vérifient les liens internes d’articles et les erreur
 
 Contrôle public du 17 octobre 2026 (`operations/seo/verify.py`) : URL canonique, hreflang, absence de noindex, règles robots et sitemaps valides dans les cinq langues ; sitemaps régénérés le jour même.
 
+### Audit et correction du 4 décembre 2026
+
+L’audit du 4 décembre (`operations/seo/reports/2026-12-04/`) a inventorié les 413 articles non redirigés : aucun ne manque dans le sitemap de sa langue. Il a contrôlé en HTML les 46 articles modifiés ce jour-là : HTTP 200, URL canonique, description, un seul H1, hreflang, JSON-LD `Article`, absence de noindex. Les robots.txt autorisent les articles aux moteurs et aux agents IA de recherche (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot) et excluent les API.
+
+L’audit a relevé des entités doublement échappées (`&nbsp;` littéral) dans 27 descriptions. Le correctif `operations/seo/2026-12-04-fix/` corrige le provider Remex de l’extension Description2, avec un test avant et après et une sauvegarde serveur protégée. Les caches de rendu des 413 articles ont ensuite été purgés, puis les sitemaps et `llms.txt` régénérés. Lors d’une mise à jour de Description2, vérifier si l’amont corrige le défaut et rejouer le test avant de conserver ou retirer le patch.
+
+Un nouvel audit public, le 5 décembre à 0 h 22 CET, confirme ces résultats. Seul écart : le sitemap affichait encore pour le Guide des Achats Numériques Responsables la date de la révision 1015, et non celle de la révision 1016 publiée à 0 h 21. La tâche horaire suivante corrige ce type de décalage.
+
+Les sitemaps se régénèrent à la minute 17 de chaque heure et `llms.txt` chaque jour à 4 h 23. Après un lot de publications important, lancer les deux générateurs sans attendre :
+
+```sh
+sudo -u www-data2 /usr/local/bin/wiki-refresh-sitemaps
+sudo -u www-data2 /usr/local/bin/wiki-generate-llms
+```
+
+Ces contrôles établissent l’explorabilité des pages. Ils ne mesurent ni l’indexation effective ni les citations par les moteurs d’IA : la Search Console et Bing Webmaster Tools n’ont pas été consultés.
+
 ### Corrections déployées le 11 septembre 2026
 
 Les cinq sitemaps ont été régénérés. Une tâche cron les actualise à la minute 17 de chaque heure, avec verrouillage contre les exécutions simultanées et remplacement des fichiers générés complets. Le cache HTTP des sitemaps est limité à une heure.

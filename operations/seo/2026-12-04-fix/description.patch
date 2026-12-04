@@ -1,0 +1,11 @@
+--- RemexDescriptionProvider.php
++++ RemexDescriptionProvider.php
+@@ -128,6 +128,7 @@
+ 			'fragmentName' => 'body',
+ 		] );
+ 
+-		return trim( $serializer->getResult() );
++		// OutputPage escapes attribute values; the provider must return plain text.
++		return trim( html_entity_decode( $serializer->getResult(), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+ 	}
+ }
