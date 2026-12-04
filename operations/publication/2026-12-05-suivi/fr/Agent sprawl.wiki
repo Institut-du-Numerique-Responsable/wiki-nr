@@ -1,0 +1,76 @@
+L’'''agent sprawl''' (en français : '''prolifération des agents''') désigne la multiplication incontrôlée d’agents d’[[IA_agentique|IA agentique]] dans une organisation, sans inventaire, sans responsable identifié ni gouvernance d’ensemble. Chaque équipe déploie ses propres agents pour automatiser une tâche, et plus personne n’a de vue complète sur ce qui tourne, avec quels accès et pour quel usage.
+
+== Origine ==
+
+Le terme reprend « sprawl » (étalement), déjà employé pour la prolifération des serveurs virtuels ou des applications SaaS. Il se diffuse avec l’essor des [[Agent_intelligent|agents]] capables d’agir seuls : lire et écrire dans des outils, déclencher des actions, appeler d’autres agents. Des éditeurs de solutions d’identité et de gouvernance l’ont popularisé<ref>[https://www.ibm.com/think/topics/ai-agent-sprawl IBM, « What is AI agent sprawl? »]</ref><ref>[https://www.okta.com/identity-101/what-is-agent-sprawl/ Okta, « What is agent sprawl? »]</ref> ; ces sources ont un intérêt commercial à la notion.
+
+L’agent sprawl se distingue du [[Shadow_AI|Shadow AI]] sans en être éloigné. Le premier décrit la perte de visibilité sur des agents parfois officiels ; le second, l’usage d’outils d’IA hors du cadre autorisé. Un agent oublié et non sécurisé finit par relever des deux.
+
+== Symptômes ==
+
+* Plusieurs agents qui accomplissent la même tâche dans des équipes différentes.
+* Des agents sans propriétaire, créés par une personne qui a changé de poste ou quitté l’organisation.
+* Des agents planifiés qui continuent de s’exécuter alors que leur usage a disparu.
+* Des identifiants et des droits d’accès accordés largement, jamais revus.
+* Aucune liste à jour des agents, de leurs données, de leurs coûts.
+
+== Analyse au regard du numérique responsable ==
+
+=== Empreinte environnementale ===
+
+Un agent consomme des ressources même quand personne ne le regarde. Chaque exécution mobilise une ou plusieurs [[Inférence|inférences]], souvent plus coûteuses qu’une simple question à un assistant : un agent enchaîne les appels au modèle, relit son contexte, appelle des outils et parfois d’autres agents. Un agent planifié toutes les heures tourne plus de 8 700 fois par an.
+
+L’agent sprawl multiplie ces consommations sans contrepartie : agents en double, agents « zombies » dont la tâche n’a plus d’utilisateur, boucles entre agents qui se relancent. C’est l’équivalent, pour l’IA, des serveurs allumés que plus personne n’ose éteindre. Comme pour la [[Dette_technique|dette technique]], le gain réel d’un nettoyage se mesure : nombre d’exécutions, de tokens et d’appels par agent.
+
+Le phénomène relève aussi de l’[[Effet_Rebond|effet rebond]] : plus créer un agent devient facile, plus on en crée, et la consommation totale augmente malgré l’efficacité de chacun.
+
+=== Empreinte matérielle ===
+
+Un agent planifié qui tourne toutes les heures sollicite le matériel en continu, qu’il serve encore ou non. Ces inférences s’exécutent sur des serveurs équipés de processeurs graphiques, dans des [[Centre_de_données|centres de données]] de plus en plus dédiés à l’IA. Or l’essentiel de l’empreinte du numérique vient de la [[Fabrication|fabrication]] des équipements : extraction des métaux, production des puces, assemblage. Les processeurs graphiques sont remplacés à un rythme rapide, et leur refroidissement mobilise de l’électricité et de l’eau (voir [[Empreinte_Eau|empreinte eau]]). Chaque usage superflu contribue à justifier de nouvelles capacités, donc de nouveaux équipements à fabriquer. Voir [[Infrastructure_d'IA|infrastructure d’IA]].
+
+=== Inclusion et équité ===
+
+La création d’agents reste réservée aux équipes qui disposent des compétences, du budget et des accès. Les autres subissent leurs effets sans pouvoir les comprendre ni les contester : un agent qui trie les demandes ou rédige les réponses aux usagers peut écarter des formulations atypiques, des langues moins répandues ou des besoins d’[[Accessibilité_Numérique|accessibilité]]. Un inventaire partagé permet aussi de savoir quel agent intervient dans une démarche et de prévoir un recours humain.
+
+=== Sécurité ===
+
+Chaque agent détient des identifiants et des droits sur des outils ou des données. Leur multiplication élargit la [[Surface_d'attaque|surface d’attaque]]. Un agent exposé à des contenus externes peut être détourné par [[Prompt_injection|injection de prompt]] et agir avec ses propres droits. Sans inventaire, le [[RSSI]] ne peut ni auditer ni révoquer les accès.
+
+=== Données personnelles et conformité ===
+
+Un agent qui lit des courriels, des dossiers ou des bases clients traite des [[Donnée_personnelle|données personnelles]]. Sans registre, l’organisation ne peut pas démontrer sa conformité au [[RGPD]], ni répondre à une demande d’accès ou d’effacement. L’[[AI_Act|AI Act]] impose par ailleurs de connaître les systèmes d’IA utilisés pour en évaluer le niveau de risque.
+
+=== Responsabilité ===
+
+Quand un agent agit seul, il faut savoir qui en répond. La prolifération dilue cette responsabilité : une action erronée ou une décision contestée remonte vers un agent dont personne ne connaît la configuration. La [[Gouvernance_de_l'IA|gouvernance de l’IA]] exige un responsable humain pour chaque agent.
+
+=== Fin de vie ===
+
+Créer un agent prend quelques minutes ; personne ne prévoit de le retirer. La [[Fin_de_Vie|fin de vie]] des agents doit être organisée comme celle des applications : désactivation, révocation des accès, suppression des données et des journaux devenus inutiles. Sans ce retrait, ces données restent stockées sans propriétaire ni qualification : elles rejoignent les [[Dark_Data|dark data]], que personne n’ose supprimer faute d’en connaître le contenu.
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Dans une collectivité, trois services créent chacun un agent qui résume la presse locale chaque matin. Un quatrième agent, créé par un stagiaire parti depuis, envoie toutes les heures un rapport sur les tickets d’assistance que plus personne ne lit, avec un accès en lecture à toute la messagerie du service. Un inventaire révèle les doublons et l’agent orphelin : la collectivité garde un seul agent de revue de presse, partagé, et supprime l’autre après avoir révoqué ses accès. Le nombre d’exécutions quotidiennes passe de plus de vingt-cinq à une.
+
+== Agir dans une démarche NR ==
+
+* Tenir un inventaire unique des agents : propriétaire, finalité, données accédées, droits, fréquence d’exécution, modèle utilisé. Une [[CMDB]] peut l’héberger.
+* Soumettre chaque nouvel agent à une validation légère : besoin réel, absence de doublon, modèle le plus sobre suffisant.
+* Accorder à chaque agent le minimum de droits et une identité propre, jamais celle d’une personne.
+* Revoir régulièrement le parc et retirer les agents sans usage ou sans responsable.
+* Mesurer la consommation par agent (exécutions, tokens, coût) et la rendre visible aux équipes.
+* Préférer un agent partagé et maintenu à plusieurs agents locaux qui font la même chose.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[IA_agentique|IA agentique]] · [[Agent_intelligent|Agent intelligent]] · [[Shadow_AI|Shadow AI]] · [[Gouvernance_de_l'IA|Gouvernance de l’IA]] · [[Surface_d'attaque|Surface d’attaque]] · [[Prompt_debt|Prompt debt]] · [[Slop_grenade|Slop grenade]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:Agent sprawl]]

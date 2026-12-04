@@ -1,0 +1,69 @@
+Le '''harness engineering''' (de l’anglais ''harness'', « harnais ») désigne la conception de l’environnement logiciel qui entoure un modèle d’IA pour qu’un agent travaille de façon fiable : instructions, outils, règles, tests et contrôles. La formule qui le résume : '''agent = modèle + harnais'''. Le harnais regroupe tout ce qui, dans un agent, n’est pas le modèle.
+
+== Origine ==
+
+Le terme s’est imposé début 2026 avec les agents de programmation, capables de lire un dépôt de code, de le modifier et d’exécuter des commandes. Il déplace l’attention : la qualité d’un agent dépend autant de son environnement que du modèle qu’il utilise. Le développeur Mitchell Hashimoto a contribué à le populariser.
+
+Birgitta Böckeler, de Thoughtworks, en a proposé une description pratique sur le site de Martin Fowler<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, « Harness engineering for coding agent users », martinfowler.com, 2 avril 2026]</ref>. Elle distingue deux familles de contrôles :
+
+* les '''guides''' agissent avant l’action de l’agent pour l’orienter : fichiers d’instructions, conventions de code, documentation du projet ;
+* les '''capteurs''' agissent après pour lui permettre de se corriger : compilateur, linters, tests automatisés, relecture.
+
+Chaque contrôle peut être '''calculatoire''', c’est-à-dire déterministe, rapide et exécuté par un programme classique, ou '''inférentiel''', c’est-à-dire confié à un modèle d’IA, comme une relecture de code par une IA.
+
+Elle distingue aussi le harnais intégré par l’éditeur dans son outil et celui qu’une équipe construit pour son propre projet. La définition reste discutée ; les travaux de recherche sur le sujet sont récents et pour la plupart non encore évalués par les pairs.
+
+== Analyse au regard du numérique responsable ==
+
+=== Un levier de sobriété ===
+
+Le harnais conditionne directement le nombre d’[[Inférence|inférences]] qu’un agent consomme. Un agent mal guidé tâtonne : il relit des fichiers inutiles, tente plusieurs solutions, échoue aux tests et recommence. Chaque tentative coûte des appels au modèle. Des guides précis et des capteurs rapides réduisent ces boucles.
+
+Le choix entre contrôles calculatoires et inférentiels compte aussi. Un linter ou un test unitaire s’exécute en quelques millisecondes sur un processeur ordinaire ; une relecture par IA mobilise un modèle à chaque passage. Confier au calcul déterministe tout ce qu’il sait vérifier, et réserver l’inférence au jugement que lui seul peut porter, relève de la [[Sobriété_Numérique|sobriété numérique]].
+
+Un bon harnais permet enfin d’utiliser un modèle plus petit. Quand l’environnement fournit le contexte et vérifie le résultat, un [[Small_Language_Model|petit modèle]] suffit souvent là où un grand modèle mal encadré échouerait.
+
+=== Inclusion et accessibilité ===
+
+Un agent de programmation reproduit les pratiques qu’on lui donne. Si le harnais ne contient aucune règle d’[[Accessibilité_Numérique|accessibilité]], l’agent produit des interfaces qui l’ignorent, à grande vitesse. Inscrire les exigences du [[RGAA]] ou des [[WCAG]] dans les guides, et des tests d’accessibilité automatisés dans les capteurs, les fait respecter à chaque modification. Le même raisonnement vaut pour les critères d’écoconception du [[RGESN]].
+
+=== Qualité et vérification ===
+
+Le harnais réduit la [[Verification_tax|taxe de vérification]] : les contrôles automatiques prennent en charge une partie de la relecture, et l’humain se concentre sur ce qu’eux seuls ne voient pas. Il limite les [[Slop_grenade|slop grenades]] en empêchant qu’un changement non testé arrive jusqu’au relecteur.
+
+Il ne règle pas tout. Les tests prouvent qu’un code passe les vérifications prévues, pas que l’agent a compris la tâche. Des tests générés par l’IA peuvent valider le mauvais comportement. Le contrôle humain reste nécessaire.
+
+=== Une nouvelle forme de dette ===
+
+Fichiers d’instructions, règles et scripts de contrôle s’accumulent au fil des incidents. Sans entretien, le harnais devient lui-même une [[Prompt_debt|prompt debt]] : consignes redondantes, contradictoires ou devenues inutiles avec un nouveau modèle. Un harnais se maintient comme du code : versionné, relu, élagué.
+
+=== Sécurité ===
+
+Le harnais définit aussi ce que l’agent a le droit de faire : fichiers accessibles, commandes autorisées, accès réseau, environnement isolé. Ces limites protègent contre les erreurs de l’agent et contre l’[[Prompt_injection|injection de prompt]]. Elles réduisent la [[Surface_d'attaque|surface d’attaque]] et font partie de la [[Gouvernance_de_l'IA|gouvernance de l’IA]].
+
+=== Réversibilité ===
+
+Un harnais fondé sur des pratiques ouvertes (tests, conventions, documentation lisible par tous) reste utile si l’on change d’outil ou de modèle. Un harnais construit autour des particularités d’un fournisseur renforce au contraire le [[Vendor_lock-in|verrouillage]]. Investir dans des contrôles indépendants de l’outil préserve la [[Réversibilité|réversibilité]].
+
+== Exemple ==
+
+Une équipe confie à un agent la correction de petites anomalies sur son application. Sans consignes, l’agent explore tout le dépôt à chaque tâche, propose des modifications qui cassent les tests et recommence jusqu’à cinq fois. L’équipe ajoute un fichier d’instructions (architecture, commandes de test, conventions), un linter et un test d’accessibilité exécutés automatiquement après chaque modification. Les tâches aboutissent en général du premier coup, avec beaucoup moins d’appels au modèle, et un modèle de taille moyenne suffit là où l’équipe utilisait le plus gros disponible.
+
+== Agir dans une démarche NR ==
+
+* Documenter le projet pour l’agent comme pour un nouvel arrivant : architecture, conventions, commandes utiles.
+* Privilégier les contrôles calculatoires (compilation, tests, linters) et réserver les contrôles par IA aux cas où ils apportent une vraie valeur.
+* Donner à l’agent des retours rapides et précis pour éviter les boucles d’essais.
+* Choisir le modèle le plus sobre qui réussit les tests du projet.
+* Restreindre les droits de l’agent au strict nécessaire.
+* Revoir régulièrement les instructions et retirer celles qui ne servent plus.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[IA_agentique|IA agentique]] · [[Agent_intelligent|Agent intelligent]] · [[Prompt_debt|Prompt debt]] · [[Verification_tax|Verification tax]] · [[Agent_sprawl|Agent sprawl]] · [[Prompting_contextuel|Prompting contextuel]] · [[Ecoconception]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]

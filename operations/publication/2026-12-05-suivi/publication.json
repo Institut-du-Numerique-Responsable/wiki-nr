@@ -1,0 +1,135 @@
+[
+  {
+    "language": "fr",
+    "title": "6G",
+    "file": "fr/6G.wiki",
+    "base_revision": 992,
+    "sha256": "0e14b6df475903d33330acdab9f08304d808c280114eaae1c211c0468c6568d6"
+  },
+  {
+    "language": "fr",
+    "title": "AI slop",
+    "file": "fr/AI slop.wiki",
+    "base_revision": 996,
+    "sha256": "997a3000c54e6f208a29771855b249de3c117658adbaf861aee57562247a6e55"
+  },
+  {
+    "language": "fr",
+    "title": "Agent sprawl",
+    "file": "fr/Agent sprawl.wiki",
+    "base_revision": 997,
+    "sha256": "cf3da882d9a138de516cbc1e29db8475d18d3b52fa707589c75b3494b1416c72"
+  },
+  {
+    "language": "fr",
+    "title": "Cognitive surrender",
+    "file": "fr/Cognitive surrender.wiki",
+    "base_revision": 998,
+    "sha256": "6791f8293b3fa7717cdef8fb7f907fffe994948537849b6cc3e4800f2ab71ad0"
+  },
+  {
+    "language": "fr",
+    "title": "Guide des Achats Numériques Responsables",
+    "file": "fr/Guide des Achats Numériques Responsables.wiki",
+    "base_revision": 1016,
+    "sha256": "42ff0c3577e2f8c583c747753e94873d71b00266d7110b1986f4653b5f59219c"
+  },
+  {
+    "language": "fr",
+    "title": "Harness engineering",
+    "file": "fr/Harness engineering.wiki",
+    "base_revision": 1002,
+    "sha256": "6eb71fc903ddf6e9c40d281ca23c17fb464195b8d60dffc1d8c1c24fd7856f1c"
+  },
+  {
+    "language": "fr",
+    "title": "Intellectual debt",
+    "file": "fr/Intellectual debt.wiki",
+    "base_revision": 1005,
+    "sha256": "a948793565118e04398b18acb04961927b193142ca08f00a7e7514048cc72d13"
+  },
+  {
+    "language": "fr",
+    "title": "Prompt debt",
+    "file": "fr/Prompt debt.wiki",
+    "base_revision": 1007,
+    "sha256": "e2ef65885eac1dd2172083a23a8cfd3e56ee5ecf5517e6031c9c561da68d51c6"
+  },
+  {
+    "language": "fr",
+    "title": "Slop grenade",
+    "file": "fr/Slop grenade.wiki",
+    "base_revision": 1010,
+    "sha256": "45de13315a9e6d71741f40e48ca431f4abd22749afc5fa7aff4cb259ac139d81"
+  },
+  {
+    "language": "fr",
+    "title": "Verification tax",
+    "file": "fr/Verification tax.wiki",
+    "base_revision": 1012,
+    "sha256": "34c1eb3548c89b0a8f21f8a4dcf2f6a61504cf62c199565f6f23fac5b54ffb18"
+  },
+  {
+    "language": "en",
+    "title": "AI slop",
+    "file": "en/AI slop.wiki",
+    "base_revision": 0,
+    "sha256": "e316fee0d3641e0e9137392951cfd6e588f03b5ff282dc9ba7a85d193261f0af"
+  },
+  {
+    "language": "en",
+    "title": "Agent sprawl",
+    "file": "en/Agent sprawl.wiki",
+    "base_revision": 0,
+    "sha256": "f7b19be855ae8914e6ab5478c4423bce7ed78c77f688224ea4e4ce5b4881a935"
+  },
+  {
+    "language": "en",
+    "title": "Cognitive surrender",
+    "file": "en/Cognitive surrender.wiki",
+    "base_revision": 0,
+    "sha256": "fcc6831ee5dc53151284b9a1a58436c13c0f6e385ebc544e53c899fb062bbdf6"
+  },
+  {
+    "language": "en",
+    "title": "Harness engineering",
+    "file": "en/Harness engineering.wiki",
+    "base_revision": 0,
+    "sha256": "c0a3b62102eedc3098f962898e57aac5a7873b085555266da9202ed53d654aab"
+  },
+  {
+    "language": "en",
+    "title": "Intellectual debt",
+    "file": "en/Intellectual debt.wiki",
+    "base_revision": 0,
+    "sha256": "9bda9d8f89b892560a5c1b5de58dce3427b3bce0592cbc1b485df19e5d4b3b8f"
+  },
+  {
+    "language": "en",
+    "title": "Prompt debt",
+    "file": "en/Prompt debt.wiki",
+    "base_revision": 0,
+    "sha256": "fc1aa00cd9a6878574cbc9cc4298aafe137f4dd87d1a27e1add0f882d82e1df3"
+  },
+  {
+    "language": "en",
+    "title": "Slop grenade",
+    "file": "en/Slop grenade.wiki",
+    "base_revision": 0,
+    "sha256": "2a252ddbe5c6bdc20034eea12bdf59e0f7ea037f405742c81d19e019aece01cf"
+  },
+  {
+    "language": "en",
+    "title": "Sustainable IT Purchasing Guide",
+    "file": "en/Sustainable IT Purchasing Guide.wiki",
+    "base_revision": 0,
+    "sha256": "f2a6a1e13bba69442a14b5af617f3c85fd316c83a989de96d486337f38caa18f"
+  },
+  {
+    "language": "en",
+    "title": "Verification tax",
+    "file": "en/Verification tax.wiki",
+    "base_revision": 0,
+    "sha256": "06df75cd725bab2b9bbfc9151ba734ca258b39ad145153b3cd94f34a31d791d4"
+  }
+]

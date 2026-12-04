@@ -1,0 +1,58 @@
+'''Prompt debt''' is the accumulation, in a system built on an [[LLM]], of prompts and instructions added over time with no owner, tests or documentation. Like [[Technical debt|technical debt]], it makes every change more expensive: switching models, fixing a behaviour or simply understanding why the system answers as it does.
+
+== Origin and definitions ==
+
+The notion extends Google's work on hidden debt in machine learning systems<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., "Hidden Technical Debt in Machine Learning Systems", NeurIPS, 2015]</ref>. Two uses coexist:
+
+* in research, Ahmed Aljohani and Hyunsook Do studied self-admitted debt in open-source LLM projects and found prompt design and configuration to be the main source of debt specific to these systems<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani and H. Do, "PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects", arXiv, September 2025]</ref>;
+* among practitioners, Drew Breunig popularised the phrase for the hidden costs a team builds up when it fights the model's learned behaviour instead of relying on it<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, "The Problem Is Prompt Debt", O'Reilly Radar, July 2026]</ref>.
+
+The definition is not yet settled.
+
+== Symptoms ==
+
+* A system prompt that grows with every incident, with redundant or contradictory instructions.
+* Instructions that compensated for an old model and degrade the next one.
+* Prompts scattered across code, tools and workstations, unversioned and unowned.
+* No test set: nobody knows whether a change helps or hurts.
+* A prompt nobody dares touch.
+
+== Sustainable IT analysis ==
+
+=== Energy and hardware ===
+
+Each request reprocesses the system prompt along with the question, so a bloated prompt raises the tokens processed at every [[Inference|inference]], over millions of calls. The relation between prompt length and energy is not linear and depends on the model, the infrastructure and prefix caching; measure before claiming a gain. Degraded answers push users to rephrase, multiplying inferences, and tangled instructions push teams towards a larger model instead of a sufficient [[SLM|small model]]. At scale, this means more GPU servers in [[Data centre|data centres]], whose footprint comes mostly from [[Manufacturing|manufacturing]].
+
+=== Inclusion and accessibility ===
+
+Instructions added after incidents usually target the most frequent cases and can degrade answers for less common requests: plain wording, spelling mistakes, non-native speakers, users of speech synthesis. A test set that includes these cases protects the service's [[Digital accessibility|accessibility]] at every change.
+
+=== Lock-in, governance and people ===
+
+A prompt tuned for months to one model reproduces its quirks, which strengthens [[Vendor lock-in|vendor lock-in]] and reduces [[Reversibility|reversibility]]. Scattered, opaque prompts escape governance, like [[Shadow AI]], and make [[Prompt injection|injection]] flaws harder to spot. Knowledge of the system's real behaviour often rests on one or two people.
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+A customer-service assistant starts with a 300-word system prompt. Eighteen months and some forty incidents later, it runs to 4,000 words; several instructions contradict each other and others targeted a model replaced long ago. The team restarts from a minimal prompt, runs it against 200 real questions and reintroduces only the instructions that improve results. The final prompt holds 900 words, and a smaller model passes the same tests.
+
+== Acting responsibly ==
+
+* Treat prompts as code: versioned, reviewed, owned.
+* Build a test set that measures answer quality before and after each change.
+* On each model change, start from a minimal prompt.
+* Track tokens per request and rephrasing rate as sobriety indicators.
+* Prefer the smallest model that passes the tests, and [[RAG]] over a prompt that embeds all the documentation.
+* Use the [[RGESN]] and [[GR491]] in service design.
+
+== See also ==
+
+* [[Technical debt]] · [[Intellectual debt]] · [[Contextual prompting]] · [[Prompt injection]] · [[Inference]] · [[Harness engineering]] · [[Digital sobriety]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Prompt debt]]
