@@ -33,6 +33,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Digital commons](Digital%20commons.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_commons)
 - [Digital divide](Digital%20divide.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_divide)
 - [Digital resilience](Digital%20resilience.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_resilience)
+- [Digital Resilience Index](Digital%20Resilience%20Index.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_Resilience_Index)
 - [Digital service](Digital%20service.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_service)
 - [Digital sobriety](Digital%20sobriety.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_sobriety)
 - [Digital sovereignty](Digital%20sovereignty.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Digital_sovereignty)

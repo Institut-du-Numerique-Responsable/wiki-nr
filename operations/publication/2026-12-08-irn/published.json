@@ -1,0 +1,38 @@
+[
+  {
+    "language": "fr",
+    "title": "Indice de Résilience Numérique",
+    "revision": 1027,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "Résilience numérique",
+    "revision": 1028,
+    "base_revision": 921
+  },
+  {
+    "language": "en",
+    "title": "Digital Resilience Index",
+    "revision": 211,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Digital resilience",
+    "revision": 212,
+    "base_revision": 183
+  },
+  {
+    "language": "es",
+    "title": "Índice de Resiliencia Digital",
+    "revision": 100,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Index für digitale Resilienz",
+    "revision": 106,
+    "base_revision": 0
+  }
+]

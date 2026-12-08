@@ -215,6 +215,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Imprim'Vert](Imprim%27Vert.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Imprim%27Vert)
 - [Inclusion](Inclusion.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Inclusion)
 - [Indice de réparabilité](Indice%20de%20r%C3%A9parabilit%C3%A9.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Indice_de_r%C3%A9parabilit%C3%A9)
+- [Indice de Résilience Numérique](Indice%20de%20R%C3%A9silience%20Num%C3%A9rique.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Indice_de_R%C3%A9silience_Num%C3%A9rique)
 - [Infobésité](Infob%C3%A9sit%C3%A9.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Infob%C3%A9sit%C3%A9)
 - [Infrastructure d'IA](Infrastructure%20d%27IA.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Infrastructure_d%27IA)
 - [Inférence](Inf%C3%A9rence.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Inf%C3%A9rence)
