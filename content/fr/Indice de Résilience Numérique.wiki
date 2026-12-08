@@ -40,3 +40,4 @@ Le [[Clausier_numérique_responsable|Clausier Numérique Responsable]] V2 de l�
 
 [[en:Digital Resilience Index]]
 [[es:Índice de Resiliencia Digital]]
+[[de:Index für digitale Resilienz]]

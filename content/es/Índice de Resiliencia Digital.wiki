@@ -41,3 +41,5 @@ El ''Clausier Numérique Responsable'' V2 (cláusulas de compra de TI responsabl
 
 [[fr:Indice de Résilience Numérique]]
 [[en:Digital Resilience Index]]
+
+[[de:Index für digitale Resilienz]]

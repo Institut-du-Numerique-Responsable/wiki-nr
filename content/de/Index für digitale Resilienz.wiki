@@ -1,0 +1,44 @@
+Der '''Index für digitale Resilienz''' ('''IRN''', vom französischen ''Indice de Résilience Numérique'') ist ein Rahmenwerk zur Bewertung der digitalen Resilienz einer Organisation und ihrer technologischen Abhängigkeit. Er wird von '''aDRI''' (''A Digital Resilience Initiative'') getragen, einem gemeinnützigen Verein nach französischem Recht, der den Standard weiterentwickelt.<ref>[https://digitalresilienceinitiative.org/ aDRI, „L’indice“ (auf Französisch), abgerufen am 8. Dezember 2026].</ref> Der Index hat keinen offiziellen deutschen Namen: „Index für digitale Resilienz“ ist eine beschreibende Übersetzung.
+
+== Was er bewertet ==
+
+Der IRN misst die Fähigkeit einer Organisation, ihre Tätigkeiten aufrechtzuerhalten, wenn ein Lieferant, eine Technologie oder eine Infrastruktur ausfällt. Er umfasst acht Säulen:
+
+* '''RES-1''' strategisch;
+* '''RES-2''' wirtschaftlich und rechtlich;
+* '''RES-3''' Daten und KI;
+* '''RES-4''' operativ;
+* '''RES-5''' Lieferkette;
+* '''RES-6''' technologisch;
+* '''RES-7''' Sicherheit;
+* '''RES-8''' ökologisch.
+
+Die Bewertung stützt sich auf eine Kartierung der kritischen Ebenen: Anwendungen, Daten, Plattform, Infrastruktur und Kompetenzen.
+
+== Bewertung ==
+
+Jedes Kriterium wird als „resilient“ (R) oder „nicht resilient“ (NR) eingestuft. Die Website der aDRI kündigt zudem eine Punktzahl von 0 bis 100 je Dimension sowie eine Gesamtpunktzahl an. Die Berechnungsmethode ist nicht veröffentlicht.<ref>[https://digitalresilienceinitiative.org/faq aDRI, „FAQ“ (auf Französisch), abgerufen am 8. Dezember 2026].</ref>
+
+== Stand am 8. Dezember 2026 ==
+
+* Nur die Selbstbewertung ist geöffnet; offizielle Punktzahlen und Labels werden noch nicht vergeben.
+* Laut FAQ der aDRI sollen ab Juli 2026 schrittweise zugelassene Berater hinzukommen.
+* Das Rahmenwerk und sein Bewertungsraster stehen unter einer nicht kommerziellen Creative-Commons-Lizenz; die Seiten der aDRI nennen teils CC BY-NC, teils CC BY-NC-ND.
+* Das Rahmenwerk liegt nur auf Französisch vor.
+
+== Einsatz in der Beschaffung ==
+
+Das ''Clausier Numérique Responsable'' V2 (Klauselsammlung für nachhaltige IT-Beschaffung) des Institut du Numérique Responsable und der French Tech Corporate Community enthält die Anforderung „Resilienzpfad“ (COM-E-05): Der Auftragnehmer hält sein mit dem IRN gemessenes Resilienzniveau während der Vertragslaufzeit aufrecht oder verbessert es und legt einen Jahresbericht einschließlich Tests zur Geschäftskontinuität und Notfallwiederherstellung vor.
+
+== Siehe auch ==
+
+* [[Digitale Souveränität]] · [[Nachhaltige IT]]
+
+== Einzelnachweise ==
+<references />
+
+[[Kategorie:Konzepte]]
+
+[[fr:Indice de Résilience Numérique]]
+[[en:Digital Resilience Index]]
+[[es:Índice de Resiliencia Digital]]
