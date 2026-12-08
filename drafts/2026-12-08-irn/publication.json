@@ -1,0 +1,44 @@
+[
+  {
+    "language": "fr",
+    "title": "Indice de Résilience Numérique",
+    "file": "fr/Indice de Résilience Numérique.wiki",
+    "base_revision": 0,
+    "sha256": "a7178cba4a0f263ebeb46a96431cf932d001ffca9d7166c637043dd7fe21847a"
+  },
+  {
+    "language": "fr",
+    "title": "Résilience numérique",
+    "file": "fr/Résilience numérique.wiki",
+    "base_revision": 921,
+    "sha256": "4bd8ee37af2a2b4c454a1856161dec56bf84d1312c4c5da588a66caffae58cee"
+  },
+  {
+    "language": "en",
+    "title": "Digital Resilience Index",
+    "file": "en/Digital Resilience Index.wiki",
+    "base_revision": 0,
+    "sha256": "985536a0f614b0dda3e162ee12bc8a62e6d96b4a6fe2394731e42d559bcc0317"
+  },
+  {
+    "language": "en",
+    "title": "Digital resilience",
+    "file": "en/Digital resilience.wiki",
+    "base_revision": 183,
+    "sha256": "14e4caf7493502896499c50d50dd66bb89a948d3be0d6cfb441c921c922a0093"
+  },
+  {
+    "language": "es",
+    "title": "Índice de Resiliencia Digital",
+    "file": "es/Índice de Resiliencia Digital.wiki",
+    "base_revision": 0,
+    "sha256": "40451a4dd065d92fbb4c01d5ff22812d189e3232c749adedfed6c667f7c54052"
+  },
+  {
+    "language": "de",
+    "title": "Index für digitale Resilienz",
+    "file": "de/Index für digitale Resilienz.wiki",
+    "base_revision": 0,
+    "sha256": "f74277ceec88cc73f74525f8477e92020159960569429db6091e781e451b6f4c"
+  }
+]

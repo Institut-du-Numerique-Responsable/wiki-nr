@@ -41,5 +41,4 @@ The Sustainable IT Procurement Clause Book (''Clausier Numérique Responsable'' 
 
 [[fr:Indice de Résilience Numérique]]
 [[es:Índice de Resiliencia Digital]]
-
 [[de:Index für digitale Resilienz]]
