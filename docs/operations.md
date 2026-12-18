@@ -118,3 +118,26 @@ Ces réglages valent pour tous les wikis (`wiki.institutnr.org` et `wiki.isit-eu
 MediaWiki envoie par la fonction `mail()` de PHP, donc par exim. Exim est en mode `satellite` et relaie tout le courrier du serveur vers le relais Microsoft 365 de l'INR (`institutnr-org.mail.protection.outlook.com:25`, TLS obligatoire), en IPv4 uniquement (`disable_ipv6 = true` dans `/etc/exim4/exim4.conf.localmacros`). Il n'y a pas d'identifiant : Microsoft 365 reconnaît le serveur par son adresse IPv4 (`37.187.156.155`), déclarée dans le connecteur entrant « Relay rise (inr-one) » d'Exchange Online (depuis le 09/11/2026, en remplacement de Mailjet). `/etc/email-addresses` fait écrire le pool PHP-FPM du wiki (`www-data2`) en `contact@institutnr.org`. Seules les adresses `institutnr.org` sont possibles : c'est le seul domaine du tenant Microsoft 365, et le SPF de `isit-europe.org` n'autorise pas Microsoft 365.
 
 Pour contrôler un envoi : `sudo tail /var/log/exim4/mainlog`. La ligne `=> … R=smarthost … C="250 2.6.0 … Queued mail for delivery"` indique que Microsoft 365 a accepté le message.
+
+## Anciennes URL d'articles, depuis le 18 décembre 2026
+
+La Search Console signalait en 404 des URL de l'ancien wiki, comme `wiki.institutnr.org/RGPD`. nginx les redirigeait vers `fr.wiki.isit-europe.org/RGPD`, mais les articles vivent sous `/nr/`, et la racine répondait 404.
+
+nginx charge `/etc/nginx/sites-enabled/wiki.default`. Ce fichier n'est pas un lien vers `sites-available/wiki.default`, qui est une ancienne copie divergente : ne pas la réactiver. Dans le bloc `wiki.isit-europe.org`, une URL de la racine qui ne correspond à aucun fichier part désormais en 301 vers `/nr/` :
+
+```nginx
+location / {
+	try_files $uri $uri/ @legacy_article;
+}
+
+location @legacy_article {
+	rewrite ^/(.+)$ /nr/$1 permanent;
+	return 404;
+}
+```
+
+Sauvegarde de la version précédente : `/root/wiki.default.enabled.bak-20261218`.
+
+Six articles avaient changé de titre. Leurs anciens titres sont devenus des redirections MediaWiki, versionnées dans `content/fr/` : `RGPD (Règlement Général sur la Protection des Données)`, `Énergie fatale`, `3U (Utile Utilisable Utilisé)`, `CUE (Carbon Usage Effectiveness)`, `WUE (Water Usage Effectiveness)` et `ACV (Analyse du Cycle de Vie)`.
+
+Contrôle : `curl -sIL -A "Mozilla/5.0" https://wiki.institutnr.org/RGPD` doit finir en 200 sur `/nr/RGPD`.
