@@ -1,0 +1,28 @@
+# Public articles remain crawlable. Special, edit, history and diff pages stay
+# crawlable so that crawlers read their noindex (MediaWiki) and drop them.
+User-agent: *
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: MistralAI-User
+User-agent: Bingbot
+
+Disallow: /api.php
+Disallow: /rest.php
+Disallow: /*?action=raw
+Disallow: /*&action=raw
+Allow: /load.php
+Allow: /images/
+Allow: /resources/
+Allow: /skins/
+Sitemap: https://de.wiki.isit-europe.org/sitemap/sitemap-index-wiki_de-nrw_de_.xml
