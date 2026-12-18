@@ -123,7 +123,7 @@ Pour contrôler un envoi : `sudo tail /var/log/exim4/mainlog`. La ligne `=> … 
 
 La Search Console signalait en 404 des URL de l'ancien wiki, comme `wiki.institutnr.org/RGPD`. nginx les redirigeait vers `fr.wiki.isit-europe.org/RGPD`, mais les articles vivent sous `/nr/`, et la racine répondait 404.
 
-nginx charge `/etc/nginx/sites-enabled/wiki.default`. Ce fichier n'est pas un lien vers `sites-available/wiki.default`, qui est une ancienne copie divergente : ne pas la réactiver. Dans le bloc `wiki.isit-europe.org`, une URL de la racine qui ne correspond à aucun fichier part désormais en 301 vers `/nr/` :
+nginx charge `/etc/nginx/sites-available/wiki.default` par le lien `sites-enabled/wiki.default` (depuis le 18 décembre 2026, comme les autres sites de rise ; l'ancienne copie divergente est sauvegardée dans `/root/seo-20261218/`). Dans le bloc `wiki.isit-europe.org`, une URL de la racine qui ne correspond à aucun fichier part désormais en 301 vers `/nr/` :
 
 ```nginx
 location / {
@@ -141,3 +141,9 @@ Sauvegarde de la version précédente : `/root/wiki.default.enabled.bak-20261218
 Six articles avaient changé de titre. Leurs anciens titres sont devenus des redirections MediaWiki, versionnées dans `content/fr/` : `RGPD (Règlement Général sur la Protection des Données)`, `Énergie fatale`, `3U (Utile Utilisable Utilisé)`, `CUE (Carbon Usage Effectiveness)`, `WUE (Water Usage Effectiveness)` et `ACV (Analyse du Cycle de Vie)`.
 
 Contrôle : `curl -sIL -A "Mozilla/5.0" https://wiki.institutnr.org/RGPD` doit finir en 200 sur `/nr/RGPD`.
+
+## robots.txt des wikis, depuis le 18 décembre 2026
+
+nginx sert `/applis/wiki/www/robots_<langue>.txt` pour `/robots.txt`. Ces fichiers ne bloquent plus les pages spéciales, l'édition, l'historique, les diffs, les anciennes révisions ni la version imprimable : MediaWiki leur met `noindex`, et Google doit pouvoir le lire pour les retirer de l'index (675 URL « indexées malgré le blocage » dans la Search Console). Restent bloqués `api.php`, `rest.php` et `action=raw`, qui n'a pas de `noindex`.
+
+Fichiers avant et après et script de déploiement : `operations/seo/2026-12-18-robots/`. Sauvegardes sur rise dans `/root/seo-20261218/`.
