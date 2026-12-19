@@ -52,7 +52,7 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-19-irn` | Indice de Résilience Numérique : statut de l’aDRI, agréments et nom anglais corrigés (FR, EN, ES, DE), redirections `IRN`, nouvelle adresse du site AIR sur dix pages | publié |
 | `2026-12-19-categories` | Plan de classement commun aux wikis EN, ES, DE et NL : 98 articles reclassés, 29 pages de catégorie créées, 5 pages de catégorie EN complétées, ligne de navigation sur les 4 pages d’accueil | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Un lot est en attente au 19 décembre 2026 : `2026-12-19-categories-fr`, liens de langue de neuf pages de catégorie françaises.
+Les lots en attente de publication sont préparés dans `drafts/`. Un lot est en attente au 19 décembre 2026 : `2026-12-19-seo`, corrections SEO sur 14 pages et sur le hook hreflang.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 
@@ -62,17 +62,13 @@ Les contrôles de rendu vérifient les liens internes d’articles et les erreur
 
 Contrôle public du 17 octobre 2026 (`operations/seo/verify.py`) : URL canonique, hreflang, absence de noindex, règles robots et sitemaps valides dans les cinq langues ; sitemaps régénérés le jour même.
 
-### Audit du 19 décembre 2026
+### Contrôle du 19 décembre 2026
 
-L’audit du 19 décembre (`operations/seo/reports/2026-12-19/`) suit la publication du lot `2026-12-19-categories`. Les sitemaps listent les 449 articles et les 44 catégories des cinq langues. Les 136 pages du lot répondent HTTP 200, avec une URL canonique conforme, une description, un seul H1 et aucun noindex. Six User-Agent de moteurs et d’agents IA obtiennent HTTP 200 sur une page de catégorie.
-
-Écarts relevés :
-
-- `llms.txt`, généré à 4 h 23, omet les 23 pages créées dans la journée. La tâche quotidienne corrige l’écart ; `wiki-generate-llms` le corrige sans attendre.
-- Les pages de catégorie françaises ne renvoient pas vers les quatre autres langues : leurs hreflang ne sont pas réciproques. Le lot `2026-12-19-categories-fr`, préparé dans `drafts/`, ajoute ces liens.
-- Le hook SEO n’ajoute ni hreflang de la langue courante ni `x-default` sur les pages de catégorie, qui n’ont pas non plus de JSON-LD.
+Après le lot `2026-12-19-categories`, les sitemaps listent les 449 articles et les 44 catégories des cinq langues. Les 136 pages du lot répondent HTTP 200, avec une URL canonique conforme, une description, un seul H1 et aucun noindex.
 
 `operations/seo/verify.py` contrôle depuis ce jour les règles robots en vigueur depuis le 18 décembre (`/api.php`, `/rest.php`, `action=raw`). Il exigeait encore les règles retirées et échouait.
+
+Le lot `2026-12-19-seo`, préparé dans `drafts/`, corrige quatre écarts : liens de langue des catégories françaises, compteurs des pages d’accueil, hreflang de la langue courante sur les pages de catégorie, `llms.txt` en retard de 23 pages. Les pages de catégorie restent sans `x-default` ni JSON-LD.
 
 ### Audit et correction du 4 décembre 2026
 

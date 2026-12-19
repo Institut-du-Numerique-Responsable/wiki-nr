@@ -61,5 +61,40 @@
   "file": "fr/Catégorie-Sécurité.wiki",
   "base_revision": 533,
   "sha256": "38880fe67c143efad7e0b1fbed2667e65e56101f0b3e2e6efa488984241f6079"
+ },
+ {
+  "language": "fr",
+  "title": "Accueil",
+  "file": "fr/Accueil.wiki",
+  "base_revision": 869,
+  "sha256": "a2fa307f872332d38302d53d436912fbcfcf68cc0a2425efd966461b0dce3e34"
+ },
+ {
+  "language": "en",
+  "title": "Main Page",
+  "file": "en/Main Page.wiki",
+  "base_revision": 245,
+  "sha256": "f1a32338f622561943aef6b68c5e6e40b422dc9d109c08940c86f29daa6da775"
+ },
+ {
+  "language": "es",
+  "title": "Portada",
+  "file": "es/Portada.wiki",
+  "base_revision": 151,
+  "sha256": "3ec3ab96da2c1edc7cdd9df70a73ad70d7f96c76b0570a430a2c501554362f4f"
+ },
+ {
+  "language": "de",
+  "title": "Hauptseite",
+  "file": "de/Hauptseite.wiki",
+  "base_revision": 154,
+  "sha256": "8dc03dff9b09994b4ae686c641c92f978db103eb180a88d8c44298f12f95d573"
+ },
+ {
+  "language": "nl",
+  "title": "Hoofdpagina",
+  "file": "nl/Hoofdpagina.wiki",
+  "base_revision": 73,
+  "sha256": "9910643c5920a00cfd5f2e2f154c86223e253af59a16168e8cfc2e02648b0467"
  }
 ]

@@ -29,7 +29,7 @@ def main():
         for category in categories:
             if (lang,prefix+':'+category) not in planned and 'missing' in next(c for c in parsed['categories'] if c['*'].replace('_',' ')==category):
                 errors.append((lang,title,'category without page',category))
-        if ':' not in title and not categories and title not in ('Main Page','Portada','Hauptseite','Hoofdpagina'):
+        if ':' not in title and not categories and title not in ('Accueil','Main Page','Portada','Hauptseite','Hoofdpagina'):
             errors.append((lang,title,'no category',''))
         before=ROOT/'before'/(lang+'-'+title.replace(':','-').replace('/','-')+'.wiki')
         old=before.read_text() if before.exists() else ''

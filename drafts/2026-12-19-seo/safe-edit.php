@@ -28,7 +28,7 @@ class WikiNrSafeEdit extends Maintenance {
         if (trim($text) === '') { $this->fatalError('Empty content refused'); }
         $updater->setContent(SlotRecord::MAIN, ContentHandler::makeContent($text, $title));
         $updater->saveRevision(CommentStoreComment::newUnsavedComment(
-            'Catégories : liens de langue vers les wikis EN, ES, DE et NL'
+            'SEO : liens de langue des catégories et compteurs des pages d\'accueil'
         ), (int)$base === 0 ? EDIT_NEW : EDIT_UPDATE);
         if (!$updater->getStatus()->isOK()) { $this->fatalError((string)$updater->getStatus()); }
         $this->output("Saved with revision conflict protection\n");
