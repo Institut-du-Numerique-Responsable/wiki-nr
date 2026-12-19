@@ -1,0 +1,6 @@
+Marcos de referencia, guías, normas e indicadores que estructuran las iniciativas de [[TI Responsable|TI responsables]].
+
+[[fr:Catégorie:Référentiels et méthodes]]
+[[en:Category:Frameworks and methods]]
+[[de:Kategorie:Referenzrahmen und Methoden]]
+[[nl:Categorie:Referentiekaders en methoden]]

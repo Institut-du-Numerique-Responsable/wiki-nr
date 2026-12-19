@@ -1,0 +1,6 @@
+Nociones transversales de las [[TI Responsable|TI responsables]]: conceptos, efectos y principios.
+
+[[fr:Catégorie:Concepts]]
+[[en:Category:Concepts]]
+[[de:Kategorie:Konzepte]]
+[[nl:Categorie:Concepten]]

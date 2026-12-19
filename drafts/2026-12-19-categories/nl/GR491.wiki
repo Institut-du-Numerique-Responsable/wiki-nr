@@ -1,0 +1,50 @@
+De '''GR491''' is de ''Guide de Référence de Conception Responsable de Services Numériques'' (referentiegids voor verantwoord ontwerp van digitale diensten), gepubliceerd door het [[Instituut voor Duurzame IT|Instituut voor Duurzame IT]] (INR, Institut du Numérique Responsable). De gids bundelt de aanbevelingen waarmee je een digitale dienst ontwerpt die soberder en toegankelijker is en die mens en milieu meer respecteert.
+
+== Definitie ==
+
+De GR491 is een vrij en collaboratief instrument. De gids beperkt zich niet tot ecodesign op milieuvlak: hij omvat ook de sociale en ethische dimensies van [[Duurzame IT|duurzame IT]], met name toegankelijkheid, de bescherming van persoonsgegevens en de strijd tegen misleidende interfaces.
+
+De naam komt van het aantal aanbevelingen dat de eerste versie telde.
+
+== Structuur ==
+
+De gids bestaat uit '''8 families''' die de levenscyclus van een digitale dienst volgen:
+
+# Strategie
+# Specificaties
+# UX/UI
+# Inhoud
+# Architectuur
+# Frontend
+# Backend
+# Hosting
+
+De gids bevat '''61 aanbevelingen''', uitgewerkt in '''516 concrete criteria'''. Elk criterium geeft aan wat je moet controleren en hoe je het uitvoert.
+
+== Licentie en toegang ==
+
+De GR491 verschijnt onder de '''Licence Ouverte v2.0''' (Etalab). Die licentie staat hergebruik, verspreiding en aanpassing toe. De gids is online te raadplegen en de gemeenschap vult hem collaboratief aan.
+
+== Verschil met de RGESN ==
+
+De [[RGESN]] is een publiek referentiekader dat voortkomt uit de loi REEN (de Franse wet om de milieuvoetafdruk van de digitale sector te verkleinen), toegespitst op 78 criteria voor ecodesign. De GR491 is een gids van een vereniging. Hij is ruimer en bestrijkt een gebied dat verder gaat dan het milieu en alle uitdagingen van duurzame IT omvat.
+
+De [[RGESN]] dient als reglementair beoordelingsrooster; de GR491 levert het operationele detail van de uit te voeren acties.
+
+== Zie ook ==
+
+* [[RGESN]]
+* [[Instituut voor Duurzame IT|Instituut voor Duurzame IT]]
+* [[Duurzame IT|Duurzame IT]]
+* [[Label Duurzame IT|Label Duurzame IT]]
+
+=== Externe referenties ===
+
+* [https://gr491.isit-europe.org/ GR491: “Guide de Référence de Conception Responsable de Services Numériques” (in het Frans)]
+* [https://institutnr.org/ Institut du Numérique Responsable]
+
+[[Categorie:Referentiekaders en methoden]]
+[[fr:GR491]]
+[[en:GR491]]
+[[es:GR491]]
+[[de:GR491]]

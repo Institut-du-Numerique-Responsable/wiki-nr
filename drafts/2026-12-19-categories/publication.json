@@ -1,0 +1,954 @@
+[
+ {
+  "language": "en",
+  "title": "AI codes of conduct and practice",
+  "file": "en/AI codes of conduct and practice.wiki",
+  "base_revision": 171,
+  "sha256": "68284e5f77a73a0c07a3581e184359052f59bfa6ac7a5bbbcb33b1cba7e48e38"
+ },
+ {
+  "language": "en",
+  "title": "Circular economy",
+  "file": "en/Circular economy.wiki",
+  "base_revision": 81,
+  "sha256": "d6d4e3a4296f0fac00287559de5f7c89fe4082240fea42ea2ddb6619b2e59f7a"
+ },
+ {
+  "language": "en",
+  "title": "Cyber Resilience Act",
+  "file": "en/Cyber Resilience Act.wiki",
+  "base_revision": 167,
+  "sha256": "249757dcde688713357d7ae134c2633a6aa09d4fa9158bfd29dd4d28df359b95"
+ },
+ {
+  "language": "en",
+  "title": "Cybersecurity",
+  "file": "en/Cybersecurity.wiki",
+  "base_revision": 154,
+  "sha256": "841ca5af30757e4d6d005ffce3d6d1cf91c3125bdbe1d1905bd8bdc08a114e45"
+ },
+ {
+  "language": "en",
+  "title": "Digital commons",
+  "file": "en/Digital commons.wiki",
+  "base_revision": 181,
+  "sha256": "2c1265d342cb92a776a84e68daac8570ce14df8e08fd542bca006be80337fa1b"
+ },
+ {
+  "language": "en",
+  "title": "End of life",
+  "file": "en/End of life.wiki",
+  "base_revision": 99,
+  "sha256": "e5b79d9a88fadf2d66b3a641ff5dbe50229c0bea9856ab9fc009115ecc18e57d"
+ },
+ {
+  "language": "en",
+  "title": "Institute for Sustainable IT",
+  "file": "en/Institute for Sustainable IT.wiki",
+  "base_revision": 215,
+  "sha256": "6b4192152ab978b30190ea37af5268c50401bcd79a784ea693d77cf93c8bf626"
+ },
+ {
+  "language": "en",
+  "title": "Manufacturing",
+  "file": "en/Manufacturing.wiki",
+  "base_revision": 98,
+  "sha256": "cfbe9e020708141b549425aca5a5f4646bfd6d940bccc25cedd29312f72d9d9d"
+ },
+ {
+  "language": "en",
+  "title": "NIS2",
+  "file": "en/NIS2.wiki",
+  "base_revision": 168,
+  "sha256": "661ed20f3ca3f32a61e970c7c0422e5ac1cbac99c579d4d19faa01bab6ff6a32"
+ },
+ {
+  "language": "en",
+  "title": "Prompt injection",
+  "file": "en/Prompt injection.wiki",
+  "base_revision": 195,
+  "sha256": "d7e927dd488bfbc5bcbe99609e8c0ec99d1791fbc3e33dbbd798769a4bca778e"
+ },
+ {
+  "language": "en",
+  "title": "RGAA",
+  "file": "en/RGAA.wiki",
+  "base_revision": 196,
+  "sha256": "64be74ed60a8164dc3c9752b537ee40e70a225cd11fdaa1aa671f40ce99a7bc7"
+ },
+ {
+  "language": "en",
+  "title": "Responsible AI Charter",
+  "file": "en/Responsible AI Charter.wiki",
+  "base_revision": 109,
+  "sha256": "babc58fa85ebbbee7d8ea58b6c349a22307102080c17955f67a38c88669e5129"
+ },
+ {
+  "language": "en",
+  "title": "Sustainable IT Label",
+  "file": "en/Sustainable IT Label.wiki",
+  "base_revision": 216,
+  "sha256": "ec609995eff8b34e5e85395b03fe09ad54ad2f86d28d1f7bd304b3492657c09b"
+ },
+ {
+  "language": "en",
+  "title": "WCAG",
+  "file": "en/WCAG.wiki",
+  "base_revision": 200,
+  "sha256": "0e56c1f2d1cb1da6e48533799a110820b571bc53e8048f6317eb38b99188c418"
+ },
+ {
+  "language": "en",
+  "title": "WeNR",
+  "file": "en/WeNR.wiki",
+  "base_revision": 78,
+  "sha256": "a7877b40f9f687e93a03d9bf23be954513c5f79efa8c57a7dbae8320c6513f51"
+ },
+ {
+  "language": "es",
+  "title": "AI Act",
+  "file": "es/AI Act.wiki",
+  "base_revision": 92,
+  "sha256": "afd7a2fdc15144c0a2fa09972b36b1133eb82bb83cb219722268cdecc5c209e6"
+ },
+ {
+  "language": "es",
+  "title": "Abiótico",
+  "file": "es/Abiótico.wiki",
+  "base_revision": 21,
+  "sha256": "4ff6b30a84932089e835b0213ba02bb8fafe5f40bad61058e0d3d54d17963ba8"
+ },
+ {
+  "language": "es",
+  "title": "Análisis del Ciclo de Vida",
+  "file": "es/Análisis del Ciclo de Vida.wiki",
+  "base_revision": 35,
+  "sha256": "6d53c0208c0dc7a5d3dec2d9f362955e826055db937e6577ea5a0911ba03daf4"
+ },
+ {
+  "language": "es",
+  "title": "Bien común digital",
+  "file": "es/Bien común digital.wiki",
+  "base_revision": 97,
+  "sha256": "4b89a4ad0bc3228601cc3bb0385f8f1643ca2cbc6c7e40b737c46f2aef7dad6d"
+ },
+ {
+  "language": "es",
+  "title": "Carbon Usage Effectiveness",
+  "file": "es/Carbon Usage Effectiveness.wiki",
+  "base_revision": 60,
+  "sha256": "a15f552862eddfdc37e30b187f2da28bbb5b18a1878f2e58eadd0b6238b3fcf0"
+ },
+ {
+  "language": "es",
+  "title": "Carta de IA Responsable",
+  "file": "es/Carta de IA Responsable.wiki",
+  "base_revision": 66,
+  "sha256": "7e19910134fb2cba02ad0b46957458bc7634b5998cae2f933f1c8e5de3bf5218"
+ },
+ {
+  "language": "es",
+  "title": "Carta de TI Responsable",
+  "file": "es/Carta de TI Responsable.wiki",
+  "base_revision": 99,
+  "sha256": "f40b5fe3b69e0352637b8435b13a32b417cd34313df48794a8c5b1b28226afe3"
+ },
+ {
+  "language": "es",
+  "title": "Centro de Datos",
+  "file": "es/Centro de Datos.wiki",
+  "base_revision": 36,
+  "sha256": "c246ae872b2bce07bed8216f4962f6c389dbd5d710337440ab877348092250d4"
+ },
+ {
+  "language": "es",
+  "title": "Ciberseguridad",
+  "file": "es/Ciberseguridad.wiki",
+  "base_revision": 82,
+  "sha256": "a247be86d0c034d888e55cc6ab6d4469ee10424ee4afedd286fa71eaee9db325"
+ },
+ {
+  "language": "es",
+  "title": "Coste total de propiedad",
+  "file": "es/Coste total de propiedad.wiki",
+  "base_revision": 87,
+  "sha256": "df93761ff013cce1a808f3adfafb413fdd753921efb29432a9b32004bd193617"
+ },
+ {
+  "language": "es",
+  "title": "Cyber Resilience Act",
+  "file": "es/Cyber Resilience Act.wiki",
+  "base_revision": 89,
+  "sha256": "eed1502e52ac3ba80d89833507d9de0a8edce07979ac1b3e1723be3f4bcca9db"
+ },
+ {
+  "language": "es",
+  "title": "Códigos de conducta y de buenas prácticas de IA",
+  "file": "es/Códigos de conducta y de buenas prácticas de IA.wiki",
+  "base_revision": 85,
+  "sha256": "17f7305af1e87ef0588ca5a8b4094d44f6659bc8c5fbb92312d007016e4f6428"
+ },
+ {
+  "language": "es",
+  "title": "Data Act",
+  "file": "es/Data Act.wiki",
+  "base_revision": 91,
+  "sha256": "408c2635265f52a3254ec6c7ea141db80768819e1e531d8177a5d29547f6fca2"
+ },
+ {
+  "language": "es",
+  "title": "Deuda técnica",
+  "file": "es/Deuda técnica.wiki",
+  "base_revision": 86,
+  "sha256": "e8cd10aed2d31950d5c63cc5657cdb7535bb796882209548dd2821d8692a5f51"
+ },
+ {
+  "language": "es",
+  "title": "Economía Circular",
+  "file": "es/Economía Circular.wiki",
+  "base_revision": 38,
+  "sha256": "3b88a9e0ccdf3169aa88190d33dc17aaf61a138d9e60519c351568a8068935ef"
+ },
+ {
+  "language": "es",
+  "title": "Fabricación",
+  "file": "es/Fabricación.wiki",
+  "base_revision": 52,
+  "sha256": "e8900a0e514c7b205396f2b1ca0617fcc8d18e5daa9bbced892c795a0fe67f34"
+ },
+ {
+  "language": "es",
+  "title": "Fin de Vida",
+  "file": "es/Fin de Vida.wiki",
+  "base_revision": 53,
+  "sha256": "1765b94b04712908406254341f88db5f74f6f34d12a9964b8dbdb571bfc68b05"
+ },
+ {
+  "language": "es",
+  "title": "GHG Protocol",
+  "file": "es/GHG Protocol.wiki",
+  "base_revision": 94,
+  "sha256": "6f172bb34950b10d30d96fc58ebbdc163000e72413cb3e9d74ad908fe52776c0"
+ },
+ {
+  "language": "es",
+  "title": "GR491",
+  "file": "es/GR491.wiki",
+  "base_revision": 102,
+  "sha256": "9a30ed63dd061936ffb5592f3d8be753cae44f91d5c298b9502950009f2fdf5f"
+ },
+ {
+  "language": "es",
+  "title": "Huella de Agua",
+  "file": "es/Huella de Agua.wiki",
+  "base_revision": 25,
+  "sha256": "d24f6e9a0504bdc36de42a25e4bf75f89ba2142ebf08ff901cd987ff9508cef5"
+ },
+ {
+  "language": "es",
+  "title": "Huella de Carbono",
+  "file": "es/Huella de Carbono.wiki",
+  "base_revision": 42,
+  "sha256": "c3eb508ab7c8f735608a700c2ddde7f884b49e4463a84a480ab786a0cc870110"
+ },
+ {
+  "language": "es",
+  "title": "ISO/IEC TS 20125",
+  "file": "es/ISO-IEC TS 20125.wiki",
+  "base_revision": 55,
+  "sha256": "3e4015dfee2daaa16232354c36c0142f5510b0a1bb6c79bbdc7b861e5f9aef85"
+ },
+ {
+  "language": "es",
+  "title": "NIS2",
+  "file": "es/NIS2.wiki",
+  "base_revision": 90,
+  "sha256": "c8024532e5a02ced91a155c7d7a13e887b43bceb9ef9f8df1f24608585997383"
+ },
+ {
+  "language": "es",
+  "title": "Obsolescencia Programada",
+  "file": "es/Obsolescencia Programada.wiki",
+  "base_revision": 44,
+  "sha256": "460f4c89e19efaf1ce06d471a6d7c1914ccc64561c07df2f56c25bd8d078daa0"
+ },
+ {
+  "language": "es",
+  "title": "Power Usage Effectiveness",
+  "file": "es/Power Usage Effectiveness.wiki",
+  "base_revision": 54,
+  "sha256": "be387b5a6d9126f0da15bef96b188ddb62948cb95d562e7efc7a1de68500ab61"
+ },
+ {
+  "language": "es",
+  "title": "RGESN",
+  "file": "es/RGESN.wiki",
+  "base_revision": 58,
+  "sha256": "7a7ccf87280133a327575f8dbef10aa005752f662618b354075cdd63f388c57e"
+ },
+ {
+  "language": "es",
+  "title": "Reacondicionamiento",
+  "file": "es/Reacondicionamiento.wiki",
+  "base_revision": 28,
+  "sha256": "60a29dec3d55a2a22bcf47976c3a8775a0f2bb607452897025fb2f77ee468436"
+ },
+ {
+  "language": "es",
+  "title": "Reutilización",
+  "file": "es/Reutilización.wiki",
+  "base_revision": 29,
+  "sha256": "98e2dc7405b88394abbb15592c4de405c8cbc829ea06ee400cf382f5dcacb364"
+ },
+ {
+  "language": "es",
+  "title": "Sello TI Responsable",
+  "file": "es/Sello TI Responsable.wiki",
+  "base_revision": 104,
+  "sha256": "6347590035c939ad2553177026bd53f1ca7f0fdaa0ecfadb29cf7b2581f47bf8"
+ },
+ {
+  "language": "es",
+  "title": "Servicio digital",
+  "file": "es/Servicio digital.wiki",
+  "base_revision": 88,
+  "sha256": "0044b2610a2643adb08db8f6f15133df7c9f74456c3fe11e8ca57e231bf424eb"
+ },
+ {
+  "language": "es",
+  "title": "Water Usage Effectiveness",
+  "file": "es/Water Usage Effectiveness.wiki",
+  "base_revision": 59,
+  "sha256": "2ad1ca0f8859d97ebf97d93b782f2dc3722955c71e70c65fb6f01084cd087c17"
+ },
+ {
+  "language": "es",
+  "title": "WeNR",
+  "file": "es/WeNR.wiki",
+  "base_revision": 34,
+  "sha256": "5ef90b1a46a4b093576f356bca0d88c5e43649f56e4d7fbeb7de1b5d36384696"
+ },
+ {
+  "language": "es",
+  "title": "Índice de Reparabilidad",
+  "file": "es/Índice de Reparabilidad.wiki",
+  "base_revision": 26,
+  "sha256": "f55f58bc62c972073e5956085babac2b444cf1b6f523f832aab254c5aec83a4c"
+ },
+ {
+  "language": "es",
+  "title": "Índice de Resiliencia Digital",
+  "file": "es/Índice de Resiliencia Digital.wiki",
+  "base_revision": 106,
+  "sha256": "882f3386ae919e04989cd94d65af5940607602657632135e8f8724d3306a030a"
+ },
+ {
+  "language": "de",
+  "title": "AI Act",
+  "file": "de/AI Act.wiki",
+  "base_revision": 103,
+  "sha256": "0d93fddf268855a84707ffcb73f813e00c2f34872c15fc10c90fa20b630d8590"
+ },
+ {
+  "language": "de",
+  "title": "CO₂-Fußabdruck",
+  "file": "de/CO₂-Fußabdruck.wiki",
+  "base_revision": 100,
+  "sha256": "4582452504de122e9d60c54994a695b9bd925ac31b2f17ace0753742b74e46d5"
+ },
+ {
+  "language": "de",
+  "title": "Charta für verantwortungsvolle Digitalisierung",
+  "file": "de/Charta für verantwortungsvolle Digitalisierung.wiki",
+  "base_revision": 105,
+  "sha256": "f32dd9ce9934d0c9c4b68981bf1e05f0bcaa5d71c766980ad98d16d3af756cd5"
+ },
+ {
+  "language": "de",
+  "title": "Cybersicherheit",
+  "file": "de/Cybersicherheit.wiki",
+  "base_revision": 92,
+  "sha256": "424a9cc97b5702636e0c1abc301f97cef6cc6fce22259adbfa698711d671ded6"
+ },
+ {
+  "language": "de",
+  "title": "Dark Pattern",
+  "file": "de/Dark Pattern.wiki",
+  "base_revision": 72,
+  "sha256": "739b011b2ae056b1ad32c12f33d53dcd9c86b6b0d07dfb28de135d8489bd8958"
+ },
+ {
+  "language": "de",
+  "title": "Digitale Barrierefreiheit",
+  "file": "de/Digitale Barrierefreiheit.wiki",
+  "base_revision": 96,
+  "sha256": "23d81c291c0b32d77afa694ce7b6496535e1b3375f1e5ee787993a7148232f4f"
+ },
+ {
+  "language": "de",
+  "title": "Digitale Gemeingüter",
+  "file": "de/Digitale Gemeingüter.wiki",
+  "base_revision": 104,
+  "sha256": "e57d46b92587d342c3fd4e93068ec9024e60763d563f90bfea8d00c2d919de86"
+ },
+ {
+  "language": "de",
+  "title": "Digitale Souveränität",
+  "file": "de/Digitale Souveränität.wiki",
+  "base_revision": 52,
+  "sha256": "25ee32d533735a96f9f44f0f9ba9358aef44efb8510976605a324d3f1776464c"
+ },
+ {
+  "language": "de",
+  "title": "Digitale Suffizienz",
+  "file": "de/Digitale Suffizienz.wiki",
+  "base_revision": 99,
+  "sha256": "0a0e19809e46068f05f97f67ed3d64bf17aeaba717f3fee52a236004cca1ae80"
+ },
+ {
+  "language": "de",
+  "title": "GR491",
+  "file": "de/GR491.wiki",
+  "base_revision": 109,
+  "sha256": "ea3ded71e96780148c0d5ed957761b9dfa3014b489b1cdcebc026722ee62e812"
+ },
+ {
+  "language": "de",
+  "title": "Geplante Obsoleszenz",
+  "file": "de/Geplante Obsoleszenz.wiki",
+  "base_revision": 58,
+  "sha256": "a9078e830cd368adf4e1c080518fb135469774367c955cafa50d4c68ccbf08eb"
+ },
+ {
+  "language": "de",
+  "title": "Green IT",
+  "file": "de/Green IT.wiki",
+  "base_revision": 98,
+  "sha256": "a5a591ddb1bad511ec34ee643c67bcb1dd399c22ab4565d6d92b1894a8de0462"
+ },
+ {
+  "language": "de",
+  "title": "Herstellung",
+  "file": "de/Herstellung.wiki",
+  "base_revision": 65,
+  "sha256": "f77470229e5f1fd755386d2929dd5b781328ac7d70ebd30033c11fc721f80182"
+ },
+ {
+  "language": "de",
+  "title": "ISO/IEC TS 20125",
+  "file": "de/ISO-IEC TS 20125.wiki",
+  "base_revision": 68,
+  "sha256": "06853c6c3ed0b08c6acc01feb8d692d9175a23edfc3c1cf1c34c458c32867955"
+ },
+ {
+  "language": "de",
+  "title": "Index für digitale Resilienz",
+  "file": "de/Index für digitale Resilienz.wiki",
+  "base_revision": 112,
+  "sha256": "153cd8e0209abeed0e6c6b349e0faca78dedd7c50268fda9e89ea8278d1ab443"
+ },
+ {
+  "language": "de",
+  "title": "Institut für nachhaltige IT",
+  "file": "de/Institut für nachhaltige IT.wiki",
+  "base_revision": 110,
+  "sha256": "4cb723ff33a8a43363f3dbffa738852316be548477fc2259493b26f76e495ff9"
+ },
+ {
+  "language": "de",
+  "title": "KI-Charta",
+  "file": "de/KI-Charta.wiki",
+  "base_revision": 75,
+  "sha256": "e153238bae793d9a0ffb8bbbe47ba07bf4265cc0b5cfab9ccf33740959321527"
+ },
+ {
+  "language": "de",
+  "title": "Kreislaufwirtschaft",
+  "file": "de/Kreislaufwirtschaft.wiki",
+  "base_revision": 29,
+  "sha256": "2501c0b397afd25496aff4b5869678f32856cd083b66425eb8680363e15ba836"
+ },
+ {
+  "language": "de",
+  "title": "Label für verantwortungsvolle Digitalisierung",
+  "file": "de/Label für verantwortungsvolle Digitalisierung.wiki",
+  "base_revision": 111,
+  "sha256": "61b1544bdd2ba8e6f55f126848f380884bb2568c1be2f4b172af9ccb86eb2f5f"
+ },
+ {
+  "language": "de",
+  "title": "Lebensende",
+  "file": "de/Lebensende.wiki",
+  "base_revision": 66,
+  "sha256": "20ffe6456bcb273c717e323193f678498db01e10ef243f694a1350429d4f1877"
+ },
+ {
+  "language": "de",
+  "title": "Power Usage Effectiveness",
+  "file": "de/Power Usage Effectiveness.wiki",
+  "base_revision": 67,
+  "sha256": "02fb9bc4ae3ca45421377ad88eae75ce01210409a079a8235c360445388d1075"
+ },
+ {
+  "language": "de",
+  "title": "RGESN",
+  "file": "de/RGESN.wiki",
+  "base_revision": 71,
+  "sha256": "0a0a1c416062619320006c633208d3822fbbacc7f6f17bc48ab7298db81e0316"
+ },
+ {
+  "language": "de",
+  "title": "Rebound-Effekt",
+  "file": "de/Rebound-Effekt.wiki",
+  "base_revision": 62,
+  "sha256": "aff8f991ff37c7b93990ebdc48cc149981b2d581c9d957b7c4e7925a475ea458"
+ },
+ {
+  "language": "de",
+  "title": "Rechenzentrum",
+  "file": "de/Rechenzentrum.wiki",
+  "base_revision": 97,
+  "sha256": "424ed9b3756b8e4553a7bd37f5329fc81d3642ff941dda710b76ec1d429321d8"
+ },
+ {
+  "language": "de",
+  "title": "Verantwortungsvolle Digitalisierung",
+  "file": "de/Verantwortungsvolle Digitalisierung.wiki",
+  "base_revision": 93,
+  "sha256": "cc7e7492f29c287de4510ba69d338c4182f980754189504ed975388df352174a"
+ },
+ {
+  "language": "de",
+  "title": "Verantwortungsvolle KI",
+  "file": "de/Verantwortungsvolle KI.wiki",
+  "base_revision": 101,
+  "sha256": "ad8de23a1c6ec190495d46a2748c2c4073ea371dc33ed5e721a4faae659419cf"
+ },
+ {
+  "language": "de",
+  "title": "Verhaltenskodizes und Praxisleitfäden für KI",
+  "file": "de/Verhaltenskodizes und Praxisleitfäden für KI.wiki",
+  "base_revision": 95,
+  "sha256": "057cc5533a932ab5a016c1b8f32457307bb993956004f73c1b446eba94fd3409"
+ },
+ {
+  "language": "de",
+  "title": "WeNR",
+  "file": "de/WeNR.wiki",
+  "base_revision": 55,
+  "sha256": "6036b233c24b43d120e0f704a6fff30677f8a17bef5cc9fb28f4c1389381c84d"
+ },
+ {
+  "language": "de",
+  "title": "Ökobilanz",
+  "file": "de/Ökobilanz.wiki",
+  "base_revision": 60,
+  "sha256": "ec01d5bd2003917f77813e956fd6eeb29e04cd48511f2f65913b25d4d4e9f6bd"
+ },
+ {
+  "language": "de",
+  "title": "Ökodesign",
+  "file": "de/Ökodesign.wiki",
+  "base_revision": 102,
+  "sha256": "6929fa8f7ef44fb33a91bd8f156ed1f3426cf886cb732b1e4032d8b04262a770"
+ },
+ {
+  "language": "nl",
+  "title": "5R",
+  "file": "nl/5R.wiki",
+  "base_revision": 40,
+  "sha256": "f629f41d2333134d96425f6b1d8583806ea1f3f212e1a8b2ea64a5bce4c0817d"
+ },
+ {
+  "language": "nl",
+  "title": "AI Act",
+  "file": "nl/AI Act.wiki",
+  "base_revision": 38,
+  "sha256": "aa6e00043b0a9e6deaccfe4888a4370c7410655f22b03ecca04ae3d3ad42347d"
+ },
+ {
+  "language": "nl",
+  "title": "Cyberbeveiliging",
+  "file": "nl/Cyberbeveiliging.wiki",
+  "base_revision": 36,
+  "sha256": "8a06bd8cec64e0995d8a58482814a16f5952c4685f3aa2438872a7f39671c74a"
+ },
+ {
+  "language": "nl",
+  "title": "Digitale soberheid",
+  "file": "nl/Digitale soberheid.wiki",
+  "base_revision": 8,
+  "sha256": "d392b918b0e97bab5462d412669762d16ed94cf688cd28e69a0b0320be75ca11"
+ },
+ {
+  "language": "nl",
+  "title": "Digitale soevereiniteit",
+  "file": "nl/Digitale soevereiniteit.wiki",
+  "base_revision": 9,
+  "sha256": "d58a2d58bc7b104ed474344fb75cca959ab4eab6209624e7c1016277aa7e443e"
+ },
+ {
+  "language": "nl",
+  "title": "Duurzame IT",
+  "file": "nl/Duurzame IT.wiki",
+  "base_revision": 37,
+  "sha256": "bb984e4cd41afd79500bfcac832cf59eb5048da609614831f608d4db6f11d9c5"
+ },
+ {
+  "language": "nl",
+  "title": "Duurzame IT Charter",
+  "file": "nl/Duurzame IT Charter.wiki",
+  "base_revision": 39,
+  "sha256": "6edff8173c635b806561cb806092709450e63cc488a466ab39e13876c9276cc7"
+ },
+ {
+  "language": "nl",
+  "title": "Einde levensduur",
+  "file": "nl/Einde levensduur.wiki",
+  "base_revision": 30,
+  "sha256": "72eb0484427f250bf57437cdb6f2fada28f3bb3ba8009c56f5bf72f019d27c4a"
+ },
+ {
+  "language": "nl",
+  "title": "Fabricage",
+  "file": "nl/Fabricage.wiki",
+  "base_revision": 29,
+  "sha256": "28150ecaf649cb22b11af04a7ef2b335c7e0163f4d0ac794e622a71aa5d3b6ec"
+ },
+ {
+  "language": "nl",
+  "title": "GR491",
+  "file": "nl/GR491.wiki",
+  "base_revision": 41,
+  "sha256": "9b85f54a3926556500327ab41763812af6f19320b8307e02655afa9e18d90595"
+ },
+ {
+  "language": "nl",
+  "title": "Green IT",
+  "file": "nl/Green IT.wiki",
+  "base_revision": 33,
+  "sha256": "65fddbca19b55dc0d9cda7d6f6938da85cf1a3a00f9eadc1de2eb716aa3f2b0e"
+ },
+ {
+  "language": "nl",
+  "title": "Instituut voor Duurzame IT",
+  "file": "nl/Instituut voor Duurzame IT.wiki",
+  "base_revision": 42,
+  "sha256": "99f0ce96e6f692279851b21101a5302d3ebb4c62ce607581fd750f9b0f4d1c52"
+ },
+ {
+  "language": "nl",
+  "title": "Label Duurzame IT",
+  "file": "nl/Label Duurzame IT.wiki",
+  "base_revision": 43,
+  "sha256": "a2382f42bb433346e0c64d65e6fd8e081304634b5c46c76daa12a995097ef5ef"
+ },
+ {
+  "language": "nl",
+  "title": "Nuttig Bruikbaar Gebruikt",
+  "file": "nl/Nuttig Bruikbaar Gebruikt.wiki",
+  "base_revision": 45,
+  "sha256": "7694ee0d509101d566e2108cd364373a98a1a12fde2ed8dad5150055cfa1e361"
+ },
+ {
+  "language": "nl",
+  "title": "Power Usage Effectiveness",
+  "file": "nl/Power Usage Effectiveness.wiki",
+  "base_revision": 31,
+  "sha256": "18e1f7988673d18f655345cdf1c8868707314c2d5b2eed78e9e2513614d3104c"
+ },
+ {
+  "language": "nl",
+  "title": "RGESN",
+  "file": "nl/RGESN.wiki",
+  "base_revision": 13,
+  "sha256": "51a439046aaa5c2846b5052290baee79e0e35322c5a128c76ec5fb75abbb56a1"
+ },
+ {
+  "language": "nl",
+  "title": "Verantwoorde AI",
+  "file": "nl/Verantwoorde AI.wiki",
+  "base_revision": 22,
+  "sha256": "8950932c6134b704a097a57362b5353c6c9c885dfc8c557a59d99401c6d33ffe"
+ },
+ {
+  "language": "nl",
+  "title": "Verantwoorde AI Charter",
+  "file": "nl/Verantwoorde AI Charter.wiki",
+  "base_revision": 34,
+  "sha256": "1b2f995b8628dc8628689ace098e9e5b8a0966b6fc381ef70a7e3382c1105942"
+ },
+ {
+  "language": "nl",
+  "title": "WeNR",
+  "file": "nl/WeNR.wiki",
+  "base_revision": 25,
+  "sha256": "00b26d90c2db9d1824232aef6a810aea955b9ea5925a976271b1a57e74d790f9"
+ },
+ {
+  "language": "en",
+  "title": "Category:Concepts",
+  "file": "en/Category-Concepts.wiki",
+  "base_revision": 10,
+  "sha256": "d61873bef386a8f1bded2baa988315bfeb7dd9109163cd53fc0b3e2c8472dc24"
+ },
+ {
+  "language": "en",
+  "title": "Category:Artificial intelligence",
+  "file": "en/Category-Artificial intelligence.wiki",
+  "base_revision": 13,
+  "sha256": "ba56f40bc1d22779280ca371a394015004dab8701a555ba73bd5a92f347895a1"
+ },
+ {
+  "language": "en",
+  "title": "Category:Frameworks and methods",
+  "file": "en/Category-Frameworks and methods.wiki",
+  "base_revision": 11,
+  "sha256": "9b12204823da29b4111c64186d9065a836e94bb98574405693c624bcf6c2a28e"
+ },
+ {
+  "language": "en",
+  "title": "Category:Regulation",
+  "file": "en/Category-Regulation.wiki",
+  "base_revision": 14,
+  "sha256": "d1f38c059fce2a8f38b6b648dd1e8b9acf1d7b6eb95985c98424cc6ce2fd07be"
+ },
+ {
+  "language": "en",
+  "title": "Category:Security",
+  "file": "en/Category-Security.wiki",
+  "base_revision": 0,
+  "sha256": "10d92927105ddac19c468f2e9645f3764b60978eb1c9760a34cb7cbbf3d0c567"
+ },
+ {
+  "language": "en",
+  "title": "Category:Accessibility",
+  "file": "en/Category-Accessibility.wiki",
+  "base_revision": 12,
+  "sha256": "703e484414b05e997aba0979d3e97584fc4d7deaca55c00bc3cdbbd7c73bfac9"
+ },
+ {
+  "language": "en",
+  "title": "Category:Equipment life cycle",
+  "file": "en/Category-Equipment life cycle.wiki",
+  "base_revision": 0,
+  "sha256": "bec4189e868cf659d3e824c76f34432525aee475642136cccb87d8e59ee450cc"
+ },
+ {
+  "language": "en",
+  "title": "Category:Labels and certifications",
+  "file": "en/Category-Labels and certifications.wiki",
+  "base_revision": 0,
+  "sha256": "386577c28681ac94668650c04ddefa9f2a050e5712e2dde67e68b46dc7a0bef3"
+ },
+ {
+  "language": "en",
+  "title": "Category:Organisations",
+  "file": "en/Category-Organisations.wiki",
+  "base_revision": 0,
+  "sha256": "0f3b33e6911c2cd967f4de88dfd100090118965e05af1e2707f87ba8f0dce837"
+ },
+ {
+  "language": "en",
+  "title": "Main Page",
+  "file": "en/Main Page.wiki",
+  "base_revision": 77,
+  "sha256": "f1d9e89c070a8a83a45fede2986d7269df7c77da5032ee32f1d999885d015741"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Conceptos",
+  "file": "es/Categoría-Conceptos.wiki",
+  "base_revision": 0,
+  "sha256": "a056af2e846365e0888a208c82df8fd0b26e1f3325b9d7d9019a2480e1017162"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Inteligencia artificial",
+  "file": "es/Categoría-Inteligencia artificial.wiki",
+  "base_revision": 0,
+  "sha256": "4eba60983da5743da8d5e67328040c88293b1e19237d2816e6c6e2d0d1bca8c0"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Marcos de referencia y métodos",
+  "file": "es/Categoría-Marcos de referencia y métodos.wiki",
+  "base_revision": 0,
+  "sha256": "2426bdc072624c0899fd15b6b00bb7861dc6ee791656a13f45b320f888e18370"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Normativa",
+  "file": "es/Categoría-Normativa.wiki",
+  "base_revision": 0,
+  "sha256": "cddaea854ddad87287229f78a2a711b0c97d91a4b1048615af2068802887469a"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Seguridad",
+  "file": "es/Categoría-Seguridad.wiki",
+  "base_revision": 0,
+  "sha256": "0578e3386087598ff8eac8d8cad517ab8baa48c9814a3ce48c8b288d6c45360d"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Ciclo de vida de los equipos",
+  "file": "es/Categoría-Ciclo de vida de los equipos.wiki",
+  "base_revision": 0,
+  "sha256": "fd6076b7583bbda02862e15db646d38cd204a6b714d980e4734786cd5d798740"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Sellos y certificaciones",
+  "file": "es/Categoría-Sellos y certificaciones.wiki",
+  "base_revision": 0,
+  "sha256": "72fa70cb81f3ace65df89fc37588cd77ba61ceb4706836edce35468f21eb5354"
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Organizaciones",
+  "file": "es/Categoría-Organizaciones.wiki",
+  "base_revision": 0,
+  "sha256": "e83adc97ad27a34716de6ed857f8b08f1d0babf723e07bbce5d3d71871f20f21"
+ },
+ {
+  "language": "es",
+  "title": "Portada",
+  "file": "es/Portada.wiki",
+  "base_revision": 20,
+  "sha256": "f3c0c93fba111950c0e3ef4c31771e4e25436ef28914b75771a0bf6a2262030a"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Konzepte",
+  "file": "de/Kategorie-Konzepte.wiki",
+  "base_revision": 0,
+  "sha256": "0706a062920e43195dceb26e6d009052cda01b036ffc35d02f192edef28f1066"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Künstliche Intelligenz",
+  "file": "de/Kategorie-Künstliche Intelligenz.wiki",
+  "base_revision": 0,
+  "sha256": "a8c820c53b898ebecc808546e80ef894687cb08aa6570cc87ab6897566a689fe"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Referenzrahmen und Methoden",
+  "file": "de/Kategorie-Referenzrahmen und Methoden.wiki",
+  "base_revision": 0,
+  "sha256": "d3403d530b29a67527e70eff8b98fc441977873104259a53fa2cc02dcfd7cd36"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Regulierung",
+  "file": "de/Kategorie-Regulierung.wiki",
+  "base_revision": 0,
+  "sha256": "260ef8872c622b18c6b439a07b5db2df2023af0c54e0233fd3bcd1d3843daecc"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Sicherheit",
+  "file": "de/Kategorie-Sicherheit.wiki",
+  "base_revision": 0,
+  "sha256": "01e6a760789f7f704da76e5ad815b103bd7848643bf706481360c129014ee826"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Barrierefreiheit",
+  "file": "de/Kategorie-Barrierefreiheit.wiki",
+  "base_revision": 0,
+  "sha256": "61d59d6b3c8d15faaf8548e0c0503d62feafb8fc59ccf523c20af1f94d525e52"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Lebenszyklus der Geräte",
+  "file": "de/Kategorie-Lebenszyklus der Geräte.wiki",
+  "base_revision": 0,
+  "sha256": "68158954b19d6cfad507dd933ae2fe9a5e9bcaab7b100aefec7f86cae0a7fc09"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Labels und Zertifizierungen",
+  "file": "de/Kategorie-Labels und Zertifizierungen.wiki",
+  "base_revision": 0,
+  "sha256": "d0e92ec8fbbdb55f0806056e846ee355946dbc19fbb16224414457159c0b4872"
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Organisationen",
+  "file": "de/Kategorie-Organisationen.wiki",
+  "base_revision": 0,
+  "sha256": "7082aa65664f95ce7776da1763bbff9b83c40d9364ab151e79f54728ef5217e2"
+ },
+ {
+  "language": "de",
+  "title": "Hauptseite",
+  "file": "de/Hauptseite.wiki",
+  "base_revision": 64,
+  "sha256": "88a313657253fee83c246c263607911a6079d6efb30e4fc33255c1213939011b"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Concepten",
+  "file": "nl/Categorie-Concepten.wiki",
+  "base_revision": 0,
+  "sha256": "10bd756f32ecaf3273de078a14acff5b62bb22cc2d3806920528adef73bcace5"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Kunstmatige intelligentie",
+  "file": "nl/Categorie-Kunstmatige intelligentie.wiki",
+  "base_revision": 0,
+  "sha256": "98ca52d13aeb50c15b35262a83db8396529ad71572e70f53f5510bc5e51fe4aa"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Referentiekaders en methoden",
+  "file": "nl/Categorie-Referentiekaders en methoden.wiki",
+  "base_revision": 0,
+  "sha256": "b04bc6d052d3130aeb102f38cbcac51ffb039e37e68c5e04c4abcf1c616aff09"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Regelgeving",
+  "file": "nl/Categorie-Regelgeving.wiki",
+  "base_revision": 0,
+  "sha256": "d890f6a587ddcfbee04780ad1ef486b220123567a9e4658bfbef3d3b8751a79c"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Beveiliging",
+  "file": "nl/Categorie-Beveiliging.wiki",
+  "base_revision": 0,
+  "sha256": "8b2cf54f9ac7e1db599b61815a0a1d935fe54816c8ebf0f684ad0071a9e78cfd"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Levenscyclus van apparatuur",
+  "file": "nl/Categorie-Levenscyclus van apparatuur.wiki",
+  "base_revision": 0,
+  "sha256": "3dc4724c3595492774c77ad363fe47f3690e191c53511a1fa18867e9d2f0a62b"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Labels en certificeringen",
+  "file": "nl/Categorie-Labels en certificeringen.wiki",
+  "base_revision": 0,
+  "sha256": "99c87af0e28a7d0c9553764d93e7ced73d44730fc91d08eb978b71400b77e17f"
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Organisaties",
+  "file": "nl/Categorie-Organisaties.wiki",
+  "base_revision": 0,
+  "sha256": "a8dc8bb400d1010dcb8c140880f6816779768b6334b11749f29dc93ec7c1d8b5"
+ },
+ {
+  "language": "nl",
+  "title": "Hoofdpagina",
+  "file": "nl/Hoofdpagina.wiki",
+  "base_revision": 24,
+  "sha256": "a13166bd0b0648888deef883a202b1b2a03816a80417a6478cb849de1037642a"
+ }
+]

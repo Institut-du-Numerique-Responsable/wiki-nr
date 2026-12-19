@@ -1,0 +1,44 @@
+El '''Índice de Resiliencia Digital''' ('''IRN''', del francés ''Indice de Résilience Numérique'') es un marco de evaluación de la resiliencia digital de una organización y de su dependencia tecnológica. Lo mantiene '''aDRI''' (''A Digital Resilience Initiative''), encargada de hacer evolucionar el estándar.<ref>[https://digitalresilienceinitiative.org/ aDRI, «L’indice» (en francés), consultado el 19 de diciembre de 2026].</ref> aDRI se presenta como una asociación francesa sin ánimo de lucro (''association loi 1901''); a 19 de diciembre de 2026, su aviso legal indica que está en proceso de constitución y que aún no se ha declarado ante la prefectura.<ref>[https://digitalresilienceinitiative.org/mentions-legales aDRI, «Mentions légales» (en francés), consultado el 19 de diciembre de 2026].</ref> El índice no tiene nombre oficial en español: «Índice de Resiliencia Digital» es una traducción descriptiva.
+
+== Qué evalúa ==
+
+El IRN mide la capacidad de una organización para mantener sus actividades cuando falla un proveedor, una tecnología o una infraestructura. Abarca ocho pilares:
+
+* '''RES-1''' estratégico;
+* '''RES-2''' económico y jurídico;
+* '''RES-3''' datos e IA;
+* '''RES-4''' operativo;
+* '''RES-5''' cadena de suministro;
+* '''RES-6''' tecnológico;
+* '''RES-7''' seguridad;
+* '''RES-8''' medioambiental.
+
+La evaluación se apoya en un mapa de las capas críticas: aplicaciones, datos, plataforma, infraestructura y competencias.
+
+== Puntuación ==
+
+Cada criterio se califica como «resiliente» (R) o «no resiliente» (NR). El sitio de aDRI anuncia además una puntuación de 0 a 100 por dimensión y una puntuación global. El método de cálculo no está publicado.<ref>[https://digitalresilienceinitiative.org/faq aDRI, «FAQ» (en francés), consultada el 19 de diciembre de 2026].</ref>
+
+== Situación a 19 de diciembre de 2026 ==
+
+* Solo está abierta la autoevaluación; aún no se emiten puntuaciones oficiales ni sellos.
+* La FAQ de aDRI anuncia un sistema de acreditación de consultoras y consultores, desplegado de forma progresiva «a partir de julio de 2026». aDRI designa dos organismos acreditados para formar y acreditar a las consultoras: Ascend Partners y Softeam.<ref>[https://digitalresilienceinitiative.org/contact aDRI, «Rejoignez-nous» (en francés), consultado el 19 de diciembre de 2026].</ref> A 19 de diciembre de 2026, su sitio no publica ninguna lista de consultoras o consultores acreditados.
+* El marco y su tabla de evaluación se difunden con una licencia Creative Commons no comercial; las páginas de aDRI indican unas veces CC BY-NC y otras CC BY-NC-ND.
+* El marco solo existe en francés.
+
+== Uso en las compras ==
+
+El ''Clausier Numérique Responsable'' V2 (cláusulas de compra de TI responsable) del Institut du Numérique Responsable y de la French Tech Corporate Community incluye el requisito «Trayectoria de resiliencia» (COM-E-05): el adjudicatario mantiene o mejora su nivel de resiliencia medido por el IRN durante el contrato, con un informe anual que incluye pruebas de continuidad de negocio y de recuperación ante desastres.
+
+== Véase también ==
+
+* [[Soberanía Digital|Soberanía digital]]
+
+== Referencias ==
+<references />
+
+[[Categoría:Referenciales]]
+
+[[fr:Indice de Résilience Numérique]]
+[[en:Digital Resilience Index]]
+[[de:Index für digitale Resilienz]]

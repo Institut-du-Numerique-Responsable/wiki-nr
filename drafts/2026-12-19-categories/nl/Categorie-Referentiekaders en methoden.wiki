@@ -1,0 +1,6 @@
+Referentiekaders, gidsen, normen en indicatoren die een aanpak van [[Duurzame IT|duurzame IT]] structureren.
+
+[[fr:Catégorie:Référentiels et méthodes]]
+[[en:Category:Frameworks and methods]]
+[[es:Categoría:Marcos de referencia y métodos]]
+[[de:Kategorie:Referenzrahmen und Methoden]]

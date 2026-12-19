@@ -1,0 +1,86 @@
+Das '''Label für verantwortungsvolle Digitalisierung''' ('''label Numérique Responsable''', '''Label NR''') zeichnet Organisationen aus, die die Auswirkungen ihrer Digitaltechnik verringern. Eine unabhängige dritte Stelle vergibt es nach einem Audit, je nach Stufe für zwei oder drei Jahre.
+
+== Definition ==
+Mit dem Label [[Verantwortungsvolle Digitalisierung|NR]] lassen sich alle Organisationen erkennen und zusammenführen, die sich verpflichten, die Auswirkungen der Digitaltechnik zu verringern. Die Digitalbranche ist keine immaterielle Industrie. Die Organisationen müssen daher Strategien umsetzen, mit denen sie ihre Einkaufspolitik weiterentwickeln, die Lebensdauer der Geräte verlängern oder digitale Dienste verantwortungsvoll gestalten. Das Label NR ist so konzipiert, dass es allen Arten von Organisationen offensteht (Unternehmen, Vereine, Verwaltungen, Gebietskörperschaften …), unabhängig von ihrer Größe und ihrer Branche. Das Label [[Verantwortungsvolle Digitalisierung|NR]] bürgt für die Glaubwürdigkeit des Vorgehens der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]].
+
+== Geschichte der Labels ENR und NR ==
+
+=== Bis 2021 gab es 2 Labels ===
+2012 hat France IT das Label „Entreprise Numérique Responsable“ (ENR, Unternehmen mit verantwortungsvoller Digitalisierung) eingeführt, das sich an die Unternehmen der Branche richtet.
+
+2019 bietet das Institut für nachhaltige IT (INR, Institut du Numérique Responsable) das Label Numérique Responsable an, das die Agence LUCIE verwaltet. Es soll alle Organisationen sichtbar machen und zusammenführen, die sich verpflichten, die Auswirkungen der Digitaltechnik zu verringern.
+
+=== Nach 2021 schließen sich die Akteure um ein gemeinsames Ziel und ein einziges Label zusammen ===
+Damit das Engagement für verantwortungsvolle Digitalisierung in Frankreich besser erkennbar ist, nähern sich die Labels Numérique Responsable und Entreprises Numérique Responsable 2021 einander an. Aus dieser Zusammenarbeit entsteht ein einziges Label Numérique Responsable.
+
+== Ein einziges Label NR und ein neues Referenzsystem ==
+Ein einziges Label NR und ein neues Referenzsystem, die sich an alle Organisationen anpassen, insbesondere an IT-Dienstleister (ESN) und Gebietskörperschaften.
+
+=== Die Neuerungen des Labels Numérique Responsable ===
+Das Label NR bietet nun 2 Stufen des Engagements. Neu ist die Stufe 1, die technisch und finanziell leichter zugänglich ist, insbesondere für Kleinst-, kleine und mittlere Unternehmen (TPE/PME).
+
+Mit dieser neuen Fassung erhalten die Bewerber um das Label nun eine Bewertung ihres Vorgehens der verantwortungsvollen Digitalisierung auf einer Skala bis 1000: Für das Label der Stufe 1 sind mindestens 300/1000 Punkte nötig, für die Stufe 2 mindestens 500/1000. Die Stufe 1 sieht ein leichter zugängliches Vorgehen und Kontrollniveau vor und gilt 2 Jahre. Die Stufe 2 gilt 3 Jahre.
+
+Das Label richtet sich an alle Organisationen (Unternehmen, Vereine, Schulen …), unabhängig von ihrer Größe und ihrer Branche. Es berücksichtigt nun vollständig die digitalen Herausforderungen der ESN (Entreprise de services du numérique, IT-Dienstleister) und der Gebietskörperschaften.
+
+=== Die Entwicklung des Referenzsystems Numérique Responsable ===
+Die Experten des INR haben das Referenzsystem Numérique Responsable 2019 erarbeitet. Es gibt allen Organisationen einen Rahmen, die sich bei diesem Thema engagieren wollen.
+
+2021 haben die NR-Experten, Mitglieder des INR, und Mitglieder des Clusters France IT gemeinsam daran gearbeitet, dieses Referenzsystem zu überarbeiten, weiterzuentwickeln und um 4 Achsen zu gliedern, die den gemeinsamen Kern bilden:
+
+* Strategie und Governance
+* Unterstützung der NR-Strategie
+* Lebenszyklus der digitalen Dienste
+* Das eigene NR-Vorgehen ausweiten
+
+=== Eine Lösung, die besser zu ESN und Gebietskörperschaften passt ===
+Das Label berücksichtigt nun besser die Handlungsgrundsätze der ESN und der Gebietskörperschaften. Zwei Arbeitsgruppen haben dazu beigetragen, das Referenzsystem an diese beiden Bereiche anzupassen. So sind 2 spezifische Achsen entstanden: eine Achse „Externe Hebel der Gebietskörperschaften“ für die Gebietskörperschaften und eine Achse „Produkte und Dienstleistungen der ESN“ für die ESN.
+
+== Aufbau des Referenzsystems ==
+
+Der gemeinsame Kern gliedert sich in '''4 Achsen''', die in '''14 Handlungsgrundsätze''' unterteilt sind:
+
+; Strategie und Governance
+: Handlungsgrundsätze 1 bis 3
+; Unterstützung der NR-Strategie
+: Handlungsgrundsätze 4 bis 7
+; Lebenszyklus der digitalen Dienste
+: Handlungsgrundsätze 8 bis 12
+; Das eigene NR-Vorgehen ausweiten
+: Handlungsgrundsätze 13 und 14
+
+Jeder Handlungsgrundsatz gliedert sich in technische Umsetzungsanforderungen. Sie bilden die konkrete Bewertungsebene beim Audit.
+
+Das [[Institut für nachhaltige IT|INR]] hat das Referenzsystem in Partnerschaft mit dem französischen Ministerium für den ökologischen Wandel, der ADEME (französische Agentur für den ökologischen Wandel) und dem WWF erarbeitet.
+
+== Ablauf der Labelvergabe ==
+
+Das Verfahren umfasst fünf Schritte, die für beide Stufen gelten:
+
+# Beitritt zur Gemeinschaft;
+# Nachweis der Kenntnisse durch einen Schulungsweg (siehe Académie NR);
+# Selbstbewertung der Organisation;
+# Audit durch eine unabhängige dritte Stelle;
+# Aufstellung eines Aktionsplans.
+
+Die Stufe 2 fügt eine dreitägige Präsenzschulung und eine Folgebewertung achtzehn Monate nach der Labelvergabe hinzu.
+
+=== Akteure der Labelvergabe ===
+
+* '''Betreiber''': Die Agence LUCIE verwaltet das Verfahren der Labelvergabe.
+* '''Auditoren''': SGS, Baker Tilly STREGO oder Bureau Veritas Certification führen die Audits durch.
+* '''Vergabe''': Ein Ausschuss unabhängiger Experten, den das [[Institut für nachhaltige IT|INR]] verwaltet, entscheidet über die Vergabe des Labels.
+
+Diese Bewertung durch eine unabhängige dritte Partei unterscheidet das Label von einer bloßen Selbstverpflichtung wie der [[Charta für verantwortungsvolle Digitalisierung|Charta für verantwortungsvolle Digitalisierung]].
+
+== Siehe auch ==
+
+* INR: [https://institutnr.org/label-numerique-responsable Label für verantwortungsvolle Digitalisierung, „Label numérique responsable“] (auf Französisch)
+* Experten des Labels NR: https://label-nr.fr/trouver-votre-consultant-nr/
+* Label NR: [https://label-nr.fr/referentiel-numerique-responsable/ Das Referenzsystem für verantwortungsvolle Digitalisierung, „Le référentiel Numérique Responsable“] (auf Französisch)
+
+[[Kategorie:Labels und Zertifizierungen]]
+[[fr:Label NR]]
+[[en:Sustainable IT Label]]
+[[es:Sello TI Responsable]]
+[[nl:Label Duurzame IT]]

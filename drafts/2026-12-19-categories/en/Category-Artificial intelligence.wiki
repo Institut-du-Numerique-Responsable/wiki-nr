@@ -1,0 +1,6 @@
+Articles on artificial intelligence and its [[Sustainable IT|sustainable IT]] implications.
+
+[[fr:Catégorie:Intelligence artificielle]]
+[[es:Categoría:Inteligencia artificial]]
+[[de:Kategorie:Künstliche Intelligenz]]
+[[nl:Categorie:Kunstmatige intelligentie]]
