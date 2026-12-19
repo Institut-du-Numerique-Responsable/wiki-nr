@@ -23,6 +23,17 @@
   },
   {
     "language": "fr",
+    "title": "3U (Utile Utilisable Utilisé)",
+    "pageid": 372,
+    "namespace": 0,
+    "revision": 1031,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/3U (Utile Utilisable Utilisé).wiki",
+    "sha256": "be5e29885aec0265da375188c55038594e101b062448777adfa4c0048ac978d6",
+    "url": "https://fr.wiki.isit-europe.org/nr/3U_%28Utile_Utilisable_Utilis%C3%A9%29"
+  },
+  {
+    "language": "fr",
     "title": "5G",
     "pageid": 4,
     "namespace": 0,
@@ -78,6 +89,17 @@
   },
   {
     "language": "fr",
+    "title": "ACV (Analyse du Cycle de Vie)",
+    "pageid": 375,
+    "namespace": 0,
+    "revision": 1034,
+    "timestamp": "2026-12-18T11:27:20Z",
+    "file": "fr/ACV (Analyse du Cycle de Vie).wiki",
+    "sha256": "f136eb3264c04341e4abf6e436f2d0f1d25887d8a2dee1e3992448c2275da24d",
+    "url": "https://fr.wiki.isit-europe.org/nr/ACV_%28Analyse_du_Cycle_de_Vie%29"
+  },
+  {
+    "language": "fr",
     "title": "ADEME",
     "pageid": 118,
     "namespace": 0,
@@ -130,6 +152,17 @@
     "file": "fr/AIPD.wiki",
     "sha256": "d2265b0050ceb5bd1b2a7a960da3f2dfaf564335ce347a5bbd7e239ec324d77c",
     "url": "https://fr.wiki.isit-europe.org/nr/AIPD"
+  },
+  {
+    "language": "fr",
+    "title": "AIR",
+    "pageid": 376,
+    "namespace": 0,
+    "revision": 1035,
+    "timestamp": "2026-12-19T15:38:34Z",
+    "file": "fr/AIR.wiki",
+    "sha256": "736d3e9ce03e83065b36a076a3cb86633fbaaa0270ba14db5c3542ab27debda5",
+    "url": "https://fr.wiki.isit-europe.org/nr/AIR"
   },
   {
     "language": "fr",
@@ -441,6 +474,17 @@
   },
   {
     "language": "fr",
+    "title": "Architecture Informatique Responsable",
+    "pageid": 377,
+    "namespace": 0,
+    "revision": 1036,
+    "timestamp": "2026-12-19T15:38:34Z",
+    "file": "fr/Architecture Informatique Responsable.wiki",
+    "sha256": "e6dae0efe3dca998722c0e6c923053fa5ee2e04b667852bff05a2fb3dcfda0ed",
+    "url": "https://fr.wiki.isit-europe.org/nr/Architecture_Informatique_Responsable"
+  },
+  {
+    "language": "fr",
     "title": "Association pour la transition Bas Carbone",
     "pageid": 197,
     "namespace": 0,
@@ -724,6 +768,17 @@
     "file": "fr/CUE.wiki",
     "sha256": "9a21ae78fdbaebe49b2c1023ad2606b733dae97c8b2153d44e2a773cebb9d173",
     "url": "https://fr.wiki.isit-europe.org/nr/CUE"
+  },
+  {
+    "language": "fr",
+    "title": "CUE (Carbon Usage Effectiveness)",
+    "pageid": 373,
+    "namespace": 0,
+    "revision": 1032,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/CUE (Carbon Usage Effectiveness).wiki",
+    "sha256": "9a21ae78fdbaebe49b2c1023ad2606b733dae97c8b2153d44e2a773cebb9d173",
+    "url": "https://fr.wiki.isit-europe.org/nr/CUE_%28Carbon_Usage_Effectiveness%29"
   },
   {
     "language": "fr",
@@ -1222,6 +1277,17 @@
   },
   {
     "language": "fr",
+    "title": "Dette d'intégration",
+    "pageid": 378,
+    "namespace": 0,
+    "revision": 1037,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Dette d'intégration.wiki",
+    "sha256": "17e05a035540f1a92de83c24c939f574b64bbc616b0169f3c04e47debb5ee703",
+    "url": "https://fr.wiki.isit-europe.org/nr/Dette_d%27int%C3%A9gration"
+  },
+  {
+    "language": "fr",
     "title": "Dette de prompt",
     "pageid": 359,
     "namespace": 0,
@@ -1274,6 +1340,17 @@
     "file": "fr/Donnée personnelle.wiki",
     "sha256": "0ceed5ca39ec238e02999ee6011f58aeb8b9db36e828f1d850095505eb5ffd23",
     "url": "https://fr.wiki.isit-europe.org/nr/Donn%C3%A9e_personnelle"
+  },
+  {
+    "language": "fr",
+    "title": "Données ROT",
+    "pageid": 379,
+    "namespace": 0,
+    "revision": 1038,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Données ROT.wiki",
+    "sha256": "058e0c8900a767e0a42554ab27c8e16b16c12150ee555ac342719c4765a92880",
+    "url": "https://fr.wiki.isit-europe.org/nr/Donn%C3%A9es_ROT"
   },
   {
     "language": "fr",
@@ -2267,6 +2344,17 @@
   },
   {
     "language": "fr",
+    "title": "Identité de Kaya",
+    "pageid": 380,
+    "namespace": 0,
+    "revision": 1039,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Identité de Kaya.wiki",
+    "sha256": "23fb27877697f6d7d3a86efe4b5ade803729e08a73726e46cc9db643c4eadf36",
+    "url": "https://fr.wiki.isit-europe.org/nr/Identit%C3%A9_de_Kaya"
+  },
+  {
+    "language": "fr",
     "title": "Illectronisme",
     "pageid": 69,
     "namespace": 0,
@@ -2498,6 +2586,17 @@
   },
   {
     "language": "fr",
+    "title": "Loi REEN",
+    "pageid": 381,
+    "namespace": 0,
+    "revision": 1040,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Loi REEN.wiki",
+    "sha256": "d5955887b08f695b57f6aa40a165c37f3a95387b0fbdcf808ac4c29af9f31aa9",
+    "url": "https://fr.wiki.isit-europe.org/nr/Loi_REEN"
+  },
+  {
+    "language": "fr",
     "title": "Low Code",
     "pageid": 76,
     "namespace": 0,
@@ -2550,6 +2649,17 @@
     "file": "fr/Matières Indispensables Par unité de Service.wiki",
     "sha256": "56643b60d40829f19e4c5bbc1fddd0320605cf911d42359763f8fa679952f535",
     "url": "https://fr.wiki.isit-europe.org/nr/Mati%C3%A8res_Indispensables_Par_unit%C3%A9_de_Service"
+  },
+  {
+    "language": "fr",
+    "title": "Maturité Numérique Responsable",
+    "pageid": 382,
+    "namespace": 0,
+    "revision": 1041,
+    "timestamp": "2026-12-19T15:38:36Z",
+    "file": "fr/Maturité Numérique Responsable.wiki",
+    "sha256": "c460c531539ded939831dbe3043297a8d99f8823e137bf8a01c43bf61f6d46fa",
+    "url": "https://fr.wiki.isit-europe.org/nr/Maturit%C3%A9_Num%C3%A9rique_Responsable"
   },
   {
     "language": "fr",
@@ -3015,6 +3125,17 @@
   },
   {
     "language": "fr",
+    "title": "REEN",
+    "pageid": 383,
+    "namespace": 0,
+    "revision": 1042,
+    "timestamp": "2026-12-19T15:38:36Z",
+    "file": "fr/REEN.wiki",
+    "sha256": "8f670421ff05b72d341daac604f3503fb2401bf6ddcf75e2edea0742d394b54f",
+    "url": "https://fr.wiki.isit-europe.org/nr/REEN"
+  },
+  {
+    "language": "fr",
     "title": "REF",
     "pageid": 158,
     "namespace": 0,
@@ -3056,6 +3177,28 @@
     "file": "fr/RGPD.wiki",
     "sha256": "91c779c596ab4e19ef2b68be03e60ceddb2fd658068dce7505af7297dc704be7",
     "url": "https://fr.wiki.isit-europe.org/nr/RGPD"
+  },
+  {
+    "language": "fr",
+    "title": "RGPD (Règlement Général sur la Protection des Données)",
+    "pageid": 370,
+    "namespace": 0,
+    "revision": 1029,
+    "timestamp": "2026-12-18T11:27:18Z",
+    "file": "fr/RGPD (Règlement Général sur la Protection des Données).wiki",
+    "sha256": "91c779c596ab4e19ef2b68be03e60ceddb2fd658068dce7505af7297dc704be7",
+    "url": "https://fr.wiki.isit-europe.org/nr/RGPD_%28R%C3%A8glement_G%C3%A9n%C3%A9ral_sur_la_Protection_des_Donn%C3%A9es%29"
+  },
+  {
+    "language": "fr",
+    "title": "ROT",
+    "pageid": 384,
+    "namespace": 0,
+    "revision": 1043,
+    "timestamp": "2026-12-19T15:38:36Z",
+    "file": "fr/ROT.wiki",
+    "sha256": "fe119186da009d303eee5583bdcf19e7c6d55b3343982c2bda8a49e2f7aa6918",
+    "url": "https://fr.wiki.isit-europe.org/nr/ROT"
   },
   {
     "language": "fr",
@@ -3331,6 +3474,39 @@
     "file": "fr/Scalabilité.wiki",
     "sha256": "d7487a24e0d36028f3cc187768e42adc34f32f472573e5d745736649e923a5bf",
     "url": "https://fr.wiki.isit-europe.org/nr/Scalabilit%C3%A9"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 1",
+    "pageid": 385,
+    "namespace": 0,
+    "revision": 1044,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Scope 1.wiki",
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495",
+    "url": "https://fr.wiki.isit-europe.org/nr/Scope_1"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 2",
+    "pageid": 386,
+    "namespace": 0,
+    "revision": 1045,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Scope 2.wiki",
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495",
+    "url": "https://fr.wiki.isit-europe.org/nr/Scope_2"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 3",
+    "pageid": 387,
+    "namespace": 0,
+    "revision": 1046,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Scope 3.wiki",
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495",
+    "url": "https://fr.wiki.isit-europe.org/nr/Scope_3"
   },
   {
     "language": "fr",
@@ -3752,6 +3928,17 @@
   },
   {
     "language": "fr",
+    "title": "WUE (Water Usage Effectiveness)",
+    "pageid": 374,
+    "namespace": 0,
+    "revision": 1033,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/WUE (Water Usage Effectiveness).wiki",
+    "sha256": "80ff644865e029807029185a06bf81de41d0b926e798d280b4775254ca8003c2",
+    "url": "https://fr.wiki.isit-europe.org/nr/WUE_%28Water_Usage_Effectiveness%29"
+  },
+  {
+    "language": "fr",
     "title": "Water Usage Effectiveness",
     "pageid": 110,
     "namespace": 0,
@@ -3785,6 +3972,17 @@
   },
   {
     "language": "fr",
+    "title": "Énergie fatale",
+    "pageid": 371,
+    "namespace": 0,
+    "revision": 1030,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/Énergie fatale.wiki",
+    "sha256": "92249c82e9e40582668dbda43da08dbdf1431b87e6dce37794ad8dd87968df86",
+    "url": "https://fr.wiki.isit-europe.org/nr/%C3%89nergie_fatale"
+  },
+  {
+    "language": "fr",
     "title": "Énergétique quantique",
     "pageid": 350,
     "namespace": 0,
@@ -3793,6 +3991,17 @@
     "file": "fr/Énergétique quantique.wiki",
     "sha256": "8ddd04f7fdfb2be450823618a8371d1b2050720b0339af8a274f2128c4870a2e",
     "url": "https://fr.wiki.isit-europe.org/nr/%C3%89nerg%C3%A9tique_quantique"
+  },
+  {
+    "language": "fr",
+    "title": "Équation de Kaya",
+    "pageid": 388,
+    "namespace": 0,
+    "revision": 1047,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Équation de Kaya.wiki",
+    "sha256": "db5c746659bd2a2a3a8e815752c43fba292bfb8199fde7d71fdf3f8c2441fd36",
+    "url": "https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya"
   },
   {
     "language": "fr",

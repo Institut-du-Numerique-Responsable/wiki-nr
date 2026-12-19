@@ -47,8 +47,9 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-05-ganr-clausier` | Guide des Achats Numériques Responsables : lien vers le clausier de l’INR (FR) | publié |
 | `2026-12-05-suivi` | Neuf pages anglaises (huit termes IA, guide des achats), liens de langue, exemples signalés comme illustratifs, fréquences retirées de la fiche 6G (FR, EN) | publié |
 | `2026-12-08-irn` | Indice de Résilience Numérique : nouvelle fiche (FR, EN, ES, DE), liens depuis Résilience numérique et Digital resilience | publié |
+| `2026-12-19-bp-air` | Six termes du guide BP-AIR (Architecture Informatique Responsable, Équation de Kaya, Données ROT, Dette d’intégration, Loi REEN, Maturité Numérique Responsable) et sept redirections (FR) | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 8 décembre 2026.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 19 décembre 2026.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 

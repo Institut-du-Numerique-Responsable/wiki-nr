@@ -1,0 +1,26 @@
+La '''loi REEN''' est la loi française n° 2021-1485 du 15 novembre 2021 visant à '''r'''éduire l’'''e'''mpreinte '''e'''nvironnementale du '''n'''umérique en France. Elle a été publiée au Journal officiel du 16 novembre 2021.<ref name="vp">[https://www.vie-publique.fr/loi/278056-loi-reen-reduire-empreinte-environnementale-du-numerique Vie publique, « Loi du 15 novembre 2021 visant à réduire l’empreinte environnementale du numérique en France », consulté le 19 décembre 2026].</ref>
+
+== Origine ==
+
+Le texte est issu d’une proposition de loi du Sénat, préparée par une mission d’information sur l’empreinte environnementale du numérique.<ref name="vp" />
+
+== Principales dispositions ==
+
+La loi agit sur l’ensemble de la chaîne du numérique :
+
+* sensibiliser les utilisateurs à l’impact environnemental du numérique ;
+* limiter le renouvellement des terminaux, en favorisant le [[Réemploi|réemploi]], le [[Reconditionnement|reconditionnement]] et la lutte contre l’[[Obsolescence_Programmée|obsolescence programmée]] ;
+* promouvoir des usages et des services numériques sobres : la loi prévoit le référentiel général d’écoconception des services numériques, le [[RGESN]] ;
+* réduire la consommation des centres de données et des réseaux ;
+* engager les collectivités : les communes et les intercommunalités de plus de 50 000 habitants doivent se doter d’une stratégie numérique responsable.
+
+Le RGESN, publié en mai 2024 par l’[[Arcep]] et l’Arcom, reste d’application volontaire.
+
+== Voir aussi ==
+
+* [[RGESN]] · [[Numérique_Responsable|Numérique Responsable]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Indice_de_réparabilité|Indice de réparabilité]] · [[CSRD]] · [[AI_Act|AI Act]]
+
+== Références ==
+<references />
+
+[[Catégorie:Réglementation]]
