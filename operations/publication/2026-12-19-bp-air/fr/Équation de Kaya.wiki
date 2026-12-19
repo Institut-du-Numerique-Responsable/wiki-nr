@@ -1,0 +1,35 @@
+L’'''équation de Kaya''', ou '''identité de Kaya''', décompose les émissions de CO₂ liées à l’énergie en quatre facteurs : la population, la richesse par habitant, l’intensité énergétique de l’économie et l’intensité carbone de l’énergie. Elle porte le nom de l’économiste japonais Yoichi Kaya, qui l’a présentée en 1990 dans les travaux du GIEC.<ref>[https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch1s1-3-1-2.html GIEC, quatrième rapport d’évaluation, groupe de travail III, section 1.3.1.2, 2007], qui cite Kaya (1990).</ref>
+
+== Définition ==
+
+L’équation s’écrit :
+
+: '''CO₂ = population × (PIB / population) × (énergie / PIB) × (CO₂ / énergie)'''
+
+Elle ne prédit rien : c’est une identité, toujours vraie par construction. Elle sert à montrer sur quels leviers une politique peut agir, et à vérifier qu’un gain sur un facteur n’est pas absorbé par la hausse d’un autre, comme dans l’[[Effet_Rebond|effet rebond]].
+
+== Application au système d’information ==
+
+Le groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR transpose l’équation au système d’information.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Groupe de Travail AIR de l’INR, « Guide : les fondations », pilier 6, consulté le 19 décembre 2026].</ref> Les émissions s’y décomposent ainsi :
+
+: '''CO₂ = (CO₂ / énergie) × (énergie / calcul) × (calcul / service) × (service / valeur) × valeur délivrée'''
+
+Chaque rapport correspond à un levier :
+
+* l’'''intensité carbone''' de l’énergie consommée ;
+* l’'''efficience énergétique''' du calcul ;
+* l’'''efficacité''' du système d’information, soit le calcul nécessaire par service ;
+* la '''sobriété''', soit le nombre de services nécessaires pour délivrer la valeur attendue.
+
+== Limite ==
+
+L’équation part de l’énergie consommée. Elle ne compte pas la fabrication des équipements, qui se mesure à part, par exemple par une [[Analyse_du_Cycle_de_Vie|analyse du cycle de vie]].
+
+== Voir aussi ==
+
+* [[Effet_Rebond|Effet rebond]] · [[Paradoxe_de_Jevons|Paradoxe de Jevons]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Gaz_à_Effet_de_Serre|Gaz à effet de serre]] · [[Efficacité_énergétique|Efficacité énergétique]]
+
+== Références ==
+<references />
+
+[[Catégorie:Concepts]]

@@ -1,0 +1,43 @@
+L’'''Indice de Résilience Numérique''' ('''IRN''') est un référentiel d’évaluation de la [[Résilience_numérique|résilience numérique]] d’une organisation et de sa dépendance technologique. Il est porté par l’association '''aDRI''' (''A Digital Resilience Initiative''), association française de loi 1901, chargée de faire évoluer le standard.<ref>[https://digitalresilienceinitiative.org/ aDRI, « L’indice », consulté le 8 décembre 2026].</ref>
+
+== Ce qu’il évalue ==
+
+L’IRN mesure la capacité d’une organisation à maintenir ses activités malgré la défaillance d’un fournisseur, d’une technologie ou d’une infrastructure. Il couvre huit piliers :
+
+* '''RES-1''' stratégique ;
+* '''RES-2''' économique et juridique ;
+* '''RES-3''' données et IA ;
+* '''RES-4''' opérationnel ;
+* '''RES-5''' chaîne d’approvisionnement ;
+* '''RES-6''' technologique ;
+* '''RES-7''' sécurité ;
+* '''RES-8''' environnemental.
+
+L’évaluation s’appuie sur une cartographie des couches critiques : applications, données, plateforme, infrastructure et compétences.
+
+== Notation ==
+
+Chaque critère est qualifié « résilient » (R) ou « non résilient » (NR), et le site de l’aDRI annonce un score de 0 à 100 par dimension ainsi qu’un score global. La méthode de calcul du score n’est pas publiée.<ref>[https://digitalresilienceinitiative.org/faq aDRI, « FAQ », consultée le 8 décembre 2026].</ref>
+
+== État au 8 décembre 2026 ==
+
+* Seule l’autoévaluation est ouverte ; les scores officiels et les labels ne sont pas encore délivrés.
+* Des consultants agréés doivent intervenir progressivement à partir de juillet 2026, selon la FAQ de l’aDRI.
+* Le référentiel et sa grille sont diffusés sous licence Creative Commons non commerciale ; les pages de l’aDRI indiquent tantôt CC BY-NC, tantôt CC BY-NC-ND.
+
+== Usage dans les achats ==
+
+Le [[Clausier_numérique_responsable|Clausier Numérique Responsable]] V2 de l’INR et de la FTCC, qui définit aussi l’IRN dans son lexique, demande, dans l’exigence « Trajectoire de résilience » (COM-E-05), le maintien ou l’amélioration du niveau de résilience mesuré par l’IRN pendant l’exécution du marché, avec un rapport annuel incluant les tests PCA / PRA.
+
+== Voir aussi ==
+
+* [[Résilience_numérique|Résilience numérique]] · [[Robustesse_numérique|Robustesse numérique]] · [[Souveraineté_numérique|Souveraineté numérique]] · [[Vendor_lock-in|Vendor lock-in]] · [[Réversibilité]]
+
+== Références ==
+<references />
+
+[[Catégorie:Référentiels et méthodes]]
+
+[[en:Digital Resilience Index]]
+[[es:Índice de Resiliencia Digital]]
+[[de:Index für digitale Resilienz]]

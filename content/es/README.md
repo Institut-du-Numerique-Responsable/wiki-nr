@@ -57,3 +57,4 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Water Usage Effectiveness](Water%20Usage%20Effectiveness.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Water_Usage_Effectiveness)
 - [WeNR](WeNR.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/WeNR)
 - [Índice de Reparabilidad](%C3%8Dndice%20de%20Reparabilidad.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Reparabilidad)
+- [Índice de Resiliencia Digital](%C3%8Dndice%20de%20Resiliencia%20Digital.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital)

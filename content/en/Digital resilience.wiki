@@ -28,7 +28,7 @@ Cigref and INR's [https://www.cigref.fr/the-low-tech-approach-serving-the-digita
 
 == See also ==
 
-* [[Robustness]] · [[Digital sovereignty]] · [[Low tech]] · [[Sustainable IT]] · [[Cybersecurity]]
+* [[Robustness]] · [[Digital sovereignty]] · [[Low tech]] · [[Sustainable IT]] · [[Cybersecurity]] · [[Digital Resilience Index|Digital Resilience Index (IRN)]]
 
 [[Category:Concepts]]
 

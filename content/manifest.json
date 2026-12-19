@@ -23,6 +23,17 @@
   },
   {
     "language": "fr",
+    "title": "3U (Utile Utilisable Utilisé)",
+    "pageid": 372,
+    "namespace": 0,
+    "revision": 1031,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/3U (Utile Utilisable Utilisé).wiki",
+    "sha256": "be5e29885aec0265da375188c55038594e101b062448777adfa4c0048ac978d6",
+    "url": "https://fr.wiki.isit-europe.org/nr/3U_%28Utile_Utilisable_Utilis%C3%A9%29"
+  },
+  {
+    "language": "fr",
     "title": "5G",
     "pageid": 4,
     "namespace": 0,
@@ -45,6 +56,17 @@
   },
   {
     "language": "fr",
+    "title": "6G",
+    "pageid": 355,
+    "namespace": 0,
+    "revision": 1017,
+    "timestamp": "2026-12-04T23:31:32Z",
+    "file": "fr/6G.wiki",
+    "sha256": "0e14b6df475903d33330acdab9f08304d808c280114eaae1c211c0468c6568d6",
+    "url": "https://fr.wiki.isit-europe.org/nr/6G"
+  },
+  {
+    "language": "fr",
     "title": "A11Y",
     "pageid": 193,
     "namespace": 0,
@@ -64,6 +86,17 @@
     "file": "fr/ACV.wiki",
     "sha256": "f136eb3264c04341e4abf6e436f2d0f1d25887d8a2dee1e3992448c2275da24d",
     "url": "https://fr.wiki.isit-europe.org/nr/ACV"
+  },
+  {
+    "language": "fr",
+    "title": "ACV (Analyse du Cycle de Vie)",
+    "pageid": 375,
+    "namespace": 0,
+    "revision": 1034,
+    "timestamp": "2026-12-18T11:27:20Z",
+    "file": "fr/ACV (Analyse du Cycle de Vie).wiki",
+    "sha256": "f136eb3264c04341e4abf6e436f2d0f1d25887d8a2dee1e3992448c2275da24d",
+    "url": "https://fr.wiki.isit-europe.org/nr/ACV_%28Analyse_du_Cycle_de_Vie%29"
   },
   {
     "language": "fr",
@@ -122,6 +155,17 @@
   },
   {
     "language": "fr",
+    "title": "AIR",
+    "pageid": 376,
+    "namespace": 0,
+    "revision": 1035,
+    "timestamp": "2026-12-19T15:38:34Z",
+    "file": "fr/AIR.wiki",
+    "sha256": "736d3e9ce03e83065b36a076a3cb86633fbaaa0270ba14db5c3542ab27debda5",
+    "url": "https://fr.wiki.isit-europe.org/nr/AIR"
+  },
+  {
+    "language": "fr",
     "title": "AI Act",
     "pageid": 194,
     "namespace": 0,
@@ -152,6 +196,17 @@
     "file": "fr/AI for Green.wiki",
     "sha256": "cd6b51c10336eab0d935db7b356f8c60d96123499d148195f2c885f6d6b69cb5",
     "url": "https://fr.wiki.isit-europe.org/nr/AI_for_Green"
+  },
+  {
+    "language": "fr",
+    "title": "AI slop",
+    "pageid": 356,
+    "namespace": 0,
+    "revision": 1018,
+    "timestamp": "2026-12-04T23:31:33Z",
+    "file": "fr/AI slop.wiki",
+    "sha256": "6f9005aa873a85c136adaf2fada0ea7d04d9ff45d1998debe2ce45010c8db469",
+    "url": "https://fr.wiki.isit-europe.org/nr/AI_slop"
   },
   {
     "language": "fr",
@@ -298,6 +353,17 @@
   },
   {
     "language": "fr",
+    "title": "Agent sprawl",
+    "pageid": 357,
+    "namespace": 0,
+    "revision": 1019,
+    "timestamp": "2026-12-04T23:31:33Z",
+    "file": "fr/Agent sprawl.wiki",
+    "sha256": "d9792184649054b4336ff0a246557d3c52f4e78f4901a113d4576fbde78321ef",
+    "url": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
+  },
+  {
+    "language": "fr",
     "title": "Algorithme",
     "pageid": 228,
     "namespace": 0,
@@ -408,6 +474,17 @@
   },
   {
     "language": "fr",
+    "title": "Architecture Informatique Responsable",
+    "pageid": 377,
+    "namespace": 0,
+    "revision": 1036,
+    "timestamp": "2026-12-19T15:38:34Z",
+    "file": "fr/Architecture Informatique Responsable.wiki",
+    "sha256": "e6dae0efe3dca998722c0e6c923053fa5ee2e04b667852bff05a2fb3dcfda0ed",
+    "url": "https://fr.wiki.isit-europe.org/nr/Architecture_Informatique_Responsable"
+  },
+  {
+    "language": "fr",
     "title": "Association pour la transition Bas Carbone",
     "pageid": 197,
     "namespace": 0,
@@ -416,6 +493,28 @@
     "file": "fr/Association pour la transition Bas Carbone.wiki",
     "sha256": "c8d12070b413106cbeb2dc24de06781d09d00ec900aa344ee188a6c1a0e23cf5",
     "url": "https://fr.wiki.isit-europe.org/nr/Association_pour_la_transition_Bas_Carbone"
+  },
+  {
+    "language": "fr",
+    "title": "Atténuation des erreurs quantiques",
+    "pageid": 323,
+    "namespace": 0,
+    "revision": 957,
+    "timestamp": "2026-12-04T21:48:59Z",
+    "file": "fr/Atténuation des erreurs quantiques.wiki",
+    "sha256": "767eb3456aeee14807b962a8e4a4819a83acaff5bcaa54fa373cb1afb58492b7",
+    "url": "https://fr.wiki.isit-europe.org/nr/Att%C3%A9nuation_des_erreurs_quantiques"
+  },
+  {
+    "language": "fr",
+    "title": "Augmentation humaine",
+    "pageid": 351,
+    "namespace": 0,
+    "revision": 988,
+    "timestamp": "2026-12-04T22:00:03Z",
+    "file": "fr/Augmentation humaine.wiki",
+    "sha256": "a9145ab45cca0f19b75f6ec277a4e5f3f994b68af09e56276ee7f592741bf0ea",
+    "url": "https://fr.wiki.isit-europe.org/nr/Augmentation_humaine"
   },
   {
     "language": "fr",
@@ -438,6 +537,28 @@
     "file": "fr/Autorité de Protection des Données.wiki",
     "sha256": "f8c487d5ccaced6efafed902e7e175f6606807843ea42f9c0c6fc55a03554e49",
     "url": "https://fr.wiki.isit-europe.org/nr/Autorit%C3%A9_de_Protection_des_Donn%C3%A9es"
+  },
+  {
+    "language": "fr",
+    "title": "Avantage quantique",
+    "pageid": 324,
+    "namespace": 0,
+    "revision": 958,
+    "timestamp": "2026-12-04T21:49:00Z",
+    "file": "fr/Avantage quantique.wiki",
+    "sha256": "0581c10e3e3a1b985a968cac5ba49c1f0ea6e226fd0405fe642e42d22bdec19c",
+    "url": "https://fr.wiki.isit-europe.org/nr/Avantage_quantique"
+  },
+  {
+    "language": "fr",
+    "title": "Avantage énergétique quantique",
+    "pageid": 325,
+    "namespace": 0,
+    "revision": 959,
+    "timestamp": "2026-12-04T21:49:00Z",
+    "file": "fr/Avantage énergétique quantique.wiki",
+    "sha256": "8bb2678eff9499146d6a80e417f681e814854f7d1db20e08e59a5e6bc831199b",
+    "url": "https://fr.wiki.isit-europe.org/nr/Avantage_%C3%A9nerg%C3%A9tique_quantique"
   },
   {
     "language": "fr",
@@ -650,6 +771,17 @@
   },
   {
     "language": "fr",
+    "title": "CUE (Carbon Usage Effectiveness)",
+    "pageid": 373,
+    "namespace": 0,
+    "revision": 1032,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/CUE (Carbon Usage Effectiveness).wiki",
+    "sha256": "9a21ae78fdbaebe49b2c1023ad2606b733dae97c8b2153d44e2a773cebb9d173",
+    "url": "https://fr.wiki.isit-europe.org/nr/CUE_%28Carbon_Usage_Effectiveness%29"
+  },
+  {
+    "language": "fr",
     "title": "CWCUD",
     "pageid": 134,
     "namespace": 0,
@@ -669,6 +801,28 @@
     "file": "fr/CYOD.wiki",
     "sha256": "bda2dbc18c2191467414e948838b933509079cd7996afdc034073d26be18cd2a",
     "url": "https://fr.wiki.isit-europe.org/nr/CYOD"
+  },
+  {
+    "language": "fr",
+    "title": "Calcul hybride quantique-classique",
+    "pageid": 326,
+    "namespace": 0,
+    "revision": 960,
+    "timestamp": "2026-12-04T21:49:00Z",
+    "file": "fr/Calcul hybride quantique-classique.wiki",
+    "sha256": "3df006e140fb8d47c5e93c74f7a6f56c84faaa087f23295251254e3370b8de78",
+    "url": "https://fr.wiki.isit-europe.org/nr/Calcul_hybride_quantique-classique"
+  },
+  {
+    "language": "fr",
+    "title": "Calcul quantique",
+    "pageid": 327,
+    "namespace": 0,
+    "revision": 961,
+    "timestamp": "2026-12-04T21:49:01Z",
+    "file": "fr/Calcul quantique.wiki",
+    "sha256": "f5f029700390bb4455ec17cdb0d86f5bdd38dcb0b1de13c36e1d0930ed1c9ddf",
+    "url": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique"
   },
   {
     "language": "fr",
@@ -826,6 +980,17 @@
   },
   {
     "language": "fr",
+    "title": "Cognitive surrender",
+    "pageid": 358,
+    "namespace": 0,
+    "revision": 1020,
+    "timestamp": "2026-12-04T23:31:33Z",
+    "file": "fr/Cognitive surrender.wiki",
+    "sha256": "2abe40fe1a4ad43ac35a88aadc1c785154e588ac9b51b86f63d5e64da671f1be",
+    "url": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
+  },
+  {
+    "language": "fr",
     "title": "Colocation",
     "pageid": 234,
     "namespace": 0,
@@ -911,6 +1076,28 @@
     "file": "fr/Coût total de possession.wiki",
     "sha256": "88ef9fb9efebea1383ef76f4a0973cecf958ee83b30daf6b0c740d9937c3a0ad",
     "url": "https://fr.wiki.isit-europe.org/nr/Co%C3%BBt_total_de_possession"
+  },
+  {
+    "language": "fr",
+    "title": "Cryogenic Footprint",
+    "pageid": 328,
+    "namespace": 0,
+    "revision": 962,
+    "timestamp": "2026-12-04T21:49:01Z",
+    "file": "fr/Cryogenic Footprint.wiki",
+    "sha256": "4ff023451587ca1e7cdb9683296deeeb504e77819a9a3206f708d33834138ff1",
+    "url": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint"
+  },
+  {
+    "language": "fr",
+    "title": "Cryptographie post-quantique",
+    "pageid": 329,
+    "namespace": 0,
+    "revision": 963,
+    "timestamp": "2026-12-04T21:49:01Z",
+    "file": "fr/Cryptographie post-quantique.wiki",
+    "sha256": "c503ad9844ed075a9a45722829ef62f286a93d566c4db369fe1649822a01b96b",
+    "url": "https://fr.wiki.isit-europe.org/nr/Cryptographie_post-quantique"
   },
   {
     "language": "fr",
@@ -1090,6 +1277,39 @@
   },
   {
     "language": "fr",
+    "title": "Dette d'intégration",
+    "pageid": 378,
+    "namespace": 0,
+    "revision": 1037,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Dette d'intégration.wiki",
+    "sha256": "17e05a035540f1a92de83c24c939f574b64bbc616b0169f3c04e47debb5ee703",
+    "url": "https://fr.wiki.isit-europe.org/nr/Dette_d%27int%C3%A9gration"
+  },
+  {
+    "language": "fr",
+    "title": "Dette de prompt",
+    "pageid": 359,
+    "namespace": 0,
+    "revision": 999,
+    "timestamp": "2026-12-04T22:14:13Z",
+    "file": "fr/Dette de prompt.wiki",
+    "sha256": "be98e496cf50ab503deb5bcf67511e3a8ddcd5a4a4944969ff34971d9e6923fb",
+    "url": "https://fr.wiki.isit-europe.org/nr/Dette_de_prompt"
+  },
+  {
+    "language": "fr",
+    "title": "Dette intellectuelle",
+    "pageid": 360,
+    "namespace": 0,
+    "revision": 1000,
+    "timestamp": "2026-12-04T22:14:13Z",
+    "file": "fr/Dette intellectuelle.wiki",
+    "sha256": "03341db33f5ae84e557cf2097de320d50868434de6b718c368c9f23dfa8498c9",
+    "url": "https://fr.wiki.isit-europe.org/nr/Dette_intellectuelle"
+  },
+  {
+    "language": "fr",
     "title": "Dette technique",
     "pageid": 237,
     "namespace": 0,
@@ -1120,6 +1340,17 @@
     "file": "fr/Donnée personnelle.wiki",
     "sha256": "0ceed5ca39ec238e02999ee6011f58aeb8b9db36e828f1d850095505eb5ffd23",
     "url": "https://fr.wiki.isit-europe.org/nr/Donn%C3%A9e_personnelle"
+  },
+  {
+    "language": "fr",
+    "title": "Données ROT",
+    "pageid": 379,
+    "namespace": 0,
+    "revision": 1038,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Données ROT.wiki",
+    "sha256": "058e0c8900a767e0a42554ab27c8e16b16c12150ee555ac342719c4765a92880",
+    "url": "https://fr.wiki.isit-europe.org/nr/Donn%C3%A9es_ROT"
   },
   {
     "language": "fr",
@@ -1453,6 +1684,17 @@
   },
   {
     "language": "fr",
+    "title": "Empreinte cryogénique",
+    "pageid": 330,
+    "namespace": 0,
+    "revision": 966,
+    "timestamp": "2026-12-04T21:49:02Z",
+    "file": "fr/Empreinte cryogénique.wiki",
+    "sha256": "e1632d989a690a7e23125a544ece3f439e644133b8defc175e209db534203e4e",
+    "url": "https://fr.wiki.isit-europe.org/nr/Empreinte_cryog%C3%A9nique"
+  },
+  {
+    "language": "fr",
     "title": "Empreinte Écologique",
     "pageid": 49,
     "namespace": 0,
@@ -1461,6 +1703,17 @@
     "file": "fr/Empreinte Écologique.wiki",
     "sha256": "be4896f4bfa25cfd260b7a0bbf710c1706bb64cdf2028915009a20d20bbf9540",
     "url": "https://fr.wiki.isit-europe.org/nr/Empreinte_%C3%89cologique"
+  },
+  {
+    "language": "fr",
+    "title": "Energetic Quantum Advantage",
+    "pageid": 331,
+    "namespace": 0,
+    "revision": 967,
+    "timestamp": "2026-12-04T21:49:02Z",
+    "file": "fr/Energetic Quantum Advantage.wiki",
+    "sha256": "af162d3992e659d13896f5bc375ab2abc2bcf8851f044a222100a251a77bece8",
+    "url": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage"
   },
   {
     "language": "fr",
@@ -1494,6 +1747,17 @@
     "file": "fr/Energie finale.wiki",
     "sha256": "758344cbd90a6b98643cd23599c45291d03fe03b5a45badafe8056f288febac6",
     "url": "https://fr.wiki.isit-europe.org/nr/Energie_finale"
+  },
+  {
+    "language": "fr",
+    "title": "Energy-to-Solution",
+    "pageid": 332,
+    "namespace": 0,
+    "revision": 968,
+    "timestamp": "2026-12-04T21:49:03Z",
+    "file": "fr/Energy-to-Solution.wiki",
+    "sha256": "612f7a3137af90db9a15c590c5890ad47b7daa0980d46489f3381a887713337e",
+    "url": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution"
   },
   {
     "language": "fr",
@@ -1728,6 +1992,17 @@
   },
   {
     "language": "fr",
+    "title": "Full-Stack Quantum Efficiency",
+    "pageid": 333,
+    "namespace": 0,
+    "revision": 969,
+    "timestamp": "2026-12-04T21:49:03Z",
+    "file": "fr/Full-Stack Quantum Efficiency.wiki",
+    "sha256": "548e7968677db0ccf836d2ae3055f76e1105226be23b6c05277af36da9b71665",
+    "url": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency"
+  },
+  {
+    "language": "fr",
     "title": "GAFAM",
     "pageid": 63,
     "namespace": 0,
@@ -1860,6 +2135,17 @@
   },
   {
     "language": "fr",
+    "title": "Green Quantum Computing",
+    "pageid": 334,
+    "namespace": 0,
+    "revision": 970,
+    "timestamp": "2026-12-04T21:49:03Z",
+    "file": "fr/Green Quantum Computing.wiki",
+    "sha256": "d4dab95e09c674bc7a4ba0fa221b91fa16362f3a4d091f4b1c75747f878dccd6",
+    "url": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing"
+  },
+  {
+    "language": "fr",
     "title": "Green Washing",
     "pageid": 66,
     "namespace": 0,
@@ -1893,6 +2179,28 @@
   },
   {
     "language": "fr",
+    "title": "Harness engineering",
+    "pageid": 361,
+    "namespace": 0,
+    "revision": 1022,
+    "timestamp": "2026-12-04T23:31:34Z",
+    "file": "fr/Harness engineering.wiki",
+    "sha256": "de76615bfc599ceeff3c078d08eddc83bcbe44c9159e4d6aa662fd41685a2df3",
+    "url": "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
+  },
+  {
+    "language": "fr",
+    "title": "Human Augmentation",
+    "pageid": 352,
+    "namespace": 0,
+    "revision": 989,
+    "timestamp": "2026-12-04T22:00:03Z",
+    "file": "fr/Human Augmentation.wiki",
+    "sha256": "358f8a5318048e97b5ed964eb099db0db6345e28103b8fd968933148655b7d34",
+    "url": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation"
+  },
+  {
+    "language": "fr",
     "title": "Human for IT",
     "pageid": 290,
     "namespace": 0,
@@ -1901,6 +2209,17 @@
     "file": "fr/Human for IT.wiki",
     "sha256": "3d7865e1812804ceb88bff4b4b00b1ec01f5decd2147c8041bb31e63ad1c772b",
     "url": "https://fr.wiki.isit-europe.org/nr/Human_for_IT"
+  },
+  {
+    "language": "fr",
+    "title": "Hybrid Quantum-Classical Computing",
+    "pageid": 335,
+    "namespace": 0,
+    "revision": 971,
+    "timestamp": "2026-12-04T21:49:04Z",
+    "file": "fr/Hybrid Quantum-Classical Computing.wiki",
+    "sha256": "3c2986ada55ee33c28b08f01d8f96d69808d1f4a37fc27d2abf833199bb040f4",
+    "url": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing"
   },
   {
     "language": "fr",
@@ -2025,6 +2344,17 @@
   },
   {
     "language": "fr",
+    "title": "Identité de Kaya",
+    "pageid": 380,
+    "namespace": 0,
+    "revision": 1039,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Identité de Kaya.wiki",
+    "sha256": "23fb27877697f6d7d3a86efe4b5ade803729e08a73726e46cc9db643c4eadf36",
+    "url": "https://fr.wiki.isit-europe.org/nr/Identit%C3%A9_de_Kaya"
+  },
+  {
+    "language": "fr",
     "title": "Illectronisme",
     "pageid": 69,
     "namespace": 0,
@@ -2055,6 +2385,17 @@
     "file": "fr/Inclusion.wiki",
     "sha256": "aabc0f78f8fbbda25da2123bbd7eaf14e06500d4ccb599269d8be2d56c9bb9ed",
     "url": "https://fr.wiki.isit-europe.org/nr/Inclusion"
+  },
+  {
+    "language": "fr",
+    "title": "Indice de Résilience Numérique",
+    "pageid": 369,
+    "namespace": 0,
+    "revision": 1027,
+    "timestamp": "2026-12-08T17:54:48Z",
+    "file": "fr/Indice de Résilience Numérique.wiki",
+    "sha256": "a7178cba4a0f263ebeb46a96431cf932d001ffca9d7166c637043dd7fe21847a",
+    "url": "https://fr.wiki.isit-europe.org/nr/Indice_de_R%C3%A9silience_Num%C3%A9rique"
   },
   {
     "language": "fr",
@@ -2113,6 +2454,17 @@
   },
   {
     "language": "fr",
+    "title": "Intellectual debt",
+    "pageid": 362,
+    "namespace": 0,
+    "revision": 1023,
+    "timestamp": "2026-12-04T23:31:34Z",
+    "file": "fr/Intellectual debt.wiki",
+    "sha256": "093c8331927b1ed93c47582fe77af0f81cefab11ade4c63635cda50cc9e6fd2b",
+    "url": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
+  },
+  {
+    "language": "fr",
     "title": "Intelligence Artificielle",
     "pageid": 67,
     "namespace": 0,
@@ -2165,6 +2517,17 @@
     "file": "fr/IoTs (Internet of Things).wiki",
     "sha256": "669601138d61a102b6f4bf13522064070c7d9b655d24c3828b63dc1947de2d87",
     "url": "https://fr.wiki.isit-europe.org/nr/IoTs_%28Internet_of_Things%29"
+  },
+  {
+    "language": "fr",
+    "title": "Jihad butlérien",
+    "pageid": 322,
+    "namespace": 0,
+    "revision": 955,
+    "timestamp": "2026-12-04T21:27:26Z",
+    "file": "fr/Jihad butlérien.wiki",
+    "sha256": "e1be1f82ef37e778d9770784d1774f054c2b25453dc4a4026c2d17039a85e8a1",
+    "url": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien"
   },
   {
     "language": "fr",
@@ -2223,6 +2586,17 @@
   },
   {
     "language": "fr",
+    "title": "Loi REEN",
+    "pageid": 381,
+    "namespace": 0,
+    "revision": 1040,
+    "timestamp": "2026-12-19T15:38:35Z",
+    "file": "fr/Loi REEN.wiki",
+    "sha256": "d5955887b08f695b57f6aa40a165c37f3a95387b0fbdcf808ac4c29af9f31aa9",
+    "url": "https://fr.wiki.isit-europe.org/nr/Loi_REEN"
+  },
+  {
+    "language": "fr",
     "title": "Low Code",
     "pageid": 76,
     "namespace": 0,
@@ -2278,6 +2652,17 @@
   },
   {
     "language": "fr",
+    "title": "Maturité Numérique Responsable",
+    "pageid": 382,
+    "namespace": 0,
+    "revision": 1041,
+    "timestamp": "2026-12-19T15:38:36Z",
+    "file": "fr/Maturité Numérique Responsable.wiki",
+    "sha256": "c460c531539ded939831dbe3043297a8d99f8823e137bf8a01c43bf61f6d46fa",
+    "url": "https://fr.wiki.isit-europe.org/nr/Maturit%C3%A9_Num%C3%A9rique_Responsable"
+  },
+  {
+    "language": "fr",
     "title": "Microgrid",
     "pageid": 280,
     "namespace": 0,
@@ -2319,6 +2704,28 @@
     "file": "fr/NR.wiki",
     "sha256": "95b1adab2e533f7680d230d4e989c7dccf527dd97b5b1a54075eac2c45c8cea3",
     "url": "https://fr.wiki.isit-europe.org/nr/NR"
+  },
+  {
+    "language": "fr",
+    "title": "Neurotechnologie",
+    "pageid": 353,
+    "namespace": 0,
+    "revision": 990,
+    "timestamp": "2026-12-04T22:00:03Z",
+    "file": "fr/Neurotechnologie.wiki",
+    "sha256": "ee3b902033f1c8c0cf47ccd1e5a11719cd9ce2537dbf04255cc03d9b6de2abb9",
+    "url": "https://fr.wiki.isit-europe.org/nr/Neurotechnologie"
+  },
+  {
+    "language": "fr",
+    "title": "Neurotechnologies",
+    "pageid": 354,
+    "namespace": 0,
+    "revision": 991,
+    "timestamp": "2026-12-04T22:00:04Z",
+    "file": "fr/Neurotechnologies.wiki",
+    "sha256": "55de746102ff42bc10b1791a6cdc742034b1305661d4bba15ef1759be0cbfd75",
+    "url": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies"
   },
   {
     "language": "fr",
@@ -2487,6 +2894,17 @@
   },
   {
     "language": "fr",
+    "title": "Prolifération des agents",
+    "pageid": 363,
+    "namespace": 0,
+    "revision": 1006,
+    "timestamp": "2026-12-04T22:14:15Z",
+    "file": "fr/Prolifération des agents.wiki",
+    "sha256": "6b3c511919123146a0fc6bc29dae70b3ad6be60eec4d2b7b09ede9d6ee4e4ebe",
+    "url": "https://fr.wiki.isit-europe.org/nr/Prolif%C3%A9ration_des_agents"
+  },
+  {
+    "language": "fr",
     "title": "Prompt",
     "pageid": 251,
     "namespace": 0,
@@ -2495,6 +2913,17 @@
     "file": "fr/Prompt.wiki",
     "sha256": "73a8e3ca4443453701a1dfc91c71ed673a2ebd8fec4f1f0652104d760f0c1242",
     "url": "https://fr.wiki.isit-europe.org/nr/Prompt"
+  },
+  {
+    "language": "fr",
+    "title": "Prompt debt",
+    "pageid": 364,
+    "namespace": 0,
+    "revision": 1024,
+    "timestamp": "2026-12-04T23:31:35Z",
+    "file": "fr/Prompt debt.wiki",
+    "sha256": "9dc48250644d89ad03ad697e119835312a480dbd3cbffc276148f894d995b44c",
+    "url": "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
   },
   {
     "language": "fr",
@@ -2520,6 +2949,17 @@
   },
   {
     "language": "fr",
+    "title": "Q-Day",
+    "pageid": 336,
+    "namespace": 0,
+    "revision": 972,
+    "timestamp": "2026-12-04T21:49:04Z",
+    "file": "fr/Q-Day.wiki",
+    "sha256": "522e87172838b3eea54602761f2e5e01ed97f06b8e699d154170e6ed18de865c",
+    "url": "https://fr.wiki.isit-europe.org/nr/Q-Day"
+  },
+  {
+    "language": "fr",
     "title": "QVT",
     "pageid": 157,
     "namespace": 0,
@@ -2531,6 +2971,17 @@
   },
   {
     "language": "fr",
+    "title": "QaaS",
+    "pageid": 337,
+    "namespace": 0,
+    "revision": 973,
+    "timestamp": "2026-12-04T21:49:04Z",
+    "file": "fr/QaaS.wiki",
+    "sha256": "6e1d29f9423a4ae8270421d057caad6555f35cce515f5b4844189e069e2f6d63",
+    "url": "https://fr.wiki.isit-europe.org/nr/QaaS"
+  },
+  {
+    "language": "fr",
     "title": "Qualité de Vie au Travail",
     "pageid": 88,
     "namespace": 0,
@@ -2539,6 +2990,116 @@
     "file": "fr/Qualité de Vie au Travail.wiki",
     "sha256": "26237ae6145a95e781c407e8651a2daba22a382223707f807e831711a979a210",
     "url": "https://fr.wiki.isit-europe.org/nr/Qualit%C3%A9_de_Vie_au_Travail"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum-Inspired Computing",
+    "pageid": 346,
+    "namespace": 0,
+    "revision": 982,
+    "timestamp": "2026-12-04T21:49:07Z",
+    "file": "fr/Quantum-Inspired Computing.wiki",
+    "sha256": "c60ed2b0797a3a736d35fc26ea0317933e97aa72cccbe329694407da16bf0027",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum-as-a-Service",
+    "pageid": 347,
+    "namespace": 0,
+    "revision": 983,
+    "timestamp": "2026-12-04T21:49:08Z",
+    "file": "fr/Quantum-as-a-Service.wiki",
+    "sha256": "628aa46bda7238fa01e2780c4e10f55ee8631788add54eb698555c5b6fc86063",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Advantage",
+    "pageid": 338,
+    "namespace": 0,
+    "revision": 974,
+    "timestamp": "2026-12-04T21:49:05Z",
+    "file": "fr/Quantum Advantage.wiki",
+    "sha256": "288db81fcba3e4cff1a84f1eb002112bbc09e27befb71e2dc7547fb00f3cef7f",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Energetics",
+    "pageid": 339,
+    "namespace": 0,
+    "revision": 975,
+    "timestamp": "2026-12-04T21:49:05Z",
+    "file": "fr/Quantum Energetics.wiki",
+    "sha256": "7733094f279ffeb857d7c887f1ffb3747146b371d4ab3fc5bad55a780143d74e",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Energy Efficiency",
+    "pageid": 340,
+    "namespace": 0,
+    "revision": 976,
+    "timestamp": "2026-12-04T21:49:05Z",
+    "file": "fr/Quantum Energy Efficiency.wiki",
+    "sha256": "5f15edc8c4a2266c22820b7a2ffa2e127500d4eabd5842aa48f84873e749e728",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Error Correction Overhead",
+    "pageid": 341,
+    "namespace": 0,
+    "revision": 977,
+    "timestamp": "2026-12-04T21:49:06Z",
+    "file": "fr/Quantum Error Correction Overhead.wiki",
+    "sha256": "86ec5be7fce8d31807a52abe8a9b732d2e9b1bf7e1f268bb9596afa274f7286a",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Error Mitigation",
+    "pageid": 342,
+    "namespace": 0,
+    "revision": 978,
+    "timestamp": "2026-12-04T21:49:06Z",
+    "file": "fr/Quantum Error Mitigation.wiki",
+    "sha256": "3279401e5b213c7dce9e226c66fd68c5edc35922f6d4942c942ca67312fcf6ec",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Resource Estimation",
+    "pageid": 343,
+    "namespace": 0,
+    "revision": 979,
+    "timestamp": "2026-12-04T21:49:06Z",
+    "file": "fr/Quantum Resource Estimation.wiki",
+    "sha256": "d1281105e6e5dec785f1354cb77a51404a30d18b24f056b6874f16eb18deb717",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Supremacy",
+    "pageid": 344,
+    "namespace": 0,
+    "revision": 980,
+    "timestamp": "2026-12-04T21:49:07Z",
+    "file": "fr/Quantum Supremacy.wiki",
+    "sha256": "f3316edbb35c1b0df300e9b9c487c93340b103fa0d0fe875b5570b1419507452",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy"
+  },
+  {
+    "language": "fr",
+    "title": "Quantum Utility",
+    "pageid": 345,
+    "namespace": 0,
+    "revision": 981,
+    "timestamp": "2026-12-04T21:49:07Z",
+    "file": "fr/Quantum Utility.wiki",
+    "sha256": "2d76fbc86696c30008f825ade1331002a706097b0163549bbc6a9618f7b23949",
+    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility"
   },
   {
     "language": "fr",
@@ -2561,6 +3122,17 @@
     "file": "fr/REEEBOOT.wiki",
     "sha256": "a61b7b16912bc602f1e9eaf71c9e6baa33168bc7105329fa891e9e83d04cc900",
     "url": "https://fr.wiki.isit-europe.org/nr/REEEBOOT"
+  },
+  {
+    "language": "fr",
+    "title": "REEN",
+    "pageid": 383,
+    "namespace": 0,
+    "revision": 1042,
+    "timestamp": "2026-12-19T15:38:36Z",
+    "file": "fr/REEN.wiki",
+    "sha256": "8f670421ff05b72d341daac604f3503fb2401bf6ddcf75e2edea0742d394b54f",
+    "url": "https://fr.wiki.isit-europe.org/nr/REEN"
   },
   {
     "language": "fr",
@@ -2605,6 +3177,28 @@
     "file": "fr/RGPD.wiki",
     "sha256": "91c779c596ab4e19ef2b68be03e60ceddb2fd658068dce7505af7297dc704be7",
     "url": "https://fr.wiki.isit-europe.org/nr/RGPD"
+  },
+  {
+    "language": "fr",
+    "title": "RGPD (Règlement Général sur la Protection des Données)",
+    "pageid": 370,
+    "namespace": 0,
+    "revision": 1029,
+    "timestamp": "2026-12-18T11:27:18Z",
+    "file": "fr/RGPD (Règlement Général sur la Protection des Données).wiki",
+    "sha256": "91c779c596ab4e19ef2b68be03e60ceddb2fd658068dce7505af7297dc704be7",
+    "url": "https://fr.wiki.isit-europe.org/nr/RGPD_%28R%C3%A8glement_G%C3%A9n%C3%A9ral_sur_la_Protection_des_Donn%C3%A9es%29"
+  },
+  {
+    "language": "fr",
+    "title": "ROT",
+    "pageid": 384,
+    "namespace": 0,
+    "revision": 1043,
+    "timestamp": "2026-12-19T15:38:36Z",
+    "file": "fr/ROT.wiki",
+    "sha256": "fe119186da009d303eee5583bdcf19e7c6d55b3343982c2bda8a49e2f7aa6918",
+    "url": "https://fr.wiki.isit-europe.org/nr/ROT"
   },
   {
     "language": "fr",
@@ -2660,6 +3254,17 @@
     "file": "fr/Recyclage des déchets.wiki",
     "sha256": "e313ab0f0d53b2bb9a30e1645d4f6509b67e48f6fe2ee76698870bf9359289a7",
     "url": "https://fr.wiki.isit-europe.org/nr/Recyclage_des_d%C3%A9chets"
+  },
+  {
+    "language": "fr",
+    "title": "Reddition cognitive",
+    "pageid": 365,
+    "namespace": 0,
+    "revision": 1009,
+    "timestamp": "2026-12-04T22:14:16Z",
+    "file": "fr/Reddition cognitive.wiki",
+    "sha256": "c65eea65aba921f02bf6d27216d5f0c6a916625c7dc67b83a99eb699f2b1f49f",
+    "url": "https://fr.wiki.isit-europe.org/nr/Reddition_cognitive"
   },
   {
     "language": "fr",
@@ -2820,10 +3425,10 @@
     "title": "Résilience numérique",
     "pageid": 292,
     "namespace": 0,
-    "revision": 921,
-    "timestamp": "2026-10-17T20:52:46Z",
+    "revision": 1028,
+    "timestamp": "2026-12-08T17:54:49Z",
     "file": "fr/Résilience numérique.wiki",
-    "sha256": "225d5602169463ab4f880fea725aee26c8bf477f2799f4eeaf41dd021dbc9158",
+    "sha256": "4bd8ee37af2a2b4c454a1856161dec56bf84d1312c4c5da588a66caffae58cee",
     "url": "https://fr.wiki.isit-europe.org/nr/R%C3%A9silience_num%C3%A9rique"
   },
   {
@@ -2872,6 +3477,39 @@
   },
   {
     "language": "fr",
+    "title": "Scope 1",
+    "pageid": 385,
+    "namespace": 0,
+    "revision": 1044,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Scope 1.wiki",
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495",
+    "url": "https://fr.wiki.isit-europe.org/nr/Scope_1"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 2",
+    "pageid": 386,
+    "namespace": 0,
+    "revision": 1045,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Scope 2.wiki",
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495",
+    "url": "https://fr.wiki.isit-europe.org/nr/Scope_2"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 3",
+    "pageid": 387,
+    "namespace": 0,
+    "revision": 1046,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Scope 3.wiki",
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495",
+    "url": "https://fr.wiki.isit-europe.org/nr/Scope_3"
+  },
+  {
+    "language": "fr",
     "title": "Service numérique",
     "pageid": 101,
     "namespace": 0,
@@ -2891,6 +3529,17 @@
     "file": "fr/Shadow AI.wiki",
     "sha256": "67ce594c6bb3574f27406469d43aa28995ace2a25259d42f6b77def05df51f88",
     "url": "https://fr.wiki.isit-europe.org/nr/Shadow_AI"
+  },
+  {
+    "language": "fr",
+    "title": "Slop grenade",
+    "pageid": 366,
+    "namespace": 0,
+    "revision": 1025,
+    "timestamp": "2026-12-04T23:31:35Z",
+    "file": "fr/Slop grenade.wiki",
+    "sha256": "bc1010d42e43200317a8166be53fd7f4a7788c361ccda63f5173926d5a42632b",
+    "url": "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
   },
   {
     "language": "fr",
@@ -2957,6 +3606,17 @@
     "file": "fr/Souveraineté numérique.wiki",
     "sha256": "970b2190f83324dd15bc7ab9cb59d00badf53ea0931ecd105dfbd27973ccda0f",
     "url": "https://fr.wiki.isit-europe.org/nr/Souverainet%C3%A9_num%C3%A9rique"
+  },
+  {
+    "language": "fr",
+    "title": "Suprématie quantique",
+    "pageid": 348,
+    "namespace": 0,
+    "revision": 984,
+    "timestamp": "2026-12-04T21:49:08Z",
+    "file": "fr/Suprématie quantique.wiki",
+    "sha256": "e6214048e26a8bea991b199e8a70a47921a6d8521856038f2d048412b8cc2d25",
+    "url": "https://fr.wiki.isit-europe.org/nr/Supr%C3%A9matie_quantique"
   },
   {
     "language": "fr",
@@ -3092,6 +3752,17 @@
   },
   {
     "language": "fr",
+    "title": "Taxe de vérification",
+    "pageid": 367,
+    "namespace": 0,
+    "revision": 1011,
+    "timestamp": "2026-12-04T22:14:16Z",
+    "file": "fr/Taxe de vérification.wiki",
+    "sha256": "54deda85c921312010aa6ec9c6c9437a46700ed1f02d7ce4e221668db513fd2a",
+    "url": "https://fr.wiki.isit-europe.org/nr/Taxe_de_v%C3%A9rification"
+  },
+  {
+    "language": "fr",
     "title": "Technologie de l'Information et des Communications",
     "pageid": 285,
     "namespace": 0,
@@ -3180,6 +3851,17 @@
   },
   {
     "language": "fr",
+    "title": "Utilité quantique",
+    "pageid": 349,
+    "namespace": 0,
+    "revision": 985,
+    "timestamp": "2026-12-04T21:49:08Z",
+    "file": "fr/Utilité quantique.wiki",
+    "sha256": "7e501456e6e4ea8d07f039d99b45e7bd58fb375a74dfdf6a3348c933edf0a718",
+    "url": "https://fr.wiki.isit-europe.org/nr/Utilit%C3%A9_quantique"
+  },
+  {
+    "language": "fr",
     "title": "VSME",
     "pageid": 195,
     "namespace": 0,
@@ -3213,6 +3895,17 @@
   },
   {
     "language": "fr",
+    "title": "Verification tax",
+    "pageid": 368,
+    "namespace": 0,
+    "revision": 1026,
+    "timestamp": "2026-12-04T23:31:36Z",
+    "file": "fr/Verification tax.wiki",
+    "sha256": "88793503f681d3ae702721a9c748532d0e96cb0f403e6e5c285bb6d9f8bb75a0",
+    "url": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
+  },
+  {
+    "language": "fr",
     "title": "WCAG",
     "pageid": 192,
     "namespace": 0,
@@ -3232,6 +3925,17 @@
     "file": "fr/WUE.wiki",
     "sha256": "80ff644865e029807029185a06bf81de41d0b926e798d280b4775254ca8003c2",
     "url": "https://fr.wiki.isit-europe.org/nr/WUE"
+  },
+  {
+    "language": "fr",
+    "title": "WUE (Water Usage Effectiveness)",
+    "pageid": 374,
+    "namespace": 0,
+    "revision": 1033,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/WUE (Water Usage Effectiveness).wiki",
+    "sha256": "80ff644865e029807029185a06bf81de41d0b926e798d280b4775254ca8003c2",
+    "url": "https://fr.wiki.isit-europe.org/nr/WUE_%28Water_Usage_Effectiveness%29"
   },
   {
     "language": "fr",
@@ -3265,6 +3969,39 @@
     "file": "fr/Économie Sociale et Solidaire.wiki",
     "sha256": "8174f0c642f073904fd54e8c956ff2740b46cd85a875fbd43c15197be985b308",
     "url": "https://fr.wiki.isit-europe.org/nr/%C3%89conomie_Sociale_et_Solidaire"
+  },
+  {
+    "language": "fr",
+    "title": "Énergie fatale",
+    "pageid": 371,
+    "namespace": 0,
+    "revision": 1030,
+    "timestamp": "2026-12-18T11:27:19Z",
+    "file": "fr/Énergie fatale.wiki",
+    "sha256": "92249c82e9e40582668dbda43da08dbdf1431b87e6dce37794ad8dd87968df86",
+    "url": "https://fr.wiki.isit-europe.org/nr/%C3%89nergie_fatale"
+  },
+  {
+    "language": "fr",
+    "title": "Énergétique quantique",
+    "pageid": 350,
+    "namespace": 0,
+    "revision": 986,
+    "timestamp": "2026-12-04T21:49:09Z",
+    "file": "fr/Énergétique quantique.wiki",
+    "sha256": "8ddd04f7fdfb2be450823618a8371d1b2050720b0339af8a274f2128c4870a2e",
+    "url": "https://fr.wiki.isit-europe.org/nr/%C3%89nerg%C3%A9tique_quantique"
+  },
+  {
+    "language": "fr",
+    "title": "Équation de Kaya",
+    "pageid": 388,
+    "namespace": 0,
+    "revision": 1047,
+    "timestamp": "2026-12-19T15:38:37Z",
+    "file": "fr/Équation de Kaya.wiki",
+    "sha256": "db5c746659bd2a2a3a8e815752c43fba292bfb8199fde7d71fdf3f8c2441fd36",
+    "url": "https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya"
   },
   {
     "language": "fr",
@@ -3399,523 +4136,6 @@
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AS%C3%A9curit%C3%A9"
   },
   {
-    "language": "fr",
-    "title": "Jihad butlérien",
-    "pageid": 322,
-    "namespace": 0,
-    "revision": 955,
-    "timestamp": "2026-12-04T21:27:26Z",
-    "file": "fr/Jihad butlérien.wiki",
-    "sha256": "e1be1f82ef37e778d9770784d1774f054c2b25453dc4a4026c2d17039a85e8a1",
-    "url": "https://fr.wiki.isit-europe.org/nr/Jihad_butl%C3%A9rien"
-  },
-  {
-    "language": "fr",
-    "title": "Atténuation des erreurs quantiques",
-    "pageid": 323,
-    "namespace": 0,
-    "revision": 957,
-    "timestamp": "2026-12-04T21:48:59Z",
-    "file": "fr/Atténuation des erreurs quantiques.wiki",
-    "sha256": "767eb3456aeee14807b962a8e4a4819a83acaff5bcaa54fa373cb1afb58492b7",
-    "url": "https://fr.wiki.isit-europe.org/nr/Att%C3%A9nuation_des_erreurs_quantiques"
-  },
-  {
-    "language": "fr",
-    "title": "Avantage quantique",
-    "pageid": 324,
-    "namespace": 0,
-    "revision": 958,
-    "timestamp": "2026-12-04T21:49:00Z",
-    "file": "fr/Avantage quantique.wiki",
-    "sha256": "0581c10e3e3a1b985a968cac5ba49c1f0ea6e226fd0405fe642e42d22bdec19c",
-    "url": "https://fr.wiki.isit-europe.org/nr/Avantage_quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Avantage énergétique quantique",
-    "pageid": 325,
-    "namespace": 0,
-    "revision": 959,
-    "timestamp": "2026-12-04T21:49:00Z",
-    "file": "fr/Avantage énergétique quantique.wiki",
-    "sha256": "8bb2678eff9499146d6a80e417f681e814854f7d1db20e08e59a5e6bc831199b",
-    "url": "https://fr.wiki.isit-europe.org/nr/Avantage_%C3%A9nerg%C3%A9tique_quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Calcul hybride quantique-classique",
-    "pageid": 326,
-    "namespace": 0,
-    "revision": 960,
-    "timestamp": "2026-12-04T21:49:00Z",
-    "file": "fr/Calcul hybride quantique-classique.wiki",
-    "sha256": "3df006e140fb8d47c5e93c74f7a6f56c84faaa087f23295251254e3370b8de78",
-    "url": "https://fr.wiki.isit-europe.org/nr/Calcul_hybride_quantique-classique"
-  },
-  {
-    "language": "fr",
-    "title": "Calcul quantique",
-    "pageid": 327,
-    "namespace": 0,
-    "revision": 961,
-    "timestamp": "2026-12-04T21:49:01Z",
-    "file": "fr/Calcul quantique.wiki",
-    "sha256": "f5f029700390bb4455ec17cdb0d86f5bdd38dcb0b1de13c36e1d0930ed1c9ddf",
-    "url": "https://fr.wiki.isit-europe.org/nr/Calcul_quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Cryogenic Footprint",
-    "pageid": 328,
-    "namespace": 0,
-    "revision": 962,
-    "timestamp": "2026-12-04T21:49:01Z",
-    "file": "fr/Cryogenic Footprint.wiki",
-    "sha256": "4ff023451587ca1e7cdb9683296deeeb504e77819a9a3206f708d33834138ff1",
-    "url": "https://fr.wiki.isit-europe.org/nr/Cryogenic_Footprint"
-  },
-  {
-    "language": "fr",
-    "title": "Cryptographie post-quantique",
-    "pageid": 329,
-    "namespace": 0,
-    "revision": 963,
-    "timestamp": "2026-12-04T21:49:01Z",
-    "file": "fr/Cryptographie post-quantique.wiki",
-    "sha256": "c503ad9844ed075a9a45722829ef62f286a93d566c4db369fe1649822a01b96b",
-    "url": "https://fr.wiki.isit-europe.org/nr/Cryptographie_post-quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Empreinte cryogénique",
-    "pageid": 330,
-    "namespace": 0,
-    "revision": 966,
-    "timestamp": "2026-12-04T21:49:02Z",
-    "file": "fr/Empreinte cryogénique.wiki",
-    "sha256": "e1632d989a690a7e23125a544ece3f439e644133b8defc175e209db534203e4e",
-    "url": "https://fr.wiki.isit-europe.org/nr/Empreinte_cryog%C3%A9nique"
-  },
-  {
-    "language": "fr",
-    "title": "Energetic Quantum Advantage",
-    "pageid": 331,
-    "namespace": 0,
-    "revision": 967,
-    "timestamp": "2026-12-04T21:49:02Z",
-    "file": "fr/Energetic Quantum Advantage.wiki",
-    "sha256": "af162d3992e659d13896f5bc375ab2abc2bcf8851f044a222100a251a77bece8",
-    "url": "https://fr.wiki.isit-europe.org/nr/Energetic_Quantum_Advantage"
-  },
-  {
-    "language": "fr",
-    "title": "Energy-to-Solution",
-    "pageid": 332,
-    "namespace": 0,
-    "revision": 968,
-    "timestamp": "2026-12-04T21:49:03Z",
-    "file": "fr/Energy-to-Solution.wiki",
-    "sha256": "612f7a3137af90db9a15c590c5890ad47b7daa0980d46489f3381a887713337e",
-    "url": "https://fr.wiki.isit-europe.org/nr/Energy-to-Solution"
-  },
-  {
-    "language": "fr",
-    "title": "Full-Stack Quantum Efficiency",
-    "pageid": 333,
-    "namespace": 0,
-    "revision": 969,
-    "timestamp": "2026-12-04T21:49:03Z",
-    "file": "fr/Full-Stack Quantum Efficiency.wiki",
-    "sha256": "548e7968677db0ccf836d2ae3055f76e1105226be23b6c05277af36da9b71665",
-    "url": "https://fr.wiki.isit-europe.org/nr/Full-Stack_Quantum_Efficiency"
-  },
-  {
-    "language": "fr",
-    "title": "Green Quantum Computing",
-    "pageid": 334,
-    "namespace": 0,
-    "revision": 970,
-    "timestamp": "2026-12-04T21:49:03Z",
-    "file": "fr/Green Quantum Computing.wiki",
-    "sha256": "d4dab95e09c674bc7a4ba0fa221b91fa16362f3a4d091f4b1c75747f878dccd6",
-    "url": "https://fr.wiki.isit-europe.org/nr/Green_Quantum_Computing"
-  },
-  {
-    "language": "fr",
-    "title": "Hybrid Quantum-Classical Computing",
-    "pageid": 335,
-    "namespace": 0,
-    "revision": 971,
-    "timestamp": "2026-12-04T21:49:04Z",
-    "file": "fr/Hybrid Quantum-Classical Computing.wiki",
-    "sha256": "3c2986ada55ee33c28b08f01d8f96d69808d1f4a37fc27d2abf833199bb040f4",
-    "url": "https://fr.wiki.isit-europe.org/nr/Hybrid_Quantum-Classical_Computing"
-  },
-  {
-    "language": "fr",
-    "title": "Q-Day",
-    "pageid": 336,
-    "namespace": 0,
-    "revision": 972,
-    "timestamp": "2026-12-04T21:49:04Z",
-    "file": "fr/Q-Day.wiki",
-    "sha256": "522e87172838b3eea54602761f2e5e01ed97f06b8e699d154170e6ed18de865c",
-    "url": "https://fr.wiki.isit-europe.org/nr/Q-Day"
-  },
-  {
-    "language": "fr",
-    "title": "QaaS",
-    "pageid": 337,
-    "namespace": 0,
-    "revision": 973,
-    "timestamp": "2026-12-04T21:49:04Z",
-    "file": "fr/QaaS.wiki",
-    "sha256": "6e1d29f9423a4ae8270421d057caad6555f35cce515f5b4844189e069e2f6d63",
-    "url": "https://fr.wiki.isit-europe.org/nr/QaaS"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Advantage",
-    "pageid": 338,
-    "namespace": 0,
-    "revision": 974,
-    "timestamp": "2026-12-04T21:49:05Z",
-    "file": "fr/Quantum Advantage.wiki",
-    "sha256": "288db81fcba3e4cff1a84f1eb002112bbc09e27befb71e2dc7547fb00f3cef7f",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Advantage"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Energetics",
-    "pageid": 339,
-    "namespace": 0,
-    "revision": 975,
-    "timestamp": "2026-12-04T21:49:05Z",
-    "file": "fr/Quantum Energetics.wiki",
-    "sha256": "7733094f279ffeb857d7c887f1ffb3747146b371d4ab3fc5bad55a780143d74e",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energetics"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Energy Efficiency",
-    "pageid": 340,
-    "namespace": 0,
-    "revision": 976,
-    "timestamp": "2026-12-04T21:49:05Z",
-    "file": "fr/Quantum Energy Efficiency.wiki",
-    "sha256": "5f15edc8c4a2266c22820b7a2ffa2e127500d4eabd5842aa48f84873e749e728",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Energy_Efficiency"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Error Correction Overhead",
-    "pageid": 341,
-    "namespace": 0,
-    "revision": 977,
-    "timestamp": "2026-12-04T21:49:06Z",
-    "file": "fr/Quantum Error Correction Overhead.wiki",
-    "sha256": "86ec5be7fce8d31807a52abe8a9b732d2e9b1bf7e1f268bb9596afa274f7286a",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Correction_Overhead"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Error Mitigation",
-    "pageid": 342,
-    "namespace": 0,
-    "revision": 978,
-    "timestamp": "2026-12-04T21:49:06Z",
-    "file": "fr/Quantum Error Mitigation.wiki",
-    "sha256": "3279401e5b213c7dce9e226c66fd68c5edc35922f6d4942c942ca67312fcf6ec",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Error_Mitigation"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Resource Estimation",
-    "pageid": 343,
-    "namespace": 0,
-    "revision": 979,
-    "timestamp": "2026-12-04T21:49:06Z",
-    "file": "fr/Quantum Resource Estimation.wiki",
-    "sha256": "d1281105e6e5dec785f1354cb77a51404a30d18b24f056b6874f16eb18deb717",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Resource_Estimation"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Supremacy",
-    "pageid": 344,
-    "namespace": 0,
-    "revision": 980,
-    "timestamp": "2026-12-04T21:49:07Z",
-    "file": "fr/Quantum Supremacy.wiki",
-    "sha256": "f3316edbb35c1b0df300e9b9c487c93340b103fa0d0fe875b5570b1419507452",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Supremacy"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum Utility",
-    "pageid": 345,
-    "namespace": 0,
-    "revision": 981,
-    "timestamp": "2026-12-04T21:49:07Z",
-    "file": "fr/Quantum Utility.wiki",
-    "sha256": "2d76fbc86696c30008f825ade1331002a706097b0163549bbc6a9618f7b23949",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum_Utility"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum-Inspired Computing",
-    "pageid": 346,
-    "namespace": 0,
-    "revision": 982,
-    "timestamp": "2026-12-04T21:49:07Z",
-    "file": "fr/Quantum-Inspired Computing.wiki",
-    "sha256": "c60ed2b0797a3a736d35fc26ea0317933e97aa72cccbe329694407da16bf0027",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum-Inspired_Computing"
-  },
-  {
-    "language": "fr",
-    "title": "Quantum-as-a-Service",
-    "pageid": 347,
-    "namespace": 0,
-    "revision": 983,
-    "timestamp": "2026-12-04T21:49:08Z",
-    "file": "fr/Quantum-as-a-Service.wiki",
-    "sha256": "628aa46bda7238fa01e2780c4e10f55ee8631788add54eb698555c5b6fc86063",
-    "url": "https://fr.wiki.isit-europe.org/nr/Quantum-as-a-Service"
-  },
-  {
-    "language": "fr",
-    "title": "Suprématie quantique",
-    "pageid": 348,
-    "namespace": 0,
-    "revision": 984,
-    "timestamp": "2026-12-04T21:49:08Z",
-    "file": "fr/Suprématie quantique.wiki",
-    "sha256": "e6214048e26a8bea991b199e8a70a47921a6d8521856038f2d048412b8cc2d25",
-    "url": "https://fr.wiki.isit-europe.org/nr/Supr%C3%A9matie_quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Utilité quantique",
-    "pageid": 349,
-    "namespace": 0,
-    "revision": 985,
-    "timestamp": "2026-12-04T21:49:08Z",
-    "file": "fr/Utilité quantique.wiki",
-    "sha256": "7e501456e6e4ea8d07f039d99b45e7bd58fb375a74dfdf6a3348c933edf0a718",
-    "url": "https://fr.wiki.isit-europe.org/nr/Utilit%C3%A9_quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Énergétique quantique",
-    "pageid": 350,
-    "namespace": 0,
-    "revision": 986,
-    "timestamp": "2026-12-04T21:49:09Z",
-    "file": "fr/Énergétique quantique.wiki",
-    "sha256": "8ddd04f7fdfb2be450823618a8371d1b2050720b0339af8a274f2128c4870a2e",
-    "url": "https://fr.wiki.isit-europe.org/nr/%C3%89nerg%C3%A9tique_quantique"
-  },
-  {
-    "language": "fr",
-    "title": "Augmentation humaine",
-    "pageid": 351,
-    "namespace": 0,
-    "revision": 988,
-    "timestamp": "2026-12-04T22:00:03Z",
-    "file": "fr/Augmentation humaine.wiki",
-    "sha256": "a9145ab45cca0f19b75f6ec277a4e5f3f994b68af09e56276ee7f592741bf0ea",
-    "url": "https://fr.wiki.isit-europe.org/nr/Augmentation_humaine"
-  },
-  {
-    "language": "fr",
-    "title": "Human Augmentation",
-    "pageid": 352,
-    "namespace": 0,
-    "revision": 989,
-    "timestamp": "2026-12-04T22:00:03Z",
-    "file": "fr/Human Augmentation.wiki",
-    "sha256": "358f8a5318048e97b5ed964eb099db0db6345e28103b8fd968933148655b7d34",
-    "url": "https://fr.wiki.isit-europe.org/nr/Human_Augmentation"
-  },
-  {
-    "language": "fr",
-    "title": "Neurotechnologie",
-    "pageid": 353,
-    "namespace": 0,
-    "revision": 990,
-    "timestamp": "2026-12-04T22:00:03Z",
-    "file": "fr/Neurotechnologie.wiki",
-    "sha256": "ee3b902033f1c8c0cf47ccd1e5a11719cd9ce2537dbf04255cc03d9b6de2abb9",
-    "url": "https://fr.wiki.isit-europe.org/nr/Neurotechnologie"
-  },
-  {
-    "language": "fr",
-    "title": "Neurotechnologies",
-    "pageid": 354,
-    "namespace": 0,
-    "revision": 991,
-    "timestamp": "2026-12-04T22:00:04Z",
-    "file": "fr/Neurotechnologies.wiki",
-    "sha256": "55de746102ff42bc10b1791a6cdc742034b1305661d4bba15ef1759be0cbfd75",
-    "url": "https://fr.wiki.isit-europe.org/nr/Neurotechnologies"
-  },
-  {
-    "language": "fr",
-    "title": "6G",
-    "pageid": 355,
-    "namespace": 0,
-    "revision": 1017,
-    "timestamp": "2026-12-04T23:31:32Z",
-    "file": "fr/6G.wiki",
-    "sha256": "0e14b6df475903d33330acdab9f08304d808c280114eaae1c211c0468c6568d6",
-    "url": "https://fr.wiki.isit-europe.org/nr/6G"
-  },
-  {
-    "language": "fr",
-    "title": "AI slop",
-    "pageid": 356,
-    "namespace": 0,
-    "revision": 1018,
-    "timestamp": "2026-12-04T23:31:33Z",
-    "file": "fr/AI slop.wiki",
-    "sha256": "6f9005aa873a85c136adaf2fada0ea7d04d9ff45d1998debe2ce45010c8db469",
-    "url": "https://fr.wiki.isit-europe.org/nr/AI_slop"
-  },
-  {
-    "language": "fr",
-    "title": "Agent sprawl",
-    "pageid": 357,
-    "namespace": 0,
-    "revision": 1019,
-    "timestamp": "2026-12-04T23:31:33Z",
-    "file": "fr/Agent sprawl.wiki",
-    "sha256": "d9792184649054b4336ff0a246557d3c52f4e78f4901a113d4576fbde78321ef",
-    "url": "https://fr.wiki.isit-europe.org/nr/Agent_sprawl"
-  },
-  {
-    "language": "fr",
-    "title": "Cognitive surrender",
-    "pageid": 358,
-    "namespace": 0,
-    "revision": 1020,
-    "timestamp": "2026-12-04T23:31:33Z",
-    "file": "fr/Cognitive surrender.wiki",
-    "sha256": "2abe40fe1a4ad43ac35a88aadc1c785154e588ac9b51b86f63d5e64da671f1be",
-    "url": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
-  },
-  {
-    "language": "fr",
-    "title": "Dette de prompt",
-    "pageid": 359,
-    "namespace": 0,
-    "revision": 999,
-    "timestamp": "2026-12-04T22:14:13Z",
-    "file": "fr/Dette de prompt.wiki",
-    "sha256": "be98e496cf50ab503deb5bcf67511e3a8ddcd5a4a4944969ff34971d9e6923fb",
-    "url": "https://fr.wiki.isit-europe.org/nr/Dette_de_prompt"
-  },
-  {
-    "language": "fr",
-    "title": "Dette intellectuelle",
-    "pageid": 360,
-    "namespace": 0,
-    "revision": 1000,
-    "timestamp": "2026-12-04T22:14:13Z",
-    "file": "fr/Dette intellectuelle.wiki",
-    "sha256": "03341db33f5ae84e557cf2097de320d50868434de6b718c368c9f23dfa8498c9",
-    "url": "https://fr.wiki.isit-europe.org/nr/Dette_intellectuelle"
-  },
-  {
-    "language": "fr",
-    "title": "Harness engineering",
-    "pageid": 361,
-    "namespace": 0,
-    "revision": 1022,
-    "timestamp": "2026-12-04T23:31:34Z",
-    "file": "fr/Harness engineering.wiki",
-    "sha256": "de76615bfc599ceeff3c078d08eddc83bcbe44c9159e4d6aa662fd41685a2df3",
-    "url": "https://fr.wiki.isit-europe.org/nr/Harness_engineering"
-  },
-  {
-    "language": "fr",
-    "title": "Intellectual debt",
-    "pageid": 362,
-    "namespace": 0,
-    "revision": 1023,
-    "timestamp": "2026-12-04T23:31:34Z",
-    "file": "fr/Intellectual debt.wiki",
-    "sha256": "093c8331927b1ed93c47582fe77af0f81cefab11ade4c63635cda50cc9e6fd2b",
-    "url": "https://fr.wiki.isit-europe.org/nr/Intellectual_debt"
-  },
-  {
-    "language": "fr",
-    "title": "Prolifération des agents",
-    "pageid": 363,
-    "namespace": 0,
-    "revision": 1006,
-    "timestamp": "2026-12-04T22:14:15Z",
-    "file": "fr/Prolifération des agents.wiki",
-    "sha256": "6b3c511919123146a0fc6bc29dae70b3ad6be60eec4d2b7b09ede9d6ee4e4ebe",
-    "url": "https://fr.wiki.isit-europe.org/nr/Prolif%C3%A9ration_des_agents"
-  },
-  {
-    "language": "fr",
-    "title": "Prompt debt",
-    "pageid": 364,
-    "namespace": 0,
-    "revision": 1024,
-    "timestamp": "2026-12-04T23:31:35Z",
-    "file": "fr/Prompt debt.wiki",
-    "sha256": "9dc48250644d89ad03ad697e119835312a480dbd3cbffc276148f894d995b44c",
-    "url": "https://fr.wiki.isit-europe.org/nr/Prompt_debt"
-  },
-  {
-    "language": "fr",
-    "title": "Reddition cognitive",
-    "pageid": 365,
-    "namespace": 0,
-    "revision": 1009,
-    "timestamp": "2026-12-04T22:14:16Z",
-    "file": "fr/Reddition cognitive.wiki",
-    "sha256": "c65eea65aba921f02bf6d27216d5f0c6a916625c7dc67b83a99eb699f2b1f49f",
-    "url": "https://fr.wiki.isit-europe.org/nr/Reddition_cognitive"
-  },
-  {
-    "language": "fr",
-    "title": "Slop grenade",
-    "pageid": 366,
-    "namespace": 0,
-    "revision": 1025,
-    "timestamp": "2026-12-04T23:31:35Z",
-    "file": "fr/Slop grenade.wiki",
-    "sha256": "bc1010d42e43200317a8166be53fd7f4a7788c361ccda63f5173926d5a42632b",
-    "url": "https://fr.wiki.isit-europe.org/nr/Slop_grenade"
-  },
-  {
-    "language": "fr",
-    "title": "Taxe de vérification",
-    "pageid": 367,
-    "namespace": 0,
-    "revision": 1011,
-    "timestamp": "2026-12-04T22:14:16Z",
-    "file": "fr/Taxe de vérification.wiki",
-    "sha256": "54deda85c921312010aa6ec9c6c9437a46700ed1f02d7ce4e221668db513fd2a",
-    "url": "https://fr.wiki.isit-europe.org/nr/Taxe_de_v%C3%A9rification"
-  },
-  {
-    "language": "fr",
-    "title": "Verification tax",
-    "pageid": 368,
-    "namespace": 0,
-    "revision": 1026,
-    "timestamp": "2026-12-04T23:31:36Z",
-    "file": "fr/Verification tax.wiki",
-    "sha256": "88793503f681d3ae702721a9c748532d0e96cb0f403e6e5c285bb6d9f8bb75a0",
-    "url": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
-  },
-  {
     "language": "en",
     "title": "AI Act",
     "pageid": 25,
@@ -3947,6 +4167,28 @@
     "file": "en/AI governance.wiki",
     "sha256": "50aa2a8e6ca90f145f5d22306d23ae27edbf80322ff8cf87ba9669bb3743b98d",
     "url": "https://en.wiki.isit-europe.org/nr/AI_governance"
+  },
+  {
+    "language": "en",
+    "title": "AI slop",
+    "pageid": 83,
+    "namespace": 0,
+    "revision": 202,
+    "timestamp": "2026-12-04T23:31:36Z",
+    "file": "en/AI slop.wiki",
+    "sha256": "818b81f42a233e3ee00f798f064f218cffaf1ab4cb1c82c8640fae2b96d0faa8",
+    "url": "https://en.wiki.isit-europe.org/nr/AI_slop"
+  },
+  {
+    "language": "en",
+    "title": "Agent sprawl",
+    "pageid": 84,
+    "namespace": 0,
+    "revision": 203,
+    "timestamp": "2026-12-04T23:31:36Z",
+    "file": "en/Agent sprawl.wiki",
+    "sha256": "44db95e137b26830d0521d3be87926fa755e410c5103ba8a32ef194be39f6564",
+    "url": "https://en.wiki.isit-europe.org/nr/Agent_sprawl"
   },
   {
     "language": "en",
@@ -4049,6 +4291,17 @@
   },
   {
     "language": "en",
+    "title": "Cognitive surrender",
+    "pageid": 85,
+    "namespace": 0,
+    "revision": 204,
+    "timestamp": "2026-12-04T23:31:37Z",
+    "file": "en/Cognitive surrender.wiki",
+    "sha256": "1b150e7b697e6ee944a2ab479754a548647c11ac60a90fca768ecc2b949130ab",
+    "url": "https://en.wiki.isit-europe.org/nr/Cognitive_surrender"
+  },
+  {
+    "language": "en",
     "title": "Contextual prompting",
     "pageid": 72,
     "namespace": 0,
@@ -4126,6 +4379,17 @@
   },
   {
     "language": "en",
+    "title": "Digital Resilience Index",
+    "pageid": 92,
+    "namespace": 0,
+    "revision": 211,
+    "timestamp": "2026-12-08T17:54:49Z",
+    "file": "en/Digital Resilience Index.wiki",
+    "sha256": "985536a0f614b0dda3e162ee12bc8a62e6d96b4a6fe2394731e42d559bcc0317",
+    "url": "https://en.wiki.isit-europe.org/nr/Digital_Resilience_Index"
+  },
+  {
+    "language": "en",
     "title": "Digital accessibility",
     "pageid": 23,
     "namespace": 0,
@@ -4162,10 +4426,10 @@
     "title": "Digital resilience",
     "pageid": 38,
     "namespace": 0,
-    "revision": 183,
-    "timestamp": "2026-10-17T20:52:45Z",
+    "revision": 212,
+    "timestamp": "2026-12-08T17:54:49Z",
     "file": "en/Digital resilience.wiki",
-    "sha256": "f8f3023c72020b239ab8af2a881662302878b316690e0ea51b7f9eb7a911c7bc",
+    "sha256": "14e4caf7493502896499c50d50dd66bb89a948d3be0d6cfb441c921c922a0093",
     "url": "https://en.wiki.isit-europe.org/nr/Digital_resilience"
   },
   {
@@ -4302,6 +4566,17 @@
   },
   {
     "language": "en",
+    "title": "Harness engineering",
+    "pageid": 86,
+    "namespace": 0,
+    "revision": 205,
+    "timestamp": "2026-12-04T23:31:37Z",
+    "file": "en/Harness engineering.wiki",
+    "sha256": "796821a3b57128b6eae1f11cc12bc236e0d19eac4e0b204fe32f8f413d3245ee",
+    "url": "https://en.wiki.isit-europe.org/nr/Harness_engineering"
+  },
+  {
+    "language": "en",
     "title": "Human for IT",
     "pageid": 19,
     "namespace": 0,
@@ -4376,6 +4651,17 @@
     "file": "en/Inference.wiki",
     "sha256": "7073a22415e7d640be15334c79e7121af8770559f173eb83c92c8b70aa61eecc",
     "url": "https://en.wiki.isit-europe.org/nr/Inference"
+  },
+  {
+    "language": "en",
+    "title": "Intellectual debt",
+    "pageid": 87,
+    "namespace": 0,
+    "revision": 206,
+    "timestamp": "2026-12-04T23:31:37Z",
+    "file": "en/Intellectual debt.wiki",
+    "sha256": "16f139cbe932a7187aa0dce8aa38608694eec73400cfb22684b4cca4c94b3d46",
+    "url": "https://en.wiki.isit-europe.org/nr/Intellectual_debt"
   },
   {
     "language": "en",
@@ -4475,6 +4761,17 @@
     "file": "en/Power Usage Effectiveness.wiki",
     "sha256": "5f0023f25efbc2e1b8e9bc4c957b395b258ded72b8b3a649ad671ab87f92fe9f",
     "url": "https://en.wiki.isit-europe.org/nr/Power_Usage_Effectiveness"
+  },
+  {
+    "language": "en",
+    "title": "Prompt debt",
+    "pageid": 88,
+    "namespace": 0,
+    "revision": 207,
+    "timestamp": "2026-12-04T23:31:38Z",
+    "file": "en/Prompt debt.wiki",
+    "sha256": "051bd3865c88b554cfe26a7d3e58c3540eb4d083ca0ff566f1ba32dade7958e7",
+    "url": "https://en.wiki.isit-europe.org/nr/Prompt_debt"
   },
   {
     "language": "en",
@@ -4610,6 +4907,17 @@
   },
   {
     "language": "en",
+    "title": "Slop grenade",
+    "pageid": 89,
+    "namespace": 0,
+    "revision": 208,
+    "timestamp": "2026-12-04T23:31:38Z",
+    "file": "en/Slop grenade.wiki",
+    "sha256": "20700e70c06aa85df6160c89435cd24f01d5517cb6f52579b9ed5bd9afe4b96c",
+    "url": "https://en.wiki.isit-europe.org/nr/Slop_grenade"
+  },
+  {
+    "language": "en",
     "title": "Sustainable IT",
     "pageid": 10,
     "namespace": 0,
@@ -4629,6 +4937,17 @@
     "file": "en/Sustainable IT Charter.wiki",
     "sha256": "c4acc55531f9ffc3beec8a9ae8ecbee0ff5b9627a0348b7b68017deecc9fc0fd",
     "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter"
+  },
+  {
+    "language": "en",
+    "title": "Sustainable IT Purchasing Guide",
+    "pageid": 90,
+    "namespace": 0,
+    "revision": 209,
+    "timestamp": "2026-12-04T23:31:38Z",
+    "file": "en/Sustainable IT Purchasing Guide.wiki",
+    "sha256": "82e181f17b57b1b7e6810f5e09be8bf5f01e5df7817631db5f7949fbe158adb1",
+    "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Purchasing_Guide"
   },
   {
     "language": "en",
@@ -4673,6 +4992,17 @@
     "file": "en/Vendor lock-in.wiki",
     "sha256": "bd09d0d53a89d2ab7421fd9649b9aba7da8a5a541749d315258f13cf1236f8fe",
     "url": "https://en.wiki.isit-europe.org/nr/Vendor_lock-in"
+  },
+  {
+    "language": "en",
+    "title": "Verification tax",
+    "pageid": 91,
+    "namespace": 0,
+    "revision": 210,
+    "timestamp": "2026-12-04T23:31:39Z",
+    "file": "en/Verification tax.wiki",
+    "sha256": "42bd26b23239c45b05fb02b7d7cadbfd965e1be1557cb3eff940d9468d9059dc",
+    "url": "https://en.wiki.isit-europe.org/nr/Verification_tax"
   },
   {
     "language": "en",
@@ -4750,105 +5080,6 @@
     "file": "en/Category-Regulation.wiki",
     "sha256": "13b0c5f79fa91d14ed3172d8928f6db80287598db3041a98f404dd9e0ed83dc8",
     "url": "https://en.wiki.isit-europe.org/nr/Category%3ARegulation"
-  },
-  {
-    "language": "en",
-    "title": "AI slop",
-    "pageid": 83,
-    "namespace": 0,
-    "revision": 202,
-    "timestamp": "2026-12-04T23:31:36Z",
-    "file": "en/AI slop.wiki",
-    "sha256": "818b81f42a233e3ee00f798f064f218cffaf1ab4cb1c82c8640fae2b96d0faa8",
-    "url": "https://en.wiki.isit-europe.org/nr/AI_slop"
-  },
-  {
-    "language": "en",
-    "title": "Agent sprawl",
-    "pageid": 84,
-    "namespace": 0,
-    "revision": 203,
-    "timestamp": "2026-12-04T23:31:36Z",
-    "file": "en/Agent sprawl.wiki",
-    "sha256": "44db95e137b26830d0521d3be87926fa755e410c5103ba8a32ef194be39f6564",
-    "url": "https://en.wiki.isit-europe.org/nr/Agent_sprawl"
-  },
-  {
-    "language": "en",
-    "title": "Cognitive surrender",
-    "pageid": 85,
-    "namespace": 0,
-    "revision": 204,
-    "timestamp": "2026-12-04T23:31:37Z",
-    "file": "en/Cognitive surrender.wiki",
-    "sha256": "1b150e7b697e6ee944a2ab479754a548647c11ac60a90fca768ecc2b949130ab",
-    "url": "https://en.wiki.isit-europe.org/nr/Cognitive_surrender"
-  },
-  {
-    "language": "en",
-    "title": "Harness engineering",
-    "pageid": 86,
-    "namespace": 0,
-    "revision": 205,
-    "timestamp": "2026-12-04T23:31:37Z",
-    "file": "en/Harness engineering.wiki",
-    "sha256": "796821a3b57128b6eae1f11cc12bc236e0d19eac4e0b204fe32f8f413d3245ee",
-    "url": "https://en.wiki.isit-europe.org/nr/Harness_engineering"
-  },
-  {
-    "language": "en",
-    "title": "Intellectual debt",
-    "pageid": 87,
-    "namespace": 0,
-    "revision": 206,
-    "timestamp": "2026-12-04T23:31:37Z",
-    "file": "en/Intellectual debt.wiki",
-    "sha256": "16f139cbe932a7187aa0dce8aa38608694eec73400cfb22684b4cca4c94b3d46",
-    "url": "https://en.wiki.isit-europe.org/nr/Intellectual_debt"
-  },
-  {
-    "language": "en",
-    "title": "Prompt debt",
-    "pageid": 88,
-    "namespace": 0,
-    "revision": 207,
-    "timestamp": "2026-12-04T23:31:38Z",
-    "file": "en/Prompt debt.wiki",
-    "sha256": "051bd3865c88b554cfe26a7d3e58c3540eb4d083ca0ff566f1ba32dade7958e7",
-    "url": "https://en.wiki.isit-europe.org/nr/Prompt_debt"
-  },
-  {
-    "language": "en",
-    "title": "Slop grenade",
-    "pageid": 89,
-    "namespace": 0,
-    "revision": 208,
-    "timestamp": "2026-12-04T23:31:38Z",
-    "file": "en/Slop grenade.wiki",
-    "sha256": "20700e70c06aa85df6160c89435cd24f01d5517cb6f52579b9ed5bd9afe4b96c",
-    "url": "https://en.wiki.isit-europe.org/nr/Slop_grenade"
-  },
-  {
-    "language": "en",
-    "title": "Sustainable IT Purchasing Guide",
-    "pageid": 90,
-    "namespace": 0,
-    "revision": 209,
-    "timestamp": "2026-12-04T23:31:38Z",
-    "file": "en/Sustainable IT Purchasing Guide.wiki",
-    "sha256": "82e181f17b57b1b7e6810f5e09be8bf5f01e5df7817631db5f7949fbe158adb1",
-    "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Purchasing_Guide"
-  },
-  {
-    "language": "en",
-    "title": "Verification tax",
-    "pageid": 91,
-    "namespace": 0,
-    "revision": 210,
-    "timestamp": "2026-12-04T23:31:39Z",
-    "file": "en/Verification tax.wiki",
-    "sha256": "42bd26b23239c45b05fb02b7d7cadbfd965e1be1557cb3eff940d9468d9059dc",
-    "url": "https://en.wiki.isit-europe.org/nr/Verification_tax"
   },
   {
     "language": "es",
@@ -5456,6 +5687,17 @@
     "url": "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Reparabilidad"
   },
   {
+    "language": "es",
+    "title": "Índice de Resiliencia Digital",
+    "pageid": 61,
+    "namespace": 0,
+    "revision": 100,
+    "timestamp": "2026-12-08T17:54:49Z",
+    "file": "es/Índice de Resiliencia Digital.wiki",
+    "sha256": "40451a4dd065d92fbb4c01d5ff22812d189e3232c749adedfed6c667f7c54052",
+    "url": "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital"
+  },
+  {
     "language": "de",
     "title": "3U",
     "pageid": 2,
@@ -5707,6 +5949,17 @@
     "file": "de/ISO 20125.wiki",
     "sha256": "6658e063fe62e4d74a628f17a378174ce1b6e5c3c9ad94d233272f0cb6812fd7",
     "url": "https://de.wiki.isit-europe.org/nr/ISO_20125"
+  },
+  {
+    "language": "de",
+    "title": "Index für digitale Resilienz",
+    "pageid": 50,
+    "namespace": 0,
+    "revision": 106,
+    "timestamp": "2026-12-08T17:54:50Z",
+    "file": "de/Index für digitale Resilienz.wiki",
+    "sha256": "4a56deee763fd7ffd2d47fccb91adbd169dc14fb0f1334f62943e63ed706da2d",
+    "url": "https://de.wiki.isit-europe.org/nr/Index_f%C3%BCr_digitale_Resilienz"
   },
   {
     "language": "de",
