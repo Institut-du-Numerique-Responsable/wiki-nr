@@ -97,7 +97,7 @@ All categories: [[:Category:Concepts|Concepts]] · [[:Category:Artificial intell
 
 == Contribute ==
 
-<div class="nr-maj">47 articles. The French edition, with more than 199, serves as the source for translations.</div>
+<div class="nr-maj">{{NUMBEROFARTICLES}} articles. The French edition, with more than 240, serves as the source for translations.</div>
 
 This wiki is maintained by the community of the [https://institutnr.org Institute for Sustainable IT]. To suggest an article or report an error: [mailto:wiki@institutnr.org wiki@institutnr.org].
 

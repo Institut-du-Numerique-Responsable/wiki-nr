@@ -1,6 +1,6 @@
 # Corrections SEO : lot du 19 décembre 2026
 
-Statut : préparé et prévisualisé le 19 décembre 2026, non appliqué.
+Statut : appliqué et vérifié le 19 décembre 2026. Les révisions figurent dans `published.json` ; l'instantané `content/` contient ces pages dans leur version publiée.
 
 ## Corrections
 
@@ -15,15 +15,16 @@ Statut : préparé et prévisualisé le 19 décembre 2026, non appliqué.
 
 ## Application
 
-Sur le serveur, une seule commande :
+Application effectuée sur le serveur avec :
 
 ```sh
 sudo /home/ggallon/wiki-drafts/2026-12-19-seo/appliquer.sh
 ```
 
-Le script s'arrête à la première erreur.
+Cette copie archivée ne s'exécute plus : `publish.py` et `hreflang-categories.py` sont désactivés.
+
+Après application : les 14 pages en ligne sont identiques au lot, une page de catégorie de chaque langue déclare cinq hreflang dont le sien, les pages d'accueil affichent 83, 59, 43 et 20 articles, `llms.txt` liste tous les articles des cinq langues, et `operations/seo/verify.py` passe. Un export public de 629 pages a été vérifié et intégré à l'instantané.
 
 ## Reste à faire
 
 - Les pages de catégorie n'ont ni `x-default` ni JSON-LD.
-- Après application : refaire un export public, vérifier ses empreintes, intégrer l'instantané, puis archiver le lot dans `operations/publication/`.

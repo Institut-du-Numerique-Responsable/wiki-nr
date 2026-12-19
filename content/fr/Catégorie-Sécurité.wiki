@@ -1,1 +1,6 @@
 Articles portant sur la '''sécurité des systèmes d’information''' et ses liens avec le [[Numérique_Responsable|numérique responsable]].
+
+[[en:Category:Security]]
+[[es:Categoría:Seguridad]]
+[[de:Kategorie:Sicherheit]]
+[[nl:Categorie:Beveiliging]]

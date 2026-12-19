@@ -83,7 +83,7 @@ Alle Kategorien: [[:Kategorie:Konzepte|Konzepte]] · [[:Kategorie:Künstliche In
 
 == Mitwirken ==
 
-<div class="nr-maj">Zwanzig Artikel auf Deutsch. Die französische Ausgabe umfasst über 199 und dient als Quelle für die Übersetzungen; die englische zählt 47.</div>
+<div class="nr-maj">{{NUMBEROFARTICLES}} Artikel auf Deutsch. Die französische Ausgabe umfasst über 240 und dient als Quelle für die Übersetzungen; die englische zählt über 80.</div>
 
 Weiterführend: [https://fr.wiki.isit-europe.org/ Französisch] · [https://en.wiki.isit-europe.org/ Englisch] · [https://es.wiki.isit-europe.org/ Spanisch] · [https://nl.wiki.isit-europe.org/ Niederländisch]
 

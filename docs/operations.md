@@ -4,7 +4,7 @@
 
 ## État des contenus
 
-L’instantané `content/` correspond au wiki en ligne au 19 décembre 2026, après la publication du lot `2026-12-19-categories` : un nouvel export public de 629 pages est identique, fichier par fichier, à la copie suivie dans Git.
+L’instantané `content/` correspond au wiki en ligne au 19 décembre 2026, après l’application du lot `2026-12-19-seo` : un nouvel export public de 629 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
 Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. Le 5 décembre, le lot `2026-12-05-suivi` a ajouté neuf pages anglaises et mis à jour dix pages françaises. Le même jour, l’instantané a intégré dix pages françaises enrichies en ligne le 12 novembre 2026 par le compte de l’administrateur, après relecture des différences : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR.
 
@@ -51,8 +51,9 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-19-strategiques` | Six fiches stratégiques reprises (Numérique Responsable, 5R, 3U, Institut du Numérique Responsable, Label NR, GR491) et 17 nouvelles traductions (EN, ES, DE, NL) | publié |
 | `2026-12-19-irn` | Indice de Résilience Numérique : statut de l’aDRI, agréments et nom anglais corrigés (FR, EN, ES, DE), redirections `IRN`, nouvelle adresse du site AIR sur dix pages | publié |
 | `2026-12-19-categories` | Plan de classement commun aux wikis EN, ES, DE et NL : 98 articles reclassés, 29 pages de catégorie créées, 5 pages de catégorie EN complétées, ligne de navigation sur les 4 pages d’accueil | publié |
+| `2026-12-19-seo` | Corrections SEO : liens de langue de neuf catégories françaises, compteurs des cinq pages d’accueil, hreflang des pages de catégorie | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Un lot est en attente au 19 décembre 2026 : `2026-12-19-seo`, corrections SEO sur 14 pages et sur le hook hreflang.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 19 décembre 2026.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 
@@ -68,7 +69,7 @@ Après le lot `2026-12-19-categories`, les sitemaps listent les 449 articles et 
 
 `operations/seo/verify.py` contrôle depuis ce jour les règles robots en vigueur depuis le 18 décembre (`/api.php`, `/rest.php`, `action=raw`). Il exigeait encore les règles retirées et échouait.
 
-Le lot `2026-12-19-seo`, préparé dans `drafts/`, corrige quatre écarts : liens de langue des catégories françaises, compteurs des pages d’accueil, hreflang de la langue courante sur les pages de catégorie, `llms.txt` en retard de 23 pages. Les pages de catégorie restent sans `x-default` ni JSON-LD.
+Le lot `2026-12-19-seo`, appliqué le même jour, corrige quatre écarts : liens de langue des catégories françaises, compteurs des pages d’accueil, hreflang de la langue courante sur les pages de catégorie, `llms.txt` en retard de 23 pages. Le hook hreflang de `LocalSettings.php` couvre désormais les catégories ; sa version précédente est sauvegardée sur rise dans `/root/seo-20261219/`. Les pages de catégorie restent sans `x-default` ni JSON-LD.
 
 ### Audit et correction du 4 décembre 2026
 

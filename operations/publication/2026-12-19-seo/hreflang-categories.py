@@ -7,6 +7,7 @@ import subprocess
 import time
 import urllib.request
 
+raise SystemExit('Archived: already installed on 19 December 2026')
 if os.geteuid()!=0: raise SystemExit('Run with sudo')
 settings=Path('/applis/wiki/www/LocalSettings.php')
 OLD="""\t// SEO: include this language in the alternate-language cluster.
