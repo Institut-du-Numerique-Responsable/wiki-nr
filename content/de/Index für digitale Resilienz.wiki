@@ -1,4 +1,4 @@
-Der '''Index für digitale Resilienz''' ('''IRN''', vom französischen ''Indice de Résilience Numérique'') ist ein Rahmenwerk zur Bewertung der digitalen Resilienz einer Organisation und ihrer technologischen Abhängigkeit. Er wird von '''aDRI''' (''A Digital Resilience Initiative'') getragen, einem gemeinnützigen Verein nach französischem Recht, der den Standard weiterentwickelt.<ref>[https://digitalresilienceinitiative.org/ aDRI, „L’indice“ (auf Französisch), abgerufen am 8. Dezember 2026].</ref> Der Index hat keinen offiziellen deutschen Namen: „Index für digitale Resilienz“ ist eine beschreibende Übersetzung.
+Der '''Index für digitale Resilienz''' ('''IRN''', vom französischen ''Indice de Résilience Numérique'') ist ein Rahmenwerk zur Bewertung der digitalen Resilienz einer Organisation und ihrer technologischen Abhängigkeit. Er wird von '''aDRI''' (''A Digital Resilience Initiative'') getragen, die den Standard weiterentwickelt.<ref>[https://digitalresilienceinitiative.org/ aDRI, „L’indice“ (auf Französisch), abgerufen am 19. Dezember 2026].</ref> Die aDRI stellt sich als gemeinnütziger Verein nach französischem Recht (''association loi 1901'') vor; laut ihrem Impressum befindet sie sich am 19. Dezember 2026 noch in Gründung und ist noch nicht bei der Präfektur angemeldet.<ref>[https://digitalresilienceinitiative.org/mentions-legales aDRI, „Mentions légales“ (auf Französisch), abgerufen am 19. Dezember 2026].</ref> Der Index hat keinen offiziellen deutschen Namen: „Index für digitale Resilienz“ ist eine beschreibende Übersetzung.
 
 == Was er bewertet ==
 
@@ -17,12 +17,12 @@ Die Bewertung stützt sich auf eine Kartierung der kritischen Ebenen: Anwendunge
 
 == Bewertung ==
 
-Jedes Kriterium wird als „resilient“ (R) oder „nicht resilient“ (NR) eingestuft. Die Website der aDRI kündigt zudem eine Punktzahl von 0 bis 100 je Dimension sowie eine Gesamtpunktzahl an. Die Berechnungsmethode ist nicht veröffentlicht.<ref>[https://digitalresilienceinitiative.org/faq aDRI, „FAQ“ (auf Französisch), abgerufen am 8. Dezember 2026].</ref>
+Jedes Kriterium wird als „resilient“ (R) oder „nicht resilient“ (NR) eingestuft. Die Website der aDRI kündigt zudem eine Punktzahl von 0 bis 100 je Dimension sowie eine Gesamtpunktzahl an. Die Berechnungsmethode ist nicht veröffentlicht.<ref>[https://digitalresilienceinitiative.org/faq aDRI, „FAQ“ (auf Französisch), abgerufen am 19. Dezember 2026].</ref>
 
-== Stand am 8. Dezember 2026 ==
+== Stand am 19. Dezember 2026 ==
 
 * Nur die Selbstbewertung ist geöffnet; offizielle Punktzahlen und Labels werden noch nicht vergeben.
-* Laut FAQ der aDRI sollen ab Juli 2026 schrittweise zugelassene Berater hinzukommen.
+* Die FAQ der aDRI kündigt ein Zulassungsverfahren für Beratungsunternehmen und Berater an, das „ab Juli 2026“ schrittweise eingeführt wird. Die aDRI benennt zwei akkreditierte Stellen, die Beratungsunternehmen schulen und zulassen: Ascend Partners und Softeam.<ref>[https://digitalresilienceinitiative.org/contact aDRI, „Rejoignez-nous“ (auf Französisch), abgerufen am 19. Dezember 2026].</ref> Am 19. Dezember 2026 veröffentlicht ihre Website keine Liste zugelassener Unternehmen oder Berater.
 * Das Rahmenwerk und sein Bewertungsraster stehen unter einer nicht kommerziellen Creative-Commons-Lizenz; die Seiten der aDRI nennen teils CC BY-NC, teils CC BY-NC-ND.
 * Das Rahmenwerk liegt nur auf Französisch vor.
 

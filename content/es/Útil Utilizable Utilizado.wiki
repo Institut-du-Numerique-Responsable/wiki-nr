@@ -18,7 +18,7 @@ La funcionalidad más sobria es la que no se desarrolla. La regla de las 3U sirv
 * '''antes de diseñar''': descartar las funcionalidades cuya utilidad no está demostrada, primera etapa del [[Ecodiseño|ecodiseño]];
 * '''en explotación''': detectar los servicios, los entornos y los datos que ya no se usan, y después retirarlos.
 
-La guía Arquitectura Informática Responsable (''Architecture Informatique Responsable'') del Instituto de TI Responsable (INR, ''Institut du Numérique Responsable'') recoge esta regla en su glosario.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Grupo de trabajo AIR del INR, «Guide : les fondations» (en francés), glosario, consultado el 19 de diciembre de 2026].</ref>
+La guía Arquitectura Informática Responsable (''Architecture Informatique Responsable'') del Instituto de TI Responsable (INR, ''Institut du Numérique Responsable'') recoge esta regla en su glosario.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ Grupo de trabajo AIR del INR, «Guide : les fondations» (en francés), glosario, consultado el 19 de diciembre de 2026].</ref>
 
 == Véase también ==
 

@@ -20,7 +20,7 @@ Les données ROT se distinguent des [[Dark_Data|dark data]]. Une donnée ROT est
 * mener des campagnes de suppression validées par le responsable de la donnée ;
 * automatiser l’expiration, l’archivage et la purge.
 
-Le guide du groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR détaille ces étapes dans sa fiche sur le cycle de vie des données.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, fiche C2 « Maîtriser le cycle de vie des données », consultée le 19 décembre 2026].</ref>
+Le guide du groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR détaille ces étapes dans sa fiche sur le cycle de vie des données.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, fiche C2 « Maîtriser le cycle de vie des données », consultée le 19 décembre 2026].</ref>
 
 == Voir aussi ==
 

@@ -18,7 +18,7 @@ Die sparsamste Funktion ist die, die man nicht entwickelt. Die 3U-Regel dient zu
 * '''vor der Gestaltung''': Funktionen ausschließen, deren Nutzen nicht belegt ist. Das ist der erste Schritt des [[Ökodesign|Ökodesigns]];
 * '''im Betrieb''': Dienste, Umgebungen und Daten ausfindig machen, die nicht mehr benutzt werden, und sie dann entfernen.
 
-Der Leitfaden „Architecture Informatique Responsable“ (verantwortungsvolle IT-Architektur) des Instituts für nachhaltige IT (INR, Institut du Numérique Responsable) übernimmt diese Regel in seinem Glossar.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Arbeitsgruppe AIR des INR, „Guide : les fondations“, Glossar, abgerufen am 19. Dezember 2026] (auf Französisch).</ref>
+Der Leitfaden „Architecture Informatique Responsable“ (verantwortungsvolle IT-Architektur) des Instituts für nachhaltige IT (INR, Institut du Numérique Responsable) übernimmt diese Regel in seinem Glossar.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ Arbeitsgruppe AIR des INR, „Guide : les fondations“, Glossar, abgerufen am 19. Dezember 2026] (auf Französisch).</ref>
 
 == Siehe auch ==
 

@@ -1,0 +1,27 @@
+L’'''Architecture Informatique Responsable''' ('''AIR''') désigne une démarche d’architecture du [[Système_d'information|système d’information]] qui intègre les exigences du [[Numérique_Responsable|numérique responsable]] dans les décisions d’architecture : sobriété, accessibilité, durabilité du matériel et résilience. C’est aussi le nom du groupe de travail de l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] (INR) qui formalise cette démarche.
+
+== Définition ==
+
+L’architecte du système d’information arbitre entre des besoins métier, des contraintes techniques et des ressources finies. L’architecture informatique responsable ajoute à ces arbitrages les effets environnementaux et sociaux de chaque choix, sur l’ensemble du cycle de vie des services, des données et des équipements. Elle s’applique aux systèmes déjà en place autant qu’aux nouveaux projets.
+
+== Le guide BP-AIR ==
+
+Le groupe de travail AIR de l’INR publie un guide et des fiches de bonnes pratiques, sous licence CC BY-SA 4.0.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/ Groupe de Travail AIR de l’INR, « Architecture Informatique Responsable », consulté le 19 décembre 2026].</ref> Le guide repose sur six piliers :
+
+* la gouvernance et l’alignement stratégique ;
+* l’urbanisation et l’architecture en couches ;
+* le cycle de vie de l’architecture, des services et des données ;
+* le cycle de vie du matériel et l’économie circulaire ;
+* l’architecture logicielle sobre, ou [[Ecoconception|écoconception]] ;
+* la mesure et le pilotage, avec l’[[Équation_de_Kaya|équation de Kaya]] appliquée au système d’information.
+
+Les fiches décrivent chacune un chantier : obtenir un mandat, établir un diagnostic, écoconcevoir un service, maîtriser le cycle de vie des données, résorber la [[Dette_d'intégration|dette d’intégration]], encadrer les achats, évaluer la [[Maturité_Numérique_Responsable|maturité]] des fournisseurs.
+
+== Voir aussi ==
+
+* [[Numérique_Responsable|Numérique Responsable]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Ecoconception|Écoconception]] · [[Utile_Utilisable_Utilisé|Règle des 3U]] · [[Dette_technique|Dette technique]] · [[GR491]]
+
+== Références ==
+<references />
+
+[[Catégorie:Référentiels et méthodes]]

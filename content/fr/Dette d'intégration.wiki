@@ -17,7 +17,7 @@ Chaque échange mobilise du calcul, du stockage, du réseau et des outils de sup
 
 == Réduire la dette d’intégration ==
 
-Le groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR propose de cartographier les flux et leurs propriétaires, de supprimer ceux qui ne servent plus, puis de mesurer les ressources que l’intégration mobilise.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C4-dette-integration/ Groupe de Travail AIR de l’INR, fiche C4 « Résorber la dette d’intégration », consultée le 19 décembre 2026].</ref> La suppression d’un flux demande une période d’observation, l’accord de ses consommateurs et une procédure de rétablissement.
+Le groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR propose de cartographier les flux et leurs propriétaires, de supprimer ceux qui ne servent plus, puis de mesurer les ressources que l’intégration mobilise.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C4-dette-integration/ Groupe de Travail AIR de l’INR, fiche C4 « Résorber la dette d’intégration », consultée le 19 décembre 2026].</ref> La suppression d’un flux demande une période d’observation, l’accord de ses consommateurs et une procédure de rétablissement.
 
 == Voir aussi ==
 

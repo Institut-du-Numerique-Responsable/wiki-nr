@@ -235,6 +235,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Internet of Things](Internet%20of%20Things.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/Internet_of_Things)
 - [IoT](IoT.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/IoT)
 - [IoTs (Internet of Things)](IoTs%20%28Internet%20of%20Things%29.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/IoTs_%28Internet_of_Things%29)
+- [IRN](IRN.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/IRN)
 - [ISO 14064](ISO%2014064.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/ISO_14064)
 - [ISO 20125](ISO%2020125.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/ISO_20125)
 - [ISO/IEC TS 20125](ISO-IEC%20TS%2020125.wiki) · [wiki](https://fr.wiki.isit-europe.org/nr/ISO%2FIEC_TS_20125)

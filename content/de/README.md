@@ -27,6 +27,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Herstellung](Herstellung.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/Herstellung)
 - [Index für digitale Resilienz](Index%20f%C3%BCr%20digitale%20Resilienz.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/Index_f%C3%BCr_digitale_Resilienz)
 - [Institut für nachhaltige IT](Institut%20f%C3%BCr%20nachhaltige%20IT.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/Institut_f%C3%BCr_nachhaltige_IT)
+- [IRN](IRN.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/IRN)
 - [ISO 20125](ISO%2020125.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/ISO_20125)
 - [ISO/IEC TS 20125](ISO-IEC%20TS%2020125.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/ISO%2FIEC_TS_20125)
 - [KI-Charta](KI-Charta.wiki) · [wiki](https://de.wiki.isit-europe.org/nr/KI-Charta)

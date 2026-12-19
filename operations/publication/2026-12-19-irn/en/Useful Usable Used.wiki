@@ -1,0 +1,35 @@
+The '''3U rule''' asks three questions of any digital service: is it '''u'''seful, '''u'''sable, '''u'''sed? It comes from user experience design. [[Sustainable IT|Sustainable IT]] uses it to decide what to build, keep or remove.
+
+== The three criteria ==
+
+; '''U'''seful
+: The service meets a real need of the user: it lets the user complete a task or reach a goal.
+; '''U'''sable
+: The user operates it in a simple, pleasant and efficient way. [[Digital accessibility|Accessibility]] is part of this.
+; '''U'''sed
+: The service is adopted: the intended people really use it.
+
+Designing the user experience means imagining the smoothest possible journey. This requires knowing the uses, behaviours and expectations of end users.<ref>[https://medium.com/bewizyu/lux-design-au-coeur-de-la-notori%C3%A9t%C3%A9-et-de-l-engagement-utilisateur-37f3cbeac23d Aurélie Jozan, "L’UX Design, au cœur de la notoriété et de l’engagement utilisateur" (in French), 11 July 2018].</ref>
+
+== In a sustainable IT approach ==
+
+The most frugal feature is the one you do not develop. The 3U rule works as a filter at two moments:
+
+* '''before design''': discard the features whose usefulness is not established, the first step of [[Ecodesign|ecodesign]];
+* '''in operation''': identify the services, environments and data that are no longer used, then remove them.
+
+The INR (Institute for Sustainable IT, Institut du Numérique Responsable) guide Architecture Informatique Responsable (responsible IT architecture) includes this rule in its glossary.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ INR AIR Working Group, "Guide : les fondations" (in French), glossary, accessed 19 December 2026].</ref>
+
+== See also ==
+
+* [[Ecodesign]] · [[Digital sobriety]] · [[Digital service]] · [[GR491]] · [[5R]]
+
+== References ==
+<references />
+
+[[Category:Concepts]]
+
+[[fr:Utile Utilisable Utilisé]]
+[[es:Útil Utilizable Utilizado]]
+[[de:3U]]
+[[nl:Nuttig Bruikbaar Gebruikt]]

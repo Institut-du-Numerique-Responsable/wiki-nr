@@ -18,7 +18,7 @@ De soberste functionaliteit is de functionaliteit die je niet ontwikkelt. De 3U-
 * '''vóór het ontwerp''': functionaliteiten schrappen waarvan het nut niet vaststaat, de eerste stap van ecodesign;
 * '''tijdens de exploitatie''': diensten, omgevingen en gegevens opsporen die niemand meer gebruikt, en ze daarna verwijderen.
 
-De gids Architecture Informatique Responsable (verantwoorde IT-architectuur) van het INR neemt deze regel op in zijn woordenlijst.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Werkgroep AIR van het INR, “Guide : les fondations” (in het Frans), woordenlijst, geraadpleegd op 19 december 2026].</ref>
+De gids Architecture Informatique Responsable (verantwoorde IT-architectuur) van het INR neemt deze regel op in zijn woordenlijst.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ Werkgroep AIR van het INR, “Guide : les fondations” (in het Frans), woordenlijst, geraadpleegd op 19 december 2026].</ref>
 
 == Zie ook ==
 

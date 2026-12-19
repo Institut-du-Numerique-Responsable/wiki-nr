@@ -37,6 +37,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [IA agéntica](IA%20ag%C3%A9ntica.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/IA_ag%C3%A9ntica)
 - [IA Responsable](IA%20Responsable.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/IA_Responsable)
 - [Instituto de TI Responsable](Instituto%20de%20TI%20Responsable.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Instituto_de_TI_Responsable)
+- [IRN](IRN.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/IRN)
 - [ISO 20125](ISO%2020125.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/ISO_20125)
 - [ISO/IEC TS 20125](ISO-IEC%20TS%2020125.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/ISO%2FIEC_TS_20125)
 - [Low tech](Low%20tech.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Low_tech)

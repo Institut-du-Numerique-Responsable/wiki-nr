@@ -19,7 +19,7 @@ L’INR et l’ISIT ont publié en 2024 un guide d’évaluation et d’influenc
 * services numériques ;
 * impacts sociétaux.
 
-Les questions ouvertes évitent les réponses de façade. L’évaluation se mène avant l’appel d’offres, par une demande d’information, puis se restitue au fournisseur.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V1-maturite-parties-prenantes/ Groupe de Travail AIR de l’INR, fiche V1 « Évaluer et influencer la maturité des parties prenantes », consultée le 19 décembre 2026].</ref>
+Les questions ouvertes évitent les réponses de façade. L’évaluation se mène avant l’appel d’offres, par une demande d’information, puis se restitue au fournisseur.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/V1-maturite-parties-prenantes/ Groupe de Travail AIR de l’INR, fiche V1 « Évaluer et influencer la maturité des parties prenantes », consultée le 19 décembre 2026].</ref>
 
 == Voir aussi ==
 

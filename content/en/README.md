@@ -52,6 +52,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Inference](Inference.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Inference)
 - [Institute for Sustainable IT](Institute%20for%20Sustainable%20IT.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Institute_for_Sustainable_IT)
 - [Intellectual debt](Intellectual%20debt.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Intellectual_debt)
+- [IRN](IRN.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/IRN)
 - [ISO 14064](ISO%2014064.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/ISO_14064)
 - [ISO 20125](ISO%2020125.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/ISO_20125)
 - [ISO/IEC TS 20125](ISO-IEC%20TS%2020125.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/ISO%2FIEC_TS_20125)

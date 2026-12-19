@@ -1,4 +1,4 @@
-L’'''Indice de Résilience Numérique''' ('''IRN''') est un référentiel d’évaluation de la [[Résilience_numérique|résilience numérique]] d’une organisation et de sa dépendance technologique. Il est porté par l’association '''aDRI''' (''A Digital Resilience Initiative''), association française de loi 1901, chargée de faire évoluer le standard.<ref>[https://digitalresilienceinitiative.org/ aDRI, « L’indice », consulté le 8 décembre 2026].</ref>
+L’'''Indice de Résilience Numérique''' ('''IRN''') est un référentiel d’évaluation de la [[Résilience_numérique|résilience numérique]] d’une organisation et de sa dépendance technologique. Il est porté par l’association '''aDRI''' (''A Digital Resilience Initiative''), chargée de faire évoluer le standard.<ref>[https://digitalresilienceinitiative.org/ aDRI, « L’indice », consulté le 19 décembre 2026].</ref> L’aDRI se présente comme une association de loi 1901 ; au 19 décembre 2026, ses mentions légales la disent « en cours de constitution, non encore déclarée en préfecture ».<ref>[https://digitalresilienceinitiative.org/mentions-legales aDRI, « Mentions légales », consultées le 19 décembre 2026].</ref>
 
 == Ce qu’il évalue ==
 
@@ -17,12 +17,12 @@ L’évaluation s’appuie sur une cartographie des couches critiques : applicat
 
 == Notation ==
 
-Chaque critère est qualifié « résilient » (R) ou « non résilient » (NR), et le site de l’aDRI annonce un score de 0 à 100 par dimension ainsi qu’un score global. La méthode de calcul du score n’est pas publiée.<ref>[https://digitalresilienceinitiative.org/faq aDRI, « FAQ », consultée le 8 décembre 2026].</ref>
+Chaque critère est qualifié « résilient » (R) ou « non résilient » (NR), et le site de l’aDRI annonce un score de 0 à 100 par dimension ainsi qu’un score global. La méthode de calcul du score n’est pas publiée.<ref>[https://digitalresilienceinitiative.org/faq aDRI, « FAQ », consultée le 19 décembre 2026].</ref>
 
-== État au 8 décembre 2026 ==
+== État au 19 décembre 2026 ==
 
 * Seule l’autoévaluation est ouverte ; les scores officiels et les labels ne sont pas encore délivrés.
-* Des consultants agréés doivent intervenir progressivement à partir de juillet 2026, selon la FAQ de l’aDRI.
+* La FAQ de l’aDRI annonce un dispositif d’agrément des cabinets et des consultants, déployé progressivement « à partir de juillet 2026 ». L’aDRI désigne deux organismes accrédités pour former et agréer les cabinets : Ascend Partners et Softeam.<ref>[https://digitalresilienceinitiative.org/contact aDRI, « Rejoignez-nous », consulté le 19 décembre 2026].</ref> Au 19 décembre 2026, son site ne publie pas de liste de cabinets ou de consultants agréés.
 * Le référentiel et sa grille sont diffusés sous licence Creative Commons non commerciale ; les pages de l’aDRI indiquent tantôt CC BY-NC, tantôt CC BY-NC-ND.
 
 == Usage dans les achats ==

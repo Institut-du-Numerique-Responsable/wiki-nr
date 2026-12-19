@@ -1,0 +1,31 @@
+La '''maturité Numérique Responsable''' d’une organisation mesure sa capacité à connaître les bonnes pratiques du [[Numérique_Responsable|numérique responsable]], à les appliquer avec méthode et à les faire respecter par ses partenaires.
+
+== Maturité et performance ==
+
+La maturité se distingue de la performance. Une organisation est performante si ses équipements portent un [[Ecolabel|écolabel]]. Elle est mature si elle a exigé cet écolabel dans son appel d’offres. Un bon résultat peut venir du hasard ; la maturité suppose une intention et une méthode, qui rendent le résultat reproductible.
+
+== Évaluer la maturité de ses parties prenantes ==
+
+L’INR et l’ISIT ont publié en 2024 un guide d’évaluation et d’influence de la maturité Numérique Responsable des parties prenantes.<ref>[https://institutnr.org/guide-maturite-parties-prenantes INR / ISIT, « Guide d’évaluation et d’influence de la maturité Numérique Responsable des parties prenantes », 2024].</ref> Il propose 47 questions ouvertes, réparties en dix familles :
+
+* gouvernance et stratégie ;
+* formation et compétences ;
+* mesure ;
+* fin de vie, DEEE et économie circulaire ;
+* infrastructures internes ;
+* infrastructures externes ;
+* utilisation et approvisionnement ;
+* contribution à l’écosystème ;
+* services numériques ;
+* impacts sociétaux.
+
+Les questions ouvertes évitent les réponses de façade. L’évaluation se mène avant l’appel d’offres, par une demande d’information, puis se restitue au fournisseur.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/V1-maturite-parties-prenantes/ Groupe de Travail AIR de l’INR, fiche V1 « Évaluer et influencer la maturité des parties prenantes », consultée le 19 décembre 2026].</ref>
+
+== Voir aussi ==
+
+* [[WeNR]] · [[Charte_Numérique_Responsable|Charte Numérique Responsable]] · [[Label_NR|Label NR]] · [[Clausier_numérique_écoresponsable|Clausier numérique écoresponsable]] · [[Guide_des_Achats_Numériques_Responsables|Guide des Achats Numériques Responsables]]
+
+== Références ==
+<references />
+
+[[Catégorie:Référentiels et méthodes]]

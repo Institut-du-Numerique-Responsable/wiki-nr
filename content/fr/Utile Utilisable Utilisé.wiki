@@ -18,7 +18,7 @@ La fonctionnalité la plus sobre est celle que l’on ne développe pas. La règ
 * '''avant de concevoir''' : écarter les fonctionnalités dont l’utilité n’est pas établie, première étape de l’[[Ecoconception|écoconception]] ;
 * '''en exploitation''' : repérer les services, les environnements et les données qui ne sont plus utilisés, puis les retirer.
 
-Le guide [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR reprend cette règle dans son glossaire.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Groupe de Travail AIR de l’INR, « Guide : les fondations », glossaire, consulté le 19 décembre 2026].</ref>
+Le guide [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR reprend cette règle dans son glossaire.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ Groupe de Travail AIR de l’INR, « Guide : les fondations », glossaire, consulté le 19 décembre 2026].</ref>
 
 == Voir aussi ==
 

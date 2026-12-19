@@ -1,0 +1,35 @@
+Die '''3U-Regel''' stellt jedem digitalen Dienst drei Fragen: Ist er nützlich ('''u'''tile), nutzbar ('''u'''tilisable), benutzt ('''u'''tilisé)? Sie stammt aus der Gestaltung der Nutzererfahrung. Die [[Verantwortungsvolle Digitalisierung|verantwortungsvolle Digitalisierung]] nutzt sie, um zu entscheiden, was gebaut, behalten oder entfernt werden soll.
+
+== Die drei Kriterien ==
+
+; Nützlich ('''U'''tile)
+: Der Dienst erfüllt einen tatsächlichen Bedarf des Nutzers: Er ermöglicht ihm, eine Aufgabe zu erledigen oder ein Ziel zu erreichen.
+; Nutzbar ('''U'''tilisable)
+: Der Nutzer verwendet ihn einfach, angenehm und wirksam. Die [[Digitale Barrierefreiheit|Barrierefreiheit]] gehört dazu.
+; Benutzt ('''U'''tilisé)
+: Der Dienst wird angenommen: Die Zielgruppe verwendet ihn tatsächlich.
+
+Die Nutzererfahrung zu gestalten heißt, sich den möglichst reibungslosen Nutzungsweg vorzustellen. Das setzt voraus, die Gewohnheiten, Verhaltensweisen und Erwartungen der Endnutzer zu kennen.<ref>[https://medium.com/bewizyu/lux-design-au-coeur-de-la-notori%C3%A9t%C3%A9-et-de-l-engagement-utilisateur-37f3cbeac23d Aurélie Jozan, „L’UX Design, au cœur de la notoriété et de l’engagement utilisateur“, 11. Juli 2018] (auf Französisch).</ref>
+
+== In einem Vorgehen der verantwortungsvollen Digitalisierung ==
+
+Die sparsamste Funktion ist die, die man nicht entwickelt. Die 3U-Regel dient zu zwei Zeitpunkten als Filter:
+
+* '''vor der Gestaltung''': Funktionen ausschließen, deren Nutzen nicht belegt ist. Das ist der erste Schritt des [[Ökodesign|Ökodesigns]];
+* '''im Betrieb''': Dienste, Umgebungen und Daten ausfindig machen, die nicht mehr benutzt werden, und sie dann entfernen.
+
+Der Leitfaden „Architecture Informatique Responsable“ (verantwortungsvolle IT-Architektur) des Instituts für nachhaltige IT (INR, Institut du Numérique Responsable) übernimmt diese Regel in seinem Glossar.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Arbeitsgruppe AIR des INR, „Guide : les fondations“, Glossar, abgerufen am 19. Dezember 2026] (auf Französisch).</ref>
+
+== Siehe auch ==
+
+* [[Ökodesign]] · [[Digitale Suffizienz]] · [[GR491]] · [[5R]]
+
+== Einzelnachweise ==
+<references />
+
+[[Kategorie:Konzepte]]
+
+[[fr:Utile Utilisable Utilisé]]
+[[en:Useful Usable Used]]
+[[es:Útil Utilizable Utilizado]]
+[[nl:Nuttig Bruikbaar Gebruikt]]
