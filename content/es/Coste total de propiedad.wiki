@@ -18,6 +18,6 @@ El TCO se distingue de TCO Certified, una certificación de sostenibilidad para 
 * [[Fin de Vida]]
 * [[TI Responsable]]
 
-[[Category:Conceptos]]
+[[Categoría:Conceptos]]
 [[fr:Coût total de possession]]
 [[en:Total cost of ownership]]

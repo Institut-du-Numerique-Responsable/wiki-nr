@@ -45,6 +45,7 @@ Het [[Verantwoorde AI Charter]] kan worden ondertekend door elke publieke of pri
 
 * [https://charter.isit-europe.org/charte-ia/?lang=nl_NL AI-Charter — Institut du Numérique Responsable]
 
+[[Categorie:Kunstmatige intelligentie]]
 [[fr:IA_Responsable]]
 [[en:Responsible_AI]]
 [[es:IA_Responsable]]

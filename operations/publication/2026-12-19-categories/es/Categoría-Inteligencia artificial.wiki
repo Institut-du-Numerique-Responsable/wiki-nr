@@ -1,0 +1,6 @@
+Artículos sobre la inteligencia artificial y sus implicaciones para las [[TI Responsable|TI responsables]].
+
+[[fr:Catégorie:Intelligence artificielle]]
+[[en:Category:Artificial intelligence]]
+[[de:Kategorie:Künstliche Intelligenz]]
+[[nl:Categorie:Kunstmatige intelligentie]]

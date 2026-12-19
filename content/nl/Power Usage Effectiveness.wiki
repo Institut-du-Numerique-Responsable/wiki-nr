@@ -41,6 +41,7 @@ De beste maat is die welke geen enkele verhouding vat: het apparaat dat niet wor
 * ISO/IEC 30134-2:2016, ''Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)''
 * EN 50600-4-2, ''Information technology — Data centre facilities and infrastructures — Part 4-2: Power Usage Effectiveness''
 
+[[Categorie:Referentiekaders en methoden]]
 [[fr:Power_Usage_Effectiveness]]
 [[en:Power_Usage_Effectiveness]]
 [[de:Power_Usage_Effectiveness]]

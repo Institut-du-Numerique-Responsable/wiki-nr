@@ -46,6 +46,7 @@ Das [[RGESN]] dient als regulatorisches Bewertungsraster; der GR491 liefert die 
 * [https://gr491.isit-europe.org/ GR491: Referenzleitfaden für die verantwortungsvolle Gestaltung digitaler Dienste, „Guide de Référence de Conception Responsable de Services Numériques“]
 * [https://institutnr.org/ Institut für nachhaltige IT, „Institut du Numérique Responsable“] (auf Französisch)
 
+[[Kategorie:Referenzrahmen und Methoden]]
 [[fr:GR491]]
 [[en:GR491]]
 [[es:GR491]]

@@ -52,9 +52,7 @@ Digitale Gemeingüter spielen eine zentrale Rolle in der Diskussion um [[digital
 * Elinor Ostrom, ''Governing the Commons'', Cambridge University Press, 1990.
 * Framasoft, Ressourcen zu digitalen Gemeingütern.
 
-[[Kategorie:Digitale Verantwortung]]
-[[Kategorie:Gemeingüter]]
-[[Kategorie:Definitionen]]
+[[Kategorie:Konzepte]]
 
 [[en:Digital commons]]
 [[es:Bien común digital]]

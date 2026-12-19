@@ -62,6 +62,8 @@ Die KI-Charta kann von jeder öffentlichen oder privaten Organisation unterzeich
 == Externe Referenzen ==
 
 * [https://charter.isit-europe.org/charte-ia/?lang=de_DE KI-Charta — Institut du Numérique Responsable]
+
+[[Kategorie:Künstliche Intelligenz]]
 [[en:Responsible AI]]
 [[es:IA Responsable]]
 [[fr:IA Responsable]]

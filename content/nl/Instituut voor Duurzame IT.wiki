@@ -94,6 +94,7 @@ De [https://www.academie-nr.org/#mooc-nr volledige MOOC NR] bestaat uit 4 uur en
 == Referenties ==
 <references />
 
+[[Categorie:Organisaties]]
 [[fr:Institut du Numérique Responsable]]
 [[en:Institute for Sustainable IT]]
 [[es:Instituto de TI Responsable]]

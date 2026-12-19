@@ -1,1 +1,6 @@
-Regulatory and normative texts governing digital technology and its impacts.
+Regulatory texts governing digital technology and its impacts.
+
+[[fr:Catégorie:Réglementation]]
+[[es:Categoría:Normativa]]
+[[de:Kategorie:Regulierung]]
+[[nl:Categorie:Regelgeving]]

@@ -43,6 +43,7 @@ De [[RGESN]] dient als reglementair beoordelingsrooster; de GR491 levert het ope
 * [https://gr491.isit-europe.org/ GR491: “Guide de Référence de Conception Responsable de Services Numériques” (in het Frans)]
 * [https://institutnr.org/ Institut du Numérique Responsable]
 
+[[Categorie:Referentiekaders en methoden]]
 [[fr:GR491]]
 [[en:GR491]]
 [[es:GR491]]

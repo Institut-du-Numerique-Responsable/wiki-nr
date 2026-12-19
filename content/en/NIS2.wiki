@@ -21,5 +21,6 @@ Compare consolidation options at equivalent levels of continuity and protection.
 * [[Sustainable IT]]
 
 [[Category:Regulation]]
+[[Category:Security]]
 [[fr:NIS2]]
 [[es:NIS2]]

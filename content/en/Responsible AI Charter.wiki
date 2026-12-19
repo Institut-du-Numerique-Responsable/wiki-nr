@@ -35,6 +35,8 @@ Neither a certification nor a label. Nothing is audited and no score is awarded.
 
 * [[Responsible AI]] · [[Sustainable IT Charter]] · [[AI Act]] · [[Shadow AI]] · [[AI governance]] · [[Algorithmic bias]]
 
+[[Category:Artificial intelligence]]
+[[Category:Frameworks and methods]]
 [[de:KI-Charta]]
 [[es:Carta de IA Responsable]]
 [[fr:Charte IA Responsable]]

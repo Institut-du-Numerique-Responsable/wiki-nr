@@ -27,6 +27,7 @@ De gids Architecture Informatique Responsable (verantwoorde IT-architectuur) van
 == Referenties ==
 <references />
 
+[[Categorie:Concepten]]
 [[fr:Utile Utilisable Utilisé]]
 [[en:Useful Usable Used]]
 [[es:Útil Utilizable Utilizado]]

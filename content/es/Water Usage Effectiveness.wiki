@@ -38,6 +38,6 @@ Como todos los indicadores de infraestructura, el WUE mide la eficiencia de una 
 
 * [[Centro de Datos]] · [[Power Usage Effectiveness]] · [[Huella de Agua]] · [[Carbon Usage Effectiveness]]
 
-[[Categoría:Medición]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:Water_Usage_Effectiveness]]

@@ -32,6 +32,7 @@ El [[AI Act]] fija obligaciones jurídicas según el nivel de riesgo. La carta i
 * [[IA Responsable]] · [[Carta de TI Responsable]] · [[AI Act]] · [[Instituto de TI Responsable]]
 
 [[Categoría:Inteligencia artificial]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[de:KI-Charta]]
 [[en:Responsible AI Charter]]

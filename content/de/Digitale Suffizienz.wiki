@@ -20,6 +20,7 @@ Eine Organisation vereinbart für interne Schulungsvideos eine bedarfsgerechte A
 
 Für Hardware ergänzen [[Kreislaufwirtschaft]] und längere Nutzung die Suffizienzstrategie. Das [https://www.umweltbundesamt.de/themen/digitalisierung/gruene-informationstechnik-green-it/software-umwelt Umweltbundesamt beschreibt zudem, wie Software den Hardware- und Ressourcenbedarf beeinflusst].
 
+[[Kategorie:Konzepte]]
 [[fr:Sobriété_Numérique]]
 [[en:Digital_sobriety]]
 [[es:Sobriedad_Digital]]

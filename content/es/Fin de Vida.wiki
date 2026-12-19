@@ -58,7 +58,7 @@ Cada equipo no reutilizado provoca así una nueva ronda de extracción minera.
 
 * [[Fabricación]] · [[Reutilización]] · [[Reacondicionamiento]] · [[Economía Circular]] · [[Obsolescencia Programada]] · [[Análisis del Ciclo de Vida]]
 
-[[Categoría:Conceptos]]
+[[Categoría:Ciclo de vida de los equipos]]
 
 [[fr:Fin_de_Vie]]
 [[en:End_of_life]]

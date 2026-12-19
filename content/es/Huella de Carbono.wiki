@@ -25,7 +25,7 @@ Reducir el análisis ambiental al carbono deja fuera el agotamiento de recursos,
 
 * [[Análisis del Ciclo de Vida]] · [[Balance de Carbono]] · [[GHG Protocol]] · [[Huella de Agua]] · [[Gases de Efecto Invernadero]]
 
-[[Categoría:Medición]]
+[[Categoría:Marcos de referencia y métodos]]
 [[de:CO₂-Fußabdruck]]
 [[en:Carbon footprint]]
 [[fr:Empreinte Carbone]]

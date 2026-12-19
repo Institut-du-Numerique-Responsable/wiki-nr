@@ -45,6 +45,8 @@ Definities, referentiekaders en methoden voor ecodesign, digitale soberheid, toe
 
 </div>
 
+Alle categorieën: [[:Categorie:Concepten|Concepten]] · [[:Categorie:Kunstmatige intelligentie|Kunstmatige intelligentie]] · [[:Categorie:Referentiekaders en methoden|Referentiekaders en methoden]] · [[:Categorie:Regelgeving|Regelgeving]] · [[:Categorie:Beveiliging|Beveiliging]] · [[:Categorie:Levenscyclus van apparatuur|Levenscyclus van apparatuur]] · [[:Categorie:Labels en certificeringen|Labels en certificeringen]] · [[:Categorie:Organisaties|Organisaties]]
+
 == Alfabetisch register ==
 
 <div class="nr-alpha">

@@ -79,7 +79,7 @@ Este recurso a una evaluación por un tercero independiente distingue el sello d
 * Expertos del sello NR: https://label-nr.fr/trouver-votre-consultant-nr/
 * Label NR - [https://label-nr.fr/referentiel-numerique-responsable/ «Le référentiel Numérique Responsable» (en francés)]
 
-[[Categoría:Referenciales]]
+[[Categoría:Sellos y certificaciones]]
 
 [[fr:Label NR]]
 [[en:Sustainable IT Label]]

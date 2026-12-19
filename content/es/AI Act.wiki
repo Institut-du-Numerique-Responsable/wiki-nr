@@ -26,8 +26,8 @@ Los [[Códigos de conducta y de buenas prácticas de IA]] abarcan instrumentos d
 * [[Ciberseguridad]]
 * [[TI Responsable]]
 
-[[Category:Inteligencia artificial]]
-[[Category:Normativa]]
+[[Categoría:Inteligencia artificial]]
+[[Categoría:Normativa]]
 [[de:AI Act]]
 [[en:AI Act]]
 [[fr:AI Act]]

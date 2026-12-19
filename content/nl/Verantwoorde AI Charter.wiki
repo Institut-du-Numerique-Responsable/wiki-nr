@@ -31,6 +31,8 @@ De [[AI Act|AI-wet]] legt juridische verplichtingen op naar risiconiveau. Het ch
 
 * [[Verantwoorde AI]] · [[Duurzame IT Charter]] · [[Duurzame IT]]
 
+[[Categorie:Kunstmatige intelligentie]]
+[[Categorie:Referentiekaders en methoden]]
 [[de:KI-Charta]]
 [[en:Responsible AI Charter]]
 [[es:Carta de IA Responsable]]

@@ -28,6 +28,7 @@ Een referentiekader meet de overeenstemming met goede praktijk, niet de werkelij
 
 * [[Duurzame IT]] · [[Digitale soberheid]]
 
+[[Categorie:Referentiekaders en methoden]]
 [[fr:RGESN]]
 [[en:RGESN]]
 [[es:RGESN]]

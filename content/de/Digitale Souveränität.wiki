@@ -32,6 +32,7 @@ Souveränität wird vorgeworfen, als protektionistisches Argument zu dienen und 
 
 * [[Verantwortungsvolle Digitalisierung]] · [[Digitale Suffizienz]] · [[Verantwortungsvolle KI]]
 
+[[Kategorie:Konzepte]]
 [[fr:Souveraineté_numérique]]
 [[en:Digital_sovereignty]]
 [[es:Soberanía_Digital]]

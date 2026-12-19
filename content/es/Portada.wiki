@@ -73,6 +73,8 @@ Definiciones, referenciales y métodos del [[Ecodiseño|ecodiseño]], la [[Sobri
 
 </div>
 
+Todas las categorías: [[:Categoría:Conceptos|Conceptos]] · [[:Categoría:Inteligencia artificial|Inteligencia artificial]] · [[:Categoría:Marcos de referencia y métodos|Marcos de referencia y métodos]] · [[:Categoría:Normativa|Normativa]] · [[:Categoría:Seguridad|Seguridad]] · [[:Categoría:Ciclo de vida de los equipos|Ciclo de vida de los equipos]] · [[:Categoría:Sellos y certificaciones|Sellos y certificaciones]] · [[:Categoría:Organizaciones|Organizaciones]]
+
 == Índice alfabético ==
 
 <div class="nr-alpha">

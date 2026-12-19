@@ -25,7 +25,7 @@ Los indicadores de centros de datos ([[Power Usage Effectiveness|PUE]], [[Water 
 
 * [[Análisis del Ciclo de Vida]] · [[Abiótico]] · [[Fin de Vida]] · [[Obsolescencia Programada]] · [[Reacondicionamiento]]
 
-[[Categoría:Conceptos]]
+[[Categoría:Ciclo de vida de los equipos]]
 
 [[fr:Fabrication]]
 [[en:Manufacturing]]

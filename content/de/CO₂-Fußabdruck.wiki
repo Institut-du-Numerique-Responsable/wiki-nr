@@ -25,6 +25,7 @@ Ein Klimafußabdruck bildet Wasserbedarf, Ressourcenverbrauch und weitere Umwelt
 * [[Kreislaufwirtschaft]]
 * [[WeNR]]
 
+[[Kategorie:Referenzrahmen und Methoden]]
 [[fr:Empreinte_Carbone]]
 [[en:Carbon_footprint]]
 [[es:Huella_de_Carbono]]

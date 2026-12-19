@@ -30,7 +30,7 @@ La nube no suprime el impacto, lo desplaza fuera del perímetro de medición de 
 
 * [[Power Usage Effectiveness]] · [[Water Usage Effectiveness]] · [[Carbon Usage Effectiveness]] · [[Fabricación]] · [[Huella de Agua]]
 
-[[Categoría:Infraestructura]]
+[[Categoría:Conceptos]]
 [[de:Rechenzentrum]]
 [[en:Data centre]]
 [[fr:DataCenter]]

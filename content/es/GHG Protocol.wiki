@@ -31,6 +31,6 @@ Para un editor de software o un servicio en línea, la categoría «uso de los p
 
 * [https://ghgprotocol.org/ Greenhouse Gas Protocol]
 
-[[Categoría:Referenciales]]
+[[Categoría:Marcos de referencia y métodos]]
 [[fr:GHG Protocol]]
 [[en:GHG Protocol]]

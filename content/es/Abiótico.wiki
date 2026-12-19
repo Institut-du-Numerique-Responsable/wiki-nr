@@ -20,6 +20,6 @@ Recuperar un metal presente en miligramos, aleado con otros, resulta técnicamen
 
 * [[Análisis del Ciclo de Vida]] · [[Fabricación]] · [[Economía Circular]] · [[Fin de Vida]]
 
-[[Categoría:Medición]]
+[[Categoría:Conceptos]]
 
 [[fr:Abiotique]]

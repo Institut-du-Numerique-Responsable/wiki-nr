@@ -36,7 +36,7 @@ Der Workshop von 2022 sollte zusammen mit neueren Quellen gelesen werden. Der [[
 == Quellen ==
 <references />
 
-[[Kategorie:Definitionen]]
+[[Kategorie:Sicherheit]]
 [[fr:Cybersécurité]]
 [[en:Cybersecurity]]
 [[es:Ciberseguridad]]

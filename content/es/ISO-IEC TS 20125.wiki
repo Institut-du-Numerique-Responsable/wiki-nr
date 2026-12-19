@@ -48,6 +48,7 @@ El sector digital representa una parte significativa de las emisiones mundiales 
 * [https://www.iso.org/standard/86105.html ISO/IEC TS 20125-1:2026, catálogo ISO]
 * [https://www.afnor.org/actualites/climat-et-decarbonation/guide-reference-ecoconcevoir-services-numeriques/ Guía de referencia para ecodiseñar servicios digitales, AFNOR]
 
+[[Categoría:Marcos de referencia y métodos]]
 [[de:ISO/IEC TS 20125]]
 [[en:ISO/IEC TS 20125]]
 [[fr:ISO/IEC TS 20125]]

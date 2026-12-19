@@ -26,6 +26,7 @@ De volgorde telt: een actie komt pas in beeld als de vorige is uitgeput.
 == Referenties ==
 <references />
 
+[[Categorie:Concepten]]
 [[fr:5R]]
 [[en:5R]]
 [[es:5R]]

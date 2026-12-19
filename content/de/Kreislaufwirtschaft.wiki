@@ -27,6 +27,8 @@ Kreislauf heißt nicht nachhaltig. Ein umfangreicher Kreislauf verbraucht in jed
 
 * [[Lebensende]] · [[Geplante Obsoleszenz]] · [[Herstellung]] · [[Digitale Suffizienz]] · [[Rebound-Effekt]]
 
+[[Kategorie:Konzepte]]
+[[Kategorie:Lebenszyklus der Geräte]]
 [[fr:Economie_Circulaire]]
 [[en:Circular_economy]]
 [[es:Economía_Circular]]

@@ -1,6 +1,6 @@
 # Catégories EN, ES, DE et NL : lot du 19 décembre 2026
 
-Statut : préparé et prévisualisé le 19 décembre 2026, non publié.
+Statut : publié et vérifié le 19 décembre 2026. Les révisions figurent dans `published.json` ; l'instantané `content/` contient ces pages dans leur version publiée.
 
 ## Constat
 
@@ -61,10 +61,10 @@ Les révisions de base correspondaient aux pages en ligne lors de la préparatio
 
 ## Publication
 
-`safe-edit.php` accepte ici l'espace de noms des catégories, en plus des articles. Sur le serveur :
+`safe-edit.php` accepte ici l'espace de noms des catégories, en plus des articles. Publication effectuée sur le serveur avec :
 
 ```sh
 sudo python3 /home/ggallon/wiki-drafts/2026-12-19-categories/publish.py
 ```
 
-Après publication : refaire un export public, vérifier ses empreintes, intégrer l'instantané, puis archiver le lot dans `operations/publication/`.
+Le mode `publish` de cette copie archivée est désactivé. Après publication, les 136 pages en ligne étaient identiques au lot. Un export public de 629 pages a été vérifié et intégré à l'instantané.

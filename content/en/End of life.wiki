@@ -58,7 +58,7 @@ Every device not reused therefore triggers a fresh round of mining. That is what
 
 * [[Manufacturing]] · [[Circular economy]] · [[Life cycle assessment]] · [[Digital sobriety]] · [[Green IT]] · [[Carbon footprint]]
 
-[[Category:Concepts]]
+[[Category:Equipment life cycle]]
 [[de:Lebensende]]
 [[es:Fin de Vida]]
 [[fr:Fin de Vie]]

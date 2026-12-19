@@ -20,7 +20,8 @@ Für jede Zusage sollten Dokument und Fassung, erfasste Systeme, Zuständigkeit,
 * [[Verantwortungsvolle KI]]
 * [[Verantwortungsvolle Digitalisierung]]
 
-[[Category:Künstliche Intelligenz]]
+[[Kategorie:Künstliche Intelligenz]]
+[[Kategorie:Regulierung]]
 [[es:Códigos de conducta y de buenas prácticas de IA]]
 [[fr:Codes de conduite et de bonnes pratiques IA]]
 [[en:AI codes of conduct and practice]]

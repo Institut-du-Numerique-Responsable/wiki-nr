@@ -50,6 +50,7 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-19-bp-air` | Six termes du guide BP-AIR (Architecture Informatique Responsable, Équation de Kaya, Données ROT, Dette d’intégration, Loi REEN, Maturité Numérique Responsable) et sept redirections (FR) | publié |
 | `2026-12-19-strategiques` | Six fiches stratégiques reprises (Numérique Responsable, 5R, 3U, Institut du Numérique Responsable, Label NR, GR491) et 17 nouvelles traductions (EN, ES, DE, NL) | publié |
 | `2026-12-19-irn` | Indice de Résilience Numérique : statut de l’aDRI, agréments et nom anglais corrigés (FR, EN, ES, DE), redirections `IRN`, nouvelle adresse du site AIR sur dix pages | publié |
+| `2026-12-19-categories` | Plan de classement commun aux wikis EN, ES, DE et NL : 98 articles reclassés, 29 pages de catégorie créées, 5 pages de catégorie EN complétées, ligne de navigation sur les 4 pages d’accueil | publié |
 
 Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 19 décembre 2026.
 

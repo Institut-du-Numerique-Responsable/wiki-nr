@@ -52,9 +52,7 @@ Digital commons play a central role in thinking about [[responsible digital|resp
 * Elinor Ostrom, ''Governing the Commons'', Cambridge University Press, 1990.
 * Framasoft, resources on digital commons.
 
-[[Category:Responsible digital]]
-[[Category:Commons]]
-[[Category:Definitions]]
+[[Category:Concepts]]
 
 [[de:Digitale Gemeingüter]]
 [[es:Bien común digital]]

@@ -58,6 +58,7 @@ Jedes nicht weiterverwendete Gerät löst damit eine neue Förderrunde aus.
 
 * [[Herstellung]] · [[Kreislaufwirtschaft]] · [[Geplante Obsoleszenz]] · [[Ökobilanz]] · [[CO₂-Fußabdruck]] · [[Digitale Suffizienz]]
 
+[[Kategorie:Lebenszyklus der Geräte]]
 [[fr:Fin_de_Vie]]
 [[en:End_of_life]]
 [[es:Fin_de_Vida]]

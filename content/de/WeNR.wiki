@@ -37,6 +37,7 @@ Die Kampagne 2026 startet im Juni und führt neue Indikatoren ein, die die Wirku
 
 * [https://wenr.isit-europe.org/ WeNR — Institut für verantwortungsvolle Digitalisierung]
 
+[[Kategorie:Referenzrahmen und Methoden]]
 [[fr:WeNR]]
 [[en:WeNR]]
 [[nl:WeNR]]

@@ -32,6 +32,7 @@ Efficiëntiewinst verlaagt niet vanzelf de totale impact. Het rebound-effect bes
 
 * [[Digitale soberheid]] · [[Digitale soevereiniteit]] · [[Verantwoorde AI]] · [[RGESN]]
 
+[[Categorie:Concepten]]
 [[fr:Numérique_Responsable]]
 [[en:Sustainable_IT]]
 [[es:TI_Responsable]]

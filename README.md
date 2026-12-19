@@ -17,13 +17,13 @@ Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un ins
 | Langue | Articles | Redirections | Catégories | Pages | Parcourir |
 |---|---:|---:|---:|---:|---|
 | Français | 244 | 123 | 10 | 377 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
-| English | 83 | 3 | 5 | 91 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
-| Español | 59 | 2 | 0 | 61 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
-| Deutsch | 43 | 6 | 0 | 49 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
-| Nederlands | 20 | 2 | 0 | 22 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
-| **Total** | **449** | **136** | **15** | **600** | |
+| English | 83 | 3 | 9 | 95 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
+| Español | 59 | 2 | 8 | 69 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
+| Deutsch | 43 | 6 | 9 | 58 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
+| Nederlands | 20 | 2 | 8 | 30 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
+| **Total** | **449** | **136** | **44** | **629** | |
 
-Instantané synchronisé avec le wiki en ligne le 19 décembre 2026 : un export public de 600 pages est identique à la copie suivie dans Git.
+Instantané synchronisé avec le wiki en ligne le 19 décembre 2026 : un export public de 629 pages est identique à la copie suivie dans Git.
 
 Chaque fiche est un fichier `content/<langue>/<titre>.wiki` qui contient le wikitexte original. Le nom du fichier reprend le titre de la page. Le script d’export remplace les caractères incompatibles avec les chemins et ajoute un identifiant en cas de collision.
 

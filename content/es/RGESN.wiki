@@ -28,7 +28,7 @@ Un referencial mide la conformidad con buenas prácticas, no el impacto real del
 
 * [[ISO/IEC TS 20125]] · [[Ecodiseño]] · [[GR491]] · [[TI Responsable]] · [[Análisis del Ciclo de Vida]]
 
-[[Categoría:Referenciales]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:RGESN]]
 [[en:RGESN]]

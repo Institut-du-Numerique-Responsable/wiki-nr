@@ -37,7 +37,7 @@ La campaña de 2026 se abre en junio e introduce nuevos indicadores dedicados al
 
 * [https://wenr.isit-europe.org/ WeNR — Instituto de TI Responsable]
 
-[[Categoría:Referenciales]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:WeNR]]
 [[en:WeNR]]

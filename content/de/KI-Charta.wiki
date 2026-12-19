@@ -31,6 +31,8 @@ Der AI Act legt rechtliche Pflichten nach Risikostufe fest. Die Charta greift fr
 
 * [[Verantwortungsvolle KI]] · [[Charta für verantwortungsvolle Digitalisierung]] · [[Verantwortungsvolle Digitalisierung]] · [[Digitale Barrierefreiheit]]
 
+[[Kategorie:Künstliche Intelligenz]]
+[[Kategorie:Referenzrahmen und Methoden]]
 [[en:Responsible AI Charter]]
 [[es:Carta de IA Responsable]]
 [[fr:Charte IA Responsable]]
