@@ -74,6 +74,7 @@ Das Thema wird meist allein der Ethik zugeordnet; es betrifft ebenso unmittelbar
 * [https://designersethiques.org/fr/thematiques/design-persuasif/concevoir-sans-dark-patterns Concevoir sans dark patterns, Designers Éthiques]
 * [https://design.cnil.fr/ Données & Design, LINC — CNIL]
 
+[[Kategorie:Konzepte]]
 [[en:Dark pattern]]
 [[es:Dark pattern]]
 [[fr:Dark pattern]]

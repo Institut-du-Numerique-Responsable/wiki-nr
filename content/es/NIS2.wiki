@@ -20,6 +20,7 @@ Comparar las opciones de consolidación con niveles equivalentes de continuidad 
 * [[Sobriedad Digital]]
 * [[TI Responsable]]
 
-[[Category:Normativa]]
+[[Categoría:Normativa]]
+[[Categoría:Seguridad]]
 [[fr:NIS2]]
 [[en:NIS2]]

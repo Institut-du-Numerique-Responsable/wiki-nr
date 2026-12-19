@@ -37,6 +37,7 @@ The 2026 campaign opens in June and introduces new indicators covering the impac
 
 * [https://wenr.isit-europe.org/ WeNR — Institute for Sustainable IT]
 
+[[Category:Frameworks and methods]]
 [[fr:WeNR]]
 [[de:WeNR]]
 [[nl:WeNR]]

@@ -1,0 +1,818 @@
+[
+ {
+  "language": "en",
+  "title": "AI codes of conduct and practice",
+  "revision": 221,
+  "base_revision": 171
+ },
+ {
+  "language": "en",
+  "title": "Circular economy",
+  "revision": 222,
+  "base_revision": 81
+ },
+ {
+  "language": "en",
+  "title": "Cyber Resilience Act",
+  "revision": 223,
+  "base_revision": 167
+ },
+ {
+  "language": "en",
+  "title": "Cybersecurity",
+  "revision": 224,
+  "base_revision": 154
+ },
+ {
+  "language": "en",
+  "title": "Digital commons",
+  "revision": 225,
+  "base_revision": 181
+ },
+ {
+  "language": "en",
+  "title": "End of life",
+  "revision": 226,
+  "base_revision": 99
+ },
+ {
+  "language": "en",
+  "title": "Institute for Sustainable IT",
+  "revision": 227,
+  "base_revision": 215
+ },
+ {
+  "language": "en",
+  "title": "Manufacturing",
+  "revision": 228,
+  "base_revision": 98
+ },
+ {
+  "language": "en",
+  "title": "NIS2",
+  "revision": 229,
+  "base_revision": 168
+ },
+ {
+  "language": "en",
+  "title": "Prompt injection",
+  "revision": 230,
+  "base_revision": 195
+ },
+ {
+  "language": "en",
+  "title": "RGAA",
+  "revision": 231,
+  "base_revision": 196
+ },
+ {
+  "language": "en",
+  "title": "Responsible AI Charter",
+  "revision": 232,
+  "base_revision": 109
+ },
+ {
+  "language": "en",
+  "title": "Sustainable IT Label",
+  "revision": 233,
+  "base_revision": 216
+ },
+ {
+  "language": "en",
+  "title": "WCAG",
+  "revision": 234,
+  "base_revision": 200
+ },
+ {
+  "language": "en",
+  "title": "WeNR",
+  "revision": 235,
+  "base_revision": 78
+ },
+ {
+  "language": "es",
+  "title": "AI Act",
+  "revision": 109,
+  "base_revision": 92
+ },
+ {
+  "language": "es",
+  "title": "Abiótico",
+  "revision": 110,
+  "base_revision": 21
+ },
+ {
+  "language": "es",
+  "title": "Análisis del Ciclo de Vida",
+  "revision": 111,
+  "base_revision": 35
+ },
+ {
+  "language": "es",
+  "title": "Bien común digital",
+  "revision": 112,
+  "base_revision": 97
+ },
+ {
+  "language": "es",
+  "title": "Carbon Usage Effectiveness",
+  "revision": 113,
+  "base_revision": 60
+ },
+ {
+  "language": "es",
+  "title": "Carta de IA Responsable",
+  "revision": 114,
+  "base_revision": 66
+ },
+ {
+  "language": "es",
+  "title": "Carta de TI Responsable",
+  "revision": 115,
+  "base_revision": 99
+ },
+ {
+  "language": "es",
+  "title": "Centro de Datos",
+  "revision": 116,
+  "base_revision": 36
+ },
+ {
+  "language": "es",
+  "title": "Ciberseguridad",
+  "revision": 117,
+  "base_revision": 82
+ },
+ {
+  "language": "es",
+  "title": "Coste total de propiedad",
+  "revision": 118,
+  "base_revision": 87
+ },
+ {
+  "language": "es",
+  "title": "Cyber Resilience Act",
+  "revision": 119,
+  "base_revision": 89
+ },
+ {
+  "language": "es",
+  "title": "Códigos de conducta y de buenas prácticas de IA",
+  "revision": 120,
+  "base_revision": 85
+ },
+ {
+  "language": "es",
+  "title": "Data Act",
+  "revision": 121,
+  "base_revision": 91
+ },
+ {
+  "language": "es",
+  "title": "Deuda técnica",
+  "revision": 122,
+  "base_revision": 86
+ },
+ {
+  "language": "es",
+  "title": "Economía Circular",
+  "revision": 123,
+  "base_revision": 38
+ },
+ {
+  "language": "es",
+  "title": "Fabricación",
+  "revision": 124,
+  "base_revision": 52
+ },
+ {
+  "language": "es",
+  "title": "Fin de Vida",
+  "revision": 125,
+  "base_revision": 53
+ },
+ {
+  "language": "es",
+  "title": "GHG Protocol",
+  "revision": 126,
+  "base_revision": 94
+ },
+ {
+  "language": "es",
+  "title": "GR491",
+  "revision": 127,
+  "base_revision": 102
+ },
+ {
+  "language": "es",
+  "title": "Huella de Agua",
+  "revision": 128,
+  "base_revision": 25
+ },
+ {
+  "language": "es",
+  "title": "Huella de Carbono",
+  "revision": 129,
+  "base_revision": 42
+ },
+ {
+  "language": "es",
+  "title": "ISO/IEC TS 20125",
+  "revision": 130,
+  "base_revision": 55
+ },
+ {
+  "language": "es",
+  "title": "NIS2",
+  "revision": 131,
+  "base_revision": 90
+ },
+ {
+  "language": "es",
+  "title": "Obsolescencia Programada",
+  "revision": 132,
+  "base_revision": 44
+ },
+ {
+  "language": "es",
+  "title": "Power Usage Effectiveness",
+  "revision": 133,
+  "base_revision": 54
+ },
+ {
+  "language": "es",
+  "title": "RGESN",
+  "revision": 134,
+  "base_revision": 58
+ },
+ {
+  "language": "es",
+  "title": "Reacondicionamiento",
+  "revision": 135,
+  "base_revision": 28
+ },
+ {
+  "language": "es",
+  "title": "Reutilización",
+  "revision": 136,
+  "base_revision": 29
+ },
+ {
+  "language": "es",
+  "title": "Sello TI Responsable",
+  "revision": 137,
+  "base_revision": 104
+ },
+ {
+  "language": "es",
+  "title": "Servicio digital",
+  "revision": 138,
+  "base_revision": 88
+ },
+ {
+  "language": "es",
+  "title": "Water Usage Effectiveness",
+  "revision": 139,
+  "base_revision": 59
+ },
+ {
+  "language": "es",
+  "title": "WeNR",
+  "revision": 140,
+  "base_revision": 34
+ },
+ {
+  "language": "es",
+  "title": "Índice de Reparabilidad",
+  "revision": 141,
+  "base_revision": 26
+ },
+ {
+  "language": "es",
+  "title": "Índice de Resiliencia Digital",
+  "revision": 142,
+  "base_revision": 106
+ },
+ {
+  "language": "de",
+  "title": "AI Act",
+  "revision": 115,
+  "base_revision": 103
+ },
+ {
+  "language": "de",
+  "title": "CO₂-Fußabdruck",
+  "revision": 116,
+  "base_revision": 100
+ },
+ {
+  "language": "de",
+  "title": "Charta für verantwortungsvolle Digitalisierung",
+  "revision": 117,
+  "base_revision": 105
+ },
+ {
+  "language": "de",
+  "title": "Cybersicherheit",
+  "revision": 118,
+  "base_revision": 92
+ },
+ {
+  "language": "de",
+  "title": "Dark Pattern",
+  "revision": 119,
+  "base_revision": 72
+ },
+ {
+  "language": "de",
+  "title": "Digitale Barrierefreiheit",
+  "revision": 120,
+  "base_revision": 96
+ },
+ {
+  "language": "de",
+  "title": "Digitale Gemeingüter",
+  "revision": 121,
+  "base_revision": 104
+ },
+ {
+  "language": "de",
+  "title": "Digitale Souveränität",
+  "revision": 122,
+  "base_revision": 52
+ },
+ {
+  "language": "de",
+  "title": "Digitale Suffizienz",
+  "revision": 123,
+  "base_revision": 99
+ },
+ {
+  "language": "de",
+  "title": "GR491",
+  "revision": 124,
+  "base_revision": 109
+ },
+ {
+  "language": "de",
+  "title": "Geplante Obsoleszenz",
+  "revision": 125,
+  "base_revision": 58
+ },
+ {
+  "language": "de",
+  "title": "Green IT",
+  "revision": 126,
+  "base_revision": 98
+ },
+ {
+  "language": "de",
+  "title": "Herstellung",
+  "revision": 127,
+  "base_revision": 65
+ },
+ {
+  "language": "de",
+  "title": "ISO/IEC TS 20125",
+  "revision": 128,
+  "base_revision": 68
+ },
+ {
+  "language": "de",
+  "title": "Index für digitale Resilienz",
+  "revision": 129,
+  "base_revision": 112
+ },
+ {
+  "language": "de",
+  "title": "Institut für nachhaltige IT",
+  "revision": 130,
+  "base_revision": 110
+ },
+ {
+  "language": "de",
+  "title": "KI-Charta",
+  "revision": 131,
+  "base_revision": 75
+ },
+ {
+  "language": "de",
+  "title": "Kreislaufwirtschaft",
+  "revision": 132,
+  "base_revision": 29
+ },
+ {
+  "language": "de",
+  "title": "Label für verantwortungsvolle Digitalisierung",
+  "revision": 133,
+  "base_revision": 111
+ },
+ {
+  "language": "de",
+  "title": "Lebensende",
+  "revision": 134,
+  "base_revision": 66
+ },
+ {
+  "language": "de",
+  "title": "Power Usage Effectiveness",
+  "revision": 135,
+  "base_revision": 67
+ },
+ {
+  "language": "de",
+  "title": "RGESN",
+  "revision": 136,
+  "base_revision": 71
+ },
+ {
+  "language": "de",
+  "title": "Rebound-Effekt",
+  "revision": 137,
+  "base_revision": 62
+ },
+ {
+  "language": "de",
+  "title": "Rechenzentrum",
+  "revision": 138,
+  "base_revision": 97
+ },
+ {
+  "language": "de",
+  "title": "Verantwortungsvolle Digitalisierung",
+  "revision": 139,
+  "base_revision": 93
+ },
+ {
+  "language": "de",
+  "title": "Verantwortungsvolle KI",
+  "revision": 140,
+  "base_revision": 101
+ },
+ {
+  "language": "de",
+  "title": "Verhaltenskodizes und Praxisleitfäden für KI",
+  "revision": 141,
+  "base_revision": 95
+ },
+ {
+  "language": "de",
+  "title": "WeNR",
+  "revision": 142,
+  "base_revision": 55
+ },
+ {
+  "language": "de",
+  "title": "Ökobilanz",
+  "revision": 143,
+  "base_revision": 60
+ },
+ {
+  "language": "de",
+  "title": "Ökodesign",
+  "revision": 144,
+  "base_revision": 102
+ },
+ {
+  "language": "nl",
+  "title": "5R",
+  "revision": 46,
+  "base_revision": 40
+ },
+ {
+  "language": "nl",
+  "title": "AI Act",
+  "revision": 47,
+  "base_revision": 38
+ },
+ {
+  "language": "nl",
+  "title": "Cyberbeveiliging",
+  "revision": 48,
+  "base_revision": 36
+ },
+ {
+  "language": "nl",
+  "title": "Digitale soberheid",
+  "revision": 49,
+  "base_revision": 8
+ },
+ {
+  "language": "nl",
+  "title": "Digitale soevereiniteit",
+  "revision": 50,
+  "base_revision": 9
+ },
+ {
+  "language": "nl",
+  "title": "Duurzame IT",
+  "revision": 51,
+  "base_revision": 37
+ },
+ {
+  "language": "nl",
+  "title": "Duurzame IT Charter",
+  "revision": 52,
+  "base_revision": 39
+ },
+ {
+  "language": "nl",
+  "title": "Einde levensduur",
+  "revision": 53,
+  "base_revision": 30
+ },
+ {
+  "language": "nl",
+  "title": "Fabricage",
+  "revision": 54,
+  "base_revision": 29
+ },
+ {
+  "language": "nl",
+  "title": "GR491",
+  "revision": 55,
+  "base_revision": 41
+ },
+ {
+  "language": "nl",
+  "title": "Green IT",
+  "revision": 56,
+  "base_revision": 33
+ },
+ {
+  "language": "nl",
+  "title": "Instituut voor Duurzame IT",
+  "revision": 57,
+  "base_revision": 42
+ },
+ {
+  "language": "nl",
+  "title": "Label Duurzame IT",
+  "revision": 58,
+  "base_revision": 43
+ },
+ {
+  "language": "nl",
+  "title": "Nuttig Bruikbaar Gebruikt",
+  "revision": 59,
+  "base_revision": 45
+ },
+ {
+  "language": "nl",
+  "title": "Power Usage Effectiveness",
+  "revision": 60,
+  "base_revision": 31
+ },
+ {
+  "language": "nl",
+  "title": "RGESN",
+  "revision": 61,
+  "base_revision": 13
+ },
+ {
+  "language": "nl",
+  "title": "Verantwoorde AI",
+  "revision": 62,
+  "base_revision": 22
+ },
+ {
+  "language": "nl",
+  "title": "Verantwoorde AI Charter",
+  "revision": 63,
+  "base_revision": 34
+ },
+ {
+  "language": "nl",
+  "title": "WeNR",
+  "revision": 64,
+  "base_revision": 25
+ },
+ {
+  "language": "en",
+  "title": "Category:Concepts",
+  "revision": 236,
+  "base_revision": 10
+ },
+ {
+  "language": "en",
+  "title": "Category:Artificial intelligence",
+  "revision": 237,
+  "base_revision": 13
+ },
+ {
+  "language": "en",
+  "title": "Category:Frameworks and methods",
+  "revision": 238,
+  "base_revision": 11
+ },
+ {
+  "language": "en",
+  "title": "Category:Regulation",
+  "revision": 239,
+  "base_revision": 14
+ },
+ {
+  "language": "en",
+  "title": "Category:Security",
+  "revision": 240,
+  "base_revision": 0
+ },
+ {
+  "language": "en",
+  "title": "Category:Accessibility",
+  "revision": 241,
+  "base_revision": 12
+ },
+ {
+  "language": "en",
+  "title": "Category:Equipment life cycle",
+  "revision": 242,
+  "base_revision": 0
+ },
+ {
+  "language": "en",
+  "title": "Category:Labels and certifications",
+  "revision": 243,
+  "base_revision": 0
+ },
+ {
+  "language": "en",
+  "title": "Category:Organisations",
+  "revision": 244,
+  "base_revision": 0
+ },
+ {
+  "language": "en",
+  "title": "Main Page",
+  "revision": 245,
+  "base_revision": 77
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Conceptos",
+  "revision": 143,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Inteligencia artificial",
+  "revision": 144,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Marcos de referencia y métodos",
+  "revision": 145,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Normativa",
+  "revision": 146,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Seguridad",
+  "revision": 147,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Ciclo de vida de los equipos",
+  "revision": 148,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Sellos y certificaciones",
+  "revision": 149,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Categoría:Organizaciones",
+  "revision": 150,
+  "base_revision": 0
+ },
+ {
+  "language": "es",
+  "title": "Portada",
+  "revision": 151,
+  "base_revision": 20
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Konzepte",
+  "revision": 145,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Künstliche Intelligenz",
+  "revision": 146,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Referenzrahmen und Methoden",
+  "revision": 147,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Regulierung",
+  "revision": 148,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Sicherheit",
+  "revision": 149,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Barrierefreiheit",
+  "revision": 150,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Lebenszyklus der Geräte",
+  "revision": 151,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Labels und Zertifizierungen",
+  "revision": 152,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Kategorie:Organisationen",
+  "revision": 153,
+  "base_revision": 0
+ },
+ {
+  "language": "de",
+  "title": "Hauptseite",
+  "revision": 154,
+  "base_revision": 64
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Concepten",
+  "revision": 65,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Kunstmatige intelligentie",
+  "revision": 66,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Referentiekaders en methoden",
+  "revision": 67,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Regelgeving",
+  "revision": 68,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Beveiliging",
+  "revision": 69,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Levenscyclus van apparatuur",
+  "revision": 70,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Labels en certificeringen",
+  "revision": 71,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Categorie:Organisaties",
+  "revision": 72,
+  "base_revision": 0
+ },
+ {
+  "language": "nl",
+  "title": "Hoofdpagina",
+  "revision": 73,
+  "base_revision": 24
+ }
+]

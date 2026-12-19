@@ -73,6 +73,8 @@ Definitionen, Referenzrahmen und Methoden für Ökodesign, digitale Suffizienz, 
 
 </div>
 
+Alle Kategorien: [[:Kategorie:Konzepte|Konzepte]] · [[:Kategorie:Künstliche Intelligenz|Künstliche Intelligenz]] · [[:Kategorie:Referenzrahmen und Methoden|Referenzrahmen und Methoden]] · [[:Kategorie:Regulierung|Regulierung]] · [[:Kategorie:Sicherheit|Sicherheit]] · [[:Kategorie:Barrierefreiheit|Barrierefreiheit]] · [[:Kategorie:Lebenszyklus der Geräte|Lebenszyklus der Geräte]] · [[:Kategorie:Labels und Zertifizierungen|Labels und Zertifizierungen]] · [[:Kategorie:Organisationen|Organisationen]]
+
 == Alphabetisches Verzeichnis ==
 
 <div class="nr-alpha">

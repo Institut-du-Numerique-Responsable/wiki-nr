@@ -23,6 +23,8 @@ De AI-wet richt zich op grondrechten en veiligheid. Zij stelt geen grens aan het
 
 * [[Verantwoorde AI]] · [[Verantwoorde AI Charter]] · [[Duurzame IT]]
 
+[[Categorie:Kunstmatige intelligentie]]
+[[Categorie:Regelgeving]]
 [[de:AI Act]]
 [[en:AI Act]]
 [[es:AI Act]]

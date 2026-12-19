@@ -36,6 +36,7 @@ Lees de workshop uit 2022 samen met recentere bronnen. De [[RGESN]] uit 2024 ond
 <references />
 
 
+[[Categorie:Beveiliging]]
 [[fr:Cybersécurité]]
 [[en:Cybersecurity]]
 [[es:Ciberseguridad]]

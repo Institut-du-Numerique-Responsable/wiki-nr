@@ -23,6 +23,7 @@ Nach der Änderung vergleicht es dieselben Aufgaben hinsichtlich Nutzbarkeit und
 == Zusammenhang mit verantwortungsvoller Digitalisierung ==
 [[Digitale Barrierefreiheit]] und [[Cybersicherheit]] müssen gemeinsam mit Umweltzielen entwickelt werden. Notwendige Schutzmaßnahmen oder zugängliche Alternativen dürfen nicht allein zur Verkleinerung einer Kennzahl entfallen. Diese Abwägung verbindet Ökodesign mit [[Green IT]] und der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]].
 
+[[Kategorie:Konzepte]]
 [[fr:Ecoconception]]
 [[en:Ecodesign]]
 [[es:Ecodiseño]]

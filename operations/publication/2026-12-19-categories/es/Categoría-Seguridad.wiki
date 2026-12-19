@@ -1,0 +1,6 @@
+Artículos sobre la seguridad de los sistemas de información y su relación con las [[TI Responsable|TI responsables]].
+
+[[fr:Catégorie:Sécurité]]
+[[en:Category:Security]]
+[[de:Kategorie:Sicherheit]]
+[[nl:Categorie:Beveiliging]]

@@ -37,7 +37,7 @@ El ''Clausier Numérique Responsable'' V2 (cláusulas de compra de TI responsabl
 == Referencias ==
 <references />
 
-[[Categoría:Referenciales]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:Indice de Résilience Numérique]]
 [[en:Digital Resilience Index]]

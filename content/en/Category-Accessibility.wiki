@@ -1,1 +1,4 @@
 Articles on [[Digital accessibility|digital accessibility]]: frameworks, standards and related notions.
+
+[[fr:Catégorie:Accessibilité]]
+[[de:Kategorie:Barrierefreiheit]]

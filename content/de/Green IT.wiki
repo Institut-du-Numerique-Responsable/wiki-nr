@@ -21,6 +21,7 @@ Green IT richtet den Blick auf die Umweltwirkungen der IT selbst. Die [[Verantwo
 == Weiterführende Quelle ==
 * [https://www.umweltbundesamt.de/publikationen/energie-ressourceneffizienz-digitaler Energie- und Ressourceneffizienz digitaler Infrastrukturen, Umweltbundesamt]
 
+[[Kategorie:Konzepte]]
 [[en:Green IT]]
 [[es:Green IT]]
 [[fr:Green IT]]

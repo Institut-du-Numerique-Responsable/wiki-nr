@@ -45,7 +45,7 @@ El [[RGESN]] sirve de parrilla de evaluación reglamentaria; el GR491 aporta el 
 * [https://gr491.isit-europe.org/ GR491: «Guide de Référence de Conception Responsable de Services Numériques»]
 * [https://institutnr.org/ Instituto de TI Responsable (''Institut du Numérique Responsable'')]
 
-[[Categoría:Referenciales]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:GR491]]
 [[en:GR491]]

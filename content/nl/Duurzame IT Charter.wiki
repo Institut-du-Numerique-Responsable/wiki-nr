@@ -134,6 +134,7 @@ Het charter wordt aangevuld met het [[Verantwoorde AI Charter]], bedoeld voor or
 * [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Zwitserland)]
 * [https://isit-europe.org/ ISIT Europe – Europees netwerk van instituten]
 
+[[Categorie:Referentiekaders en methoden]]
 [[de:Charta für verantwortungsvolle Digitalisierung]]
 [[en:Sustainable IT Charter]]
 [[es:Carta de TI Responsable]]

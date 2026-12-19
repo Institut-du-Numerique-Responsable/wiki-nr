@@ -20,6 +20,7 @@ Maintain a record for each commitment: source document and version, covered syst
 * [[Responsible AI]]
 * [[Sustainable IT]]
 
+[[Category:Artificial intelligence]]
 [[Category:Regulation]]
 [[de:Verhaltenskodizes und Praxisleitfäden für KI]]
 [[es:Códigos de conducta y de buenas prácticas de IA]]

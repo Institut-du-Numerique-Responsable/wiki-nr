@@ -18,6 +18,6 @@ Documentar el perímetro y las hipótesis, y medir tanto el uso de recursos como
 * [[Análisis del Ciclo de Vida]]
 * [[TI Responsable]]
 
-[[Category:Conceptos]]
+[[Categoría:Conceptos]]
 [[fr:Service numérique]]
 [[en:Digital service]]

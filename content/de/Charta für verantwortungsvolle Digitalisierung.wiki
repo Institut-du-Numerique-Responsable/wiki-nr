@@ -134,6 +134,7 @@ Ergänzt wird die Charta durch die [[KI-Charta]] für Organisationen, die System
 * [https://institutnr.org/ INR – Institut du Numérique Responsable (Frankreich)]
 * [https://isit-europe.org/ ISIT Europe – europäisches Netzwerk der Institute]
 
+[[Kategorie:Referenzrahmen und Methoden]]
 [[en:Sustainable IT Charter]]
 [[es:Carta de TI Responsable]]
 [[fr:Charte Numérique Responsable]]

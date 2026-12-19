@@ -79,6 +79,7 @@ Deze beoordeling door een onafhankelijke derde partij onderscheidt het label van
 * Experts van het label NR: https://label-nr.fr/trouver-votre-consultant-nr/
 * Label NR - [https://label-nr.fr/referentiel-numerique-responsable/ “Le référentiel Numérique Responsable” (in het Frans)]
 
+[[Categorie:Labels en certificeringen]]
 [[fr:Label NR]]
 [[en:Sustainable IT Label]]
 [[es:Sello TI Responsable]]

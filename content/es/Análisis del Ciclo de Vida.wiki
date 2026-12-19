@@ -34,7 +34,7 @@ Un ACV depende de la calidad de los datos de inventario, a menudo escasos para l
 
 * [[Huella de Carbono]] · [[Ecodiseño]] · [[Fabricación]] · [[Fin de Vida]] · [[Abiótico]]
 
-[[Categoría:Medición]]
+[[Categoría:Marcos de referencia y métodos]]
 [[de:Ökobilanz]]
 [[en:Life cycle assessment]]
 [[fr:Analyse du Cycle de Vie]]

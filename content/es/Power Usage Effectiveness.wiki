@@ -41,7 +41,7 @@ El indicador más virtuoso es el que ninguna relación capta: el equipo que no s
 * ISO/IEC 30134-2:2016, ''Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)''
 * EN 50600-4-2, ''Information technology — Data centre facilities and infrastructures — Part 4-2: Power Usage Effectiveness''
 
-[[Categoría:Medición]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:Power_Usage_Effectiveness]]
 [[en:Power_Usage_Effectiveness]]

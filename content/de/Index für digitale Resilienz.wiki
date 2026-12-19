@@ -37,7 +37,7 @@ Das ''Clausier Numérique Responsable'' V2 (Klauselsammlung für nachhaltige IT-
 == Einzelnachweise ==
 <references />
 
-[[Kategorie:Konzepte]]
+[[Kategorie:Referenzrahmen und Methoden]]
 
 [[fr:Indice de Résilience Numérique]]
 [[en:Digital Resilience Index]]

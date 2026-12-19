@@ -1,0 +1,85 @@
+Het '''Label Duurzame IT''' (label Numérique Responsable, '''label NR''') onderscheidt organisaties die de impact van hun IT verminderen. Een onafhankelijke derde instantie kent het toe na een audit, voor twee of drie jaar naargelang het niveau.
+
+== Definitie ==
+Het label [[Duurzame IT|NR]] maakt het mogelijk alle organisaties te herkennen en samen te brengen die zich engageren om de impact van de digitale wereld te verminderen. De digitale sector is geen immateriële industrie. Organisaties moeten daarom strategieën uitvoeren waarmee ze hun aankoopbeleid aanpassen, de levensduur van apparatuur verlengen of digitale diensten op een verantwoorde manier ontwerpen. Het label NR is ontworpen om toegankelijk te zijn voor alle soorten organisaties (bedrijven, verenigingen, administraties, lokale overheden…), ongeacht hun omvang en hun sector. Het label [[Duurzame IT|NR]] staat borg voor de geloofwaardigheid van de aanpak voor [[Duurzame IT|duurzame IT]].
+
+== Geschiedenis van de labels ENR en NR ==
+
+=== Tot 2021 bestonden er 2 labels ===
+In 2012 lanceerde France IT het label “Entreprise Numérique Responsable” (ENR), bestemd voor de bedrijven uit de sector.
+
+In 2019 stelt het Instituut voor Duurzame IT (INR, Institut du Numérique Responsable) het label Numérique Responsable voor, beheerd door Agence LUCIE. Het doel is alle organisaties die zich engageren om de impact van de digitale wereld te verminderen, zichtbaar te maken en samen te brengen.
+
+=== Na 2021 verenigen de spelers zich rond een gemeenschappelijk doel en één enkel label ===
+Om het engagement voor duurzame IT in Frankrijk beter leesbaar te maken, groeien de labels Numérique Responsable en Entreprises Numérique Responsable in 2021 naar elkaar toe. Uit die samenwerking ontstaat één enkel label Numérique Responsable.
+
+== Eén enkel label NR en een nieuw referentiekader ==
+Eén enkel label NR en een nieuw referentiekader die zich aanpassen aan alle organisaties, in het bijzonder aan ESN (Entreprises de services du numérique, IT-dienstverleners) en lokale overheden.
+
+=== Wat er nieuw is aan het label Numérique Responsable ===
+Het label NR biedt voortaan 2 engagementsniveaus. Het nieuwe niveau 1 is technisch en financieel toegankelijker, met name voor micro-, kleine en middelgrote ondernemingen.
+
+Met deze nieuwe versie krijgen de kandidaten voor het label voortaan een score op 1000 voor hun aanpak voor duurzame IT: voor het label niveau 1 is een minimumscore van 300/1000 nodig, voor niveau 2 een minimum van 500/1000. Niveau 1 biedt een toegankelijkere aanpak en een toegankelijker controleniveau, en het label geldt 2 jaar. Voor niveau 2 geldt het label 3 jaar.
+
+Het label is bestemd voor alle organisaties (bedrijven, verenigingen, scholen…), ongeacht hun omvang en hun sector. Het neemt voortaan de digitale uitdagingen van ESN (Entreprise de services du numérique) en lokale overheden volledig op.
+
+=== De evolutie van het referentiekader Numérique Responsable ===
+De experts van het INR bouwden het referentiekader Numérique Responsable in 2019. Het biedt een kader aan alle organisaties die zich voor het onderwerp willen engageren.
+
+In 2021 werkten de NR-experts, leden van het INR, samen met leden van de Cluster France IT om dit referentiekader te herwerken, te laten evolueren en te structureren rond 4 assen die de gemeenschappelijke kern vormen:
+
+* Strategie en governance
+* Ondersteuning van de NR-strategie
+* Levenscyclus van digitale diensten
+* De NR-aanpak uitbreiden
+
+=== Een oplossing die beter past bij ESN en lokale overheden ===
+Het label neemt voortaan de actieprincipes van ESN en lokale overheden beter op. Twee werkgroepen droegen bij aan de aanpassing van het referentiekader aan deze twee sectoren. Zo zijn er 2 specifieke assen uitgewerkt: een as “Externe hefbomen van lokale overheden” voor de lokale overheden en een as “Producten en diensten van ESN” voor de ESN.
+
+== Structuur van het referentiekader ==
+
+De gemeenschappelijke kern bestaat uit '''4 assen''', uitgewerkt in '''14 actieprincipes''':
+
+; Strategie en governance
+: actieprincipes 1 tot 3
+; Ondersteuning van de NR-strategie
+: actieprincipes 4 tot 7
+; Levenscyclus van digitale diensten
+: actieprincipes 8 tot 12
+; De NR-aanpak uitbreiden
+: actieprincipes 13 en 14
+
+Elk actieprincipe valt uiteen in technische uitvoeringsvereisten. Die vormen het concrete beoordelingsniveau tijdens de audit.
+
+Het [[Instituut voor Duurzame IT|INR]] bouwde het referentiekader in partnerschap met het Franse ministerie van Ecologische Transitie, ADEME (het Franse agentschap voor ecologische transitie) en het WWF.
+
+== Labelproces ==
+
+Het traject verloopt in vijf stappen, die voor beide niveaus gelden:
+
+# toetreding tot de gemeenschap;
+# validatie van de kennis, via een opleidingstraject (zie Académie NR);
+# zelfevaluatie van de organisatie;
+# audit door een onafhankelijke derde instantie;
+# opstelling van een actieplan.
+
+Niveau 2 voegt een klassikale opleiding van drie dagen toe en een opvolgingsevaluatie achttien maanden na de toekenning van het label.
+
+=== Actoren van het labelproces ===
+
+* '''Operator''': Agence LUCIE beheert het labelproces.
+* '''Auditors''': SGS, Baker Tilly STREGO of Bureau Veritas Certification voeren de audits uit.
+* '''Toekenning''': een comité van onafhankelijke experts, beheerd door het [[Instituut voor Duurzame IT|INR]], beslist over de toekenning van het label.
+
+Deze beoordeling door een onafhankelijke derde partij onderscheidt het label van een louter declaratief engagement zoals het [[Handvest Duurzame IT|Handvest Duurzame IT]].
+
+== Zie ook ==
+
+* INR - [https://institutnr.org/label-numerique-responsable “Label numérique responsable” (in het Frans)]
+* Experts van het label NR: https://label-nr.fr/trouver-votre-consultant-nr/
+* Label NR - [https://label-nr.fr/referentiel-numerique-responsable/ “Le référentiel Numérique Responsable” (in het Frans)]
+
+[[fr:Label NR]]
+[[en:Sustainable IT Label]]
+[[es:Sello TI Responsable]]
+[[de:Label für verantwortungsvolle Digitalisierung]]

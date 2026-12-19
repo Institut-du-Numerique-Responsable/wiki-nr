@@ -1,0 +1,6 @@
+Referenzrahmen, Leitfäden, Normen und Kennzahlen für die [[Verantwortungsvolle Digitalisierung|verantwortungsvolle Digitalisierung]].
+
+[[fr:Catégorie:Référentiels et méthodes]]
+[[en:Category:Frameworks and methods]]
+[[es:Categoría:Marcos de referencia y métodos]]
+[[nl:Categorie:Referentiekaders en methoden]]

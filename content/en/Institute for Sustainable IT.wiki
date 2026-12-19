@@ -95,6 +95,7 @@ The [https://www.academie-nr.org/#mooc-nr full NR MOOC, "MOOC NR complet" (in Fr
 == References ==
 <references />
 
+[[Category:Organisations]]
 [[fr:Institut du Numérique Responsable]]
 [[es:Instituto de TI Responsable]]
 [[de:Institut für nachhaltige IT]]

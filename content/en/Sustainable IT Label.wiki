@@ -79,7 +79,7 @@ This use of an assessment by an independent third party is what distinguishes th
 * NR label experts: https://label-nr.fr/trouver-votre-consultant-nr/
 * NR label - [https://label-nr.fr/referentiel-numerique-responsable/ The sustainable IT framework, "Le référentiel Numérique Responsable" (in French)]
 
-[[Category:Frameworks and methods]]
+[[Category:Labels and certifications]]
 
 [[fr:Label NR]]
 [[es:Sello TI Responsable]]

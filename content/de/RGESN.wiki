@@ -28,6 +28,7 @@ Ein Referenzrahmen misst die Übereinstimmung mit guter Praxis, nicht die tatsä
 
 * [[ISO/IEC TS 20125]] · [[Ökodesign]] · [[Verantwortungsvolle Digitalisierung]] · [[Digitale Suffizienz]]
 
+[[Kategorie:Referenzrahmen und Methoden]]
 [[fr:RGESN]]
 [[en:RGESN]]
 [[es:RGESN]]

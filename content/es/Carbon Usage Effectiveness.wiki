@@ -34,6 +34,6 @@ Sus límites orientan igualmente la lectura: el CUE ignora la [[Fabricación|fab
 
 * [[Centro de Datos]] · [[Power Usage Effectiveness]] · [[Water Usage Effectiveness]] · [[Huella de Carbono]]
 
-[[Categoría:Medición]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[fr:Carbon_Usage_Effectiveness]]

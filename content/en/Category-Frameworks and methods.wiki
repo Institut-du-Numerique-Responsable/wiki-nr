@@ -1,1 +1,6 @@
-Frameworks, guides and methods structuring [[Sustainable IT|sustainable IT]] approaches.
+Frameworks, guides, standards and indicators structuring [[Sustainable IT|sustainable IT]] approaches.
+
+[[fr:Catégorie:Référentiels et méthodes]]
+[[es:Categoría:Marcos de referencia y métodos]]
+[[de:Kategorie:Referenzrahmen und Methoden]]
+[[nl:Categorie:Referentiekaders en methoden]]

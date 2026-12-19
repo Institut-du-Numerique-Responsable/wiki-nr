@@ -58,6 +58,7 @@ Elk niet-hergebruikt apparaat zet daarmee een nieuwe winningsronde in gang.
 
 * [[Fabricage]] · [[Duurzame IT]] · [[Digitale soberheid]] · [[RGESN]]
 
+[[Categorie:Levenscyclus van apparatuur]]
 [[fr:Fin_de_Vie]]
 [[en:End_of_life]]
 [[de:Lebensende]]

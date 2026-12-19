@@ -37,6 +37,7 @@ De campagne van 2026 start in juni en introduceert nieuwe indicatoren voor de in
 
 * [https://wenr.isit-europe.org/ WeNR — Instituut voor Duurzame IT]
 
+[[Categorie:Referentiekaders en methoden]]
 [[fr:WeNR]]
 [[en:WeNR]]
 [[de:WeNR]]

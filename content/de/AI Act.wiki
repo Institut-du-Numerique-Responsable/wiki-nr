@@ -26,7 +26,8 @@ Diese Schritte strukturieren die Umsetzung. Für einen vollständigen Konformit�
 * [[Cybersicherheit]]
 * [[Verantwortungsvolle Digitalisierung]]
 
-[[Category:Künstliche Intelligenz]]
+[[Kategorie:Künstliche Intelligenz]]
+[[Kategorie:Regulierung]]
 [[en:AI Act]]
 [[es:AI Act]]
 [[fr:AI Act]]

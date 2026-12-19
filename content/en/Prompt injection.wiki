@@ -20,5 +20,6 @@ Countermeasures are architectural rather than filter-based: limit the system's p
 * [[Generative AI]] · [[Cybersecurity]] · [[Shadow AI]] · [[AI governance]]
 
 [[Category:Artificial intelligence]]
+[[Category:Security]]
 
 [[fr:Prompt injection]]

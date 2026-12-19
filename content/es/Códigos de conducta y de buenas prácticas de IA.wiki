@@ -20,8 +20,8 @@ Mantener un registro por compromiso: documento y versión, sistemas incluidos, r
 * [[IA Responsable]]
 * [[TI Responsable]]
 
-[[Category:Inteligencia artificial]]
-[[Category:Normativa]]
+[[Categoría:Inteligencia artificial]]
+[[Categoría:Normativa]]
 [[de:Verhaltenskodizes und Praxisleitfäden für KI]]
 [[fr:Codes de conduite et de bonnes pratiques IA]]
 [[en:AI codes of conduct and practice]]

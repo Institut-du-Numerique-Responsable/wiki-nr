@@ -1,0 +1,32 @@
+De '''5R van de digitale wereld''' zijn vijf acties om de voetafdruk van apparatuur en software te verkleinen, gerangschikt naar prioriteit: '''r'''efuse (weigeren), '''r'''educe (verminderen), '''r'''epair (repareren), '''r'''euse (hergebruiken), '''r'''ecycle (recyclen). [[Duurzame IT|Duurzame IT]] past hier de 5R-regel van de zero-waste-beweging aan (refuse, reduce, reuse, recycle, rot: weigeren, verminderen, hergebruiken, recyclen, teruggeven aan de aarde): “repareren” vervangt “teruggeven aan de aarde”, dat niet van toepassing is op elektronische apparatuur.<ref>[https://fr.wikipedia.org/wiki/R%C3%A8gle_des_5_R Wikipédia, “Règle des 5 R” (in het Frans), voor de oorspronkelijke regel].</ref>
+
+== De 5R van de digitale wereld ==
+
+De volgorde telt: een actie komt pas in beeld als de vorige is uitgeput.
+
+; '''R'''efuse (weigeren)
+: Analyseer de behoefte aan hardware of software vóór elke investering. Een inventaris van het bestaande brengt vaak een oplossing aan het licht die al aanwezig is.
+; '''R'''educe (verminderen)
+: Vergelijk de investering met het verwachte voordeel. Beperk de opties en de geïnstalleerde toepassingen, vooral als het gebruik occasioneel blijft.
+; '''R'''epair (repareren)
+: Ga vóór een aankoop na of de bestaande apparatuur te repareren of te upgraden is. Neem bij de aankoop repareerbaarheid, uitbreidbaarheid en duurzaamheid op in de criteria, bijvoorbeeld met de repareerbaarheidsindex.
+; '''R'''euse (hergebruiken)
+: Overweeg lenen, huren en refurbished apparatuur vóór nieuwe apparatuur. Schenk apparatuur weg die niet meer dient: hergebruik voedt de circulaire economie, onder meer via de ondernemingen van de sociale en solidaire economie die actief zijn in de digitale sector.
+; '''R'''ecycle (recyclen)
+: Vertrouw afgedankte apparatuur toe aan de AEEA-keten (afgedankte elektrische en elektronische apparatuur). Recycling komt als laatste: het wint maar een deel van de materialen terug.
+
+== Zie ook ==
+
+=== Externe links ===
+
+* Inria: [https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie2/FichesConcept/FC2.4.1-Les5R.html “Les 5R du numérique” (in het Frans)]
+* INR, juni 2020: [https://institutnr.org/votre-prochain-pc-sera-assurement-un-pc-reconditionne “Votre prochain PC sera assurément un PC reconditionné” (in het Frans)], S. Le Brusq, OM Conseil
+* INR, maart 2021: [https://institutnr.org/vos-vieux-mobiles-ont-encore-des-ressources “Donner c’est aider ! Vos vieux mobiles ont encore tellement de ressources” (in het Frans)], L. Hurault
+
+== Referenties ==
+<references />
+
+[[fr:5R]]
+[[en:5R]]
+[[es:5R]]
+[[de:5R]]

@@ -1,0 +1,53 @@
+Der '''GR491''' ist der Referenzleitfaden für die verantwortungsvolle Gestaltung digitaler Dienste (''Guide de Référence de Conception Responsable de Services Numériques''), den das [[Institut für nachhaltige IT|Institut für nachhaltige IT]] (INR, Institut du Numérique Responsable) herausgibt. Er bündelt die Empfehlungen, mit denen sich ein digitaler Dienst sparsamer, barrierefreier und rücksichtsvoller gegenüber Mensch und Umwelt gestalten lässt.
+
+== Definition ==
+
+Der GR491 ist ein freies und kollaboratives Werkzeug. Er beschränkt sich nicht auf das ökologische [[Ökodesign|Ökodesign]]: Er bezieht auch die sozialen und ethischen Dimensionen der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]] ein, insbesondere die [[Digitale Barrierefreiheit|Barrierefreiheit]], den Schutz personenbezogener Daten und den Kampf gegen [[Dark Pattern|irreführende Benutzeroberflächen]].
+
+Sein Name geht auf die Zahl der Empfehlungen zurück, die seine erste Fassung enthielt.
+
+== Aufbau ==
+
+Der Leitfaden gliedert sich in '''8 Familien''', die dem Lebenszyklus eines digitalen Dienstes folgen:
+
+# Strategie
+# Spezifikationen
+# UX/UI
+# Inhalte
+# Architektur
+# Frontend
+# Backend
+# Hosting
+
+Er enthält '''61 Empfehlungen''', die in '''516 konkrete Kriterien''' aufgeteilt sind. Jedes Kriterium gibt an, was zu prüfen ist und wie es umgesetzt wird.
+
+== Lizenz und Zugang ==
+
+Der GR491 steht unter der '''Licence Ouverte v2.0''' (Etalab). Sie erlaubt, ihn weiterzuverwenden, zu verbreiten und anzupassen. Er ist online einsehbar und wird kollaborativ ergänzt.
+
+== Unterschied zum RGESN ==
+
+Das [[RGESN]] ist ein öffentliches Referenzsystem, das aus der loi REEN (französisches Gesetz zur Verringerung des ökologischen Fußabdrucks der Digitaltechnik) hervorgegangen ist und sich auf 78 Ökodesign-Kriterien konzentriert. Der GR491 ist ein umfassenderer Leitfaden eines Vereins. Sein Geltungsbereich geht über die Umwelt hinaus und umfasst alle Herausforderungen der verantwortungsvollen Digitalisierung.
+
+Das [[RGESN]] dient als regulatorisches Bewertungsraster; der GR491 liefert die operativen Einzelheiten der durchzuführenden Maßnahmen.
+
+== Siehe auch ==
+
+* [[RGESN]]
+* [[Ökodesign]]
+* [[ISO/IEC TS 20125]]
+* [[Institut für nachhaltige IT|Institut für nachhaltige IT]]
+* [[Verantwortungsvolle Digitalisierung|Verantwortungsvolle Digitalisierung]]
+* [[Label für verantwortungsvolle Digitalisierung|Label für verantwortungsvolle Digitalisierung]]
+* [[Digitale Barrierefreiheit|Digitale Barrierefreiheit]]
+
+=== Weblinks ===
+
+* [https://gr491.isit-europe.org/ GR491: Referenzleitfaden für die verantwortungsvolle Gestaltung digitaler Dienste, „Guide de Référence de Conception Responsable de Services Numériques“]
+* [https://institutnr.org/ Institut für nachhaltige IT, „Institut du Numérique Responsable“] (auf Französisch)
+
+[[Kategorie:Referenzrahmen und Methoden]]
+[[fr:GR491]]
+[[en:GR491]]
+[[es:GR491]]
+[[nl:GR491]]

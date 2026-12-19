@@ -25,5 +25,6 @@ El índice de durabilidad sucede al índice de reparabilidad e integra la fiabil
 * [[Obsolescencia Programada]] · [[Economía Circular]] · [[Reutilización]] · [[Reacondicionamiento]] · [[Fin de Vida]]
 
 [[Categoría:Normativa]]
+[[Categoría:Ciclo de vida de los equipos]]
 
 [[fr:Indice_de_réparabilité]]

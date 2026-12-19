@@ -1,0 +1,6 @@
+Artikel über die Sicherheit von Informationssystemen und ihren Bezug zur [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]].
+
+[[fr:Catégorie:Sécurité]]
+[[en:Category:Security]]
+[[es:Categoría:Seguridad]]
+[[nl:Categorie:Beveiliging]]

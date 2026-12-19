@@ -87,6 +87,8 @@ Definitions, frameworks and methods for [[Ecodesign|ecodesign]], [[Digital sobri
 
 </div>
 
+All categories: [[:Category:Concepts|Concepts]] · [[:Category:Artificial intelligence|Artificial intelligence]] · [[:Category:Frameworks and methods|Frameworks and methods]] · [[:Category:Regulation|Regulation]] · [[:Category:Security|Security]] · [[:Category:Accessibility|Accessibility]] · [[:Category:Equipment life cycle|Equipment life cycle]] · [[:Category:Labels and certifications|Labels and certifications]] · [[:Category:Organisations|Organisations]]
+
 == Alphabetical index ==
 
 <div class="nr-alpha">

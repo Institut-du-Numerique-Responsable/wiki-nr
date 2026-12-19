@@ -1,0 +1,6 @@
+Articles on the life cycle of digital equipment, from [[Manufacturing|manufacturing]] to [[End of life|end of life]].
+
+[[fr:Catégorie:Cycle de vie des équipements]]
+[[es:Categoría:Ciclo de vida de los equipos]]
+[[de:Kategorie:Lebenszyklus der Geräte]]
+[[nl:Categorie:Levenscyclus van apparatuur]]

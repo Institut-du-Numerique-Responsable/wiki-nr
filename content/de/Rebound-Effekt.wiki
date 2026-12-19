@@ -26,6 +26,7 @@ Genau hier trennen sich Effizienz und [[Digitale Suffizienz|Suffizienz]]. Die er
 
 * [[Digitale Suffizienz]] · [[Verantwortungsvolle Digitalisierung]] · [[Ökodesign]] · [[Kreislaufwirtschaft]]
 
+[[Kategorie:Konzepte]]
 [[fr:Effet_Rebond]]
 [[en:Rebound_effect]]
 [[es:Efecto_Rebote]]

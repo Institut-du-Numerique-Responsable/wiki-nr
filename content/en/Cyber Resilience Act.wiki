@@ -21,5 +21,6 @@ Before purchasing industrial gateways, involve operations, security and procurem
 * [[NIS2]]
 
 [[Category:Regulation]]
+[[Category:Security]]
 [[fr:Cyber Resilience Act]]
 [[es:Cyber Resilience Act]]

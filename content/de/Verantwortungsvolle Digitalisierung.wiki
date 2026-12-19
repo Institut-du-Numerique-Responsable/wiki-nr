@@ -38,6 +38,7 @@ Effizienzgewinne senken nicht zwangsläufig die Gesamtwirkung. Der [[Rebound-Eff
 
 * [[Digitale Suffizienz]] · [[Digitale Souveränität]] · [[Charta für verantwortungsvolle Digitalisierung]] · [[Verantwortungsvolle KI]] · [[RGESN]] · [[WeNR]]
 
+[[Kategorie:Konzepte]]
 [[fr:Numérique_Responsable]]
 [[en:Sustainable_IT]]
 [[es:TI_Responsable]]

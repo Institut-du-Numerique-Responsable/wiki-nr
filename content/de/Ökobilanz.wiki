@@ -32,6 +32,7 @@ Eine Ökobilanz hängt von der Qualität der Sachbilanzdaten ab, die für elektr
 
 * [[CO₂-Fußabdruck]] · [[Ökodesign]] · [[Herstellung]] · [[Lebensende]] · [[Verantwortungsvolle Digitalisierung]]
 
+[[Kategorie:Referenzrahmen und Methoden]]
 [[fr:Analyse_du_Cycle_de_Vie]]
 [[en:Life_cycle_assessment]]
 [[es:Análisis_del_Ciclo_de_Vida]]

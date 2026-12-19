@@ -1,1 +1,6 @@
 Cross-cutting notions of [[Sustainable IT|sustainable IT]]: concepts, effects and principles.
+
+[[fr:Catégorie:Concepts]]
+[[es:Categoría:Conceptos]]
+[[de:Kategorie:Konzepte]]
+[[nl:Categorie:Concepten]]

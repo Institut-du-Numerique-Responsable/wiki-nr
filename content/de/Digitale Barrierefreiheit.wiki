@@ -22,5 +22,6 @@ Eine Erklärung ersetzt weder Tests noch die Bearbeitung gemeldeter Probleme. Do
 * [[Verantwortungsvolle KI]]
 * [[RGESN]]
 
+[[Kategorie:Barrierefreiheit]]
 [[fr:Accessibilité_Numérique]]
 [[en:Digital_accessibility]]

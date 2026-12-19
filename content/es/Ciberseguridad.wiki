@@ -36,7 +36,7 @@ Conviene complementar el taller de 2022 con referencias posteriores. El [[RGESN]
 == Referencias ==
 <references />
 
-[[Categoría:Conceptos]]
+[[Categoría:Seguridad]]
 [[fr:Cybersécurité]]
 [[en:Cybersecurity]]
 [[de:Cybersicherheit]]

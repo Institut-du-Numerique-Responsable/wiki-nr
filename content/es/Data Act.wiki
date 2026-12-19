@@ -20,6 +20,6 @@ Documentar el escenario de salida, sus costes y recursos facilita la comparació
 * [[TI Responsable]]
 * [[AI Act]]
 
-[[Category:Normativa]]
+[[Categoría:Normativa]]
 [[fr:Data Act]]
 [[en:Data Act]]

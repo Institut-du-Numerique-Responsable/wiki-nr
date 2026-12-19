@@ -1,0 +1,101 @@
+Het '''Instituut voor Duurzame IT''' ('''INR''', Institut du Numérique Responsable) is een Franse vereniging die een digitale wereld promoot die het milieu respecteert en die inclusief en ethisch is. Het publiceert referentiekaders, gidsen, meetinstrumenten en opleidingen in vrije toegang.
+
+== Voorstelling ==
+Het INR is een vereniging naar Frans recht (association loi 1901) met als doel de plaats te zijn voor reflectie, opleiding, onderzoek en innovatie op het gebied van duurzame IT.
+
+Het INR is een think-and-do-tank. Het komt voort uit het werk en de samenwerkingen van de Club Green IT (2014 - 2018) en kreeg zijn huidige vorm in 2018. Het instituut verenigt bedrijven en organisaties die er ervaringen delen en promoten voor een digitale wereld die het milieu respecteert en die inclusief, solidair, ethisch en regeneratief is.
+
+== Opdrachten ==
+
+* De beste praktijken van duurzame IT (NR, Numérique Responsable) promoten.
+* De spelers helpen de waarden van NR te begrijpen en zich eigen te maken.
+* De bestaande of toekomstige wetenschappelijke, technologische, logistieke, methodologische en sociale middelen ontwikkelen.
+* Uitwisselingen bevorderen.
+* De ervaringen en de expertise van wie bijdraagt inventariseren en erover communiceren.
+* Facilitator zijn om spelers rond NR-projecten of -initiatieven te verenigen.
+
+== Waarden ==
+Het INR ontwikkelt, in het belang van iedereen, een nauwe interdisciplinaire samenwerking tussen spelers uit het maatschappelijk middenveld en de sociale en solidaire economie, docenten, onderzoekers en spelers uit de publieke sector, de private sector en het verenigingsleven. Die samenwerking dient om op de uitdagingen en de waarden van duurzame IT te anticiperen en ze zich eigen te maken.
+
+De 3P leiden altijd zijn actie: People, Planet, (Profit) Prosperity. Deze triple bottom line herinnert eraan dat organisaties zichzelf zo moeten denken en opbouwen dat ze economisch levensvatbaar zijn, maar ook rekening houden met de sociale uitdagingen en de klimaaturgentie.
+
+Duurzame IT is volgens het INR IT die oplossingen en innovaties kan bieden die houdbaar zijn voor de planeet, ethisch en inclusief, dat wil zeggen die zoveel mogelijk mensen respecteren en insluiten.
+
+== De engagementen ==
+
+* Spelers zijn van de ecologische en maatschappelijke transitie van de digitale wereld.
+* De ethische en inclusieve waarden van duurzame IT bepalen en zoveel mogelijk spelers ertoe brengen ze toe te passen.
+* De IT-professionals opleiden in de goede praktijken van duurzame IT.
+* De gemeenschap van het INR in staat stellen haar competenties te versterken rond duurzame en innovatieve waarden, met de wil om samen te werken.
+* Transparant zijn over de werking van het INR en een model ontwikkelen dat steunt op een collectief, dat wil zeggen een gemeenschap van personen ten dienste van een algemeen belang.
+* Transparant zijn over de onderzoeksresultaten en de uitgevoerde studies en ze zo breed mogelijk verspreiden.
+
+== De instrumenten die het INR aanbiedt ==
+
+=== Handvest Duurzame IT (Charte Numérique Responsable) ===
+Een [https://institutnr.org/charte-numerique-responsable handvest duurzame IT] is een tekst die de digitale engagementen samenvat van de ondertekenaar, of dat nu een bedrijf, een vereniging, een micro-, kleine of middelgrote onderneming of een publieke speler is. Het handvest duurzame IT zet de organisatie ertoe aan zichzelf te evalueren en zich voortdurend te proberen te verbeteren. Met een handvest duurzame IT kan de organisatie over haar kwaliteitsaanpak communiceren. Zo kan ze haar klanten bereiken, maar ook haar leveranciers en medewerkers.
+
+=== Aanbevelingen ===
+
+==== [https://institutnr.org/referentiel-general-ecoconception-de-services-numeriques Référentiel Général d’Écoconception de Services Numériques (algemeen referentiekader voor ecodesign van digitale diensten)] ====
+Dit referentiekader komt tot stand in het kader van de interministeriële missie “Green Tech”. De Direction interministérielle du numérique ([https://www.numerique.gouv.fr/dinum/ DINUM], de Franse interministeriële directie voor digitale zaken) en het Franse ministerie van Ecologische Transitie sturen het samen aan, samen met ADEME en het INR. De doelstellingen zijn het verbruik van IT- en energiebronnen te verminderen en de bijdrage aan de veroudering van apparatuur te beperken, of het nu gaat om apparatuur van gebruikers of om netwerk- of serverapparatuur. Dit referentiekader, de [https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/ RGESN], komt voort uit een zeefwerk op de Guide de Référence de Conception Responsable de Services Numériques ([[GR491]]), onder leiding van het INR. De aanbevelingen die behouden en in criteria omgezet zijn, zijn de prioritaire en de meest generieke. Dit referentiekader bevat criteria die allemaal verifieerbaar, generiek en tijdloos zijn. Het doel is een conformiteitsaudit van de digitale dienst te kunnen uitvoeren (zelfaudit of onafhankelijke externe audit).
+
+==== [https://institutnr.org/guide-bonnes-pratiques-nr Guide des Bonnes Pratiques Numérique Responsable (gids met goede praktijken voor duurzame IT)] ====
+De Direction interministérielle du numérique geeft de gids met goede praktijken voor duurzame IT uit, in samenwerking met het [[Instituut voor Duurzame IT|INR]]. De gids steunt op werk van de Club Green IT uit 2021. Hij beantwoordt aan een behoefte van organisaties aan een instrument dat hen begeleidt bij de uitvoering van hun aanpak en hun actieplan voor een meer verantwoorde digitale wereld. Hij richt zich tot organisaties van elke omvang en elk type. Het doel is enerzijds de verschillende spelers bewust te maken van de impact van bepaalde praktijken in organisaties, en anderzijds voorbeelden te delen van goede praktijken voor duurzame IT die kunnen bijdragen aan de vermindering van de milieuvoetafdruk van de digitale wereld.
+
+==== [https://institutnr.org/guide-de-reference-de-conception-responsable Guide de Référence de Conception Responsable de Services Numériques (referentiegids voor verantwoord ontwerp van digitale diensten)] ====
+Deze gids van het INR biedt een kader aan alle organisaties die zich voor het onderwerp willen engageren en willen handelen voor een meer verantwoorde digitale wereld, op basis van het drieluik 3P:
+
+* '''People''': de sociale kloof verkleinen en de levensomstandigheden verbeteren dankzij digitale technologie
+* '''Planet''': de milieuvoetafdruk van de digitale wereld verkleinen
+* '''Prosperity''': digitale technologie is een hefboom voor groei en moet een kans zijn voor iedereen
+
+De gids telt 61 aanbevelingen en 516 criteria, verdeeld over 8 families.<ref>[https://gr491.isit-europe.org/ GR491, startpagina (in het Frans), geraadpleegd op 19 december 2026].</ref> De naam, [[GR491]], komt van het aantal aanbevelingen dat de eerste versie telde. Dit instrument beantwoordt aan de uitdagingen van de digitale wereld. Het moet elke speler in een project in staat stellen in een traject van continue verbetering te stappen, zichzelf te evalueren en concrete aanbevelingen uit te voeren in alle ontwerpfasen van een digitale dienst.
+
+==== [https://institutnr.org/guide-pratique-achats-numerique-responsabl Guide pratique pour des Achats Numérique Responsable (praktische gids voor duurzame IT-aankopen)] ====
+De fabricage van apparatuur concentreert de belangrijkste bronnen van milieu- en sociale impact. Het is dus essentieel om het onderwerp digitale aankopen op te pakken en die aankopen verantwoorder te maken.
+
+Het [[Instituut voor Duurzame IT|INR]] ligt aan de basis van de [https://institutnr.org/guide-pratique-achats-numerique-responsabl Guide pratique pour des Achats Numériques Responsables (GANR)] en ondertekent hem mee. Deze gids is het eerste resultaat van de interministeriële missie Green Tech (programma Tech.Gouv), aangestuurd door de DINUM en het Franse ministerie van Ecologische Transitie. Hij staat in de routekaart van de Franse regering “Numérique et Environnement”.
+
+Deze gids bundelt praktische fiches over verantwoord aankopen. Daarmee maak je je middelen eigen om zelf de verandering te dragen. Hij richt zich in de eerste plaats tot de aankopers van digitale goederen en diensten van de Franse staat, maar ook tot elke ambtenaar, aankoper uit de private sector of burger.
+
+=== Metingen ===
+
+==== [https://sustainableit-tools.isit-europe.org De gereedschapskist van het INR] ====
+De gereedschapskist inventariseert NR-instrumenten, zowel voor gebruikers als voor makers van digitale diensten en producten.
+
+==== [https://wenr.isit-europe.org/fr/wenr-mesure-empreinte-si/ WeNR] - Instrument om de voetafdruk van het informatiesysteem te meten. ====
+Met WeNR berekenen organisaties de milieuvoetafdruk van hun informatiesysteem (IS) op basis van een open databank van impactfactoren. De belangrijkste bronnen daarvan zijn:
+
+* het kenniscentrum voor broeikasgasbalansen van ADEME;
+* het programma ENERGY STAR voor de gegevens over de gebruiksfase;
+* gegevens van fabrikanten over de broeikasgasemissies van hun apparatuur, met name voor het deel dat met de fabricage samenhangt.
+
+=== MOOC's en opleidingen van het INR ===
+
+==== MOOC voor bewustmaking ====
+De [https://www.academie-nr.org/sensibilisation/#/ MOOC Sensibilisation Numérique Responsable] is een kort opleidingsprogramma voor een eerste kennismaking met duurzame IT, bestemd voor iedereen.
+
+==== Volledige MOOC NR ====
+De [https://www.academie-nr.org/#mooc-nr volledige MOOC NR] bestaat uit 4 uur en 30 minuten aan video's, teksten en interactieve inhoud. Hij biedt theoretische kennis om de grondbeginselen van de aanpak voor duurzame IT te beheersen. Ondanks alles wat digitale technologie brengt, vervangt ze niet de menselijke uitwisselingen en de concrete praktijksituaties van de klassikale opleiding. Die opleiding levert ook praktische vaardigheden op.
+
+== Zie ook ==
+
+=== Externe links ===
+* Wikipédia - [https://fr.wikipedia.org/wiki/Institut_du_num%C3%A9rique_responsable “Institut du Numérique Responsable” (in het Frans)]
+* [https://institutnr-ch.org Institut du Numérique Responsable (CH)]
+* [https://institutnr.org Institut du Numérique Responsable (FR)]
+* [https://isit-be.org/fr/bienvenue-a-linstitut-du-numerique-belge Institut du Numérique Responsable (BE)]
+* [https://www.academie-nr.org/sensibilisation/#/ MOOC voor bewustmaking rond NR]
+* [https://www.academie-nr.org/#mooc-nr Volledige MOOC NR]
+* [https://institutnr.org/charte-numerique-responsable Handvest Duurzame IT (Charte Numérique Responsable)]
+* [https://wenr.isit-europe.org WeNR - Instrument om de voetafdruk van het informatiesysteem te meten]
+* [https://institutnr.org/guide-bonnes-pratiques-nr Gids met goede praktijken voor duurzame IT (“Guide des bonnes pratiques numérique responsable”)]
+== Referenties ==
+<references />
+
+[[Categorie:Organisaties]]
+[[fr:Institut du Numérique Responsable]]
+[[en:Institute for Sustainable IT]]
+[[es:Instituto de TI Responsable]]
+[[de:Institut für nachhaltige IT]]

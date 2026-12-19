@@ -22,6 +22,7 @@ Bei der Beschaffung sollte sie Daten zu Energie, Wasser, Auslastung und Lebensda
 == Praktischer Ansatz ==
 Vor einer Konsolidierung prüft das Team Lastprofile, Abhängigkeiten und Wiederherstellung. Nach der Änderung vergleicht es Verbrauch und Servicequalität bei ähnlicher Nutzung. Notwendige Reserven für [[Cybersicherheit]] und Kontinuität bleiben Teil der Planung. [[Digitale Suffizienz]] hilft zu klären, welche Dienste und Leistungsniveaus überhaupt gebraucht werden.
 
+[[Kategorie:Konzepte]]
 [[fr:DataCenter]]
 [[en:Data_centre]]
 [[es:Centro_de_Datos]]

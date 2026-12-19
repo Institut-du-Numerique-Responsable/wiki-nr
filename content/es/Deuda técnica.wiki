@@ -15,6 +15,6 @@ Registrar cada elemento de deuda, sus consecuencias, la solución propuesta y un
 * [[Sobriedad Digital]]
 * [[TI Responsable]]
 
-[[Category:Conceptos]]
+[[Categoría:Conceptos]]
 [[fr:Dette technique]]
 [[en:Technical debt]]

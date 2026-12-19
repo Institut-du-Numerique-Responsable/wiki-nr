@@ -1,0 +1,87 @@
+El '''sello TI Responsable''' (''label Numérique Responsable'', '''sello NR''') distingue a las organizaciones que reducen el impacto de su actividad digital. Un organismo tercero independiente lo concede tras una auditoría, por dos o tres años según el nivel.
+
+== Definición ==
+El sello [[TI Responsable|NR]] permite identificar y reunir a todas las organizaciones que se comprometen a reducir el impacto de lo digital. Lo digital no es una industria inmaterial. Por eso las organizaciones deben aplicar estrategias que permitan hacer evolucionar las políticas de compras, alargar la vida útil de los equipos o adoptar un enfoque de diseño responsable de los [[Servicio digital|servicios digitales]]. El sello NR se diseñó para ser accesible a todo tipo de organizaciones (empresas, asociaciones, administraciones, entidades locales…), sea cual sea su tamaño y su sector de actividad. El sello [[TI Responsable|NR]] garantiza la credibilidad del enfoque de [[TI Responsable|TI responsable]].
+
+== Historia de los sellos ENR y NR ==
+
+=== Hasta 2021 existían 2 sellos ===
+En 2012, France IT lanzó el sello «Entreprise Numérique Responsable» (ENR, empresa de TI responsable), dedicado a las empresas del sector.
+
+En 2019, el Instituto de TI Responsable (INR, ''Institut du Numérique Responsable'') propone el sello TI Responsable, gestionado por la Agence LUCIE. Su objetivo es poner en valor y reunir a todas las organizaciones que se comprometen a reducir el impacto de lo digital.
+
+=== Después de 2021 los actores se unen en torno a un objetivo común y a un mismo sello ===
+Para facilitar la legibilidad del compromiso de TI responsable en Francia, los sellos Numérique Responsable y Entreprises Numérique Responsable se acercan en 2021. Esta colaboración da origen a un único sello TI Responsable.
+
+== Un único sello NR y un nuevo referencial ==
+Un único sello NR y un nuevo referencial que se adaptan a todas las organizaciones, en particular a las ESN (''Entreprises de services du numérique'', empresas de servicios digitales) y a las entidades locales.
+
+=== Las novedades del sello TI Responsable ===
+El sello NR propone ahora 2 niveles de compromiso, con la introducción de un nivel 1, más accesible técnica y económicamente, en particular para las microempresas y las pymes.
+
+Con esta nueva versión, los candidatos al sello obtienen ahora una puntuación sobre 1000 de su enfoque de TI responsable: para obtener el sello de nivel 1 hace falta una nota mínima de 300/1000, y para el nivel 2, un mínimo de 500/1000. El nivel 1, que propone un enfoque y un nivel de control más accesibles, ofrece una duración del sello de 2 años. Esta duración es de 3 años para el nivel 2.
+
+El sello se dirige a todas las organizaciones (empresas, asociaciones, escuelas…), sea cual sea su tamaño y su sector de actividad. Ahora integra plenamente los retos digitales de las ESN y de las entidades locales.
+
+=== La evolución del referencial TI Responsable ===
+Los expertos del INR construyeron el referencial TI Responsable (''référentiel Numérique Responsable'') en 2019. Este referencial da un marco a todas las organizaciones que quieren comprometerse con el tema.
+
+En 2021, los expertos NR, miembros del INR, y socios del Cluster France IT trabajaron juntos para rehacer este referencial, hacerlo evolucionar y estructurarlo en torno a 4 ejes que constituyen el tronco común:
+
+* Estrategia y gobernanza
+* Apoyo a la estrategia NR
+* Ciclo de vida de los servicios digitales
+* Ampliar el enfoque NR
+
+=== Una solución más adaptada a las ESN y a las entidades locales ===
+El sello integra ahora mejor los principios de acción de las ESN y de las entidades locales. Dos grupos de trabajo contribuyeron a adaptar el referencial a estos dos sectores. Así se elaboraron 2 ejes específicos: un eje «Palancas externas de las entidades locales» para las entidades locales y un eje «Productos y servicios de las ESN» para las ESN.
+
+== Estructura del referencial ==
+
+El tronco común se organiza en '''4 ejes''' que se desglosan en '''14 principios de acción''':
+
+; Estrategia y gobernanza
+: principios de acción 1 a 3
+; Apoyo a la estrategia NR
+: principios de acción 4 a 7
+; Ciclo de vida de los servicios digitales
+: principios de acción 8 a 12
+; Ampliar el enfoque NR
+: principios de acción 13 y 14
+
+Cada principio de acción se descompone en exigencias técnicas de aplicación, que constituyen el nivel de evaluación concreto durante la auditoría.
+
+El [[Instituto de TI Responsable]] construyó el referencial en colaboración con el Ministerio de la Transición Ecológica francés, la ADEME (agencia francesa de la transición ecológica) y WWF.
+
+== Proceso de obtención del sello ==
+
+El proceso se desarrolla en cinco etapas, comunes a los dos niveles:
+
+# adhesión a la comunidad;
+# validación de los conocimientos, mediante un itinerario de formación (véase Academia NR);
+# autoevaluación de la organización;
+# auditoría por un organismo tercero independiente;
+# elaboración de un plan de acción.
+
+El nivel 2 añade una formación presencial de tres días y una evaluación de seguimiento dieciocho meses después de la obtención del sello.
+
+=== Actores del proceso ===
+
+* '''Operador''': la Agence LUCIE gestiona el proceso de obtención del sello.
+* '''Auditores''': SGS, Baker Tilly STREGO o Bureau Veritas Certification realizan las auditorías.
+* '''Concesión''': un comité de expertos independientes, administrado por el [[Instituto de TI Responsable]], decide la concesión del sello.
+
+Este recurso a una evaluación por un tercero independiente distingue el sello de un simple compromiso declarativo como la [[Carta de TI Responsable]].
+
+== Véase también ==
+
+* INR - [https://institutnr.org/label-numerique-responsable «Label numérique responsable» (en francés)]
+* Expertos del sello NR: https://label-nr.fr/trouver-votre-consultant-nr/
+* Label NR - [https://label-nr.fr/referentiel-numerique-responsable/ «Le référentiel Numérique Responsable» (en francés)]
+
+[[Categoría:Sellos y certificaciones]]
+
+[[fr:Label NR]]
+[[en:Sustainable IT Label]]
+[[de:Label für verantwortungsvolle Digitalisierung]]
+[[nl:Label Duurzame IT]]

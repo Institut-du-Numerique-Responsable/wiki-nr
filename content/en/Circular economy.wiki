@@ -21,6 +21,7 @@ Glued assemblies, soldered components and limited spare part availability restri
 * [[End of life]] · [[Manufacturing]] · [[Sustainable IT]] · [[Digital sobriety]]
 
 [[Category:Concepts]]
+[[Category:Equipment life cycle]]
 [[de:Kreislaufwirtschaft]]
 [[es:Economía Circular]]
 [[fr:Economie Circulaire]]

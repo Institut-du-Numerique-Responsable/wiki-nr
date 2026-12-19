@@ -1,0 +1,102 @@
+The '''Institute for Sustainable IT''' ('''INR''', Institut du Numérique Responsable) is a French association that promotes digital technology that is respectful of the environment, inclusive and ethical. It publishes frameworks, guides, measurement tools and training courses, all freely accessible.
+
+== Overview ==
+The INR is an association under the French law of 1901 (association loi 1901) whose aim is to be the place for reflection, training, research and innovation in the field of sustainable IT.
+
+The INR is a think and do tank. It grew out of the work and collaborations of the Club Green IT (2014 - 2018) and took its current form in 2018. The institute brings together companies and organisations that share and promote experiences there for digital technology that is respectful of the environment, inclusive, solidarity-based, ethical and regenerative.
+
+== Missions ==
+
+* Promote the best practices of sustainable IT (NR, for Numérique Responsable).
+* Help stakeholders understand and adopt the values of NR.
+* Develop existing or future scientific, technological, logistical, methodological and social means.
+* Encourage exchanges.
+* Record and communicate the experiences and expertise of those who contribute.
+* Act as a facilitator to unite people around NR projects or initiatives.
+
+== Values ==
+In the interest of everyone, the INR develops close interdisciplinary cooperation between civil society players, the social and solidarity economy, teachers, researchers, and public, private and non-profit players, to anticipate and adopt the issues and values of sustainable IT.
+
+The 3Ps always guide its action: People, Planet, (Profit) Prosperity. This triple bottom line is a reminder that organisations must think and build themselves so as to be economically viable but also in line with social issues and the climate emergency.
+
+According to the INR, sustainable IT is digital technology able to offer solutions and innovations that are sustainable for the planet, ethical and inclusive, meaning that they respect and include as many people as possible.
+
+== Commitments ==
+
+* Be players in the ecological and societal transition of digital technology.
+* Define the ethical and inclusive values of sustainable IT and engage as many players as possible to apply them.
+* Train digital professionals in sustainable IT good practices.
+* Enable the INR Community to build skills on sustainable and innovative values in a spirit of collaboration.
+* Be transparent about how the INR operates and develop a model based on a collective, meaning a community of people serving the general interest.
+* Be transparent about the results of the research and studies carried out and share them with as many people as possible.
+
+== The tools offered by the INR ==
+
+=== Sustainable IT Charter ===
+A [https://institutnr.org/charte-numerique-responsable sustainable IT charter] is a text that summarises the digital commitments made by the signatory, whether a company, an association, a very small business or SME, or a public body. The sustainable IT charter pushes the organisation to assess itself and to try to improve continuously. Having a sustainable IT charter lets the organisation communicate on its quality approach. It can thus reach its customers but also its suppliers and employees.
+
+=== Recommendations ===
+
+==== [https://institutnr.org/referentiel-general-ecoconception-de-services-numeriques General Framework for the Ecodesign of Digital Services (Référentiel Général d’Écoconception de Services Numériques)] ====
+This framework is carried out as part of the interministerial "Green Tech" mission and co-led by the Direction interministérielle du numérique ([https://www.numerique.gouv.fr/dinum/ DINUM], the French interministerial digital directorate), the French Ministry for the Ecological Transition, and also ADEME (the French Agency for Ecological Transition) and the INR. The objectives are to reduce the consumption of IT and energy resources and the contribution to the obsolescence of equipment, whether user equipment or network or server equipment. This framework, the [https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/ RGESN], comes from a sifting of the Reference Guide for the Responsible Design of Digital Services ([[GR491]]), led by the INR. The recommendations kept and turned into criteria are the priority ones and the most generic possible. This framework contains criteria that are all verifiable, generic and timeless. The aim is to be able to carry out a compliance audit of the digital service (self-audit or independent external audit).
+
+==== [https://institutnr.org/guide-bonnes-pratiques-nr Sustainable IT Good Practice Guide (Guide des Bonnes Pratiques Numérique Responsable)] ====
+The Direction interministérielle du numérique publishes the sustainable IT good practice guide, in collaboration with the [[Institute for Sustainable IT|INR]]. It builds on work done by the Club Green IT in 2021. This guide meets a need of organisations for a tool to support them in implementing their approach and their action plan for more sustainable IT. It is aimed at organisations of any size and any type. The objective is, on the one hand, to raise the awareness of the various players about the impacts of certain practices found within organisations and, on the other hand, to share examples of sustainable IT good practices that can help reduce the environmental footprint of digital technology.
+
+==== [https://institutnr.org/guide-de-reference-de-conception-responsable Reference Guide for the Responsible Design of Digital Services (Guide de Référence de Conception Responsable de Services Numériques)] ====
+This guide, offered by the INR, gives a structure to all organisations that want to commit to the subject and act for more sustainable IT, based on the 3P triptych:
+
+* '''People''': Reduce the social divide and improve living conditions through digital technology
+* '''Planet''': Reduce the environmental footprint of digital technology
+* '''Prosperity''': Digital technology, as a lever for growth, must be an opportunity for everyone
+
+The guide has 61 recommendations and 516 criteria, spread across 8 families.<ref>[https://gr491.isit-europe.org/ GR491, home page, accessed 19 December 2026].</ref> Its name, [[GR491]], comes from the number of recommendations in its first version. This tool responds to the issues of digital technology and must let each player in a project enter a continuous improvement process, assess themselves and implement concrete recommendations throughout the design phases of a digital service.
+
+==== [https://institutnr.org/guide-pratique-achats-numerique-responsabl Practical Guide for Sustainable IT Purchasing (Guide pratique pour des Achats Numérique Responsable)] ====
+The manufacturing of equipment concentrates the main sources of environmental and social impacts. It is therefore essential to take up the subject of digital purchasing to make it more responsible.
+
+The [[Institute for Sustainable IT|INR]] initiated the [https://institutnr.org/guide-pratique-achats-numerique-responsabl Practical Guide for Sustainable IT Purchasing (GANR, Guide pratique pour des Achats Numériques Responsables)] and co-signs it. This guide is the first deliverable of the interministerial Green Tech mission (Tech.Gouv programme), led by DINUM and the French Ministry for the Ecological Transition. It is part of the government roadmap "Numérique et Environnement" (digital and environment).
+
+This guide gathers practical sheets on responsible purchasing, which let readers adopt resources to become players in change. It is aimed first at buyers of digital goods and services for the French State, but also at any public official, private-sector buyer or citizen.
+
+=== Measurement ===
+
+==== [https://sustainableit-tools.isit-europe.org The INR toolbox] ====
+The toolbox lists NR tools, whether intended for users or for the use of creators of digital services and products.
+
+==== [https://wenr.isit-europe.org/fr/wenr-mesure-empreinte-si/ WeNR] - Tool for measuring the footprint of the information system. ====
+WeNR lets organisations calculate the environmental footprint of their information system (IS) from an open database of impact factors whose main sources are:
+
+* the ADEME resource centre on GHG assessments;
+* the ENERGY STAR programme for data on the use phase;
+* data supplied by manufacturers on the GHG emissions of their equipment, in particular for the part linked to its manufacturing.
+
+=== MOOCs and training offered by the INR ===
+
+==== Awareness MOOC ====
+The [https://www.academie-nr.org/sensibilisation/#/ Sustainable IT Awareness MOOC, "MOOC Sensibilisation Numérique Responsable" (in French)] is a short training programme that gives a first approach to sustainable IT, intended for everyone.
+
+==== Full NR MOOC ====
+The [https://www.academie-nr.org/#mooc-nr full NR MOOC, "MOOC NR complet" (in French)] is made up of 4.5 hours of video content, texts and interactive content. It offers theoretical knowledge to master the fundamentals of the sustainable IT approach. Despite everything it brings, digital technology does not replace the human exchanges and concrete practical situations that in-person training covers, which also lets participants acquire practical skills.
+
+== See also ==
+
+=== External links ===
+* Wikipedia - [https://fr.wikipedia.org/wiki/Institut_du_num%C3%A9rique_responsable "Institut du Numérique Responsable" (in French)]
+* [https://institutnr-ch.org Institute for Sustainable IT (CH)]
+* [https://institutnr.org Institute for Sustainable IT (FR)]
+* [https://isit-be.org/fr/bienvenue-a-linstitut-du-numerique-belge Institute for Sustainable IT (BE)]
+* [https://www.academie-nr.org/sensibilisation/#/ NR Awareness MOOC]
+* [https://www.academie-nr.org/#mooc-nr Full NR MOOC]
+* [https://institutnr.org/charte-numerique-responsable Sustainable IT Charter]
+* [https://wenr.isit-europe.org WeNR - Tool for measuring the footprint of the information system]
+* [https://institutnr.org/guide-bonnes-pratiques-nr Sustainable IT good practice guide]
+
+== References ==
+<references />
+
+[[Category:Organisations]]
+[[fr:Institut du Numérique Responsable]]
+[[es:Instituto de TI Responsable]]
+[[de:Institut für nachhaltige IT]]
+[[nl:Instituut voor Duurzame IT]]

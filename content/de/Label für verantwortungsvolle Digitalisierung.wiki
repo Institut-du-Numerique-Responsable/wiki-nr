@@ -79,6 +79,7 @@ Diese Bewertung durch eine unabhängige dritte Partei unterscheidet das Label vo
 * Experten des Labels NR: https://label-nr.fr/trouver-votre-consultant-nr/
 * Label NR: [https://label-nr.fr/referentiel-numerique-responsable/ Das Referenzsystem für verantwortungsvolle Digitalisierung, „Le référentiel Numérique Responsable“] (auf Französisch)
 
+[[Kategorie:Labels und Zertifizierungen]]
 [[fr:Label NR]]
 [[en:Sustainable IT Label]]
 [[es:Sello TI Responsable]]

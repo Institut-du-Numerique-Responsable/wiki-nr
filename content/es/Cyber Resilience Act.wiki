@@ -21,6 +21,7 @@ Antes de comprar pasarelas industriales, reunir a explotación, seguridad y comp
 * [[NIS2]]
 * [[Economía Circular]]
 
-[[Category:Normativa]]
+[[Categoría:Normativa]]
+[[Categoría:Seguridad]]
 [[fr:Cyber Resilience Act]]
 [[en:Cyber Resilience Act]]

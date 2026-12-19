@@ -134,7 +134,7 @@ La carta se completa con la [[Carta de IA Responsable]], destinada a las organiz
 * [https://isit-ch.org/ ISIT-CH – Swiss Institute for Sustainable IT (Suiza)]
 * [https://isit-europe.org/ ISIT Europe – red europea de institutos]
 
-[[Categoría:Referenciales]]
+[[Categoría:Marcos de referencia y métodos]]
 
 [[de:Charta für verantwortungsvolle Digitalisierung]]
 [[en:Sustainable IT Charter]]

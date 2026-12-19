@@ -1,0 +1,102 @@
+Das '''Institut für nachhaltige IT''' ('''INR''', Institut du Numérique Responsable) ist ein französischer Verein, der eine umweltschonende, inklusive und ethische Digitalisierung fördert. Es veröffentlicht frei zugängliche Referenzsysteme, Leitfäden, Messwerkzeuge und Schulungen.
+
+== Vorstellung ==
+Das INR ist ein Verein nach dem französischen Vereinsgesetz von 1901 (association loi 1901), der ein Ort des Nachdenkens, der Ausbildung, der Forschung und der Innovation im Bereich der verantwortungsvollen Digitalisierung sein will.
+
+Das INR ist ein Think-and-Do-Tank. Es ist aus den Arbeiten und Kooperationen des Club Green IT (2014 bis 2018) hervorgegangen und besteht seit 2018 in seiner heutigen Form. Das Institut vereint Unternehmen und Organisationen, die dort Erfahrungen für eine umweltschonende, inklusive, solidarische, ethische und regenerative Digitalisierung teilen und fördern.
+
+== Aufgaben ==
+
+* Die besten Praktiken der verantwortungsvollen Digitalisierung (NR, Numérique Responsable) fördern.
+* Den Akteuren helfen, die Werte der NR zu verstehen und sich zu eigen zu machen.
+* Die bestehenden oder künftigen wissenschaftlichen, technologischen, logistischen, methodischen und sozialen Mittel entwickeln.
+* Den Austausch fördern.
+* Die Erfahrungen und das Fachwissen der Mitwirkenden erfassen und bekannt machen.
+* Als Vermittler Akteure um NR-Projekte oder NR-Initiativen zusammenbringen.
+
+== Werte ==
+Das INR entwickelt im Interesse aller eine enge interdisziplinäre Zusammenarbeit zwischen Akteuren der Zivilgesellschaft, der Sozial- und Solidarwirtschaft, Lehrenden, Forschenden sowie öffentlichen, privaten und gemeinnützigen Akteuren. Sie soll helfen, die Herausforderungen und Werte einer verantwortungsvollen Digitalisierung vorwegzunehmen und sich zu eigen zu machen.
+
+Sein Handeln folgt stets den 3P: People, Planet, (Profit) Prosperity. Diese Triple Bottom Line erinnert daran, dass Organisationen so gedacht und aufgebaut sein müssen, dass sie wirtschaftlich tragfähig sind, aber auch den sozialen Herausforderungen und der Dringlichkeit der Klimakrise Rechnung tragen.
+
+Eine verantwortungsvolle Digitalisierung kann nach Auffassung des INR Lösungen und Innovationen anbieten, die für den Planeten tragbar, ethisch und inklusiv sind, das heißt, die möglichst viele Menschen achten und einbeziehen.
+
+== Die Verpflichtungen ==
+
+* Akteure des ökologischen und gesellschaftlichen Wandels der Digitaltechnik sein.
+* Die ethischen und inklusiven Werte einer verantwortungsvollen Digitalisierung festlegen und möglichst viele Akteure dafür gewinnen, sie anzuwenden.
+* Die Fachleute der Digitalbranche in den guten Praktiken der verantwortungsvollen Digitalisierung ausbilden.
+* Der Gemeinschaft des INR ermöglichen, im Geist der Zusammenarbeit Kompetenzen zu nachhaltigen und innovativen Werten aufzubauen.
+* Die Arbeitsweise des INR transparent machen und ein Modell entwickeln, das auf einem Kollektiv beruht, das heißt auf einer Gemeinschaft von Menschen im Dienst des Gemeinwohls.
+* Die Ergebnisse der Forschungen und der durchgeführten Studien transparent machen und an möglichst viele Menschen verbreiten.
+
+== Die Werkzeuge des INR ==
+
+=== Charta für verantwortungsvolle Digitalisierung ===
+Eine [https://institutnr.org/charte-numerique-responsable Charta für verantwortungsvolle Digitalisierung, „charte numérique responsable“] (auf Französisch) ist ein Text, der die Verpflichtungen im Bereich der Digitaltechnik zusammenfasst, die der Unterzeichner eingeht, sei er ein Unternehmen, ein Verein, ein Kleinst-, kleines oder mittleres Unternehmen (TPE/PME) oder ein öffentlicher Akteur. Die Charta für verantwortungsvolle Digitalisierung hält die Organisation dazu an, sich zu bewerten und sich fortlaufend zu verbessern. Mit einer Charta für verantwortungsvolle Digitalisierung kann die Organisation über ihr Qualitätsvorgehen kommunizieren. So erreicht sie ihre Kunden, aber auch ihre Lieferanten und Mitarbeitenden.
+
+=== Empfehlungen ===
+
+==== [https://institutnr.org/referentiel-general-ecoconception-de-services-numeriques Allgemeines Referenzsystem für das Ökodesign digitaler Dienste, „Référentiel Général d’Écoconception de Services Numériques“] ====
+Dieses Referenzsystem entsteht im Rahmen der interministeriellen Mission „Green Tech“, die die interministerielle Direktion für Digitales ([https://www.numerique.gouv.fr/dinum/ DINUM]), das Ministerium für den ökologischen Wandel, aber auch die ADEME (französische Agentur für den ökologischen Wandel) und das INR gemeinsam steuern. Die Ziele sind, den Verbrauch von IT- und Energieressourcen und den Beitrag zur Obsoleszenz der Geräte zu verringern, seien es Endgeräte der Nutzer, Netzwerkgeräte oder Server. Dieses Referenzsystem, das [https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/ RGESN], ist aus einer Sichtung des Referenzleitfadens für die verantwortungsvolle Gestaltung digitaler Dienste („Guide de Référence de Conception Responsable de Services Numériques“, [[GR491]]) unter Leitung des INR hervorgegangen. Beibehalten und in Kriterien umgewandelt wurden die Empfehlungen, die vorrangig und möglichst allgemein sind. Dieses Referenzsystem enthält Kriterien, die alle überprüfbar, allgemein und zeitlos sind. Ziel ist, ein Konformitätsaudit des digitalen Dienstes durchführen zu können (Selbstaudit oder unabhängiges externes Audit).
+
+==== [https://institutnr.org/guide-bonnes-pratiques-nr Leitfaden der guten Praktiken für verantwortungsvolle Digitalisierung, „Guide des Bonnes Pratiques Numérique Responsable“] ====
+Die interministerielle Direktion für Digitales gibt den Leitfaden der guten Praktiken für verantwortungsvolle Digitalisierung in Zusammenarbeit mit dem [[Institut für nachhaltige IT|INR]] heraus. Er stützt sich auf eine Arbeit des Club Green IT aus dem Jahr 2021. Dieser Leitfaden entspricht dem Bedarf der Organisationen an einem Werkzeug, das sie bei der Umsetzung ihres Vorgehens und ihres Aktionsplans für eine verantwortungsvollere Digitalisierung begleitet. Er richtet sich an Organisationen jeder Größe und jeder Art. Ziel ist einerseits, die verschiedenen Akteure für die Auswirkungen bestimmter Praktiken in den Organisationen zu sensibilisieren, und andererseits, Beispiele guter Praktiken der verantwortungsvollen Digitalisierung zu teilen, die dazu beitragen können, den ökologischen Fußabdruck der Digitaltechnik zu verringern.
+
+==== [https://institutnr.org/guide-de-reference-de-conception-responsable Referenzleitfaden für die verantwortungsvolle Gestaltung digitaler Dienste, „Guide de Référence de Conception Responsable de Services Numériques“] ====
+Dieser Leitfaden des INR gibt allen Organisationen einen Rahmen, die sich bei diesem Thema engagieren und für eine verantwortungsvollere Digitalisierung handeln wollen. Er beruht auf dem Dreiklang der 3P:
+
+* '''People''': Die soziale Kluft verringern und die Lebensbedingungen mithilfe der Digitaltechnik verbessern
+* '''Planet''': Den ökologischen Fußabdruck der Digitaltechnik verringern
+* '''Prosperity''': Die Digitaltechnik als Wachstumshebel muss eine Chance für alle sein
+
+Der Leitfaden umfasst 61 Empfehlungen und 516 Kriterien, verteilt auf 8 Familien.<ref>[https://gr491.isit-europe.org/ GR491, Startseite, abgerufen am 19. Dezember 2026].</ref> Sein Name, [[GR491]], geht auf die Zahl der Empfehlungen zurück, die seine erste Fassung enthielt. Dieses Werkzeug antwortet auf die Herausforderungen der Digitaltechnik. Es soll jedem Akteur eines Projekts ermöglichen, in einen Prozess der fortlaufenden Verbesserung einzutreten, sich zu bewerten und in allen Gestaltungsphasen eines digitalen Dienstes konkrete Empfehlungen umzusetzen.
+
+==== [https://institutnr.org/guide-pratique-achats-numerique-responsabl Praxisleitfaden für verantwortungsvolle digitale Beschaffung, „Guide pratique pour des Achats Numérique Responsable“] ====
+Die Herstellung der Geräte bündelt die wichtigsten Quellen ökologischer und sozialer Auswirkungen. Es ist daher wesentlich, sich des Themas der digitalen Beschaffung anzunehmen, um sie verantwortungsvoller zu machen.
+
+Das [[Institut für nachhaltige IT|INR]] hat den [https://institutnr.org/guide-pratique-achats-numerique-responsabl Praxisleitfaden für verantwortungsvolle digitale Beschaffung, „Guide pratique pour des Achats Numériques Responsables“ (GANR)] angestoßen und zeichnet ihn mit. Dieser Leitfaden ist das erste Ergebnis der interministeriellen Mission Green Tech (Programm Tech.Gouv), die die DINUM und das Ministerium für den ökologischen Wandel steuern. Er ist Teil des Regierungsfahrplans „Numérique et Environnement“ (Digitaltechnik und Umwelt).
+
+Dieser Leitfaden enthält Praxisblätter für verantwortungsvolle Beschaffung. Mit ihnen kann man sich Ressourcen aneignen, um den Wandel mitzugestalten. Er richtet sich vorrangig an die Einkäufer digitaler Güter und Dienstleistungen des Staates, aber auch an alle öffentlichen Bediensteten, Einkäufer der Privatwirtschaft oder Bürger.
+
+=== Messung ===
+
+==== [https://sustainableit-tools.isit-europe.org Der Werkzeugkasten des INR] ====
+Der Werkzeugkasten führt eine Liste von NR-Werkzeugen auf, die sich an Nutzer oder an die Entwickler digitaler Dienste und Produkte richten.
+
+==== [https://wenr.isit-europe.org/fr/wenr-mesure-empreinte-si/ WeNR]: Werkzeug zur Messung des Fußabdrucks des Informationssystems ====
+Mit WeNR berechnen Organisationen den ökologischen Fußabdruck ihres Informationssystems (IS) anhand einer offenen Datenbank von Wirkungsfaktoren, deren wichtigste Quellen sind:
+
+* das Ressourcenzentrum für Treibhausgasbilanzen der ADEME;
+* das Programm ENERGY STAR für die Daten zur Nutzungsphase;
+* Daten der Hersteller zu den Treibhausgasemissionen ihrer Geräte, insbesondere für den Teil, der ihre Herstellung betrifft.
+
+=== MOOC und Schulungen des INR ===
+
+==== MOOC zur Sensibilisierung ====
+Der [https://www.academie-nr.org/sensibilisation/#/ MOOC zur Sensibilisierung für verantwortungsvolle Digitalisierung, „MOOC Sensibilisation Numérique Responsable“] (auf Französisch) ist ein kurzes Schulungsprogramm, das allen eine erste Annäherung an die verantwortungsvolle Digitalisierung ermöglicht.
+
+==== Vollständiger MOOC NR ====
+Der [https://www.academie-nr.org/#mooc-nr vollständige MOOC NR, „MOOC NR complet“] (auf Französisch) besteht aus 4 Stunden 30 Minuten Videoinhalten, Texten und interaktiven Inhalten. Er vermittelt theoretisches Wissen, um die Grundlagen des Ansatzes der verantwortungsvollen Digitalisierung zu beherrschen. Bei allem, was die Digitaltechnik bietet, ersetzt sie nicht den menschlichen Austausch und die konkreten Praxisübungen der Präsenzschulung, in der sich auch praktische Kompetenzen erwerben lassen.
+
+== Siehe auch ==
+
+=== Weblinks ===
+* Wikipédia: [https://fr.wikipedia.org/wiki/Institut_du_num%C3%A9rique_responsable „Institut du Numérique Responsable“] (auf Französisch)
+* [https://institutnr-ch.org Institut du Numérique Responsable (CH)]
+* [https://institutnr.org Institut du Numérique Responsable (FR)]
+* [https://isit-be.org/fr/bienvenue-a-linstitut-du-numerique-belge Institut du Numérique Responsable (BE)]
+* [https://www.academie-nr.org/sensibilisation/#/ MOOC zur Sensibilisierung für NR]
+* [https://www.academie-nr.org/#mooc-nr Vollständiger MOOC NR]
+* [https://institutnr.org/charte-numerique-responsable Charta für verantwortungsvolle Digitalisierung]
+* [https://wenr.isit-europe.org WeNR: Werkzeug zur Messung des Fußabdrucks des Informationssystems]
+* [https://institutnr.org/guide-bonnes-pratiques-nr Leitfaden der guten Praktiken für verantwortungsvolle Digitalisierung]
+
+== Einzelnachweise ==
+<references />
+
+[[Kategorie:Organisationen]]
+[[fr:Institut du Numérique Responsable]]
+[[en:Institute for Sustainable IT]]
+[[es:Instituto de TI Responsable]]
+[[nl:Instituut voor Duurzame IT]]
