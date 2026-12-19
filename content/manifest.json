@@ -301,10 +301,10 @@
     "title": "Accueil",
     "pageid": 1,
     "namespace": 0,
-    "revision": 869,
-    "timestamp": "2026-08-08T09:37:20Z",
+    "revision": 1071,
+    "timestamp": "2026-12-19T21:37:21Z",
     "file": "fr/Accueil.wiki",
-    "sha256": "52220edcf13629b85b4b569c5ff6a7e0cf3262b94d8a0cfa75668bd38fb33021",
+    "sha256": "a2fa307f872332d38302d53d436912fbcfcf68cc0a2425efd966461b0dce3e34",
     "url": "https://fr.wiki.isit-europe.org/nr/Accueil"
   },
   {
@@ -4041,10 +4041,10 @@
     "title": "Catégorie:Accessibilité",
     "pageid": 189,
     "namespace": 14,
-    "revision": 507,
-    "timestamp": "2026-08-05T21:34:58Z",
+    "revision": 1062,
+    "timestamp": "2026-12-19T21:37:18Z",
     "file": "fr/Catégorie-Accessibilité.wiki",
-    "sha256": "eeb8063a08033f8ea764be9345949915ffae0af3c422d5f9d93041e1c9cf81fa",
+    "sha256": "931190dc88d1adbec1503d7323efd3b2035ba94a89668205c7fcbc55aab81fd2",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AAccessibilit%C3%A9"
   },
   {
@@ -4052,10 +4052,10 @@
     "title": "Catégorie:Acteurs",
     "pageid": 167,
     "namespace": 14,
-    "revision": 337,
-    "timestamp": "2022-09-06T15:21:14Z",
+    "revision": 1063,
+    "timestamp": "2026-12-19T21:37:19Z",
     "file": "fr/Catégorie-Acteurs.wiki",
-    "sha256": "9b3b3dd1af33e17800ddbd9a81d62e55f369fa7ec4d35845354bcacadcc705f6",
+    "sha256": "63425b8959a7c247f74a4d90ab7a0b18a8a2843ce239b00a37b4ce604d2a2f3d",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AActeurs"
   },
   {
@@ -4063,10 +4063,10 @@
     "title": "Catégorie:Concepts",
     "pageid": 226,
     "namespace": 14,
-    "revision": 559,
-    "timestamp": "2026-08-05T22:01:13Z",
+    "revision": 1064,
+    "timestamp": "2026-12-19T21:37:19Z",
     "file": "fr/Catégorie-Concepts.wiki",
-    "sha256": "371a8822a161899961a9180560265c8d1440b7a245a11d1a75569d9734e48d50",
+    "sha256": "092c3a5c969b35f2a745b15dab975a8d8a1cd5f63a057527c0852b4ce2a9091c",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AConcepts"
   },
   {
@@ -4074,10 +4074,10 @@
     "title": "Catégorie:Cycle de vie des équipements",
     "pageid": 201,
     "namespace": 14,
-    "revision": 520,
-    "timestamp": "2026-08-05T21:41:30Z",
+    "revision": 1065,
+    "timestamp": "2026-12-19T21:37:19Z",
     "file": "fr/Catégorie-Cycle de vie des équipements.wiki",
-    "sha256": "9afd1f9df1025011ba5455b6e7f7e36190d84d67ae39f3cd7e6aaa8659958d9b",
+    "sha256": "b6ba3bd44eaa254a0e9f416b016624a05ffc9b5dedfa1b523aea471486867aae",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3ACycle_de_vie_des_%C3%A9quipements"
   },
   {
@@ -4096,10 +4096,10 @@
     "title": "Catégorie:Intelligence artificielle",
     "pageid": 183,
     "namespace": 14,
-    "revision": 499,
-    "timestamp": "2026-08-05T21:28:03Z",
+    "revision": 1066,
+    "timestamp": "2026-12-19T21:37:20Z",
     "file": "fr/Catégorie-Intelligence artificielle.wiki",
-    "sha256": "619b769668c06b49af5c9aa186729f68621a4dc2606513e986fc31f47e8daea0",
+    "sha256": "9bdcee464021a8ddd04968658ced58fac1e7a0cddc6983f11694f641a8d3af62",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AIntelligence_artificielle"
   },
   {
@@ -4107,10 +4107,10 @@
     "title": "Catégorie:Labels et certifications",
     "pageid": 168,
     "namespace": 14,
-    "revision": 338,
-    "timestamp": "2022-09-06T15:21:35Z",
+    "revision": 1067,
+    "timestamp": "2026-12-19T21:37:20Z",
     "file": "fr/Catégorie-Labels et certifications.wiki",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256": "c92e40d64072d725fd590dd6415b7f0aa33a91742b5348c144c4dfe8b8d0e420",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3ALabels_et_certifications"
   },
   {
@@ -4118,10 +4118,10 @@
     "title": "Catégorie:Référentiels et méthodes",
     "pageid": 182,
     "namespace": 14,
-    "revision": 498,
-    "timestamp": "2026-08-05T21:22:10Z",
+    "revision": 1068,
+    "timestamp": "2026-12-19T21:37:20Z",
     "file": "fr/Catégorie-Référentiels et méthodes.wiki",
-    "sha256": "9882d546c3b834482e9b15a97007f41a067e7dc54594363009607b094450dadc",
+    "sha256": "e63f8cb995b17a5f5085cec7cb9edae9b6526bb0c2ce7cfdd8cabe3d66e3732b",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AR%C3%A9f%C3%A9rentiels_et_m%C3%A9thodes"
   },
   {
@@ -4129,10 +4129,10 @@
     "title": "Catégorie:Réglementation",
     "pageid": 190,
     "namespace": 14,
-    "revision": 508,
-    "timestamp": "2026-08-05T21:34:59Z",
+    "revision": 1069,
+    "timestamp": "2026-12-19T21:37:20Z",
     "file": "fr/Catégorie-Réglementation.wiki",
-    "sha256": "b729d79fe801d172b7b95cc2c0f8f0e59d84f38f3ec44381215ea29a1b5474a3",
+    "sha256": "e3ec5252d57e36a0ef57cbf08dec861c14f61747d37c522e7bf8707e6588cb88",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AR%C3%A9glementation"
   },
   {
@@ -4140,10 +4140,10 @@
     "title": "Catégorie:Sécurité",
     "pageid": 203,
     "namespace": 14,
-    "revision": 533,
-    "timestamp": "2026-08-05T21:53:27Z",
+    "revision": 1070,
+    "timestamp": "2026-12-19T21:37:21Z",
     "file": "fr/Catégorie-Sécurité.wiki",
-    "sha256": "6265523eb04f0f2593574df1cd95f265f7307f81f27bd3bd257227c5e382574f",
+    "sha256": "38880fe67c143efad7e0b1fbed2667e65e56101f0b3e2e6efa488984241f6079",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AS%C3%A9curit%C3%A9"
   },
   {
@@ -4767,10 +4767,10 @@
     "title": "Main Page",
     "pageid": 1,
     "namespace": 0,
-    "revision": 245,
-    "timestamp": "2026-12-19T21:16:07Z",
+    "revision": 246,
+    "timestamp": "2026-12-19T21:37:21Z",
     "file": "en/Main Page.wiki",
-    "sha256": "f1d9e89c070a8a83a45fede2986d7269df7c77da5032ee32f1d999885d015741",
+    "sha256": "f1a32338f622561943aef6b68c5e6e40b422dc9d109c08940c86f29daa6da775",
     "url": "https://en.wiki.isit-europe.org/nr/Main_Page"
   },
   {
@@ -5658,10 +5658,10 @@
     "title": "Portada",
     "pageid": 1,
     "namespace": 0,
-    "revision": 151,
-    "timestamp": "2026-12-19T21:16:09Z",
+    "revision": 152,
+    "timestamp": "2026-12-19T21:37:22Z",
     "file": "es/Portada.wiki",
-    "sha256": "f3c0c93fba111950c0e3ef4c31771e4e25436ef28914b75771a0bf6a2262030a",
+    "sha256": "3ec3ab96da2c1edc7cdd9df70a73ad70d7f96c76b0570a430a2c501554362f4f",
     "url": "https://es.wiki.isit-europe.org/nr/Portada"
   },
   {
@@ -6186,10 +6186,10 @@
     "title": "Hauptseite",
     "pageid": 1,
     "namespace": 0,
-    "revision": 154,
-    "timestamp": "2026-12-19T21:16:12Z",
+    "revision": 155,
+    "timestamp": "2026-12-19T21:37:22Z",
     "file": "de/Hauptseite.wiki",
-    "sha256": "88a313657253fee83c246c263607911a6079d6efb30e4fc33255c1213939011b",
+    "sha256": "8dc03dff9b09994b4ae686c641c92f978db103eb180a88d8c44298f12f95d573",
     "url": "https://de.wiki.isit-europe.org/nr/Hauptseite"
   },
   {
@@ -6736,10 +6736,10 @@
     "title": "Hoofdpagina",
     "pageid": 1,
     "namespace": 0,
-    "revision": 73,
-    "timestamp": "2026-12-19T21:16:15Z",
+    "revision": 74,
+    "timestamp": "2026-12-19T21:37:22Z",
     "file": "nl/Hoofdpagina.wiki",
-    "sha256": "a13166bd0b0648888deef883a202b1b2a03816a80417a6478cb849de1037642a",
+    "sha256": "9910643c5920a00cfd5f2e2f154c86223e253af59a16168e8cfc2e02648b0467",
     "url": "https://nl.wiki.isit-europe.org/nr/Hoofdpagina"
   },
   {

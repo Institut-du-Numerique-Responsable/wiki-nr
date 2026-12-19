@@ -1,0 +1,6 @@
+'''Textes réglementaires et normatifs''' encadrant le numérique et ses impacts environnementaux, sociaux et éthiques.
+
+[[en:Category:Regulation]]
+[[es:Categoría:Normativa]]
+[[de:Kategorie:Regulierung]]
+[[nl:Categorie:Regelgeving]]

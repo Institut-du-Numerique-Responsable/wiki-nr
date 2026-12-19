@@ -1,1 +1,6 @@
 Notions transversales du [[Numérique_Responsable|numérique responsable]] : concepts, effets et principes.
+
+[[en:Category:Concepts]]
+[[es:Categoría:Conceptos]]
+[[de:Kategorie:Konzepte]]
+[[nl:Categorie:Concepten]]

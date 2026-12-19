@@ -83,7 +83,7 @@ Todas las categorías: [[:Categoría:Conceptos|Conceptos]] · [[:Categoría:Inte
 
 == Contribuir ==
 
-<div class="nr-maj">16 artículos en español. La versión francesa reúne más de 199 y sirve de fuente para las traducciones; la inglesa cuenta 47.</div>
+<div class="nr-maj">{{NUMBEROFARTICLES}} artículos en español. La versión francesa reúne más de 240 y sirve de fuente para las traducciones; la inglesa cuenta más de 80.</div>
 
 Este wiki lo alimenta la comunidad del [[Instituto de TI Responsable]]. Para proponer un artículo o señalar un error: [mailto:wiki@institutnr.org wiki@institutnr.org].
 

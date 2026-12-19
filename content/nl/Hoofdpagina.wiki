@@ -55,7 +55,7 @@ Alle categorieën: [[:Categorie:Concepten|Concepten]] · [[:Categorie:Kunstmatig
 
 == Bijdragen ==
 
-<div class="nr-maj">Zeven artikelen in het Nederlands. De Franse editie telt er meer dan 199 en dient als bron voor de vertalingen; de Engelse telt er 47.</div>
+<div class="nr-maj">{{NUMBEROFARTICLES}} artikelen in het Nederlands. De Franse editie telt er meer dan 240 en dient als bron voor de vertalingen; de Engelse telt er meer dan 80.</div>
 
 Verder lezen: [https://fr.wiki.isit-europe.org/ Frans] · [https://en.wiki.isit-europe.org/ Engels] · [https://es.wiki.isit-europe.org/ Spaans] · [https://de.wiki.isit-europe.org/ Duits]
 

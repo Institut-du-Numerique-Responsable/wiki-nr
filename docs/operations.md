@@ -1,20 +1,20 @@
 # État et exploitation
 
-État du 5 décembre 2026.
+État du 19 décembre 2026.
 
 ## État des contenus
 
-L’instantané `content/` correspond au wiki en ligne au 5 décembre 2026 : un nouvel export public de 556 pages est identique, fichier par fichier, à la copie suivie dans Git.
+L’instantané `content/` correspond au wiki en ligne au 19 décembre 2026, après l’application du lot `2026-12-19-seo` : un nouvel export public de 629 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
 Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. Le 5 décembre, le lot `2026-12-05-suivi` a ajouté neuf pages anglaises et mis à jour dix pages françaises. Le même jour, l’instantané a intégré dix pages françaises enrichies en ligne le 12 novembre 2026 par le compte de l’administrateur, après relecture des différences : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR.
 
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
-| Français | 237 | 119 | 356 |
-| English | 78 | 7 | 85 |
-| Español | 54 | 1 | 55 |
-| Deutsch | 38 | 5 | 43 |
-| Nederlands | 15 | 2 | 17 |
+| Français | 244 | 133 | 377 |
+| English | 83 | 12 | 95 |
+| Español | 59 | 10 | 69 |
+| Deutsch | 43 | 15 | 58 |
+| Nederlands | 20 | 10 | 30 |
 
 Audit des liens de langue du 17 octobre 2026 : aucun lien vers une page absente et aucun lien non réciproque. Le lot `2026-10-17-language-links`, publié le même jour, a relié 26 articles EN, ES et DE qui n’avaient aucun lien de langue à leur équivalent français. Après publication, tous les articles EN, ES, DE et NL ont au moins un lien de langue.
 
@@ -51,6 +51,7 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-19-strategiques` | Six fiches stratégiques reprises (Numérique Responsable, 5R, 3U, Institut du Numérique Responsable, Label NR, GR491) et 17 nouvelles traductions (EN, ES, DE, NL) | publié |
 | `2026-12-19-irn` | Indice de Résilience Numérique : statut de l’aDRI, agréments et nom anglais corrigés (FR, EN, ES, DE), redirections `IRN`, nouvelle adresse du site AIR sur dix pages | publié |
 | `2026-12-19-categories` | Plan de classement commun aux wikis EN, ES, DE et NL : 98 articles reclassés, 29 pages de catégorie créées, 5 pages de catégorie EN complétées, ligne de navigation sur les 4 pages d’accueil | publié |
+| `2026-12-19-seo` | Corrections SEO : liens de langue de neuf catégories françaises, compteurs des cinq pages d’accueil, hreflang des pages de catégorie | publié |
 
 Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 19 décembre 2026.
 
@@ -61,6 +62,16 @@ Les contrôles de rendu vérifient les liens internes d’articles et les erreur
 ## SEO
 
 Contrôle public du 17 octobre 2026 (`operations/seo/verify.py`) : URL canonique, hreflang, absence de noindex, règles robots et sitemaps valides dans les cinq langues ; sitemaps régénérés le jour même.
+
+### Contrôle du 19 décembre 2026
+
+Après le lot `2026-12-19-categories`, les sitemaps listent les 449 articles et les 44 catégories des cinq langues. Les 136 pages du lot répondent HTTP 200, avec une URL canonique conforme, une description, un seul H1 et aucun noindex.
+
+`operations/seo/verify.py` contrôle depuis ce jour les règles robots en vigueur depuis le 18 décembre (`/api.php`, `/rest.php`, `action=raw`). Il exigeait encore les règles retirées et échouait.
+
+Le lot `2026-12-19-seo`, appliqué le même jour, corrige quatre écarts : liens de langue des catégories françaises, compteurs des pages d’accueil, hreflang de la langue courante sur les pages de catégorie, `llms.txt` en retard de 23 pages. Le hook hreflang de `LocalSettings.php` couvre désormais les catégories ; sa version précédente est sauvegardée sur rise dans `/root/seo-20261219/`.
+
+Le correctif `operations/seo/2026-12-19-categories/deploy.py`, appliqué le même jour, étend aux catégories trois blocs du hook : `x-default` vers la catégorie française, image de partage par défaut et JSON-LD `CollectionPage`. Contrôle public après application : les 44 pages de catégorie portent ces trois éléments et le hreflang de leur langue. Le JSON-LD des catégories n’a pas de champ `description` ; la balise meta description existe.
 
 ### Audit et correction du 4 décembre 2026
 

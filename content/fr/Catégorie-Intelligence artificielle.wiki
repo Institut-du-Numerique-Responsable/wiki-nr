@@ -1,1 +1,6 @@
 Articles traitant de l’[[Intelligence_Artificielle|intelligence artificielle]] et de ses enjeux au regard du [[Numérique_Responsable|numérique responsable]].
+
+[[en:Category:Artificial intelligence]]
+[[es:Categoría:Inteligencia artificial]]
+[[de:Kategorie:Künstliche Intelligenz]]
+[[nl:Categorie:Kunstmatige intelligentie]]
