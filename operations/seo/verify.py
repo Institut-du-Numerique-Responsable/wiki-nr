@@ -25,7 +25,7 @@ def verify():
         lines=[l.strip() for l in robots.splitlines() if l.strip() and not l.startswith('#')]
         first_rule=next(i for i,l in enumerate(lines) if l.startswith(('Allow:','Disallow:')))
         if any(l.startswith('User-agent:') for l in lines[first_rule:]):raise RuntimeError(('separate crawler group',lang))
-        for rule in ['Disallow: /api.php','Disallow: /*?action=','Disallow: /*&action=']:
+        for rule in ['Disallow: /api.php','Disallow: /rest.php','Disallow: /*?action=raw','Disallow: /*&action=raw']:
             if rule not in lines:raise RuntimeError(('missing rule',lang,rule))
         sitemap=re.search(r'Sitemap: (\S+)',robots)[1]
         xml,headers=fetch(sitemap);index=ET.fromstring(xml);count=0

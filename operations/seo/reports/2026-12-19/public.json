@@ -1,0 +1,4886 @@
+{
+ "checked_at": "2026-12-19T21:27:22.194383+00:00",
+ "user_agent_tests": {
+  "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Concepten",
+  "status": {
+   "Googlebot": 200,
+   "bingbot": 200,
+   "OAI-SearchBot": 200,
+   "ChatGPT-User": 200,
+   "Claude-SearchBot": 200,
+   "PerplexityBot": 200
+  }
+ },
+ "sites": [
+  {
+   "language": "fr",
+   "articles": 244,
+   "categories": 10,
+   "sitemap_urls": 254,
+   "missing_from_sitemap": [],
+   "llms_status": 200,
+   "llms_last_modified": "Sat, 19 Dec 2026 03:23:06 GMT",
+   "articles_missing_from_llms": [
+    "Architecture Informatique Responsable",
+    "Dette d'intégration",
+    "Données ROT",
+    "Loi REEN",
+    "Maturité Numérique Responsable",
+    "Équation de Kaya"
+   ],
+   "categories_missing_from_llms": [
+    "Catégorie:Accessibilité",
+    "Catégorie:Acteurs",
+    "Catégorie:Concepts",
+    "Catégorie:Cycle de vie des équipements",
+    "Catégorie:Formation et sensibilisation",
+    "Catégorie:Intelligence artificielle",
+    "Catégorie:Labels et certifications",
+    "Catégorie:Référentiels et méthodes",
+    "Catégorie:Réglementation",
+    "Catégorie:Sécurité"
+   ],
+   "checks": []
+  },
+  {
+   "language": "en",
+   "articles": 83,
+   "categories": 9,
+   "sitemap_urls": 92,
+   "missing_from_sitemap": [],
+   "llms_status": 200,
+   "llms_last_modified": "Sat, 19 Dec 2026 03:23:06 GMT",
+   "articles_missing_from_llms": [
+    "5R",
+    "Institute for Sustainable IT",
+    "Sustainable IT Label",
+    "Useful Usable Used"
+   ],
+   "categories_missing_from_llms": [
+    "Category:Accessibility",
+    "Category:Artificial intelligence",
+    "Category:Concepts",
+    "Category:Equipment life cycle",
+    "Category:Frameworks and methods",
+    "Category:Labels and certifications",
+    "Category:Organisations",
+    "Category:Regulation",
+    "Category:Security"
+   ],
+   "checks": [
+    {
+     "title": "AI codes of conduct and practice",
+     "url": "https://en.wiki.isit-europe.org/nr/AI_codes_of_conduct_and_practice",
+     "revision": "2026-12-19T21:15:34Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/AI_codes_of_conduct_and_practice"
+     ],
+     "description": "AI codes of conduct and practice are several distinct instruments associated with the AI Act. Their audiences and purposes differ. Before claiming adherence, an organisation should identify the document, version and commitments involved.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:34Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:34Z",
+     "title_tag": "AI codes of conduct and practice - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Circular economy",
+     "url": "https://en.wiki.isit-europe.org/nr/Circular_economy",
+     "revision": "2026-12-19T21:15:34Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Circular_economy"
+     ],
+     "description": "The circular economy is an economic model that seeks to keep materials in use rather than extracting, using and discarding them.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:34Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:34Z",
+     "title_tag": "Circular economy - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Cyber Resilience Act",
+     "url": "https://en.wiki.isit-europe.org/nr/Cyber_Resilience_Act",
+     "revision": "2026-12-19T21:15:34Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Cyber_Resilience_Act"
+     ],
+     "description": "The Cyber Resilience Act (CRA), Regulation (EU) 2024/2847, establishes cybersecurity requirements for products with digital elements. It covers relevant hardware and software placed on the market, with exclusions and specific regimes. Assess the product and the organisation's role as manufacturer, importer...",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:34Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:34Z",
+     "title_tag": "Cyber Resilience Act - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Cybersecurity",
+     "url": "https://en.wiki.isit-europe.org/nr/Cybersecurity",
+     "revision": "2026-12-19T21:15:35Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Cybersecurity"
+     ],
+     "description": "Cybersecurity protects information systems and the confidentiality, integrity and availability of the data and services they support. In sustainable IT, teams also consider how security decisions affect equipment lifetime, resource consumption and people's ability to use a service.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:35Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:35Z",
+     "title_tag": "Cybersecurity - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Digital commons",
+     "url": "https://en.wiki.isit-europe.org/nr/Digital_commons",
+     "revision": "2026-12-19T21:15:35Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Digital_commons"
+     ],
+     "description": "Digital commons refers to a digital resource (software, content, data, infrastructure or knowledge) that is collectively managed by a community, under shared rules, and whose access and use remain open to all rather than reserved to a single exclusive owner.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:35Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:35Z",
+     "title_tag": "Digital commons - Wiki for Sustainable IT"
+    },
+    {
+     "title": "End of life",
+     "url": "https://en.wiki.isit-europe.org/nr/End_of_life",
+     "revision": "2026-12-19T21:15:35Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/End_of_life"
+     ],
+     "description": "End of life is the stage at which a piece of equipment is no longer used by its owner. In digital technology it decides whether the materials extracted for manufacturing are recovered or lost for good.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:35Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:35Z",
+     "title_tag": "End of life - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Institute for Sustainable IT",
+     "url": "https://en.wiki.isit-europe.org/nr/Institute_for_Sustainable_IT",
+     "revision": "2026-12-19T21:15:36Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Institute_for_Sustainable_IT"
+     ],
+     "description": "The Institute for Sustainable IT (INR, Institut du Numérique Responsable) is a French association that promotes digital technology that is respectful of the environment, inclusive and ethical. It publishes frameworks, guides, measurement tools and training courses, all freely accessible.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:36Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:36Z",
+     "title_tag": "Institute for Sustainable IT - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Manufacturing",
+     "url": "https://en.wiki.isit-europe.org/nr/Manufacturing",
+     "revision": "2026-12-19T21:15:36Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Manufacturing"
+     ],
+     "description": "Manufacturing covers the production of digital equipment, from extraction of raw materials to assembly of the finished device. For most equipment it is the stage that dominates the environmental balance.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:36Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:36Z",
+     "title_tag": "Manufacturing - Wiki for Sustainable IT"
+    },
+    {
+     "title": "NIS2",
+     "url": "https://en.wiki.isit-europe.org/nr/NIS2",
+     "revision": "2026-12-19T21:15:36Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/NIS2"
+     ],
+     "description": "NIS2 is Directive (EU) 2022/2555 on the security of network and information systems. It establishes an EU framework for risk management and incident notification by covered entities. Applicability depends on sector, size, exceptions and national transposition. Consult the official text.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:36Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:36Z",
+     "title_tag": "NIS2 - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Prompt injection",
+     "url": "https://en.wiki.isit-europe.org/nr/Prompt_injection",
+     "revision": "2026-12-19T21:15:36Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Prompt_injection"
+     ],
+     "description": "Prompt injection is an attack technique that manipulates a generative AI system by supplying malicious instructions, in order to bypass its rules, steer its answers or extract information it should not disclose.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:36Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:36Z",
+     "title_tag": "Prompt injection - Wiki for Sustainable IT"
+    },
+    {
+     "title": "RGAA",
+     "url": "https://en.wiki.isit-europe.org/nr/RGAA",
+     "revision": "2026-12-19T21:15:37Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/RGAA"
+     ],
+     "description": "The RGAA (Référentiel général d'amélioration de l'accessibilité) is the French framework defining how to verify the accessibility of websites and applications.\nIt does not create its own accessibility rules: it translates the international WCAG criteria into an operational testing method. Each criterion...",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:37Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:37Z",
+     "title_tag": "RGAA - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Responsible AI Charter",
+     "url": "https://en.wiki.isit-europe.org/nr/Responsible_AI_Charter",
+     "revision": "2026-12-19T21:15:37Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Responsible_AI_Charter"
+     ],
+     "description": "The Responsible AI Charter is a public commitment offered by the Institute for Sustainable IT, devoted to the use of artificial intelligence. It extends the Sustainable IT Charter onto ground where decisions are taken quickly and their effects are hard to undo.\nIt is available in several languages at...",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:37Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:37Z",
+     "title_tag": "Responsible AI Charter - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Sustainable IT Label",
+     "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Label",
+     "revision": "2026-12-19T21:15:37Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Label"
+     ],
+     "description": "The Sustainable IT Label (label Numérique Responsable, NR label) recognises organisations that reduce the impact of their digital technology. An independent third-party body awards it after an audit, for two or three years depending on the level.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:37Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:37Z",
+     "title_tag": "Sustainable IT Label - Wiki for Sustainable IT"
+    },
+    {
+     "title": "WCAG",
+     "url": "https://en.wiki.isit-europe.org/nr/WCAG",
+     "revision": "2026-12-19T21:15:38Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/WCAG"
+     ],
+     "description": "The WCAG (Web Content Accessibility Guidelines) are the international recommendations for the accessibility of web content, published by the W3C through its Web Accessibility Initiative.\nThey are the global reference. Most national regulations are based on them, including the French RGAA and the European...",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:38Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:38Z",
+     "title_tag": "WCAG - Wiki for Sustainable IT"
+    },
+    {
+     "title": "WeNR",
+     "url": "https://en.wiki.isit-europe.org/nr/WeNR",
+     "revision": "2026-12-19T21:15:38Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/WeNR"
+     ],
+     "description": "WeNR is a self-assessment and measurement tool developed by the Institute for Sustainable IT (ISIT), which lets an organisation assess the maturity of its sustainable IT practices.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:38Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:38Z",
+     "title_tag": "WeNR - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Concepts",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Concepts",
+     "revision": "2026-12-19T21:16:04Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Concepts"
+     ],
+     "description": "Cross-cutting notions of sustainable IT: concepts, effects and principles.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:04Z",
+     "title_tag": "Category:Concepts - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Artificial intelligence",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Artificial_intelligence",
+     "revision": "2026-12-19T21:16:04Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Artificial_intelligence"
+     ],
+     "description": "Articles on artificial intelligence and its sustainable IT implications.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:04Z",
+     "title_tag": "Category:Artificial intelligence - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Frameworks and methods",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Frameworks_and_methods",
+     "revision": "2026-12-19T21:16:04Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Frameworks_and_methods"
+     ],
+     "description": "Frameworks, guides, standards and indicators structuring sustainable IT approaches.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:04Z",
+     "title_tag": "Category:Frameworks and methods - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Regulation",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Regulation",
+     "revision": "2026-12-19T21:16:05Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Regulation"
+     ],
+     "description": "Regulatory texts governing digital technology and its impacts.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:05Z",
+     "title_tag": "Category:Regulation - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Security",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Security",
+     "revision": "2026-12-19T21:16:05Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Security"
+     ],
+     "description": "Articles on the security of information systems and its links with sustainable IT.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:05Z",
+     "title_tag": "Category:Security - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Accessibility",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Accessibility",
+     "revision": "2026-12-19T21:16:05Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Accessibility"
+     ],
+     "description": "Articles on digital accessibility: frameworks, standards and related notions.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:05Z",
+     "title_tag": "Category:Accessibility - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Equipment life cycle",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Equipment_life_cycle",
+     "revision": "2026-12-19T21:16:06Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Equipment_life_cycle"
+     ],
+     "description": "Articles on the life cycle of digital equipment, from manufacturing to end of life.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:06Z",
+     "title_tag": "Category:Equipment life cycle - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Labels and certifications",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Labels_and_certifications",
+     "revision": "2026-12-19T21:16:06Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Labels_and_certifications"
+     ],
+     "description": "Labels and certifications that recognise a sustainable IT approach.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:06Z",
+     "title_tag": "Category:Labels and certifications - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Category:Organisations",
+     "url": "https://en.wiki.isit-europe.org/nr/Category:Organisations",
+     "revision": "2026-12-19T21:16:06Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Category:Organisations"
+     ],
+     "description": "Organisations that play a part in the sustainable IT ecosystem.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:06Z",
+     "title_tag": "Category:Organisations - Wiki for Sustainable IT"
+    },
+    {
+     "title": "Main Page",
+     "url": "https://en.wiki.isit-europe.org/nr/Main_Page",
+     "revision": "2026-12-19T21:16:07Z",
+     "status": 200,
+     "canonical": [
+      "https://en.wiki.isit-europe.org/nr/Main_Page"
+     ],
+     "description": "Definitions, frameworks and methods for ecodesign, digital sobriety, accessibility and responsible AI. Open access, no account needed.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:07Z"
+      },
+      {
+       "type": "WebSite",
+       "dateModified": null
+      },
+      {
+       "type": "Organization",
+       "dateModified": null
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:image",
+      "og:image:height",
+      "og:image:height",
+      "og:image:height",
+      "og:image:width",
+      "og:image:width",
+      "og:image:width",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:07Z",
+     "title_tag": "Wiki for Sustainable IT"
+    }
+   ]
+  },
+  {
+   "language": "es",
+   "articles": 59,
+   "categories": 8,
+   "sitemap_urls": 67,
+   "missing_from_sitemap": [],
+   "llms_status": 200,
+   "llms_last_modified": "Sat, 19 Dec 2026 03:23:06 GMT",
+   "articles_missing_from_llms": [
+    "5R",
+    "GR491",
+    "Sello TI Responsable",
+    "Útil Utilizable Utilizado"
+   ],
+   "categories_missing_from_llms": [
+    "Categoría:Ciclo de vida de los equipos",
+    "Categoría:Conceptos",
+    "Categoría:Inteligencia artificial",
+    "Categoría:Marcos de referencia y métodos",
+    "Categoría:Normativa",
+    "Categoría:Organizaciones",
+    "Categoría:Seguridad",
+    "Categoría:Sellos y certificaciones"
+   ],
+   "checks": [
+    {
+     "title": "AI Act",
+     "url": "https://es.wiki.isit-europe.org/nr/AI_Act",
+     "revision": "2026-12-19T21:15:38Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/AI_Act"
+     ],
+     "description": "El Reglamento de Inteligencia Artificial de la UE, conocido como AI Act, es el Reglamento (UE) 2024/1689. Las obligaciones dependen del papel de la organización, del modelo o sistema y de su uso previsto. Un departamento de TI que contrata una API, integra un modelo en un producto o proporciona su propio…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:38Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:38Z",
+     "title_tag": "AI Act - Wiki de TI Responsable"
+    },
+    {
+     "title": "Abiótico",
+     "url": "https://es.wiki.isit-europe.org/nr/Abi%C3%B3tico",
+     "revision": "2026-12-19T21:15:39Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Abi%C3%B3tico"
+     ],
+     "description": "Un recurso abiótico es un recurso natural no vivo: minerales, metales, minerales industriales y combustibles fósiles. El término se opone a biótico, que designa los recursos procedentes de organismos vivos.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:39Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:39Z",
+     "title_tag": "Abiótico - Wiki de TI Responsable"
+    },
+    {
+     "title": "Análisis del Ciclo de Vida",
+     "url": "https://es.wiki.isit-europe.org/nr/An%C3%A1lisis_del_Ciclo_de_Vida",
+     "revision": "2026-12-19T21:15:39Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/An%C3%A1lisis_del_Ciclo_de_Vida"
+     ],
+     "description": "El Análisis del Ciclo de Vida (ACV) es un método normalizado que evalúa los impactos ambientales de un producto o servicio en todas sus etapas: extracción de materias primas, fabricación, transporte, uso y fin de vida.\nLas normas ISO 14040 e ISO 14044 definen su marco y sus exigencias.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:39Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:39Z",
+     "title_tag": "Análisis del Ciclo de Vida - Wiki de TI Responsable"
+    },
+    {
+     "title": "Bien común digital",
+     "url": "https://es.wiki.isit-europe.org/nr/Bien_com%C3%BAn_digital",
+     "revision": "2026-12-19T21:15:39Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Bien_com%C3%BAn_digital"
+     ],
+     "description": "Bien común digital (o «procomún digital») designa un recurso digital (software, contenido, datos, infraestructura o conocimiento) gestionado colectivamente por una comunidad, según reglas compartidas, y cuyo acceso y uso permanecen abiertos a todos en lugar de reservarse a un propietario exclusivo.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:39Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:39Z",
+     "title_tag": "Bien común digital - Wiki de TI Responsable"
+    },
+    {
+     "title": "Carbon Usage Effectiveness",
+     "url": "https://es.wiki.isit-europe.org/nr/Carbon_Usage_Effectiveness",
+     "revision": "2026-12-19T21:15:40Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Carbon_Usage_Effectiveness"
+     ],
+     "description": "El CUE (Carbon Usage Effectiveness) mide las emisiones de carbono de un centro de datos por unidad de energía destinada a sus equipos informáticos. Se expresa en kilogramos equivalentes de CO₂ por kilovatio-hora.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:40Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:40Z",
+     "title_tag": "Carbon Usage Effectiveness - Wiki de TI Responsable"
+    },
+    {
+     "title": "Carta de IA Responsable",
+     "url": "https://es.wiki.isit-europe.org/nr/Carta_de_IA_Responsable",
+     "revision": "2026-12-19T21:15:40Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Carta_de_IA_Responsable"
+     ],
+     "description": "La Carta de IA Responsable es un compromiso público propuesto por el Instituto de TI Responsable, dedicado a los usos de la inteligencia artificial. Prolonga la Carta de TI Responsable sobre un terreno donde las decisiones se toman deprisa y los efectos son difíciles de revertir.\nEstá disponible en varios…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:40Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:40Z",
+     "title_tag": "Carta de IA Responsable - Wiki de TI Responsable"
+    },
+    {
+     "title": "Carta de TI Responsable",
+     "url": "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable",
+     "revision": "2026-12-19T21:15:40Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Carta_de_TI_Responsable"
+     ],
+     "description": "La Carta de TI Responsable (Charte Numérique Responsable en francés, Sustainable IT Charter en inglés) es un compromiso voluntario y público que el Instituto de TI Responsable propone a las organizaciones que desean orientar su uso de lo digital hacia prácticas más sobrias, inclusivas y éticas. Empresas…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:40Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:40Z",
+     "title_tag": "Carta de TI Responsable - Wiki de TI Responsable"
+    },
+    {
+     "title": "Centro de Datos",
+     "url": "https://es.wiki.isit-europe.org/nr/Centro_de_Datos",
+     "revision": "2026-12-19T21:15:41Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Centro_de_Datos"
+     ],
+     "description": "Un centro de datos es una entidad física que reúne el edificio, los equipos informáticos que aseguran el almacenamiento, el tratamiento y la comunicación de los datos, y los equipos no informáticos: refrigeración, control de accesos, alimentación eléctrica con sus acometidas, respaldos y onduladores…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:41Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:41Z",
+     "title_tag": "Centro de Datos - Wiki de TI Responsable"
+    },
+    {
+     "title": "Ciberseguridad",
+     "url": "https://es.wiki.isit-europe.org/nr/Ciberseguridad",
+     "revision": "2026-12-19T21:15:41Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Ciberseguridad"
+     ],
+     "description": "La ciberseguridad protege los sistemas de información y la confidencialidad, integridad y disponibilidad de sus datos y servicios. En la TI responsable, los equipos también examinan cómo las decisiones de seguridad afectan a la vida útil de los dispositivos, al consumo de recursos y a las personas que…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:41Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:41Z",
+     "title_tag": "Ciberseguridad - Wiki de TI Responsable"
+    },
+    {
+     "title": "Coste total de propiedad",
+     "url": "https://es.wiki.isit-europe.org/nr/Coste_total_de_propiedad",
+     "revision": "2026-12-19T21:15:41Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Coste_total_de_propiedad"
+     ],
+     "description": "El coste total de propiedad (TCO, del inglés total cost of ownership) estima los gastos asociados a un equipo o servicio durante un período definido. En informática puede incluir adquisición, despliegue, explotación, mantenimiento, actualizaciones, formación, reutilización interna y retirada.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:41Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:41Z",
+     "title_tag": "Coste total de propiedad - Wiki de TI Responsable"
+    },
+    {
+     "title": "Cyber Resilience Act",
+     "url": "https://es.wiki.isit-europe.org/nr/Cyber_Resilience_Act",
+     "revision": "2026-12-19T21:15:42Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Cyber_Resilience_Act"
+     ],
+     "description": "El Cyber Resilience Act (CRA), Reglamento (UE) 2024/2847, establece requisitos de ciberseguridad para productos con elementos digitales. Abarca determinados equipos y programas comercializados, con exclusiones y regímenes específicos. La organización debe examinar el producto y su papel como fabricante…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:42Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:42Z",
+     "title_tag": "Cyber Resilience Act - Wiki de TI Responsable"
+    },
+    {
+     "title": "Códigos de conducta y de buenas prácticas de IA",
+     "url": "https://es.wiki.isit-europe.org/nr/C%C3%B3digos_de_conducta_y_de_buenas_pr%C3%A1cticas_de_IA",
+     "revision": "2026-12-19T21:15:42Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/C%C3%B3digos_de_conducta_y_de_buenas_pr%C3%A1cticas_de_IA"
+     ],
+     "description": "Los códigos de conducta y de buenas prácticas de IA son instrumentos distintos vinculados al AI Act. Cada uno tiene destinatarios y objetivos propios. Antes de declarar su adhesión, una organización debe identificar el documento, la versión y los compromisos que asume.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:42Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:42Z",
+     "title_tag": "Códigos de conducta y de buenas prácticas de IA - Wiki de TI Responsable"
+    },
+    {
+     "title": "Data Act",
+     "url": "https://es.wiki.isit-europe.org/nr/Data_Act",
+     "revision": "2026-12-19T21:15:42Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Data_Act"
+     ],
+     "description": "El Data Act, Reglamento (UE) 2023/2854, regula, entre otras cuestiones, el acceso a los datos de productos conectados y el cambio de proveedor de servicios de tratamiento de datos. Su aplicación general comenzó el 12 de septiembre de 2025, con disposiciones transitorias específicas. Consultar el texto…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:42Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:42Z",
+     "title_tag": "Data Act - Wiki de TI Responsable"
+    },
+    {
+     "title": "Deuda técnica",
+     "url": "https://es.wiki.isit-europe.org/nr/Deuda_t%C3%A9cnica",
+     "revision": "2026-12-19T21:15:42Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Deuda_t%C3%A9cnica"
+     ],
+     "description": "La deuda técnica describe decisiones técnicas que generan trabajo adicional cuando un sistema necesita cambios. Una solución provisional puede ayudar a entregar un servicio, pero su mantenimiento posterior puede exigir soluciones alternativas, más pruebas o un rediseño. El Software Engineering Institute…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:42Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:42Z",
+     "title_tag": "Deuda técnica - Wiki de TI Responsable"
+    },
+    {
+     "title": "Economía Circular",
+     "url": "https://es.wiki.isit-europe.org/nr/Econom%C3%ADa_Circular",
+     "revision": "2026-12-19T21:15:43Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Econom%C3%ADa_Circular"
+     ],
+     "description": "La economía circular sustituye el modelo lineal de extraer, producir, consumir y desechar por un modelo en el que los recursos permanecen en uso el mayor tiempo posible.\nEl modelo lineal descansa sobre el principio, hoy obsoleto, de la abundancia de los recursos naturales.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:43Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:43Z",
+     "title_tag": "Economía Circular - Wiki de TI Responsable"
+    },
+    {
+     "title": "Fabricación",
+     "url": "https://es.wiki.isit-europe.org/nr/Fabricaci%C3%B3n",
+     "revision": "2026-12-19T21:15:43Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Fabricaci%C3%B3n"
+     ],
+     "description": "La fabricación de un equipo informático reúne la extracción de las materias primas, el refinado de los metales, la producción de los componentes y el ensamblaje. Es la etapa que domina la mayoría de los indicadores ambientales del ciclo de vida.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:43Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:43Z",
+     "title_tag": "Fabricación - Wiki de TI Responsable"
+    },
+    {
+     "title": "Fin de Vida",
+     "url": "https://es.wiki.isit-europe.org/nr/Fin_de_Vida",
+     "revision": "2026-12-19T21:15:43Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Fin_de_Vida"
+     ],
+     "description": "El fin de vida es la etapa a partir de la cual un equipo deja de ser utilizado por su poseedor. En lo digital determina si los materiales extraídos para su fabricación se recuperan o se pierden definitivamente.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:43Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:43Z",
+     "title_tag": "Fin de Vida - Wiki de TI Responsable"
+    },
+    {
+     "title": "GHG Protocol",
+     "url": "https://es.wiki.isit-europe.org/nr/GHG_Protocol",
+     "revision": "2026-12-19T21:15:44Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/GHG_Protocol"
+     ],
+     "description": "El GHG Protocol (Greenhouse Gas Protocol, Protocolo de Gases de Efecto Invernadero) es el marco internacional de referencia para contabilizar las emisiones de gases de efecto invernadero de las organizaciones.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:44Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:44Z",
+     "title_tag": "GHG Protocol - Wiki de TI Responsable"
+    },
+    {
+     "title": "GR491",
+     "url": "https://es.wiki.isit-europe.org/nr/GR491",
+     "revision": "2026-12-19T21:15:44Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/GR491"
+     ],
+     "description": "El GR491 es la Guía de Referencia de Diseño Responsable de Servicios Digitales (Guide de Référence de Conception Responsable de Services Numériques) publicada por el Instituto de TI Responsable (INR, Institut du Numérique Responsable). Reúne las recomendaciones que permiten diseñar un servicio digital…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:44Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:44Z",
+     "title_tag": "GR491 - Wiki de TI Responsable"
+    },
+    {
+     "title": "Huella de Agua",
+     "url": "https://es.wiki.isit-europe.org/nr/Huella_de_Agua",
+     "revision": "2026-12-19T21:15:44Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Huella_de_Agua"
+     ],
+     "description": "La huella de agua de un servicio digital reúne el agua consumida en todas las etapas de su ciclo de vida: extracción y refinado de los metales, fabricación de los componentes, refrigeración durante el uso y producción de la electricidad consumida.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:44Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:44Z",
+     "title_tag": "Huella de Agua - Wiki de TI Responsable"
+    },
+    {
+     "title": "Huella de Carbono",
+     "url": "https://es.wiki.isit-europe.org/nr/Huella_de_Carbono",
+     "revision": "2026-12-19T21:15:45Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Huella_de_Carbono"
+     ],
+     "description": "La huella de carbono es un indicador que estima la cantidad de gases de efecto invernadero emitida para satisfacer el consumo de un individuo, una población, un territorio o una actividad: bienes, servicios y uso de infraestructuras. El cálculo integra las emisiones vinculadas a las importaciones y exportaciones…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:45Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:45Z",
+     "title_tag": "Huella de Carbono - Wiki de TI Responsable"
+    },
+    {
+     "title": "ISO/IEC TS 20125",
+     "url": "https://es.wiki.isit-europe.org/nr/ISO/IEC_TS_20125",
+     "revision": "2026-12-19T21:15:45Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/ISO/IEC_TS_20125"
+     ],
+     "description": "La ISO/IEC TS 20125 es una especificación técnica internacional dedicada al ecodiseño de los servicios digitales.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:45Z"
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:45Z",
+     "title_tag": "ISO/IEC TS 20125 - Wiki de TI Responsable"
+    },
+    {
+     "title": "NIS2",
+     "url": "https://es.wiki.isit-europe.org/nr/NIS2",
+     "revision": "2026-12-19T21:15:45Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/NIS2"
+     ],
+     "description": "NIS2 es la Directiva (UE) 2022/2555 sobre seguridad de las redes y los sistemas de información. Establece un marco europeo de gestión de riesgos y notificación de incidentes para las entidades incluidas en su ámbito. Su aplicación depende del sector, el tamaño, las excepciones y la transposición nacional…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:45Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:45Z",
+     "title_tag": "NIS2 - Wiki de TI Responsable"
+    },
+    {
+     "title": "Obsolescencia Programada",
+     "url": "https://es.wiki.isit-europe.org/nr/Obsolescencia_Programada",
+     "revision": "2026-12-19T21:15:45Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Obsolescencia_Programada"
+     ],
+     "description": "La obsolescencia programada designa el conjunto de técnicas mediante las cuales quien introduce un producto en el mercado reduce deliberadamente su vida útil para aumentar su tasa de reemplazo. En Francia constituye un delito castigado por la ley desde 2015.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:45Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:45Z",
+     "title_tag": "Obsolescencia Programada - Wiki de TI Responsable"
+    },
+    {
+     "title": "Power Usage Effectiveness",
+     "url": "https://es.wiki.isit-europe.org/nr/Power_Usage_Effectiveness",
+     "revision": "2026-12-19T21:15:46Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Power_Usage_Effectiveness"
+     ],
+     "description": "El PUE (Power Usage Effectiveness) es el indicador de eficiencia energética más conocido de los centros de datos. Relaciona la energía total consumida por la instalación con la consumida por los equipos informáticos que alberga.\n\nPUE = consumo eléctrico total / consumo eléctrico de los equipos informáticos…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:46Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:46Z",
+     "title_tag": "Power Usage Effectiveness - Wiki de TI Responsable"
+    },
+    {
+     "title": "RGESN",
+     "url": "https://es.wiki.isit-europe.org/nr/RGESN",
+     "revision": "2026-12-19T21:15:46Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/RGESN"
+     ],
+     "description": "El RGESN (Référentiel général d'écoconception de services numériques) es el referencial francés de ecodiseño de servicios digitales.\nAdopta la forma de una lista de criterios formulados como preguntas, a las que responde el equipo responsable de un servicio para evaluar su enfoque. El referencial no…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:46Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:46Z",
+     "title_tag": "RGESN - Wiki de TI Responsable"
+    },
+    {
+     "title": "Reacondicionamiento",
+     "url": "https://es.wiki.isit-europe.org/nr/Reacondicionamiento",
+     "revision": "2026-12-19T21:15:46Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Reacondicionamiento"
+     ],
+     "description": "El reacondicionamiento consiste en recuperar un equipo usado, repararlo, probarlo y ponerlo de nuevo en circulación con una garantía. Se distingue de la reutilización, que no supone intervención técnica.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:46Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:46Z",
+     "title_tag": "Reacondicionamiento - Wiki de TI Responsable"
+    },
+    {
+     "title": "Reutilización",
+     "url": "https://es.wiki.isit-europe.org/nr/Reutilizaci%C3%B3n",
+     "revision": "2026-12-19T21:15:47Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Reutilizaci%C3%B3n"
+     ],
+     "description": "La reutilización consiste en dar un nuevo uso a un equipo que sigue funcionando, sin transformarlo. Se distingue del reacondicionamiento, que supone reparación y puesta a punto, y del reciclaje, que destruye el objeto para recuperar materiales.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:47Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:47Z",
+     "title_tag": "Reutilización - Wiki de TI Responsable"
+    },
+    {
+     "title": "Sello TI Responsable",
+     "url": "https://es.wiki.isit-europe.org/nr/Sello_TI_Responsable",
+     "revision": "2026-12-19T21:15:47Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Sello_TI_Responsable"
+     ],
+     "description": "El sello TI Responsable (label Numérique Responsable, sello NR) distingue a las organizaciones que reducen el impacto de su actividad digital. Un organismo tercero independiente lo concede tras una auditoría, por dos o tres años según el nivel.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:47Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:47Z",
+     "title_tag": "Sello TI Responsable - Wiki de TI Responsable"
+    },
+    {
+     "title": "Servicio digital",
+     "url": "https://es.wiki.isit-europe.org/nr/Servicio_digital",
+     "revision": "2026-12-19T21:15:47Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Servicio_digital"
+     ],
+     "description": "Un servicio digital satisface una necesidad mediante programas, equipos y telecomunicaciones, con intervención humana cuando resulta necesaria. Incluye los recursos que permiten realizar la acción, más allá de la interfaz que aparece en pantalla. El programa francés de informática ecorresponsable define…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:47Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:47Z",
+     "title_tag": "Servicio digital - Wiki de TI Responsable"
+    },
+    {
+     "title": "Water Usage Effectiveness",
+     "url": "https://es.wiki.isit-europe.org/nr/Water_Usage_Effectiveness",
+     "revision": "2026-12-19T21:15:48Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Water_Usage_Effectiveness"
+     ],
+     "description": "El WUE (Water Usage Effectiveness) mide el agua consumida por un centro de datos por unidad de energía destinada a sus equipos informáticos. Se expresa en litros por kilovatio-hora.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:48Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:48Z",
+     "title_tag": "Water Usage Effectiveness - Wiki de TI Responsable"
+    },
+    {
+     "title": "WeNR",
+     "url": "https://es.wiki.isit-europe.org/nr/WeNR",
+     "revision": "2026-12-19T21:15:48Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/WeNR"
+     ],
+     "description": "WeNR es una herramienta de autoevaluación y medición desarrollada por el Instituto de TI Responsable (ISIT), que permite a una organización evaluar la madurez de sus prácticas de TI responsable.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:48Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:48Z",
+     "title_tag": "WeNR - Wiki de TI Responsable"
+    },
+    {
+     "title": "Índice de Reparabilidad",
+     "url": "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Reparabilidad",
+     "revision": "2026-12-19T21:15:48Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Reparabilidad"
+     ],
+     "description": "El índice de reparabilidad es una nota sobre 10 que acompaña en Francia a la venta de determinados productos electrónicos desde enero de 2021. Informa al comprador sobre la facilidad de reparación del aparato.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:48Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:48Z",
+     "title_tag": "Índice de Reparabilidad - Wiki de TI Responsable"
+    },
+    {
+     "title": "Índice de Resiliencia Digital",
+     "url": "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital",
+     "revision": "2026-12-19T21:15:49Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital"
+     ],
+     "description": "El Índice de Resiliencia Digital (IRN, del francés Indice de Résilience Numérique) es un marco de evaluación de la resiliencia digital de una organización y de su dependencia tecnológica. Lo mantiene aDRI (A Digital Resilience Initiative), encargada de hacer evolucionar el estándar. aDRI se presenta…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:49Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:49Z",
+     "title_tag": "Índice de Resiliencia Digital - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Conceptos",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Conceptos",
+     "revision": "2026-12-19T21:16:07Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Conceptos"
+     ],
+     "description": "Nociones transversales de las TI responsables: conceptos, efectos y principios.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:07Z",
+     "title_tag": "Categoría:Conceptos - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Inteligencia artificial",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Inteligencia_artificial",
+     "revision": "2026-12-19T21:16:07Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Inteligencia_artificial"
+     ],
+     "description": "Artículos sobre la inteligencia artificial y sus implicaciones para las TI responsables.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:07Z",
+     "title_tag": "Categoría:Inteligencia artificial - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Marcos de referencia y métodos",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Marcos_de_referencia_y_m%C3%A9todos",
+     "revision": "2026-12-19T21:16:07Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Marcos_de_referencia_y_m%C3%A9todos"
+     ],
+     "description": "Marcos de referencia, guías, normas e indicadores que estructuran las iniciativas de TI responsables.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:07Z",
+     "title_tag": "Categoría:Marcos de referencia y métodos - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Normativa",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Normativa",
+     "revision": "2026-12-19T21:16:08Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Normativa"
+     ],
+     "description": "Textos normativos que regulan la tecnología digital y sus impactos.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:08Z",
+     "title_tag": "Categoría:Normativa - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Seguridad",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Seguridad",
+     "revision": "2026-12-19T21:16:08Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Seguridad"
+     ],
+     "description": "Artículos sobre la seguridad de los sistemas de información y su relación con las TI responsables.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:08Z",
+     "title_tag": "Categoría:Seguridad - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Ciclo de vida de los equipos",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Ciclo_de_vida_de_los_equipos",
+     "revision": "2026-12-19T21:16:08Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Ciclo_de_vida_de_los_equipos"
+     ],
+     "description": "Artículos sobre el ciclo de vida de los equipos digitales, de la fabricación al fin de vida.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:08Z",
+     "title_tag": "Categoría:Ciclo de vida de los equipos - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Sellos y certificaciones",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Sellos_y_certificaciones",
+     "revision": "2026-12-19T21:16:09Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Sellos_y_certificaciones"
+     ],
+     "description": "Sellos y certificaciones que reconocen una iniciativa de TI responsables.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:09Z",
+     "title_tag": "Categoría:Sellos y certificaciones - Wiki de TI Responsable"
+    },
+    {
+     "title": "Categoría:Organizaciones",
+     "url": "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Organizaciones",
+     "revision": "2026-12-19T21:16:09Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Categor%C3%ADa:Organizaciones"
+     ],
+     "description": "Organizaciones que desempeñan un papel en el ecosistema de las TI responsables.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:09Z",
+     "title_tag": "Categoría:Organizaciones - Wiki de TI Responsable"
+    },
+    {
+     "title": "Portada",
+     "url": "https://es.wiki.isit-europe.org/nr/Portada",
+     "revision": "2026-12-19T21:16:09Z",
+     "status": 200,
+     "canonical": [
+      "https://es.wiki.isit-europe.org/nr/Portada"
+     ],
+     "description": "Definiciones, referenciales y métodos del ecodiseño, la sobriedad digital, la accesibilidad y la IA responsable. Acceso libre, sin cuenta.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:09Z"
+      },
+      {
+       "type": "WebSite",
+       "dateModified": null
+      },
+      {
+       "type": "Organization",
+       "dateModified": null
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:image",
+      "og:image:height",
+      "og:image:height",
+      "og:image:height",
+      "og:image:width",
+      "og:image:width",
+      "og:image:width",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:09Z",
+     "title_tag": "Wiki de TI Responsable"
+    }
+   ]
+  },
+  {
+   "language": "de",
+   "articles": 43,
+   "categories": 9,
+   "sitemap_urls": 52,
+   "missing_from_sitemap": [],
+   "llms_status": 200,
+   "llms_last_modified": "Sat, 19 Dec 2026 03:23:06 GMT",
+   "articles_missing_from_llms": [
+    "5R",
+    "GR491",
+    "Institut für nachhaltige IT",
+    "Label für verantwortungsvolle Digitalisierung"
+   ],
+   "categories_missing_from_llms": [
+    "Kategorie:Barrierefreiheit",
+    "Kategorie:Konzepte",
+    "Kategorie:Künstliche Intelligenz",
+    "Kategorie:Labels und Zertifizierungen",
+    "Kategorie:Lebenszyklus der Geräte",
+    "Kategorie:Organisationen",
+    "Kategorie:Referenzrahmen und Methoden",
+    "Kategorie:Regulierung",
+    "Kategorie:Sicherheit"
+   ],
+   "checks": [
+    {
+     "title": "AI Act",
+     "url": "https://de.wiki.isit-europe.org/nr/AI_Act",
+     "revision": "2026-12-19T21:15:49Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/AI_Act"
+     ],
+     "description": "Die KI-Verordnung der EU, auch AI Act genannt, ist die Verordnung (EU) 2024/1689 über künstliche Intelligenz. Welche Pflichten gelten, hängt von der Rolle der Organisation, dem Modell oder System und seinem Verwendungszweck ab. Eine IT-Abteilung muss daher zunächst ihre Rolle bestimmen: Sie kann etwa…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:49Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:49Z",
+     "title_tag": "AI Act – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "CO₂-Fußabdruck",
+     "url": "https://de.wiki.isit-europe.org/nr/CO%E2%82%82-Fu%C3%9Fabdruck",
+     "revision": "2026-12-19T21:15:49Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/CO%E2%82%82-Fu%C3%9Fabdruck"
+     ],
+     "description": "Der CO₂-Fußabdruck beschreibt die Treibhausgasemissionen innerhalb einer festgelegten Bilanzgrenze. Er kann sich auf eine Organisation, ein Produkt oder einen Dienst beziehen. Angegeben wird er in Kilogramm oder Tonnen CO₂-Äquivalenten; damit werden unterschiedliche Treibhausgase anhand ihrer Klimawirkung…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:49Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:49Z",
+     "title_tag": "CO₂-Fußabdruck – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Charta für verantwortungsvolle Digitalisierung",
+     "url": "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung",
+     "revision": "2026-12-19T21:15:50Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Charta_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+     ],
+     "description": "Die Charta für verantwortungsvolle Digitalisierung ist eine freiwillige, öffentliche Selbstverpflichtung, die das Institut für verantwortungsvolle Digitalisierung Organisationen anbietet, die ihren Umgang mit digitalen Technologien suffizienter, inklusiver und ethischer gestalten wollen. Unternehmen…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:50Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:50Z",
+     "title_tag": "Charta für verantwortungsvolle Digitalisierung – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Cybersicherheit",
+     "url": "https://de.wiki.isit-europe.org/nr/Cybersicherheit",
+     "revision": "2026-12-19T21:15:50Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Cybersicherheit"
+     ],
+     "description": "Cybersicherheit schützt Informationssysteme sowie die Vertraulichkeit, Integrität und Verfügbarkeit ihrer Daten und Dienste. Bei einer verantwortungsvollen Digitalisierung betrachten IT-Teams auch, wie Sicherheitsentscheidungen die Nutzungsdauer der Geräte, den Ressourcenverbrauch und die Menschen beeinflussen…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:50Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:50Z",
+     "title_tag": "Cybersicherheit – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Dark Pattern",
+     "url": "https://de.wiki.isit-europe.org/nr/Dark_Pattern",
+     "revision": "2026-12-19T21:15:50Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Dark_Pattern"
+     ],
+     "description": "Ein Dark Pattern — zunehmend Deceptive Design (täuschendes Design) genannt — ist eine bewusste Gestaltungsentscheidung, die Nutzerinnen und Nutzer zu einer…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:50Z"
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:50Z",
+     "title_tag": "Dark Pattern – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Digitale Barrierefreiheit",
+     "url": "https://de.wiki.isit-europe.org/nr/Digitale_Barrierefreiheit",
+     "revision": "2026-12-19T21:15:51Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Digitale_Barrierefreiheit"
+     ],
+     "description": "Digitale Barrierefreiheit ermöglicht Menschen mit Behinderungen die Nutzung digitaler Inhalte und Dienste. Dazu gehören Wahrnehmbarkeit, Bedienbarkeit, Verständlichkeit und technische Robustheit. Auch Menschen mit vorübergehenden Einschränkungen oder in erschwerten Nutzungssituationen können von zugänglicher…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:51Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:51Z",
+     "title_tag": "Digitale Barrierefreiheit – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Digitale Gemeingüter",
+     "url": "https://de.wiki.isit-europe.org/nr/Digitale_Gemeing%C3%BCter",
+     "revision": "2026-12-19T21:15:51Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Digitale_Gemeing%C3%BCter"
+     ],
+     "description": "Digitale Gemeingüter (oder „digitale Gemeinschaftsgüter\") bezeichnen eine digitale Ressource (Software, Inhalt, Daten, Infrastruktur oder Wissen), die von einer Gemeinschaft nach gemeinsamen Regeln kollektiv verwaltet wird und deren Zugang und Nutzung allen offenstehen, statt einem einzelnen Eigentümer…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:51Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:51Z",
+     "title_tag": "Digitale Gemeingüter – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Digitale Souveränität",
+     "url": "https://de.wiki.isit-europe.org/nr/Digitale_Souver%C3%A4nit%C3%A4t",
+     "revision": "2026-12-19T21:15:51Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Digitale_Souver%C3%A4nit%C3%A4t"
+     ],
+     "description": "Digitale Souveränität bezeichnet die Fähigkeit einer Organisation oder eines Staates, über die eigenen Infrastrukturen, Daten und Technologien selbst zu entscheiden, ohne durch Abhängigkeiten gebunden zu sein, die sie nicht kontrollieren.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:51Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:51Z",
+     "title_tag": "Digitale Souveränität – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Digitale Suffizienz",
+     "url": "https://de.wiki.isit-europe.org/nr/Digitale_Suffizienz",
+     "revision": "2026-12-19T21:15:51Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Digitale_Suffizienz"
+     ],
+     "description": "Digitale Suffizienz bedeutet, Umfang und Art digitaler Ausstattung und Nutzung an einem begründeten Bedarf auszurichten. Während Effizienz den Ressourceneinsatz je Leistung verbessert, fragt Suffizienz auch, welche Leistung benötigt wird. Beide Ansätze ergänzen sich in der verantwortungsvollen Digitalisierung…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:51Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:51Z",
+     "title_tag": "Digitale Suffizienz – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "GR491",
+     "url": "https://de.wiki.isit-europe.org/nr/GR491",
+     "revision": "2026-12-19T21:15:52Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/GR491"
+     ],
+     "description": "Der GR491 ist der Referenzleitfaden für die verantwortungsvolle Gestaltung digitaler Dienste (Guide de Référence de Conception Responsable de Services Numériques), den das Institut für nachhaltige IT (INR, Institut du Numérique Responsable) herausgibt. Er bündelt die Empfehlungen, mit denen sich ein…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:52Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:52Z",
+     "title_tag": "GR491 – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Geplante Obsoleszenz",
+     "url": "https://de.wiki.isit-europe.org/nr/Geplante_Obsoleszenz",
+     "revision": "2026-12-19T21:15:52Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Geplante_Obsoleszenz"
+     ],
+     "description": "Geplante Obsoleszenz bezeichnet die Gesamtheit der Techniken, mit denen ein Inverkehrbringer die Lebensdauer eines Produkts absichtlich verkürzt, um dessen Austauschrate zu erhöhen. In Frankreich ist sie seit 2015 eine strafbare Handlung.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:52Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:52Z",
+     "title_tag": "Geplante Obsoleszenz – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Green IT",
+     "url": "https://de.wiki.isit-europe.org/nr/Green_IT",
+     "revision": "2026-12-19T21:15:52Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Green_IT"
+     ],
+     "description": "Green IT umfasst Maßnahmen zur Verringerung der Umweltwirkungen von Endgeräten, Software, Netzen und Rechenzentren. Zur Bewertung gehören Rohstoffgewinnung und Herstellung, Betrieb sowie das Lebensende der Ausstattung. Welche Phase überwiegt, hängt vom Gerät, seiner Nutzung und dem betrachteten Umweltindikator…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:52Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:52Z",
+     "title_tag": "Green IT – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Herstellung",
+     "url": "https://de.wiki.isit-europe.org/nr/Herstellung",
+     "revision": "2026-12-19T21:15:53Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Herstellung"
+     ],
+     "description": "Die Herstellung eines IT-Geräts umfasst die Gewinnung der Rohstoffe, die Raffination der Metalle, die Fertigung der Bauteile und die Montage. Bei den meisten Geräten bestimmt sie die Umweltbilanz.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:53Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:53Z",
+     "title_tag": "Herstellung – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "ISO/IEC TS 20125",
+     "url": "https://de.wiki.isit-europe.org/nr/ISO/IEC_TS_20125",
+     "revision": "2026-12-19T21:15:53Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/ISO/IEC_TS_20125"
+     ],
+     "description": "Die ISO/IEC TS 20125 ist eine internationale Technische Spezifikation zum Ökodesign digitaler Dienste.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:53Z"
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:53Z",
+     "title_tag": "ISO/IEC TS 20125 – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Index für digitale Resilienz",
+     "url": "https://de.wiki.isit-europe.org/nr/Index_f%C3%BCr_digitale_Resilienz",
+     "revision": "2026-12-19T21:15:53Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Index_f%C3%BCr_digitale_Resilienz"
+     ],
+     "description": "Der Index für digitale Resilienz (IRN, vom französischen Indice de Résilience Numérique) ist ein Rahmenwerk zur Bewertung der digitalen Resilienz einer Organisation und ihrer technologischen Abhängigkeit. Er wird von aDRI (A Digital Resilience Initiative) getragen, die den Standard weiterentwickelt.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:53Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:53Z",
+     "title_tag": "Index für digitale Resilienz – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Institut für nachhaltige IT",
+     "url": "https://de.wiki.isit-europe.org/nr/Institut_f%C3%BCr_nachhaltige_IT",
+     "revision": "2026-12-19T21:15:54Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Institut_f%C3%BCr_nachhaltige_IT"
+     ],
+     "description": "Das Institut für nachhaltige IT (INR, Institut du Numérique Responsable) ist ein französischer Verein, der eine umweltschonende, inklusive und ethische Digitalisierung fördert. Es veröffentlicht frei zugängliche Referenzsysteme, Leitfäden, Messwerkzeuge und Schulungen.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:54Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:54Z",
+     "title_tag": "Institut für nachhaltige IT – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "KI-Charta",
+     "url": "https://de.wiki.isit-europe.org/nr/KI-Charta",
+     "revision": "2026-12-19T21:15:54Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/KI-Charta"
+     ],
+     "description": "Die KI-Charta ist eine öffentliche Selbstverpflichtung des Instituts für verantwortungsvolle Digitalisierung, die dem Einsatz künstlicher Intelligenz gewidmet ist. Sie führt die Charta für verantwortungsvolle Digitalisierung auf einem Feld fort, auf dem Entscheidungen schnell fallen und ihre Folgen schwer…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:54Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:54Z",
+     "title_tag": "KI-Charta – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kreislaufwirtschaft",
+     "url": "https://de.wiki.isit-europe.org/nr/Kreislaufwirtschaft",
+     "revision": "2026-12-19T21:15:54Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kreislaufwirtschaft"
+     ],
+     "description": "Die Kreislaufwirtschaft ersetzt das lineare Modell aus Entnehmen, Produzieren, Verbrauchen und Wegwerfen durch ein Modell, in dem Ressourcen möglichst lange in Gebrauch bleiben.\nDas lineare Modell beruht auf der heute überholten Annahme, natürliche Ressourcen seien im Überfluss vorhanden.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:54Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:54Z",
+     "title_tag": "Kreislaufwirtschaft – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Label für verantwortungsvolle Digitalisierung",
+     "url": "https://de.wiki.isit-europe.org/nr/Label_f%C3%BCr_verantwortungsvolle_Digitalisierung",
+     "revision": "2026-12-19T21:15:55Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Label_f%C3%BCr_verantwortungsvolle_Digitalisierung"
+     ],
+     "description": "Das Label für verantwortungsvolle Digitalisierung (label Numérique Responsable, Label NR) zeichnet Organisationen aus, die die Auswirkungen ihrer Digitaltechnik verringern. Eine unabhängige dritte Stelle vergibt es nach einem Audit, je nach Stufe für zwei oder drei Jahre.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:55Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:55Z",
+     "title_tag": "Label für verantwortungsvolle Digitalisierung – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Lebensende",
+     "url": "https://de.wiki.isit-europe.org/nr/Lebensende",
+     "revision": "2026-12-19T21:15:55Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Lebensende"
+     ],
+     "description": "Das Lebensende bezeichnet die Phase, ab der ein Gerät von seinem Besitzer nicht mehr genutzt wird. In der IT entscheidet sie darüber, ob die für die Herstellung geförderten Materialien zurückgewonnen werden oder endgültig verloren gehen.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:55Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:55Z",
+     "title_tag": "Lebensende – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Power Usage Effectiveness",
+     "url": "https://de.wiki.isit-europe.org/nr/Power_Usage_Effectiveness",
+     "revision": "2026-12-19T21:15:55Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Power_Usage_Effectiveness"
+     ],
+     "description": "Die Power Usage Effectiveness (PUE) ist die bekannteste Energieeffizienzkennzahl für Rechenzentren. Sie setzt den gesamten Stromverbrauch der Einrichtung ins Verhältnis zum Stromverbrauch der dort betriebenen IT-Ausstattung.\n\nPUE = gesamter Stromverbrauch / Stromverbrauch der IT-Ausstattung\n\nDer Gesamtverbrauch…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:55Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:55Z",
+     "title_tag": "Power Usage Effectiveness – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "RGESN",
+     "url": "https://de.wiki.isit-europe.org/nr/RGESN",
+     "revision": "2026-12-19T21:15:55Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/RGESN"
+     ],
+     "description": "Das RGESN (Référentiel général d'écoconception de services numériques) ist der französische Referenzrahmen für das Ökodesign digitaler Dienste.\nEr besteht aus Kriterien in Frageform, die das für einen Dienst verantwortliche Team beantwortet, um sein Vorgehen zu bewerten. Der Rahmen ist nicht verbindlich…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:55Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:55Z",
+     "title_tag": "RGESN – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Rebound-Effekt",
+     "url": "https://de.wiki.isit-europe.org/nr/Rebound-Effekt",
+     "revision": "2026-12-19T21:15:56Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Rebound-Effekt"
+     ],
+     "description": "Der Rebound-Effekt, auch Jevons-Paradox genannt, bezeichnet den Anstieg des Verbrauchs, der auf eine Effizienzverbesserung folgt. Die erwartete Einsparung wird ganz oder teilweise durch verändertes Verhalten aufgezehrt.\nEr lässt sich als der Verbrauchsanstieg beschreiben, der aus dem Wegfall von Nutzungsgrenzen…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:56Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:56Z",
+     "title_tag": "Rebound-Effekt – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Rechenzentrum",
+     "url": "https://de.wiki.isit-europe.org/nr/Rechenzentrum",
+     "revision": "2026-12-19T21:15:56Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Rechenzentrum"
+     ],
+     "description": "Ein Rechenzentrum umfasst IT-Ausstattung für Verarbeitung, Speicherung und Übertragung von Daten sowie die zugehörige Infrastruktur. Dazu gehören Stromversorgung, Kühlung, Zutrittskontrolle und gegebenenfalls Notstromanlagen. Eine Bewertung im Sinne der verantwortungsvollen Digitalisierung betrachtet…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:56Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:56Z",
+     "title_tag": "Rechenzentrum – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Verantwortungsvolle Digitalisierung",
+     "url": "https://de.wiki.isit-europe.org/nr/Verantwortungsvolle_Digitalisierung",
+     "revision": "2026-12-19T21:15:56Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Verantwortungsvolle_Digitalisierung"
+     ],
+     "description": "Verantwortungsvolle Digitalisierung (französisch numérique responsable, englisch sustainable IT) bezeichnet eine Art, digitale Systeme zu entwerfen, zu beschaffen, zu nutzen und auszumustern, die ihre ökologischen, sozialen und wirtschaftlichen Wirkungen über den gesamten Lebenszyklus einbezieht.\nDas…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:56Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:56Z",
+     "title_tag": "Verantwortungsvolle Digitalisierung – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Verantwortungsvolle KI",
+     "url": "https://de.wiki.isit-europe.org/nr/Verantwortungsvolle_KI",
+     "revision": "2026-12-19T21:15:57Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Verantwortungsvolle_KI"
+     ],
+     "description": "Verantwortungsvolle KI bezeichnet die Gestaltung, Bereitstellung und Nutzung von Systemen der künstlichen Intelligenz, die im Dienste des Menschen stehen, verlässlich, inklusiv, diskriminierungsfrei und umweltbewusst sind.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:57Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:57Z",
+     "title_tag": "Verantwortungsvolle KI – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Verhaltenskodizes und Praxisleitfäden für KI",
+     "url": "https://de.wiki.isit-europe.org/nr/Verhaltenskodizes_und_Praxisleitf%C3%A4den_f%C3%BCr_KI",
+     "revision": "2026-12-19T21:15:57Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Verhaltenskodizes_und_Praxisleitf%C3%A4den_f%C3%BCr_KI"
+     ],
+     "description": "Verhaltenskodizes und Praxisleitfäden für KI bezeichnen unterschiedliche Instrumente im Zusammenhang mit dem AI Act. Sie richten sich an verschiedene Akteure und verfolgen unterschiedliche Zwecke. Bevor eine Organisation ihre Teilnahme erklärt, sollte sie das Dokument, die Fassung und die übernommenen…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:57Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:57Z",
+     "title_tag": "Verhaltenskodizes und Praxisleitfäden für KI – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "WeNR",
+     "url": "https://de.wiki.isit-europe.org/nr/WeNR",
+     "revision": "2026-12-19T21:15:57Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/WeNR"
+     ],
+     "description": "WeNR ist ein Selbstbewertungs- und Messwerkzeug des Instituts für verantwortungsvolle Digitalisierung (ISIT), mit dem eine Organisation den Reifegrad ihrer Praktiken der verantwortungsvollen Digitalisierung einschätzen kann.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:57Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:57Z",
+     "title_tag": "WeNR – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Ökobilanz",
+     "url": "https://de.wiki.isit-europe.org/nr/%C3%96kobilanz",
+     "revision": "2026-12-19T21:15:58Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/%C3%96kobilanz"
+     ],
+     "description": "Die Ökobilanz (Life Cycle Assessment, LCA) ist ein genormtes Verfahren, das die Umweltwirkungen eines Produkts oder einer Dienstleistung über alle Phasen hinweg bewertet: Rohstoffgewinnung, Herstellung, Transport, Nutzung und Lebensende.\nDie Normen ISO 14040 und ISO 14044 legen ihren Rahmen und ihre…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:58Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:58Z",
+     "title_tag": "Ökobilanz – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Ökodesign",
+     "url": "https://de.wiki.isit-europe.org/nr/%C3%96kodesign",
+     "revision": "2026-12-19T21:15:58Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/%C3%96kodesign"
+     ],
+     "description": "Ökodesign berücksichtigt Umweltwirkungen bei der Gestaltung eines Produkts oder Dienstes. Der Ansatz betrachtet den Lebenszyklus und mehrere Wirkungskategorien. Eine Verbesserung beim Stromverbrauch kann mit zusätzlichem Materialbedarf verbunden sein; eine Ökobilanz hilft, solche Verschiebungen zu erkennen…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:58Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:58Z",
+     "title_tag": "Ökodesign – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Konzepte",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Konzepte",
+     "revision": "2026-12-19T21:16:10Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Konzepte"
+     ],
+     "description": "Übergreifende Begriffe der verantwortungsvollen Digitalisierung: Konzepte, Effekte und Prinzipien.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:10Z",
+     "title_tag": "Kategorie:Konzepte – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Künstliche Intelligenz",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:K%C3%BCnstliche_Intelligenz",
+     "revision": "2026-12-19T21:16:10Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:K%C3%BCnstliche_Intelligenz"
+     ],
+     "description": "Artikel über künstliche Intelligenz und ihre Bedeutung für die verantwortungsvolle Digitalisierung.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:10Z",
+     "title_tag": "Kategorie:Künstliche Intelligenz – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Referenzrahmen und Methoden",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Referenzrahmen_und_Methoden",
+     "revision": "2026-12-19T21:16:10Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Referenzrahmen_und_Methoden"
+     ],
+     "description": "Referenzrahmen, Leitfäden, Normen und Kennzahlen für die verantwortungsvolle Digitalisierung.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:10Z",
+     "title_tag": "Kategorie:Referenzrahmen und Methoden – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Regulierung",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Regulierung",
+     "revision": "2026-12-19T21:16:10Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Regulierung"
+     ],
+     "description": "Rechtstexte, die die Digitaltechnik und ihre Auswirkungen regeln.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:10Z",
+     "title_tag": "Kategorie:Regulierung – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Sicherheit",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Sicherheit",
+     "revision": "2026-12-19T21:16:11Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Sicherheit"
+     ],
+     "description": "Artikel über die Sicherheit von Informationssystemen und ihren Bezug zur verantwortungsvollen Digitalisierung.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:11Z",
+     "title_tag": "Kategorie:Sicherheit – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Barrierefreiheit",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Barrierefreiheit",
+     "revision": "2026-12-19T21:16:11Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Barrierefreiheit"
+     ],
+     "description": "Artikel über digitale Barrierefreiheit: Referenzrahmen, Normen und verwandte Begriffe.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:11Z",
+     "title_tag": "Kategorie:Barrierefreiheit – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Lebenszyklus der Geräte",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Lebenszyklus_der_Ger%C3%A4te",
+     "revision": "2026-12-19T21:16:11Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Lebenszyklus_der_Ger%C3%A4te"
+     ],
+     "description": "Artikel über den Lebenszyklus digitaler Geräte, von der Herstellung bis zum Lebensende.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:11Z",
+     "title_tag": "Kategorie:Lebenszyklus der Geräte – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Labels und Zertifizierungen",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Labels_und_Zertifizierungen",
+     "revision": "2026-12-19T21:16:12Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Labels_und_Zertifizierungen"
+     ],
+     "description": "Labels und Zertifizierungen, die eine verantwortungsvolle Digitalisierung auszeichnen.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:12Z",
+     "title_tag": "Kategorie:Labels und Zertifizierungen – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Kategorie:Organisationen",
+     "url": "https://de.wiki.isit-europe.org/nr/Kategorie:Organisationen",
+     "revision": "2026-12-19T21:16:12Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Kategorie:Organisationen"
+     ],
+     "description": "Organisationen, die im Umfeld der verantwortungsvollen Digitalisierung eine Rolle spielen.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "en",
+      "es",
+      "fr",
+      "nl"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:12Z",
+     "title_tag": "Kategorie:Organisationen – Wiki der verantwortungsvollen Digitalisierung"
+    },
+    {
+     "title": "Hauptseite",
+     "url": "https://de.wiki.isit-europe.org/nr/Hauptseite",
+     "revision": "2026-12-19T21:16:12Z",
+     "status": 200,
+     "canonical": [
+      "https://de.wiki.isit-europe.org/nr/Hauptseite"
+     ],
+     "description": "Definitionen, Referenzrahmen und Methoden für Ökodesign, digitale Suffizienz, Barrierefreiheit und verantwortungsvolle KI. Freier Zugang, ohne Konto.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:12Z"
+      },
+      {
+       "type": "WebSite",
+       "dateModified": null
+      },
+      {
+       "type": "Organization",
+       "dateModified": null
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:image",
+      "og:image:height",
+      "og:image:height",
+      "og:image:height",
+      "og:image:width",
+      "og:image:width",
+      "og:image:width",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:12Z",
+     "title_tag": "Wiki der verantwortungsvollen Digitalisierung"
+    }
+   ]
+  },
+  {
+   "language": "nl",
+   "articles": 20,
+   "categories": 8,
+   "sitemap_urls": 28,
+   "missing_from_sitemap": [],
+   "llms_status": 200,
+   "llms_last_modified": "Sat, 19 Dec 2026 03:23:06 GMT",
+   "articles_missing_from_llms": [
+    "5R",
+    "GR491",
+    "Instituut voor Duurzame IT",
+    "Label Duurzame IT",
+    "Nuttig Bruikbaar Gebruikt"
+   ],
+   "categories_missing_from_llms": [
+    "Categorie:Beveiliging",
+    "Categorie:Concepten",
+    "Categorie:Kunstmatige intelligentie",
+    "Categorie:Labels en certificeringen",
+    "Categorie:Levenscyclus van apparatuur",
+    "Categorie:Organisaties",
+    "Categorie:Referentiekaders en methoden",
+    "Categorie:Regelgeving"
+   ],
+   "checks": [
+    {
+     "title": "5R",
+     "url": "https://nl.wiki.isit-europe.org/nr/5R",
+     "revision": "2026-12-19T21:15:58Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/5R"
+     ],
+     "description": "De 5R van de digitale wereld zijn vijf acties om de voetafdruk van apparatuur en software te verkleinen, gerangschikt naar prioriteit: refuse (weigeren), reduce (verminderen), repair (repareren), reuse (hergebruiken), recycle (recyclen). Duurzame IT past hier de 5R-regel van de zero-waste-beweging aan…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:58Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:58Z",
+     "title_tag": "5R - Wiki van Duurzame IT"
+    },
+    {
+     "title": "AI Act",
+     "url": "https://nl.wiki.isit-europe.org/nr/AI_Act",
+     "revision": "2026-12-19T21:15:58Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/AI_Act"
+     ],
+     "description": "De AI-wet (AI Act, verordening (EU) 2024/1689) is de Europese verordening die het op de markt brengen en het gebruik van systemen voor kunstmatige intelligentie regelt.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:58Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:58Z",
+     "title_tag": "AI Act - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Cyberbeveiliging",
+     "url": "https://nl.wiki.isit-europe.org/nr/Cyberbeveiliging",
+     "revision": "2026-12-19T21:15:59Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Cyberbeveiliging"
+     ],
+     "description": "Cyberbeveiliging beschermt informatiesystemen en de vertrouwelijkheid, integriteit en beschikbaarheid van hun gegevens en diensten. Binnen duurzame IT onderzoeken teams ook hoe beveiligingskeuzes de levensduur van apparatuur, het grondstoffengebruik en de mensen die een dienst gebruiken beïnvloeden.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:59Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:59Z",
+     "title_tag": "Cyberbeveiliging - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Digitale soberheid",
+     "url": "https://nl.wiki.isit-europe.org/nr/Digitale_soberheid",
+     "revision": "2026-12-19T21:15:59Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Digitale_soberheid"
+     ],
+     "description": "Digitale soberheid betekent het volume aan gebruik en apparatuur verkleinen, niet alleen het rendement ervan verbeteren. Zij verschilt van efficiëntie, die de verhouding tussen geleverde dienst en verbruikte middelen verbetert zonder de hoeveelheid dienst ter discussie te stellen.\nHet onderscheid doet…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:59Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:59Z",
+     "title_tag": "Digitale soberheid - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Digitale soevereiniteit",
+     "url": "https://nl.wiki.isit-europe.org/nr/Digitale_soevereiniteit",
+     "revision": "2026-12-19T21:15:59Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Digitale_soevereiniteit"
+     ],
+     "description": "Digitale soevereiniteit is het vermogen van een organisatie of een staat om zelf te beslissen over de eigen infrastructuur, gegevens en technologie, zonder gebonden te zijn aan afhankelijkheden waarover geen controle bestaat.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:15:59Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:15:59Z",
+     "title_tag": "Digitale soevereiniteit - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Duurzame IT",
+     "url": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT",
+     "revision": "2026-12-19T21:16:00Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Duurzame_IT"
+     ],
+     "description": "Duurzame IT (Frans numérique responsable, Engels sustainable IT) staat voor een manier van ontwerpen, inkopen, gebruiken en afdanken van digitale systemen die rekening houdt met de ecologische, sociale en economische gevolgen over de hele levenscyclus.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:00Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:00Z",
+     "title_tag": "Duurzame IT - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Duurzame IT Charter",
+     "url": "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter",
+     "revision": "2026-12-19T21:16:00Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter"
+     ],
+     "description": "Het Duurzame IT Charter is een vrijwillige, publieke verbintenis die het Instituut voor Duurzame IT aanbiedt aan organisaties die hun digitale praktijk soberder, inclusiever en ethischer willen maken. Bedrijven, verenigingen, kleine ondernemingen en overheidsorganisaties kunnen het kosteloos ondertekenen…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:00Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:00Z",
+     "title_tag": "Duurzame IT Charter - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Einde levensduur",
+     "url": "https://nl.wiki.isit-europe.org/nr/Einde_levensduur",
+     "revision": "2026-12-19T21:16:00Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Einde_levensduur"
+     ],
+     "description": "Het einde van de levensduur is de fase waarin een apparaat niet langer door zijn eigenaar wordt gebruikt. In de IT bepaalt zij of de voor de fabricage gewonnen materialen worden teruggewonnen of definitief verloren gaan.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:00Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:00Z",
+     "title_tag": "Einde levensduur - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Fabricage",
+     "url": "https://nl.wiki.isit-europe.org/nr/Fabricage",
+     "revision": "2026-12-19T21:16:01Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Fabricage"
+     ],
+     "description": "De fabricage van digitale apparatuur omvat de winning van grondstoffen, het raffineren van metalen, de productie van componenten en de assemblage. Bij de meeste apparaten bepaalt zij de milieubalans.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:01Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:01Z",
+     "title_tag": "Fabricage - Wiki van Duurzame IT"
+    },
+    {
+     "title": "GR491",
+     "url": "https://nl.wiki.isit-europe.org/nr/GR491",
+     "revision": "2026-12-19T21:16:01Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/GR491"
+     ],
+     "description": "De GR491 is de Guide de Référence de Conception Responsable de Services Numériques (referentiegids voor verantwoord ontwerp van digitale diensten), gepubliceerd door het Instituut voor Duurzame IT (INR, Institut du Numérique Responsable). De gids bundelt de aanbevelingen waarmee je een digitale dienst…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:01Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:01Z",
+     "title_tag": "GR491 - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Green IT",
+     "url": "https://nl.wiki.isit-europe.org/nr/Green_IT",
+     "revision": "2026-12-19T21:16:01Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Green_IT"
+     ],
+     "description": "Green IT is de aanpak om de ecologische voetafdruk van het informatiesysteem zelf te verkleinen: apparatuur, datacenters, netwerken en software.\nHet vormt een van de vier pijlers van duurzame IT, en is de oudst herkende.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:01Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:01Z",
+     "title_tag": "Green IT - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Instituut voor Duurzame IT",
+     "url": "https://nl.wiki.isit-europe.org/nr/Instituut_voor_Duurzame_IT",
+     "revision": "2026-12-19T21:16:02Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Instituut_voor_Duurzame_IT"
+     ],
+     "description": "Het Instituut voor Duurzame IT (INR, Institut du Numérique Responsable) is een Franse vereniging die een digitale wereld promoot die het milieu respecteert en die inclusief en ethisch is. Het publiceert referentiekaders, gidsen, meetinstrumenten en opleidingen in vrije toegang.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:02Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:02Z",
+     "title_tag": "Instituut voor Duurzame IT - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Label Duurzame IT",
+     "url": "https://nl.wiki.isit-europe.org/nr/Label_Duurzame_IT",
+     "revision": "2026-12-19T21:16:02Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Label_Duurzame_IT"
+     ],
+     "description": "Het Label Duurzame IT (label Numérique Responsable, label NR) onderscheidt organisaties die de impact van hun IT verminderen. Een onafhankelijke derde instantie kent het toe na een audit, voor twee of drie jaar naargelang het niveau.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:02Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:02Z",
+     "title_tag": "Label Duurzame IT - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Nuttig Bruikbaar Gebruikt",
+     "url": "https://nl.wiki.isit-europe.org/nr/Nuttig_Bruikbaar_Gebruikt",
+     "revision": "2026-12-19T21:16:02Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Nuttig_Bruikbaar_Gebruikt"
+     ],
+     "description": "De 3U-regel stelt drie vragen bij elke digitale dienst: is hij nuttig (utile), bruikbaar (utilisable) en gebruikt (utilisé)? De regel komt uit het ontwerp van de gebruikerservaring. Duurzame IT gebruikt hem om te beslissen wat er gebouwd, behouden of verwijderd moet worden.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:02Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:02Z",
+     "title_tag": "Nuttig Bruikbaar Gebruikt - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Power Usage Effectiveness",
+     "url": "https://nl.wiki.isit-europe.org/nr/Power_Usage_Effectiveness",
+     "revision": "2026-12-19T21:16:02Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Power_Usage_Effectiveness"
+     ],
+     "description": "De Power Usage Effectiveness (PUE) is de bekendste maat voor de energie-efficiëntie van een datacenter. Zij zet het totale stroomverbruik van de locatie af tegen het stroomverbruik van de IT-apparatuur die er draait.\n\nPUE = totaal stroomverbruik / stroomverbruik van de IT-apparatuur\n\nHet totaal omvat…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:02Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:02Z",
+     "title_tag": "Power Usage Effectiveness - Wiki van Duurzame IT"
+    },
+    {
+     "title": "RGESN",
+     "url": "https://nl.wiki.isit-europe.org/nr/RGESN",
+     "revision": "2026-12-19T21:16:03Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/RGESN"
+     ],
+     "description": "De RGESN (Référentiel général d'écoconception de services numériques) is het Franse referentiekader voor ecodesign van digitale diensten.\nHet bestaat uit criteria in vraagvorm, die het team dat verantwoordelijk is voor een dienst beantwoordt om zijn aanpak te beoordelen. Het kader is niet bindend. Het…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:03Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:03Z",
+     "title_tag": "RGESN - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Verantwoorde AI",
+     "url": "https://nl.wiki.isit-europe.org/nr/Verantwoorde_AI",
+     "revision": "2026-12-19T21:16:03Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Verantwoorde_AI"
+     ],
+     "description": "Verantwoorde AI verwijst naar het ontwerpen, uitrollen en gebruiken van systemen voor kunstmatige intelligentie die ten dienste staan van de mens, betrouwbaar, inclusief, niet-discriminerend en milieubewust zijn.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:03Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:03Z",
+     "title_tag": "Verantwoorde AI - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Verantwoorde AI Charter",
+     "url": "https://nl.wiki.isit-europe.org/nr/Verantwoorde_AI_Charter",
+     "revision": "2026-12-19T21:16:03Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Verantwoorde_AI_Charter"
+     ],
+     "description": "Het Verantwoorde AI Charter is een publieke verbintenis van het Instituut voor Duurzame IT, gewijd aan het gebruik van kunstmatige intelligentie. Het vult het Duurzame IT Charter aan op een terrein waar beslissingen snel vallen en de gevolgen moeilijk terug te draaien zijn.\nHet is kosteloos en in meerdere…",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:03Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:03Z",
+     "title_tag": "Verantwoorde AI Charter - Wiki van Duurzame IT"
+    },
+    {
+     "title": "WeNR",
+     "url": "https://nl.wiki.isit-europe.org/nr/WeNR",
+     "revision": "2026-12-19T21:16:04Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/WeNR"
+     ],
+     "description": "WeNR is een zelfevaluatie- en meetinstrument van het Instituut voor Duurzame IT (ISIT), waarmee een organisatie de volwassenheid van haar praktijk op het gebied van duurzame IT kan inschatten.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:04Z"
+      }
+     ],
+     "og": [
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:04Z",
+     "title_tag": "WeNR - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Concepten",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Concepten",
+     "revision": "2026-12-19T21:16:13Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Concepten"
+     ],
+     "description": "Overkoepelende begrippen van duurzame IT: concepten, effecten en principes.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:13Z",
+     "title_tag": "Categorie:Concepten - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Kunstmatige intelligentie",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Kunstmatige_intelligentie",
+     "revision": "2026-12-19T21:16:13Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Kunstmatige_intelligentie"
+     ],
+     "description": "Artikelen over kunstmatige intelligentie en de gevolgen ervan voor duurzame IT.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:13Z",
+     "title_tag": "Categorie:Kunstmatige intelligentie - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Referentiekaders en methoden",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Referentiekaders_en_methoden",
+     "revision": "2026-12-19T21:16:13Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Referentiekaders_en_methoden"
+     ],
+     "description": "Referentiekaders, gidsen, normen en indicatoren die een aanpak van duurzame IT structureren.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:13Z",
+     "title_tag": "Categorie:Referentiekaders en methoden - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Regelgeving",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Regelgeving",
+     "revision": "2026-12-19T21:16:13Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Regelgeving"
+     ],
+     "description": "Regelgevende teksten over digitale technologie en haar impact.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:13Z",
+     "title_tag": "Categorie:Regelgeving - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Beveiliging",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Beveiliging",
+     "revision": "2026-12-19T21:16:14Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Beveiliging"
+     ],
+     "description": "Artikelen over de beveiliging van informatiesystemen en de band met duurzame IT.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:14Z",
+     "title_tag": "Categorie:Beveiliging - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Levenscyclus van apparatuur",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Levenscyclus_van_apparatuur",
+     "revision": "2026-12-19T21:16:14Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Levenscyclus_van_apparatuur"
+     ],
+     "description": "Artikelen over de levenscyclus van digitale apparatuur, van fabricage tot einde levensduur.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:14Z",
+     "title_tag": "Categorie:Levenscyclus van apparatuur - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Labels en certificeringen",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Labels_en_certificeringen",
+     "revision": "2026-12-19T21:16:14Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Labels_en_certificeringen"
+     ],
+     "description": "Labels en certificeringen die een aanpak van duurzame IT erkennen.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:14Z",
+     "title_tag": "Categorie:Labels en certificeringen - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Categorie:Organisaties",
+     "url": "https://nl.wiki.isit-europe.org/nr/Categorie:Organisaties",
+     "revision": "2026-12-19T21:16:15Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Categorie:Organisaties"
+     ],
+     "description": "Organisaties die een rol spelen in het ecosysteem van duurzame IT.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr"
+     ],
+     "jsonld": [],
+     "og": [
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:15Z",
+     "title_tag": "Categorie:Organisaties - Wiki van Duurzame IT"
+    },
+    {
+     "title": "Hoofdpagina",
+     "url": "https://nl.wiki.isit-europe.org/nr/Hoofdpagina",
+     "revision": "2026-12-19T21:16:15Z",
+     "status": 200,
+     "canonical": [
+      "https://nl.wiki.isit-europe.org/nr/Hoofdpagina"
+     ],
+     "description": "Definities, referentiekaders en methoden voor ecodesign, digitale soberheid, toegankelijkheid en verantwoorde AI. Vrije toegang, zonder account.",
+     "robots": "max-image-preview:standard",
+     "x_robots": null,
+     "h1": 1,
+     "hreflang": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "nl",
+      "x-default"
+     ],
+     "jsonld": [
+      {
+       "type": "Article",
+       "dateModified": "2026-12-19T21:16:15Z"
+      },
+      {
+       "type": "WebSite",
+       "dateModified": null
+      },
+      {
+       "type": "Organization",
+       "dateModified": null
+      }
+     ],
+     "og": [
+      "og:image",
+      "og:image",
+      "og:image:height",
+      "og:image:height",
+      "og:image:height",
+      "og:image:width",
+      "og:image:width",
+      "og:image:width",
+      "og:title",
+      "og:type",
+      "og:url"
+     ],
+     "sitemap_lastmod": "2026-12-19T21:16:15Z",
+     "title_tag": "Wiki van Duurzame IT"
+    }
+   ]
+  }
+ ]
+}
