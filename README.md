@@ -1,31 +1,62 @@
 # Wiki du numérique responsable
 
 [![Wiki en ligne](https://img.shields.io/badge/wiki-en%20ligne-0b6e4f?logo=wikipedia&logoColor=white)](https://fr.wiki.isit-europe.org/nr/Accueil)
-[![Version](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/wiki-nr?sort=semver&label=instantan%C3%A9)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/releases/latest)
-[![Licence](https://img.shields.io/badge/licence-CC0%201.0-lightgrey?logo=creativecommons)](LICENSE)
-[![Langues](https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20DE%20%C2%B7%20NL-1d4ed8)](#consulter-les-contenus)
-[![Articles](https://img.shields.io/badge/articles-449-1b7a4a)](content/manifest.json)
-[![Dernier commit](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/wiki-nr?label=mise%20%C3%A0%20jour)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/commits/main)
-[![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-8b5cf6)](docs/contribuer-via-github.md)
-[![INR](https://img.shields.io/badge/INR-Institut%20du%20Num%C3%A9rique%20Responsable-4CAF50)](https://institutnr.org/)
+[![449 articles](https://img.shields.io/badge/articles-449-0b6e4f)](#contenus)
+[![Cinq langues : français, anglais, espagnol, allemand, néerlandais](https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20DE%20%C2%B7%20NL-0b6e4f)](#contenus)
+[![Date du dernier instantané](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/wiki-nr?path=content&label=instantan%C3%A9&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/commits/main/content)
+[![Dernière version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/wiki-nr?sort=semver&label=version&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/releases/latest)
+[![Licence CC0 1.0](https://img.shields.io/badge/licence-CC0%201.0-475569?logo=creativecommons&logoColor=white)](LICENSE)
+[![Guide de contribution](https://img.shields.io/badge/contribuer-guide-8b5cf6)](#contribuer)
 
-**[Consulter le Wiki du numérique responsable](https://fr.wiki.isit-europe.org/nr/Accueil)**
+Ce dépôt publie les sources du [Wiki du numérique responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l’[Institut du Numérique Responsable](https://institutnr.org/) : 449 articles en français, anglais, espagnol, allemand et néerlandais, sous licence CC0 1.0.
 
-Sources publiques du wiki de l’Institut du Numérique Responsable, en français, anglais, espagnol, allemand et néerlandais.
+Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un instantané, avec les outils d’export et les lots de publication archivés. Un push GitHub ne modifie pas le wiki : un mainteneur relit chaque contribution acceptée, puis la publie.
 
-Le wiki en ligne reste la référence éditoriale. Ce dépôt conserve un instantané de ses articles et catégories, les outils d’export et les lots de publication documentés. Un push GitHub ne modifie pas le wiki.
+## Contenus
 
-| Langue | Articles | Fiches |
-|---|---:|---|
-| Français | 244 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
-| English | 83 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
-| Español | 59 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
-| Deutsch | 43 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
-| Nederlands | 20 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
+| Langue | Articles | Redirections | Catégories | Pages | Parcourir |
+|---|---:|---:|---:|---:|---|
+| Français | 244 | 123 | 10 | 377 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
+| English | 83 | 3 | 5 | 91 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
+| Español | 59 | 2 | 0 | 61 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
+| Deutsch | 43 | 6 | 0 | 49 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
+| Nederlands | 20 | 2 | 0 | 22 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
+| **Total** | **449** | **136** | **15** | **600** | |
 
 Instantané synchronisé avec le wiki en ligne le 19 décembre 2026 : un export public de 600 pages est identique à la copie suivie dans Git.
 
-**Contribuer :** signalez une erreur, corrigez une fiche ou proposez une traduction depuis votre navigateur, sans installation. Suivez le [guide de contribution via GitHub](docs/contribuer-via-github.md).
+Chaque fiche est un fichier `content/<langue>/<titre>.wiki` qui contient le wikitexte original. Le nom du fichier reprend le titre de la page. Le script d’export remplace les caractères incompatibles avec les chemins et ajoute un identifiant en cas de collision.
+
+`content/manifest.json` décrit chaque fichier : titre, URL publique, identifiant MediaWiki, numéro de révision, date de modification et empreinte SHA-256.
+
+L’export couvre les articles, les redirections et les catégories. Il laisse de côté les historiques, les comptes, les médias binaires, les modèles et la configuration du serveur : il ne remplace pas une sauvegarde de MediaWiki.
+
+## Contribuer
+
+Un compte GitHub gratuit suffit. Les deux premières méthodes se font dans le navigateur, sans installation.
+
+| Vous voulez… | Méthode |
+|---|---|
+| Signaler une erreur, un lien cassé ou une source datée | [Ouvrir une issue](docs/contribuer-via-github.md#1-signaler-un-problème-avec-une-issue) |
+| Corriger une fiche, la traduire ou en proposer une nouvelle | [Modifier dans le navigateur](docs/contribuer-via-github.md#2-modifier-une-fiche-dans-le-navigateur) |
+| Modifier les scripts d’export ou de contrôle | [Contribuer avec Git](docs/contribuer-via-github.md#3-contribuer-avec-git) |
+
+Lisez les [règles de contribution](CONTRIBUTING.md) avant d’écrire : qualité des fiches, traductions, droits, conduite. Les [étiquettes](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/labels) classent les issues par langue, type et statut.
+
+## Vérifier et actualiser l’instantané
+
+Les scripts demandent Python 3, sans dépendance ni secret : ils lisent le wiki par son API publique.
+
+```sh
+# Contrôler les empreintes de la copie suivie dans Git
+python3 scripts/verify_snapshot.py content
+
+# Exporter le wiki en ligne dans un nouveau répertoire, puis le contrôler
+python3 scripts/export_public.py /tmp/wiki-nr-new-snapshot
+python3 scripts/verify_snapshot.py /tmp/wiki-nr-new-snapshot
+```
+
+Choisissez un nouveau répertoire pour chaque export. Comparez les manifestes et les changements avant de remplacer l’instantané suivi dans Git. Un export interrompu est incomplet : ne l’intégrez pas.
 
 ## Structure du dépôt
 
@@ -33,11 +64,21 @@ Instantané synchronisé avec le wiki en ligne le 19 décembre 2026 : un export 
 wiki-nr/
 ├── content/            ← instantané des fiches `.wiki` par langue + manifest.json (empreintes SHA-256)
 ├── docs/               ← guides : contribution via GitHub, opérations, licence
+├── drafts/             ← lots en attente de publication
 ├── operations/         ← lots de publication archivés (publication/) et contrôles SEO (seo/)
 ├── scripts/            ← export public et vérification de l'instantané (Python 3, sans dépendance)
 ├── CONTRIBUTING.md     ← règles de contribution
+├── LICENSE             ← texte de la licence CC0 1.0
 └── .github/            ← formulaires d'issues et modèle de pull request
 ```
+
+## Publication et exploitation
+
+Mettre à jour GitHub et publier sur le wiki sont deux opérations distinctes. Le dépôt ne contient aucun workflow GitHub Actions : rien ne se déploie depuis GitHub.
+
+Un mainteneur prépare chaque lot dans `drafts/`, le publie sur le wiki, puis l’archive dans `operations/publication/` avec ses outils de lecture. Le mode d’écriture des lots archivés est désactivé dans cette copie.
+
+Les sitemaps des cinq langues se régénèrent toutes les heures. La [procédure d’exploitation](docs/operations.md) détaille les lots publiés, les contrôles SEO et les données à ne pas committer.
 
 ## Documentation
 
@@ -48,36 +89,8 @@ wiki-nr/
 | [docs/operations.md](docs/operations.md) | État de l'instantané, lots de publication, SEO, données exclues |
 | [docs/licensing.md](docs/licensing.md) | Licence CC0 1.0 et périmètre de réutilisation |
 
-## Consulter les contenus
+## Licence
 
-Les fichiers `content/<langue>/<titre>.wiki` contiennent le wikitexte original. `content/manifest.json` associe chaque fichier au titre, à l’URL publique, au numéro de révision, à la date de modification et à une empreinte SHA-256. Les noms reprennent les titres. Les caractères incompatibles avec les chemins sont remplacés ; un identifiant départage les éventuelles collisions. Les identifiants MediaWiki restent dans le manifeste.
+L’INR diffuse les contenus du wiki sous **CC0 1.0 Universal** : [texte de la licence](LICENSE) et [périmètre de réutilisation](docs/licensing.md).
 
-Parcourir les fiches : [Français](content/fr/README.md) · [English](content/en/README.md) · [Español](content/es/README.md) · [Deutsch](content/de/README.md) · [Nederlands](content/nl/README.md).
-
-Les exports incluent les redirections et les catégories, mais pas les historiques, comptes, médias binaires, modèles ou configurations du serveur. Ils ne constituent donc pas une sauvegarde complète de MediaWiki.
-
-## Vérifier et actualiser
-
-Python 3, sans dépendance supplémentaire :
-
-```sh
-python3 scripts/verify_snapshot.py content
-python3 scripts/export_public.py /tmp/wiki-nr-new-snapshot
-python3 scripts/verify_snapshot.py /tmp/wiki-nr-new-snapshot
-```
-
-Choisir un nouveau répertoire pour chaque export. Comparer les manifestes et les changements avant de remplacer l’instantané suivi dans Git. Un export interrompu est incomplet et ne doit pas être intégré.
-
-## Publication et exploitation
-
-Voir [la procédure](docs/operations.md). Les lots publiés sont archivés dans `operations/publication/` avec leurs outils de lecture ; leur mode d’écriture est désactivé dans cette copie. Les lots en attente de publication sont préparés dans `drafts/`. Aucun outil de publication n’est exécuté par GitHub Actions.
-
-Les contenus conservent les références et le régime de réutilisation indiqués par le wiki et les sources citées. Ce dépôt ne concède pas de droits supplémentaires sur les rapports externes, marques ou illustrations.
-
-## Licence et contributions
-
-Les contenus du wiki sont diffusés sous **CC0 1.0 Universal** : [texte de la licence](LICENSE) et [périmètre](docs/licensing.md).
-
-Pour corriger une fiche, proposer une traduction ou soumettre un article, suivre le [guide de contribution via GitHub](docs/contribuer-via-github.md) et les [règles de contribution](CONTRIBUTING.md). Les [étiquettes](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/labels) classent les issues par langue, type et statut.
-
-Les sitemaps des cinq langues sont actualisés toutes les heures. Voir [l’état SEO et les contrôles](docs/operations.md).
+Les contenus gardent les références et le régime de réutilisation indiqués par le wiki et les sources citées. Ce dépôt ne concède aucun droit supplémentaire sur les rapports externes, les marques ou les illustrations.
