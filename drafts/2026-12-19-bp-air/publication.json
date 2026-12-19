@@ -1,0 +1,93 @@
+[
+  {
+    "language": "fr",
+    "title": "AIR",
+    "file": "fr/AIR.wiki",
+    "base_revision": 0,
+    "sha256": "736d3e9ce03e83065b36a076a3cb86633fbaaa0270ba14db5c3542ab27debda5"
+  },
+  {
+    "language": "fr",
+    "title": "Architecture Informatique Responsable",
+    "file": "fr/Architecture Informatique Responsable.wiki",
+    "base_revision": 0,
+    "sha256": "08c139676ce024a8c0df6fdeef75c1d1862f74f489fed97cfb887be36747694f"
+  },
+  {
+    "language": "fr",
+    "title": "Dette d'intégration",
+    "file": "fr/Dette d'intégration.wiki",
+    "base_revision": 0,
+    "sha256": "58f49412e20f0f9aef4f0f7586b4fea9ccb5fd968697539bf9337ccd94e1b458"
+  },
+  {
+    "language": "fr",
+    "title": "Données ROT",
+    "file": "fr/Données ROT.wiki",
+    "base_revision": 0,
+    "sha256": "1568d954de3cdb7f0ecdf26cf68791797c4bee7561bb81db27f4615720af9a2f"
+  },
+  {
+    "language": "fr",
+    "title": "Identité de Kaya",
+    "file": "fr/Identité de Kaya.wiki",
+    "base_revision": 0,
+    "sha256": "23fb27877697f6d7d3a86efe4b5ade803729e08a73726e46cc9db643c4eadf36"
+  },
+  {
+    "language": "fr",
+    "title": "Loi REEN",
+    "file": "fr/Loi REEN.wiki",
+    "base_revision": 0,
+    "sha256": "8a0fd18ee261febcaccb5dd7015ed2955bed61e15ea6c835fc1a062b6807dddc"
+  },
+  {
+    "language": "fr",
+    "title": "Maturité Numérique Responsable",
+    "file": "fr/Maturité Numérique Responsable.wiki",
+    "base_revision": 0,
+    "sha256": "830acc457f268058696663891ff63785f17537af2f3fc17b85f415ea697befdf"
+  },
+  {
+    "language": "fr",
+    "title": "REEN",
+    "file": "fr/REEN.wiki",
+    "base_revision": 0,
+    "sha256": "8f670421ff05b72d341daac604f3503fb2401bf6ddcf75e2edea0742d394b54f"
+  },
+  {
+    "language": "fr",
+    "title": "ROT",
+    "file": "fr/ROT.wiki",
+    "base_revision": 0,
+    "sha256": "fe119186da009d303eee5583bdcf19e7c6d55b3343982c2bda8a49e2f7aa6918"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 1",
+    "file": "fr/Scope 1.wiki",
+    "base_revision": 0,
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 2",
+    "file": "fr/Scope 2.wiki",
+    "base_revision": 0,
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495"
+  },
+  {
+    "language": "fr",
+    "title": "Scope 3",
+    "file": "fr/Scope 3.wiki",
+    "base_revision": 0,
+    "sha256": "3a93cf46a128f210b6f04b40d3581470769eb610efff2750d4768d2e04592495"
+  },
+  {
+    "language": "fr",
+    "title": "Équation de Kaya",
+    "file": "fr/Équation de Kaya.wiki",
+    "base_revision": 0,
+    "sha256": "1427560e1425400abd4a8addb3ed7c24ad820d32c3da0a125f0d274c688e360f"
+  }
+]
