@@ -9,6 +9,7 @@ import subprocess
 import time
 import urllib.request
 
+raise SystemExit('Archived: installed on 19 December 2026; inspect LocalSettings.php before any new run')
 if os.geteuid()!=0: raise SystemExit('Run with sudo')
 settings=Path('/applis/wiki/www/LocalSettings.php')
 T='\t'

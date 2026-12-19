@@ -69,7 +69,9 @@ Après le lot `2026-12-19-categories`, les sitemaps listent les 449 articles et 
 
 `operations/seo/verify.py` contrôle depuis ce jour les règles robots en vigueur depuis le 18 décembre (`/api.php`, `/rest.php`, `action=raw`). Il exigeait encore les règles retirées et échouait.
 
-Le lot `2026-12-19-seo`, appliqué le même jour, corrige quatre écarts : liens de langue des catégories françaises, compteurs des pages d’accueil, hreflang de la langue courante sur les pages de catégorie, `llms.txt` en retard de 23 pages. Le hook hreflang de `LocalSettings.php` couvre désormais les catégories ; sa version précédente est sauvegardée sur rise dans `/root/seo-20261219/`. Les pages de catégorie restent sans `x-default` ni JSON-LD.
+Le lot `2026-12-19-seo`, appliqué le même jour, corrige quatre écarts : liens de langue des catégories françaises, compteurs des pages d’accueil, hreflang de la langue courante sur les pages de catégorie, `llms.txt` en retard de 23 pages. Le hook hreflang de `LocalSettings.php` couvre désormais les catégories ; sa version précédente est sauvegardée sur rise dans `/root/seo-20261219/`.
+
+Le correctif `operations/seo/2026-12-19-categories/deploy.py`, appliqué le même jour, étend aux catégories trois blocs du hook : `x-default` vers la catégorie française, image de partage par défaut et JSON-LD `CollectionPage`. Contrôle public après application : les 44 pages de catégorie portent ces trois éléments et le hreflang de leur langue. Le JSON-LD des catégories n’a pas de champ `description` ; la balise meta description existe.
 
 ### Audit et correction du 4 décembre 2026
 

@@ -27,4 +27,4 @@ Après application : les 14 pages en ligne sont identiques au lot, une page de c
 
 ## Reste à faire
 
-- Les pages de catégorie n'ont ni `x-default` ni JSON-LD.
+- Aucun. Le correctif `operations/seo/2026-12-19-categories/deploy.py` a ajouté `x-default`, l'image de partage et le JSON-LD `CollectionPage` aux pages de catégorie.
