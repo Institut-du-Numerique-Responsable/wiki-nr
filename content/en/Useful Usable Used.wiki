@@ -18,7 +18,7 @@ The most frugal feature is the one you do not develop. The 3U rule works as a fi
 * '''before design''': discard the features whose usefulness is not established, the first step of [[Ecodesign|ecodesign]];
 * '''in operation''': identify the services, environments and data that are no longer used, then remove them.
 
-The INR (Institute for Sustainable IT, Institut du Numérique Responsable) guide Architecture Informatique Responsable (responsible IT architecture) includes this rule in its glossary.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ INR AIR Working Group, "Guide : les fondations" (in French), glossary, accessed 19 December 2026].</ref>
+The INR (Institute for Sustainable IT, Institut du Numérique Responsable) guide Architecture Informatique Responsable (responsible IT architecture) includes this rule in its glossary.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ INR AIR Working Group, "Guide : les fondations" (in French), glossary, accessed 19 December 2026].</ref>
 
 == See also ==
 

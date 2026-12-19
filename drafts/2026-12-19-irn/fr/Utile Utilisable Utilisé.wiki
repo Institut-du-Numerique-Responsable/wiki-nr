@@ -1,0 +1,35 @@
+La '''règle des 3U''' pose trois questions à tout service numérique : est-il '''u'''tile, '''u'''tilisable, '''u'''tilisé ? Elle vient de la conception de l’expérience utilisateur. Le [[Numérique_Responsable|numérique responsable]] s’en sert pour décider de ce qu’il faut construire, conserver ou retirer.
+
+== Les trois critères ==
+
+; '''U'''tile
+: Le service répond à un besoin réel de l’utilisateur : il lui permet d’accomplir une tâche ou d’atteindre un objectif.
+; '''U'''tilisable
+: L’utilisateur s’en sert de manière simple, agréable et efficace. L’[[Accessibilité_Numérique|accessibilité]] en fait partie.
+; '''U'''tilisé
+: Le service est adopté : les personnes visées s’en servent vraiment.
+
+Concevoir l’expérience utilisateur revient à imaginer le parcours le plus fluide possible. Cela suppose de connaître les usages, les comportements et les attentes des utilisateurs finaux.<ref>[https://medium.com/bewizyu/lux-design-au-coeur-de-la-notori%C3%A9t%C3%A9-et-de-l-engagement-utilisateur-37f3cbeac23d Aurélie Jozan, « L’UX Design, au cœur de la notoriété et de l’engagement utilisateur », 11 juillet 2018].</ref>
+
+== Dans une démarche numérique responsable ==
+
+La fonctionnalité la plus sobre est celle que l’on ne développe pas. La règle des 3U sert de filtre à deux moments :
+
+* '''avant de concevoir''' : écarter les fonctionnalités dont l’utilité n’est pas établie, première étape de l’[[Ecoconception|écoconception]] ;
+* '''en exploitation''' : repérer les services, les environnements et les données qui ne sont plus utilisés, puis les retirer.
+
+Le guide [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR reprend cette règle dans son glossaire.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ Groupe de Travail AIR de l’INR, « Guide : les fondations », glossaire, consulté le 19 décembre 2026].</ref>
+
+== Voir aussi ==
+
+* [[Ecoconception|Écoconception]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Obésiciel]] · [[Service_numérique|Service numérique]] · [[GR491]] · [[5R]]
+
+== Références ==
+<references />
+
+[[Catégorie:Concepts]]
+
+[[de:3U]]
+[[en:Useful Usable Used]]
+[[es:Útil Utilizable Utilizado]]
+[[nl:Nuttig Bruikbaar Gebruikt]]

@@ -1,0 +1,44 @@
+The '''Digital Resilience Index''' ('''IRN''', from the French ''Indice de Résilience Numérique'') is a framework for assessing the [[Digital resilience|digital resilience]] of an organisation and its technology dependence. It is maintained by '''aDRI''' (''A Digital Resilience Initiative''), which develops the standard.<ref>[https://digitalresilienceinitiative.org/ aDRI, "L’indice" (in French), accessed 19 December 2026].</ref> aDRI presents itself as a French non-profit association (''association loi 1901''); as of 19 December 2026, its legal notice describes it as still being set up and not yet registered with the prefecture.<ref>[https://digitalresilienceinitiative.org/mentions-legales aDRI, "Mentions légales" (in French), accessed 19 December 2026].</ref> The English version of the aDRI website uses the name "Digital Resilience Index".<ref>[https://digitalresilienceinitiative.org/en/ aDRI, "Digital Resilience Index", accessed 19 December 2026].</ref>
+
+== What it assesses ==
+
+The IRN measures an organisation's ability to keep its activities running when a supplier, a technology or an infrastructure fails. It covers eight pillars:
+
+* '''RES-1''' strategic;
+* '''RES-2''' economic and legal;
+* '''RES-3''' data and AI;
+* '''RES-4''' operational;
+* '''RES-5''' supply chain;
+* '''RES-6''' technology;
+* '''RES-7''' security;
+* '''RES-8''' environmental.
+
+The assessment relies on a map of the critical layers: applications, data, platform, infrastructure and skills.
+
+== Scoring ==
+
+Each criterion is rated "resilient" (R) or "non-resilient" (NR). The aDRI website also announces a score from 0 to 100 for each dimension and an overall score. The scoring method is not published.<ref>[https://digitalresilienceinitiative.org/faq aDRI, "FAQ" (in French), accessed 19 December 2026].</ref>
+
+== Status at 19 December 2026 ==
+
+* Only self-assessment is open; official scores and labels are not yet issued.
+* The aDRI FAQ announces an accreditation scheme for consulting firms and consultants, to be phased in "from July 2026". aDRI names two bodies accredited to train and accredit consulting firms: Ascend Partners and Softeam.<ref>[https://digitalresilienceinitiative.org/contact aDRI, "Rejoignez-nous" (in French), accessed 19 December 2026].</ref> As of 19 December 2026, its website publishes no list of accredited firms or consultants.
+* The framework and its grid are released under a non-commercial Creative Commons licence; the aDRI pages state either CC BY-NC or CC BY-NC-ND.
+* The framework is available in French only.
+
+== Use in procurement ==
+
+The Sustainable IT Procurement Clause Book (''Clausier Numérique Responsable'' V2) of the Institut du Numérique Responsable and the French Tech Corporate Community includes a "Resilience trajectory" requirement (COM-E-05): the contractor maintains or improves its resilience level as measured by the IRN during the contract, with an annual report that includes business continuity and disaster recovery tests.
+
+== See also ==
+
+* [[Digital resilience]] · [[Robustness]] · [[Digital sovereignty]] · [[Vendor lock-in]] · [[Reversibility]]
+
+== References ==
+<references />
+
+[[Category:Frameworks and methods]]
+
+[[fr:Indice de Résilience Numérique]]
+[[es:Índice de Resiliencia Digital]]
+[[de:Index für digitale Resilienz]]

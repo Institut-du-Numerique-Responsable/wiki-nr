@@ -6,7 +6,7 @@ L’architecte du système d’information arbitre entre des besoins métier, de
 
 == Le guide BP-AIR ==
 
-Le groupe de travail AIR de l’INR publie un guide et des fiches de bonnes pratiques, sous licence CC BY-SA 4.0.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/ Groupe de Travail AIR de l’INR, « Architecture Informatique Responsable », consulté le 19 décembre 2026].</ref> Le guide repose sur six piliers :
+Le groupe de travail AIR de l’INR publie un guide et des fiches de bonnes pratiques, sous licence CC BY-SA 4.0.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/ Groupe de Travail AIR de l’INR, « Architecture Informatique Responsable », consulté le 19 décembre 2026].</ref> Le guide repose sur six piliers :
 
 * la gouvernance et l’alignement stratégique ;
 * l’urbanisation et l’architecture en couches ;

@@ -10,7 +10,7 @@ Elle ne prédit rien : c’est une identité, toujours vraie par construction. E
 
 == Application au système d’information ==
 
-Le groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR transpose l’équation au système d’information.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Groupe de Travail AIR de l’INR, « Guide : les fondations », pilier 6, consulté le 19 décembre 2026].</ref> Les émissions s’y décomposent ainsi :
+Le groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR transpose l’équation au système d’information.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/ Groupe de Travail AIR de l’INR, « Guide : les fondations », pilier 6, consulté le 19 décembre 2026].</ref> Les émissions s’y décomposent ainsi :
 
 : '''CO₂ = (CO₂ / énergie) × (énergie / calcul) × (calcul / service) × (service / valeur) × valeur délivrée'''
 

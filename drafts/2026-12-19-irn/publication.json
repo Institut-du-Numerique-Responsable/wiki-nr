@@ -1,0 +1,128 @@
+[
+  {
+    "language": "fr",
+    "title": "Indice de Résilience Numérique",
+    "file": "fr/Indice de Résilience Numérique.wiki",
+    "base_revision": 1027,
+    "sha256": "62ac4489262357557251bf3bb85763fc75b2db28f279c9e570ceff033d1f2d9f"
+  },
+  {
+    "language": "fr",
+    "title": "IRN",
+    "file": "fr/IRN.wiki",
+    "base_revision": 0,
+    "sha256": "bf1203744192f27d8ac950417a9d3e1872aa685e5b7b1c4d9336e4296bc2024b"
+  },
+  {
+    "language": "en",
+    "title": "Digital Resilience Index",
+    "file": "en/Digital Resilience Index.wiki",
+    "base_revision": 211,
+    "sha256": "10e8562974a457a0d85406ad379244f4f4298f7ea3a9f75599daf6e9f113d38b"
+  },
+  {
+    "language": "en",
+    "title": "IRN",
+    "file": "en/IRN.wiki",
+    "base_revision": 0,
+    "sha256": "c6182813f05fdc9ffc57f7dd81799afce675fcf8236f3d6743ae00c6bea6a08a"
+  },
+  {
+    "language": "es",
+    "title": "Índice de Resiliencia Digital",
+    "file": "es/Índice de Resiliencia Digital.wiki",
+    "base_revision": 100,
+    "sha256": "b49b5c4e925462a141cf45a9e2064c0e9d3f6f9ee50a06220020df55810a355e"
+  },
+  {
+    "language": "es",
+    "title": "IRN",
+    "file": "es/IRN.wiki",
+    "base_revision": 0,
+    "sha256": "45bed2c59614bd115e3cff793d2980d4be982dd26161186e3380a58d127cea01"
+  },
+  {
+    "language": "de",
+    "title": "Index für digitale Resilienz",
+    "file": "de/Index für digitale Resilienz.wiki",
+    "base_revision": 106,
+    "sha256": "5091200a7ab27b789f282506b1cd57fc93e11536f672a4ae2c8b1df23aed32e3"
+  },
+  {
+    "language": "de",
+    "title": "IRN",
+    "file": "de/IRN.wiki",
+    "base_revision": 0,
+    "sha256": "5648eceb83e7dc9f7795965b7540e724fbcad48c807dfa57a17810eea99ec410"
+  },
+  {
+    "language": "de",
+    "title": "3U",
+    "file": "de/3U.wiki",
+    "base_revision": 107,
+    "sha256": "b755333ed0be4ca794960107f0784b7e3e2ad491f5b385e0e0077d9df1aef4ac"
+  },
+  {
+    "language": "en",
+    "title": "Useful Usable Used",
+    "file": "en/Useful Usable Used.wiki",
+    "base_revision": 217,
+    "sha256": "3d21649c054c0f4c870c119d4be7b90fb0f0c90c7ee39aebe25c996173462a0e"
+  },
+  {
+    "language": "es",
+    "title": "Útil Utilizable Utilizado",
+    "file": "es/Útil Utilizable Utilizado.wiki",
+    "base_revision": 105,
+    "sha256": "3fac2ccd5aa35e59d27c846c07409caa16424e859128a086f56eedf581dde96a"
+  },
+  {
+    "language": "fr",
+    "title": "Architecture Informatique Responsable",
+    "file": "fr/Architecture Informatique Responsable.wiki",
+    "base_revision": 1036,
+    "sha256": "25addeee66a17f9b5e94040229ec2cc83b082530fa324411a12d44acc7589bcf"
+  },
+  {
+    "language": "fr",
+    "title": "Dette d'intégration",
+    "file": "fr/Dette d'intégration.wiki",
+    "base_revision": 1037,
+    "sha256": "121039c06894fbce16516afbc7d614f49c94cd5fc82aced966f53d38a8dc9656"
+  },
+  {
+    "language": "fr",
+    "title": "Données ROT",
+    "file": "fr/Données ROT.wiki",
+    "base_revision": 1038,
+    "sha256": "4921f57b0f6bf763e1899825e9f64c0e4c3a1151ab12babbc310c296f8d78ac3"
+  },
+  {
+    "language": "fr",
+    "title": "Maturité Numérique Responsable",
+    "file": "fr/Maturité Numérique Responsable.wiki",
+    "base_revision": 1041,
+    "sha256": "a6bbac5403763d0e7e92f8b826dd0e8b23f62d568ec3a6a5413f67e6912f5c4d"
+  },
+  {
+    "language": "fr",
+    "title": "Utile Utilisable Utilisé",
+    "file": "fr/Utile Utilisable Utilisé.wiki",
+    "base_revision": 1053,
+    "sha256": "74efa7955846f6d74328bd45191eb56b61a9fe92e9d136fc8b0de68a05ac3859"
+  },
+  {
+    "language": "fr",
+    "title": "Équation de Kaya",
+    "file": "fr/Équation de Kaya.wiki",
+    "base_revision": 1047,
+    "sha256": "cf2f12612997ae789c91836f7e61e14c299107bf6fad48e2fa6dcaeb469e020c"
+  },
+  {
+    "language": "nl",
+    "title": "Nuttig Bruikbaar Gebruikt",
+    "file": "nl/Nuttig Bruikbaar Gebruikt.wiki",
+    "base_revision": 44,
+    "sha256": "e4f3fcc0ee1b763ccbebb641d762e68a00307ee240858bf4ac874610d1f76d4e"
+  }
+]

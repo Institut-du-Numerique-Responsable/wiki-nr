@@ -1,0 +1,29 @@
+La '''dette d’intégration''' désigne l’accumulation, dans un [[Système_d'information|système d’information]], d’échanges entre applications, de copies de données et de dépendances que plus personne ne maîtrise. Elle forme une variante de la [[Dette_technique|dette technique]], située entre les applications plutôt que dans leur code.
+
+== Définition ==
+
+La dette d’intégration apparaît quand les flux s’ajoutent au fil des projets, évoluent sans gouvernance ou restent en service après la disparition du besoin. Elle se reconnaît à plusieurs signes :
+
+* des flux redondants, qui transportent la même donnée par plusieurs chemins ;
+* des données dupliquées dans plusieurs applications ;
+* des contrats d’interface fragiles ou non documentés ;
+* des flux sans propriétaire identifié.
+
+Elle reste moins visible que la dette de code. Les organisations disposent d’outils d’analyse du code, mais rarement d’une cartographie à jour de leurs flux.
+
+== Enjeux pour le numérique responsable ==
+
+Chaque échange mobilise du calcul, du stockage, du réseau et des outils de supervision. Un flux inutile consomme ces ressources en continu. La multiplication des interfaces augmente aussi les coûts d’exploitation et le risque d’incident.
+
+== Réduire la dette d’intégration ==
+
+Le groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR propose de cartographier les flux et leurs propriétaires, de supprimer ceux qui ne servent plus, puis de mesurer les ressources que l’intégration mobilise.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C4-dette-integration/ Groupe de Travail AIR de l’INR, fiche C4 « Résorber la dette d’intégration », consultée le 19 décembre 2026].</ref> La suppression d’un flux demande une période d’observation, l’accord de ses consommateurs et une procédure de rétablissement.
+
+== Voir aussi ==
+
+* [[Dette_technique|Dette technique]] · [[Dette_intellectuelle|Dette intellectuelle]] · [[Vendor_lock-in|Vendor lock-in]] · [[Réversibilité]] · [[Obésiciel]]
+
+== Références ==
+<references />
+
+[[Catégorie:Concepts]]

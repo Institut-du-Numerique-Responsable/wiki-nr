@@ -477,10 +477,10 @@
     "title": "Architecture Informatique Responsable",
     "pageid": 377,
     "namespace": 0,
-    "revision": 1036,
-    "timestamp": "2026-12-19T15:38:34Z",
+    "revision": 1056,
+    "timestamp": "2026-12-19T18:57:13Z",
     "file": "fr/Architecture Informatique Responsable.wiki",
-    "sha256": "e6dae0efe3dca998722c0e6c923053fa5ee2e04b667852bff05a2fb3dcfda0ed",
+    "sha256": "25addeee66a17f9b5e94040229ec2cc83b082530fa324411a12d44acc7589bcf",
     "url": "https://fr.wiki.isit-europe.org/nr/Architecture_Informatique_Responsable"
   },
   {
@@ -1280,10 +1280,10 @@
     "title": "Dette d'intégration",
     "pageid": 378,
     "namespace": 0,
-    "revision": 1037,
-    "timestamp": "2026-12-19T15:38:35Z",
+    "revision": 1057,
+    "timestamp": "2026-12-19T18:57:13Z",
     "file": "fr/Dette d'intégration.wiki",
-    "sha256": "17e05a035540f1a92de83c24c939f574b64bbc616b0169f3c04e47debb5ee703",
+    "sha256": "121039c06894fbce16516afbc7d614f49c94cd5fc82aced966f53d38a8dc9656",
     "url": "https://fr.wiki.isit-europe.org/nr/Dette_d%27int%C3%A9gration"
   },
   {
@@ -1346,10 +1346,10 @@
     "title": "Données ROT",
     "pageid": 379,
     "namespace": 0,
-    "revision": 1038,
-    "timestamp": "2026-12-19T15:38:35Z",
+    "revision": 1058,
+    "timestamp": "2026-12-19T18:57:14Z",
     "file": "fr/Données ROT.wiki",
-    "sha256": "058e0c8900a767e0a42554ab27c8e16b16c12150ee555ac342719c4765a92880",
+    "sha256": "4921f57b0f6bf763e1899825e9f64c0e4c3a1151ab12babbc310c296f8d78ac3",
     "url": "https://fr.wiki.isit-europe.org/nr/Donn%C3%A9es_ROT"
   },
   {
@@ -2278,6 +2278,17 @@
   },
   {
     "language": "fr",
+    "title": "IRN",
+    "pageid": 389,
+    "namespace": 0,
+    "revision": 1055,
+    "timestamp": "2026-12-19T18:57:10Z",
+    "file": "fr/IRN.wiki",
+    "sha256": "9707676b2412dfb4375fe1151d02278d3e88f78c29b2563e247b01851fa162b8",
+    "url": "https://fr.wiki.isit-europe.org/nr/IRN"
+  },
+  {
+    "language": "fr",
     "title": "ISO/IEC TS 20125",
     "pageid": 310,
     "namespace": 0,
@@ -2391,10 +2402,10 @@
     "title": "Indice de Résilience Numérique",
     "pageid": 369,
     "namespace": 0,
-    "revision": 1027,
-    "timestamp": "2026-12-08T17:54:48Z",
+    "revision": 1054,
+    "timestamp": "2026-12-19T18:57:10Z",
     "file": "fr/Indice de Résilience Numérique.wiki",
-    "sha256": "a7178cba4a0f263ebeb46a96431cf932d001ffca9d7166c637043dd7fe21847a",
+    "sha256": "62ac4489262357557251bf3bb85763fc75b2db28f279c9e570ceff033d1f2d9f",
     "url": "https://fr.wiki.isit-europe.org/nr/Indice_de_R%C3%A9silience_Num%C3%A9rique"
   },
   {
@@ -2655,10 +2666,10 @@
     "title": "Maturité Numérique Responsable",
     "pageid": 382,
     "namespace": 0,
-    "revision": 1041,
-    "timestamp": "2026-12-19T15:38:36Z",
+    "revision": 1059,
+    "timestamp": "2026-12-19T18:57:14Z",
     "file": "fr/Maturité Numérique Responsable.wiki",
-    "sha256": "c460c531539ded939831dbe3043297a8d99f8823e137bf8a01c43bf61f6d46fa",
+    "sha256": "a6bbac5403763d0e7e92f8b826dd0e8b23f62d568ec3a6a5413f67e6912f5c4d",
     "url": "https://fr.wiki.isit-europe.org/nr/Maturit%C3%A9_Num%C3%A9rique_Responsable"
   },
   {
@@ -3843,10 +3854,10 @@
     "title": "Utile Utilisable Utilisé",
     "pageid": 3,
     "namespace": 0,
-    "revision": 1053,
-    "timestamp": "2026-12-19T15:48:45Z",
+    "revision": 1060,
+    "timestamp": "2026-12-19T18:57:14Z",
     "file": "fr/Utile Utilisable Utilisé.wiki",
-    "sha256": "ac2100d1098e5cfc0ff72cf791437057a3da7388b6553ae31e40e3d75e5e70bd",
+    "sha256": "74efa7955846f6d74328bd45191eb56b61a9fe92e9d136fc8b0de68a05ac3859",
     "url": "https://fr.wiki.isit-europe.org/nr/Utile_Utilisable_Utilis%C3%A9"
   },
   {
@@ -3997,10 +4008,10 @@
     "title": "Équation de Kaya",
     "pageid": 388,
     "namespace": 0,
-    "revision": 1047,
-    "timestamp": "2026-12-19T15:38:37Z",
+    "revision": 1061,
+    "timestamp": "2026-12-19T18:57:14Z",
     "file": "fr/Équation de Kaya.wiki",
-    "sha256": "db5c746659bd2a2a3a8e815752c43fba292bfb8199fde7d71fdf3f8c2441fd36",
+    "sha256": "cf2f12612997ae789c91836f7e61e14c299107bf6fad48e2fa6dcaeb469e020c",
     "url": "https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya"
   },
   {
@@ -4393,10 +4404,10 @@
     "title": "Digital Resilience Index",
     "pageid": 92,
     "namespace": 0,
-    "revision": 211,
-    "timestamp": "2026-12-08T17:54:49Z",
+    "revision": 218,
+    "timestamp": "2026-12-19T18:57:10Z",
     "file": "en/Digital Resilience Index.wiki",
-    "sha256": "985536a0f614b0dda3e162ee12bc8a62e6d96b4a6fe2394731e42d559bcc0317",
+    "sha256": "10e8562974a457a0d85406ad379244f4f4298f7ea3a9f75599daf6e9f113d38b",
     "url": "https://en.wiki.isit-europe.org/nr/Digital_Resilience_Index"
   },
   {
@@ -4596,6 +4607,17 @@
     "file": "en/Human for IT.wiki",
     "sha256": "e3a2c15a60bdd105772ee261ad85c11e9c93f6d2ddad785193837802573c4090",
     "url": "https://en.wiki.isit-europe.org/nr/Human_for_IT"
+  },
+  {
+    "language": "en",
+    "title": "IRN",
+    "pageid": 97,
+    "namespace": 0,
+    "revision": 219,
+    "timestamp": "2026-12-19T18:57:11Z",
+    "file": "en/IRN.wiki",
+    "sha256": "16da98dac8aa7c1b3e4f8f49533a9afaef179890d9454bfdf7355b952f385e64",
+    "url": "https://en.wiki.isit-europe.org/nr/IRN"
   },
   {
     "language": "en",
@@ -5020,10 +5042,10 @@
     "title": "Useful Usable Used",
     "pageid": 96,
     "namespace": 0,
-    "revision": 217,
-    "timestamp": "2026-12-19T15:48:46Z",
+    "revision": 220,
+    "timestamp": "2026-12-19T18:57:12Z",
     "file": "en/Useful Usable Used.wiki",
-    "sha256": "b264b93e9431013ebfa9dae515f52912cf9910b08d0f7c4de12fa8b380edeaa3",
+    "sha256": "3d21649c054c0f4c870c119d4be7b90fb0f0c90c7ee39aebe25c996173462a0e",
     "url": "https://en.wiki.isit-europe.org/nr/Useful_Usable_Used"
   },
   {
@@ -5501,6 +5523,17 @@
   },
   {
     "language": "es",
+    "title": "IRN",
+    "pageid": 66,
+    "namespace": 0,
+    "revision": 107,
+    "timestamp": "2026-12-19T18:57:11Z",
+    "file": "es/IRN.wiki",
+    "sha256": "ae6d226c6853b0ff79baebef15840193edccc33b3f874630d73b5f6b342f9ce5",
+    "url": "https://es.wiki.isit-europe.org/nr/IRN"
+  },
+  {
+    "language": "es",
     "title": "ISO/IEC TS 20125",
     "pageid": 30,
     "namespace": 0,
@@ -5768,10 +5801,10 @@
     "title": "Índice de Resiliencia Digital",
     "pageid": 61,
     "namespace": 0,
-    "revision": 100,
-    "timestamp": "2026-12-08T17:54:49Z",
+    "revision": 106,
+    "timestamp": "2026-12-19T18:57:11Z",
     "file": "es/Índice de Resiliencia Digital.wiki",
-    "sha256": "40451a4dd065d92fbb4c01d5ff22812d189e3232c749adedfed6c667f7c54052",
+    "sha256": "b49b5c4e925462a141cf45a9e2064c0e9d3f6f9ee50a06220020df55810a355e",
     "url": "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital"
   },
   {
@@ -5779,10 +5812,10 @@
     "title": "Útil Utilizable Utilizado",
     "pageid": 65,
     "namespace": 0,
-    "revision": 105,
-    "timestamp": "2026-12-19T15:48:48Z",
+    "revision": 108,
+    "timestamp": "2026-12-19T18:57:13Z",
     "file": "es/Útil Utilizable Utilizado.wiki",
-    "sha256": "88b4689d27127d2111b574cf67d641d4a3b3fd67360da4dd660f16021549228b",
+    "sha256": "3fac2ccd5aa35e59d27c846c07409caa16424e859128a086f56eedf581dde96a",
     "url": "https://es.wiki.isit-europe.org/nr/%C3%9Atil_Utilizable_Utilizado"
   },
   {
@@ -5790,10 +5823,10 @@
     "title": "3U",
     "pageid": 2,
     "namespace": 0,
-    "revision": 107,
-    "timestamp": "2026-12-19T15:48:48Z",
+    "revision": 114,
+    "timestamp": "2026-12-19T18:57:12Z",
     "file": "de/3U.wiki",
-    "sha256": "20363eaf8f94b9519ea1819aee9304fbd84ff79cd8fbe84b5a59dd817cb8c97c",
+    "sha256": "b755333ed0be4ca794960107f0784b7e3e2ad491f5b385e0e0077d9df1aef4ac",
     "url": "https://de.wiki.isit-europe.org/nr/3U"
   },
   {
@@ -6040,6 +6073,17 @@
   },
   {
     "language": "de",
+    "title": "IRN",
+    "pageid": 55,
+    "namespace": 0,
+    "revision": 113,
+    "timestamp": "2026-12-19T18:57:12Z",
+    "file": "de/IRN.wiki",
+    "sha256": "ee27948c2e57c2a28dd20f03e7d8549c7f55d2518f12459ffe248d676896c956",
+    "url": "https://de.wiki.isit-europe.org/nr/IRN"
+  },
+  {
+    "language": "de",
     "title": "ISO/IEC TS 20125",
     "pageid": 29,
     "namespace": 0,
@@ -6065,10 +6109,10 @@
     "title": "Index für digitale Resilienz",
     "pageid": 50,
     "namespace": 0,
-    "revision": 106,
-    "timestamp": "2026-12-08T17:54:50Z",
+    "revision": 112,
+    "timestamp": "2026-12-19T18:57:12Z",
     "file": "de/Index für digitale Resilienz.wiki",
-    "sha256": "4a56deee763fd7ffd2d47fccb91adbd169dc14fb0f1334f62943e63ed706da2d",
+    "sha256": "5091200a7ab27b789f282506b1cd57fc93e11536f672a4ae2c8b1df23aed32e3",
     "url": "https://de.wiki.isit-europe.org/nr/Index_f%C3%BCr_digitale_Resilienz"
   },
   {
@@ -6494,10 +6538,10 @@
     "title": "Nuttig Bruikbaar Gebruikt",
     "pageid": 25,
     "namespace": 0,
-    "revision": 44,
-    "timestamp": "2026-12-19T15:48:51Z",
+    "revision": 45,
+    "timestamp": "2026-12-19T18:57:15Z",
     "file": "nl/Nuttig Bruikbaar Gebruikt.wiki",
-    "sha256": "32ec5d0748c0d752b5eb56f8c57182a9fc53a01832662890b1d7cb5c764b19b9",
+    "sha256": "e4f3fcc0ee1b763ccbebb641d762e68a00307ee240858bf4ac874610d1f76d4e",
     "url": "https://nl.wiki.isit-europe.org/nr/Nuttig_Bruikbaar_Gebruikt"
   },
   {
