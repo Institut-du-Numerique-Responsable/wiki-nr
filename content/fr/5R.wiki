@@ -1,27 +1,36 @@
-== Dans le cadre du numérique responsable ==
-Les 5R adaptés au numérique responsable permettent de donner des pistes d'investigation afin d'équilibrer au mieux la balance environnement vs numérique: 
+Les '''5R du numérique''' sont cinq actions classées par ordre de priorité pour réduire l’empreinte des équipements et des logiciels : '''r'''efuser, '''r'''éduire, '''r'''éparer, '''r'''éutiliser, '''r'''ecycler. Le [[Numérique_Responsable|numérique responsable]] adapte ici la règle des 5R du mouvement zéro déchet (refuser, réduire, réutiliser, recycler, rendre à la terre) : « réparer » y remplace « rendre à la terre », qui ne s’applique pas à un équipement électronique.<ref>[https://fr.wikipedia.org/wiki/R%C3%A8gle_des_5_R Wikipédia, « Règle des 5 R », pour la règle d’origine].</ref>
 
-* '''R'''efuser : La compréhension et l'analyse détaillée du besoin (matériel et/ou logiciel) permettent d'établir la réelle nécessité d'investir dans de nouveaux équipements et/ou une nouvelle solution logicielle.  Cette analyse doit également inclure un état des lieux de l'existant afin d'identifier de possible solutions déjà en place (matérielles et/ou logicielles).
-* '''R'''éduire : L'adéquation entre investissements et bénéfices doit conduire à établir la réelle utilité de la démarche et donc à limiter les options et/ou les installations d'applicatifs, notamment si leur utilisation est occasionnelle.
-* '''R'''éparer : Lors de l'achat de tout nouvel équipement, la réparabilité, les possibilités d'évolution et la durabilité de celui ci doivent être prises en considération.  Il est également essentiel avant tout nouvel investissement d'évaluer la possibilité de réparer, faire évoluer un équipement existant.
-* '''R'''éutiliser : Le prêt, la location et le matériel reconditionné sont des solutions à envisager avant tout investissement matériel et/ou solution.  Lorsqu'un équipement ne sert plus, le don est une solution afin d'alimenter l'[[Economie Circulaire|économie circulaire]] notamment par le biais des entreprises de l'[[Economie Sociale et Solidaire|ESS]] engagées dans le numérique.
-* '''R'''ecycler : Le matériel informatique hors d’usage doit alimenter la filière de recyclage des [[Déchets d’Équipements Électriques et Électroniques|DEEE]]. 
+== Les 5R du numérique ==
+
+L’ordre compte : chaque action ne s’envisage qu’une fois la précédente épuisée.
+
+; '''R'''efuser
+: Analyser le besoin, matériel ou logiciel, avant tout investissement. Un état des lieux de l’existant révèle souvent une solution déjà en place.
+; '''R'''éduire
+: Comparer l’investissement et le bénéfice attendu. Limiter les options et les applications installées, surtout quand leur usage reste occasionnel.
+; '''R'''éparer
+: Avant d’acheter, vérifier si l’équipement existant peut être réparé ou mis à niveau. À l’achat, retenir la réparabilité, l’évolutivité et la durabilité parmi les critères, par exemple avec l’[[Indice_de_réparabilité|indice de réparabilité]].
+; '''R'''éutiliser
+: Envisager le prêt, la location et le matériel [[Reconditionnement|reconditionné]] avant le neuf. Donner l’équipement qui ne sert plus : le [[Réemploi|réemploi]] alimente l’[[Economie_Circulaire|économie circulaire]], notamment par les entreprises de l’[[Economie_Sociale_et_Solidaire|économie sociale et solidaire]] engagées dans le numérique.
+; '''R'''ecycler
+: Confier le matériel hors d’usage à la filière des [[Déchets_d’Équipements_Électriques_et_Électroniques|DEEE]]. Le recyclage vient en dernier : il ne récupère qu’une partie des matériaux.
 
 == Voir aussi ==
 
-=== Références ===
-<references />
-
-=== Articles connexes ===
-
-* [[Ecolabel|Écolabel]]
-* [[BLUE ANGEL|Blue angel]]
-* [[Recyclage des déchets]]
-* [[Reconditionnement]]
+* [[Economie_Circulaire|Économie circulaire]] · [[Reconditionnement]] · [[Réemploi]] · [[Recyclage_des_déchets|Recyclage des déchets]] · [[Obsolescence_Programmée|Obsolescence programmée]] · [[Ecolabel|Écolabel]] · [[BLUE_ANGEL|Blue Angel]]
 
 === Liens externes ===
 
-* INRIA - [https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie2/FichesConcept/FC2.4.1-Les5R.html Les 5R du numérique]
-* Wikipédia - [https://fr.wikipedia.org/wiki/R%C3%A8gle_des_5_R Règle des 5 R]
-*[https://institutnr.org/votre-prochain-pc-sera-assurement-un-pc-reconditionne Votre prochain PC sera assurément un PC reconditionné] - 06/2020 - S. LE BRUSQ, OM Conseil
-*[https://institutnr.org/vos-vieux-mobiles-ont-encore-des-ressources Donner c’est aider ! Vos vieux mobiles ont encore tellement de ressources] - 03/2021- L.HURAUL
+* Inria : [https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie2/FichesConcept/FC2.4.1-Les5R.html Les 5R du numérique]
+* INR, juin 2020 : [https://institutnr.org/votre-prochain-pc-sera-assurement-un-pc-reconditionne Votre prochain PC sera assurément un PC reconditionné], S. Le Brusq, OM Conseil
+* INR, mars 2021 : [https://institutnr.org/vos-vieux-mobiles-ont-encore-des-ressources Donner c’est aider ! Vos vieux mobiles ont encore tellement de ressources], L. Hurault
+
+== Références ==
+<references />
+
+[[Catégorie:Concepts]]
+
+[[en:5R]]
+[[es:5R]]
+[[de:5R]]
+[[nl:5R]]

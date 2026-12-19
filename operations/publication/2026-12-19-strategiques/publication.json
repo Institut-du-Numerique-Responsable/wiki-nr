@@ -1,0 +1,184 @@
+[
+  {
+    "language": "fr",
+    "title": "5R",
+    "file": "fr/5R.wiki",
+    "base_revision": 479,
+    "sha256": "7ebaf1be32340393c1e91cf854a0306488a9790f26dd232c8b81fa973e4f1d33"
+  },
+  {
+    "language": "fr",
+    "title": "GR491",
+    "file": "fr/GR491.wiki",
+    "base_revision": 922,
+    "sha256": "9da383c3bf820a4144640ba42f16bf4feb89923f89cdf3fdf1f1ba25693c2214"
+  },
+  {
+    "language": "fr",
+    "title": "Institut du Numérique Responsable",
+    "file": "fr/Institut du Numérique Responsable.wiki",
+    "base_revision": 939,
+    "sha256": "6bf1c87a6e64fc28bdd1341a482f6d3149c441d9cb9f868e65640015f9a3ec25"
+  },
+  {
+    "language": "fr",
+    "title": "Label NR",
+    "file": "fr/Label NR.wiki",
+    "base_revision": 729,
+    "sha256": "97b7713e92c76ab572abf590566d8de44374950f69097a88bc93f15d0f3f28e5"
+  },
+  {
+    "language": "fr",
+    "title": "Numérique Responsable",
+    "file": "fr/Numérique Responsable.wiki",
+    "base_revision": 882,
+    "sha256": "5e35aa21287d56efe2e0d38cd18dbfede6ba3227cdaf7f0bbcee13bde005785e"
+  },
+  {
+    "language": "fr",
+    "title": "Utile Utilisable Utilisé",
+    "file": "fr/Utile Utilisable Utilisé.wiki",
+    "base_revision": 850,
+    "sha256": "1f95714f40fd4925d6b75daf91e38510ec2b527bf417ed49e4de7fe83e4c5936"
+  },
+  {
+    "language": "en",
+    "title": "5R",
+    "file": "en/5R.wiki",
+    "base_revision": 0,
+    "sha256": "b29a0a8a8ec1d3a7dcd4b349df348f64c626e76518f3e63f5d29314b71148585"
+  },
+  {
+    "language": "en",
+    "title": "GR491",
+    "file": "en/GR491.wiki",
+    "base_revision": 184,
+    "sha256": "73212207848bd8c25efedb526224c9400cad570b3463ab666bca26580f8f636f"
+  },
+  {
+    "language": "en",
+    "title": "Institute for Sustainable IT",
+    "file": "en/Institute for Sustainable IT.wiki",
+    "base_revision": 0,
+    "sha256": "6045538b06efebaaaf2758864ea228ca0c443342b843f6cfa66c0015c180ab24"
+  },
+  {
+    "language": "en",
+    "title": "Sustainable IT Label",
+    "file": "en/Sustainable IT Label.wiki",
+    "base_revision": 0,
+    "sha256": "efa22ea49394be7f3992d29a64a748d413094eeee3565d5107b29c4c8ffe7ece"
+  },
+  {
+    "language": "en",
+    "title": "Useful Usable Used",
+    "file": "en/Useful Usable Used.wiki",
+    "base_revision": 0,
+    "sha256": "074f12b9ffe3a3089f1319ba8e11deb93683c2b7616d856ce3220a0aa903e65a"
+  },
+  {
+    "language": "es",
+    "title": "5R",
+    "file": "es/5R.wiki",
+    "base_revision": 0,
+    "sha256": "01844ffb87a5f794d8a985ef1b8e6064ff98d3a8021402ca503178ee5d55e2d6"
+  },
+  {
+    "language": "es",
+    "title": "GR491",
+    "file": "es/GR491.wiki",
+    "base_revision": 0,
+    "sha256": "275f143ad91f23a1c791f470f5e8c0ee5d1ecaee509a22cf631a0c8155f99384"
+  },
+  {
+    "language": "es",
+    "title": "Instituto de TI Responsable",
+    "file": "es/Instituto de TI Responsable.wiki",
+    "base_revision": 98,
+    "sha256": "e9d9a3b1ee3e8344424784fae5c6090af9675b04dadc6dcf424fb688ca98ea99"
+  },
+  {
+    "language": "es",
+    "title": "Sello TI Responsable",
+    "file": "es/Sello TI Responsable.wiki",
+    "base_revision": 0,
+    "sha256": "583724100ac9ca3a55233a12967717dd808e2d4965f0731ad731ef74d62510a6"
+  },
+  {
+    "language": "es",
+    "title": "Útil Utilizable Utilizado",
+    "file": "es/Útil Utilizable Utilizado.wiki",
+    "base_revision": 0,
+    "sha256": "2c6f857fc024c68bed725dcb540d52ca33ac2b167855ae32701715639dff34d4"
+  },
+  {
+    "language": "de",
+    "title": "3U",
+    "file": "de/3U.wiki",
+    "base_revision": 51,
+    "sha256": "f30548f796664cdb90c3f3125b8cbc5eaea92cddb56ed1ec088752ccb7351157"
+  },
+  {
+    "language": "de",
+    "title": "5R",
+    "file": "de/5R.wiki",
+    "base_revision": 0,
+    "sha256": "e8e34f107df68438b9b29826bf4d37acadfd61f30eb6757288bbb2c5062645d1"
+  },
+  {
+    "language": "de",
+    "title": "GR491",
+    "file": "de/GR491.wiki",
+    "base_revision": 0,
+    "sha256": "d3d5c05b574acba30493c0483e7e681082cae40956ed11174e2ad269b43bf382"
+  },
+  {
+    "language": "de",
+    "title": "Institut für nachhaltige IT",
+    "file": "de/Institut für nachhaltige IT.wiki",
+    "base_revision": 0,
+    "sha256": "7767fdc091ddde36c08ae55c28e518574fa0991f232e329246ab929e3493ecae"
+  },
+  {
+    "language": "de",
+    "title": "Label für verantwortungsvolle Digitalisierung",
+    "file": "de/Label für verantwortungsvolle Digitalisierung.wiki",
+    "base_revision": 0,
+    "sha256": "cfb1296c3729e6397b4f9cb594c7ba9d7879d107112d7c9516a598e4611676ea"
+  },
+  {
+    "language": "nl",
+    "title": "5R",
+    "file": "nl/5R.wiki",
+    "base_revision": 0,
+    "sha256": "ae28dc9f383ba4e8d71b447303faba08f4008806f7e0dbec9bf5e9ecad28a484"
+  },
+  {
+    "language": "nl",
+    "title": "GR491",
+    "file": "nl/GR491.wiki",
+    "base_revision": 0,
+    "sha256": "2f92f0d79066561578160f369aaf19e5816b66c463d679de559cd4237328d2da"
+  },
+  {
+    "language": "nl",
+    "title": "Instituut voor Duurzame IT",
+    "file": "nl/Instituut voor Duurzame IT.wiki",
+    "base_revision": 0,
+    "sha256": "2cab212f693fc91ef41f5ac352848a7efa34aaaa046a002da9f8a93bb5131004"
+  },
+  {
+    "language": "nl",
+    "title": "Label Duurzame IT",
+    "file": "nl/Label Duurzame IT.wiki",
+    "base_revision": 0,
+    "sha256": "6d29ca2a46faf697fb46d5924c98e222dbd6eceffba8e09f8797c89773a53921"
+  },
+  {
+    "language": "nl",
+    "title": "Nuttig Bruikbaar Gebruikt",
+    "file": "nl/Nuttig Bruikbaar Gebruikt.wiki",
+    "base_revision": 0,
+    "sha256": "4fd31855ccfe5a410a6973d6c221f748c6db577a70820a3e09682f879bd60861"
+  }
+]

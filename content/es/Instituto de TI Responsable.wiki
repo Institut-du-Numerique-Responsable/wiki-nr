@@ -8,13 +8,13 @@ El INR produce referenciales y herramientas de uso libre, y anima una comunidad 
 
 ; [[GR491]]
 : guía de más de 500 recomendaciones para el diseño responsable de servicios digitales, más amplia que el solo eje ambiental.
-; [[Etiqueta NR|Etiqueta TI Responsable]]
+; [[Sello TI Responsable|Etiqueta TI Responsable]]
 : dispositivo de evaluación de la madurez de una organización, con puntuación sobre 1000.
 ; [[WeNR]]
 : campaña anual de medición de la huella del sistema de información, que permite situarse frente a organizaciones comparables.
 ; [[Carta de TI Responsable]]
 : compromiso público en varios idiomas, punto de entrada para las organizaciones que empiezan.
-; [[Academia NR]]
+; Academia NR
 : cursos en línea gratuitos, sin requisitos previos.
 
 El INR coescribió también la Guía práctica de compras digitales responsables (GANR), primer entregable de la misión interministerial francesa Green Tech.
@@ -25,8 +25,11 @@ El wiki que está leyendo es una producción del INR. Existe en [https://fr.wiki
 
 == Véase también ==
 
-* [[TI Responsable]] · [[GR491]] · [[RGESN]] · [[Etiqueta NR]] · [[WeNR]]
+* [[TI Responsable]] · [[GR491]] · [[RGESN]] · [[Sello TI Responsable|Etiqueta NR]] · [[WeNR]]
 
 [[Categoría:Organizaciones]]
 
 [[fr:Institut du Numérique Responsable]]
+[[en:Institute for Sustainable IT]]
+[[de:Institut für nachhaltige IT]]
+[[nl:Instituut voor Duurzame IT]]

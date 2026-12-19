@@ -23,3 +23,6 @@ The GR491 is published under the Etalab Open Licence v2.0, which permits reuse, 
 [[Category:Frameworks and methods]]
 
 [[fr:GR491]]
+[[es:GR491]]
+[[de:GR491]]
+[[nl:GR491]]

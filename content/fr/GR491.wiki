@@ -50,3 +50,6 @@ Le [[RGESN]] sert de grille d’évaluation réglementaire ; le GR491 fournit le
 [[Catégorie:Référentiels et méthodes]]
 
 [[en:GR491]]
+[[es:GR491]]
+[[de:GR491]]
+[[nl:GR491]]

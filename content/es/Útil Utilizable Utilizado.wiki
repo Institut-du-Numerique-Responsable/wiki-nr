@@ -1,0 +1,35 @@
+La '''regla de las 3U''' plantea tres preguntas a todo servicio digital: ¿es '''ú'''til, '''u'''tilizable, '''u'''tilizado? Procede del diseño de la experiencia de usuario. La [[TI Responsable|TI responsable]] la usa para decidir qué hay que construir, conservar o retirar.
+
+== Los tres criterios ==
+
+; '''Ú'''til
+: El servicio responde a una necesidad real del usuario: le permite realizar una tarea o alcanzar un objetivo.
+; '''U'''tilizable
+: El usuario lo usa de forma sencilla, agradable y eficaz. La accesibilidad forma parte de este criterio.
+; '''U'''tilizado
+: El servicio está adoptado: las personas a las que se dirige lo usan de verdad.
+
+Diseñar la experiencia de usuario consiste en imaginar el recorrido más fluido posible. Esto exige conocer los usos, los comportamientos y las expectativas de los usuarios finales.<ref>[https://medium.com/bewizyu/lux-design-au-coeur-de-la-notori%C3%A9t%C3%A9-et-de-l-engagement-utilisateur-37f3cbeac23d Aurélie Jozan, «L’UX Design, au cœur de la notoriété et de l’engagement utilisateur» (en francés), 11 de julio de 2018].</ref>
+
+== En un enfoque de TI responsable ==
+
+La funcionalidad más sobria es la que no se desarrolla. La regla de las 3U sirve de filtro en dos momentos:
+
+* '''antes de diseñar''': descartar las funcionalidades cuya utilidad no está demostrada, primera etapa del [[Ecodiseño|ecodiseño]];
+* '''en explotación''': detectar los servicios, los entornos y los datos que ya no se usan, y después retirarlos.
+
+La guía Arquitectura Informática Responsable (''Architecture Informatique Responsable'') del Instituto de TI Responsable (INR, ''Institut du Numérique Responsable'') recoge esta regla en su glosario.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Grupo de trabajo AIR del INR, «Guide : les fondations» (en francés), glosario, consultado el 19 de diciembre de 2026].</ref>
+
+== Véase también ==
+
+* [[Ecodiseño]] · [[Sobriedad Digital|Sobriedad digital]] · [[Servicio digital]] · [[GR491]] · [[5R]]
+
+== Referencias ==
+<references />
+
+[[Categoría:Conceptos]]
+
+[[fr:Utile Utilisable Utilisé]]
+[[en:Useful Usable Used]]
+[[de:3U]]
+[[nl:Nuttig Bruikbaar Gebruikt]]

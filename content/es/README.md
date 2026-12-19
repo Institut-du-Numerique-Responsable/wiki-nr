@@ -2,6 +2,7 @@
 
 Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la page publiée.
 
+- [5R](5R.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/5R)
 - [Abiótico](Abi%C3%B3tico.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Abi%C3%B3tico)
 - [AI Act](AI%20Act.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/AI_Act)
 - [Ajuste fino](Ajuste%20fino.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Ajuste_fino)
@@ -29,6 +30,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Fabricación](Fabricaci%C3%B3n.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Fabricaci%C3%B3n)
 - [Fin de Vida](Fin%20de%20Vida.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Fin_de_Vida)
 - [GHG Protocol](GHG%20Protocol.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/GHG_Protocol)
+- [GR491](GR491.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/GR491)
 - [Green IT](Green%20IT.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Green_IT)
 - [Huella de Agua](Huella%20de%20Agua.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Huella_de_Agua)
 - [Huella de Carbono](Huella%20de%20Carbono.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Huella_de_Carbono)
@@ -48,6 +50,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Reacondicionamiento](Reacondicionamiento.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Reacondicionamiento)
 - [Reutilización](Reutilizaci%C3%B3n.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Reutilizaci%C3%B3n)
 - [RGESN](RGESN.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/RGESN)
+- [Sello TI Responsable](Sello%20TI%20Responsable.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Sello_TI_Responsable)
 - [Servicio digital](Servicio%20digital.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Servicio_digital)
 - [Shadow AI](Shadow%20AI.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/Shadow_AI)
 - [SLM](SLM.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/SLM)
@@ -58,3 +61,4 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [WeNR](WeNR.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/WeNR)
 - [Índice de Reparabilidad](%C3%8Dndice%20de%20Reparabilidad.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Reparabilidad)
 - [Índice de Resiliencia Digital](%C3%8Dndice%20de%20Resiliencia%20Digital.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital)
+- [Útil Utilizable Utilizado](%C3%9Atil%20Utilizable%20Utilizado.wiki) · [wiki](https://es.wiki.isit-europe.org/nr/%C3%9Atil_Utilizable_Utilizado)

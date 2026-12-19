@@ -1,0 +1,87 @@
+The '''Sustainable IT Label''' (label Numérique Responsable, '''NR label''') recognises organisations that reduce the impact of their digital technology. An independent third-party body awards it after an audit, for two or three years depending on the level.
+
+== Definition ==
+The [[Sustainable IT|NR]] label makes it possible to identify and bring together all the organisations that commit to reducing the impact of digital technology. Digital technology is not an immaterial industry, so organisations must implement strategies that change purchasing policies, extend the lifespan of equipment or adopt a responsible design approach for [[Digital service|digital services]]. The NR label was designed to be accessible to all types of organisations (companies, associations, administrations, local authorities…), whatever their size and sector of activity. The [[Sustainable IT|NR]] label guarantees the credibility of the [[Sustainable IT|sustainable IT]] approach.
+
+== History of the ENR and NR labels ==
+
+=== Until 2021 there were 2 labels ===
+In 2012, France IT launched the "Entreprise Numérique Responsable" (ENR, sustainable IT company) label, dedicated to companies in the sector.
+
+In 2019, the Institute for Sustainable IT (INR, Institut du Numérique Responsable) introduced the Sustainable IT Label, managed by Agence LUCIE. Its aim is to promote and bring together all the organisations that commit to reducing the impact of digital technology.
+
+=== After 2021 the players unite around a common goal and one single label ===
+To make the sustainable IT commitment easier to read in France, the Numérique Responsable and Entreprises Numérique Responsable labels came together in 2021. This collaboration produced a single Sustainable IT Label.
+
+== A single NR label and a new framework ==
+A single NR label and a new framework that suit all organisations, in particular ESN (Entreprises de services du numérique, digital services companies) and local authorities.
+
+=== What is new in the Sustainable IT Label ===
+The NR label now offers 2 levels of commitment, with the introduction of a level 1 that is more accessible technically and financially, in particular to very small businesses and SMEs.
+
+With this new version, applicants for the label now receive a score out of 1000 for their sustainable IT approach: the level 1 label requires a minimum score of 300/1000 and level 2 a minimum of 500/1000. Level 1, which offers a more accessible approach and level of control, gives a labelling period of 2 years. The period is 3 years for level 2.
+
+The label is intended for all organisations (companies, associations, schools…), whatever their size and sector of activity. It now fully integrates the digital issues of ESN and local authorities.
+
+=== The evolution of the sustainable IT framework ===
+Built by the INR experts in 2019, the sustainable IT framework (référentiel Numérique Responsable) gives a structure to all organisations that want to commit to the subject.
+
+In 2021, the NR experts, members of the INR, and members of the France IT cluster worked together to overhaul this framework, develop it and structure it around 4 axes that form the common core:
+
+* Strategy and governance
+* Support for the NR strategy
+* Life cycle of digital services
+* Extending the NR approach
+
+=== A solution better suited to ESN and local authorities ===
+The label now integrates the action principles of ESN and local authorities better. Two working groups contributed to adapting the framework to these two sectors. As a result, 2 specific axes were drawn up: an axis "External levers of local authorities" for local authorities and an axis "Products and services of ESN" for ESN.
+
+== Structure of the framework ==
+
+The common core is organised in '''4 axes''' broken down into '''14 action principles''':
+
+; Strategy and governance
+: action principles 1 to 3
+; Support for the NR strategy
+: action principles 4 to 7
+; Life cycle of digital services
+: action principles 8 to 12
+; Extending the NR approach
+: action principles 13 and 14
+
+Each action principle breaks down into technical implementation requirements, which form the concrete level of assessment during the audit.
+
+The [[Institute for Sustainable IT|INR]] built the framework in partnership with the French Ministry for the Ecological Transition, ADEME (the French Agency for Ecological Transition) and WWF.
+
+== Labelling process ==
+
+The process has five steps, common to both levels:
+
+# membership of the community;
+# validation of knowledge, through a training course (see Académie NR);
+# self-assessment of the organisation;
+# audit by an independent third-party body;
+# construction of an action plan.
+
+Level 2 adds a three-day in-person training course and a follow-up assessment eighteen months after labelling.
+
+=== Players in the labelling process ===
+
+* '''Operator''': Agence LUCIE manages the labelling process.
+* '''Auditors''': SGS, Baker Tilly STREGO or Bureau Veritas Certification conduct the audits.
+* '''Award''': a committee of independent experts, administered by the [[Institute for Sustainable IT|INR]], decides whether to award the label.
+
+This use of an assessment by an independent third party is what distinguishes the label from a simple declarative commitment such as the [[Sustainable IT Charter|Sustainable IT Charter]].
+
+== See also ==
+
+* INR - [https://institutnr.org/label-numerique-responsable Sustainable IT Label, "Label numérique responsable" (in French)]
+* NR label experts: https://label-nr.fr/trouver-votre-consultant-nr/
+* NR label - [https://label-nr.fr/referentiel-numerique-responsable/ The sustainable IT framework, "Le référentiel Numérique Responsable" (in French)]
+
+[[Category:Frameworks and methods]]
+
+[[fr:Label NR]]
+[[es:Sello TI Responsable]]
+[[de:Label für verantwortungsvolle Digitalisierung]]
+[[nl:Label Duurzame IT]]

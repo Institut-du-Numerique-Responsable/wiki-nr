@@ -48,6 +48,7 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-05-suivi` | Neuf pages anglaises (huit termes IA, guide des achats), liens de langue, exemples signalés comme illustratifs, fréquences retirées de la fiche 6G (FR, EN) | publié |
 | `2026-12-08-irn` | Indice de Résilience Numérique : nouvelle fiche (FR, EN, ES, DE), liens depuis Résilience numérique et Digital resilience | publié |
 | `2026-12-19-bp-air` | Six termes du guide BP-AIR (Architecture Informatique Responsable, Équation de Kaya, Données ROT, Dette d’intégration, Loi REEN, Maturité Numérique Responsable) et sept redirections (FR) | publié |
+| `2026-12-19-strategiques` | Six fiches stratégiques reprises (Numérique Responsable, 5R, 3U, Institut du Numérique Responsable, Label NR, GR491) et 17 nouvelles traductions (EN, ES, DE, NL) | publié |
 
 Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 19 décembre 2026.
 

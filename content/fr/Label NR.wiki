@@ -1,3 +1,5 @@
+Le '''label Numérique Responsable''' ('''label NR''') distingue les organisations qui réduisent l’impact de leur numérique. Un organisme tiers indépendant l’attribue après audit, pour deux ou trois ans selon le niveau.
+
 == Définition ==
 Le label [[Numérique Responsable|NR]] permet d’identifier et de rassembler toutes les organisations qui s’engagent à réduire l’impact du numérique. Le digital n’étant pas une industrie immatérielle, les organisations doivent mettre en œuvre des stratégies qui permettent de faire évoluer les politiques d’achats, d’allonger la durée de vie des équipements ou encore d’adopter une démarche de conception responsable des [[Service numérique|services numériques]]. Le label NR a été conçu pour être accessible à tous types d’organisations (entreprises, associations, administrations, collectivités…), quels que soient leur taille et leur secteur d’activité. Le label [[Numérique Responsable|NR]] est le garant de la crédibilité de la démarche [[Numérique Responsable|numérique responsable]].
 
@@ -78,3 +80,10 @@ Ce recours à une évaluation par tierce partie indépendante est ce qui disting
 * INR - [https://institutnr.org/label-numerique-responsable Label numérique responsable]
 * Experts du Label NR : https://label-nr.fr/trouver-votre-consultant-nr/
 * Label NR - [https://label-nr.fr/referentiel-numerique-responsable/ Le référentiel Numérique Responsable]
+
+[[Catégorie:Labels et certifications]]
+
+[[en:Sustainable IT Label]]
+[[es:Sello TI Responsable]]
+[[de:Label für verantwortungsvolle Digitalisierung]]
+[[nl:Label Duurzame IT]]

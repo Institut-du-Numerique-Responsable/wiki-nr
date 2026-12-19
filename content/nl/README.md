@@ -2,6 +2,7 @@
 
 Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la page publiée.
 
+- [5R](5R.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/5R)
 - [AI Act](AI%20Act.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/AI_Act)
 - [Cyberbeveiliging](Cyberbeveiliging.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Cyberbeveiliging)
 - [Digitale soberheid](Digitale%20soberheid.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Digitale_soberheid)
@@ -10,10 +11,14 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Duurzame IT Charter](Duurzame%20IT%20Charter.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT_Charter)
 - [Einde levensduur](Einde%20levensduur.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Einde_levensduur)
 - [Fabricage](Fabricage.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Fabricage)
+- [GR491](GR491.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/GR491)
 - [Green IT](Green%20IT.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Green_IT)
 - [Handvest Duurzame IT](Handvest%20Duurzame%20IT.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Handvest_Duurzame_IT)
 - [Handvest Verantwoorde AI](Handvest%20Verantwoorde%20AI.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Handvest_Verantwoorde_AI)
 - [Hoofdpagina](Hoofdpagina.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Hoofdpagina)
+- [Instituut voor Duurzame IT](Instituut%20voor%20Duurzame%20IT.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Instituut_voor_Duurzame_IT)
+- [Label Duurzame IT](Label%20Duurzame%20IT.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Label_Duurzame_IT)
+- [Nuttig Bruikbaar Gebruikt](Nuttig%20Bruikbaar%20Gebruikt.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Nuttig_Bruikbaar_Gebruikt)
 - [Power Usage Effectiveness](Power%20Usage%20Effectiveness.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Power_Usage_Effectiveness)
 - [RGESN](RGESN.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/RGESN)
 - [Verantwoorde AI](Verantwoorde%20AI.wiki) · [wiki](https://nl.wiki.isit-europe.org/nr/Verantwoorde_AI)

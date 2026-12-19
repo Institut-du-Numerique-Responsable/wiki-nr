@@ -1,0 +1,33 @@
+De '''3U-regel''' stelt drie vragen bij elke digitale dienst: is hij nuttig ('''u'''tile), bruikbaar ('''u'''tilisable) en gebruikt ('''u'''tilisé)? De regel komt uit het ontwerp van de gebruikerservaring. [[Duurzame IT|Duurzame IT]] gebruikt hem om te beslissen wat er gebouwd, behouden of verwijderd moet worden.
+
+== De drie criteria ==
+
+; Nuttig ('''U'''tile)
+: De dienst beantwoordt aan een reële behoefte van de gebruiker: hij laat de gebruiker een taak uitvoeren of een doel bereiken.
+; Bruikbaar ('''U'''tilisable)
+: De gebruiker werkt er eenvoudig, aangenaam en efficiënt mee. Toegankelijkheid hoort daarbij.
+; Gebruikt ('''U'''tilisé)
+: De dienst is ingeburgerd: de beoogde personen gebruiken hem echt.
+
+De gebruikerservaring ontwerpen komt neer op het bedenken van het meest vloeiende traject. Dat veronderstelt kennis van het gebruik, het gedrag en de verwachtingen van de eindgebruikers.<ref>[https://medium.com/bewizyu/lux-design-au-coeur-de-la-notori%C3%A9t%C3%A9-et-de-l-engagement-utilisateur-37f3cbeac23d Aurélie Jozan, “L’UX Design, au cœur de la notoriété et de l’engagement utilisateur” (in het Frans), 11 juli 2018].</ref>
+
+== In een aanpak voor duurzame IT ==
+
+De soberste functionaliteit is de functionaliteit die je niet ontwikkelt. De 3U-regel dient op twee momenten als filter:
+
+* '''vóór het ontwerp''': functionaliteiten schrappen waarvan het nut niet vaststaat, de eerste stap van ecodesign;
+* '''tijdens de exploitatie''': diensten, omgevingen en gegevens opsporen die niemand meer gebruikt, en ze daarna verwijderen.
+
+De gids Architecture Informatique Responsable (verantwoorde IT-architectuur) van het INR neemt deze regel op in zijn woordenlijst.<ref>[https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/ Werkgroep AIR van het INR, “Guide : les fondations” (in het Frans), woordenlijst, geraadpleegd op 19 december 2026].</ref>
+
+== Zie ook ==
+
+* [[Digitale soberheid]] · [[GR491]] · [[5R]]
+
+== Referenties ==
+<references />
+
+[[fr:Utile Utilisable Utilisé]]
+[[en:Useful Usable Used]]
+[[es:Útil Utilizable Utilizado]]
+[[de:3U]]

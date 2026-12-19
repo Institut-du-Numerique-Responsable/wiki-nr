@@ -1,0 +1,36 @@
+Die '''5R der Digitaltechnik''' sind fünf nach Priorität geordnete Handlungen, die den Fußabdruck von Geräten und Software verringern: ablehnen ('''r'''efuser), reduzieren ('''r'''éduire), reparieren ('''r'''éparer), wiederverwenden ('''r'''éutiliser), recyceln ('''r'''ecycler). Die [[Verantwortungsvolle Digitalisierung|verantwortungsvolle Digitalisierung]] passt hier die 5R-Regel der Zero-Waste-Bewegung an (ablehnen, reduzieren, wiederverwenden, recyceln, der Erde zurückgeben): „Reparieren“ ersetzt darin „der Erde zurückgeben“, das sich auf ein elektronisches Gerät nicht anwenden lässt.<ref>[https://fr.wikipedia.org/wiki/R%C3%A8gle_des_5_R Wikipédia, „Règle des 5 R“, für die ursprüngliche Regel] (auf Französisch).</ref>
+
+== Die 5R der Digitaltechnik ==
+
+Die Reihenfolge zählt: Jede Handlung kommt erst in Betracht, wenn die vorherige ausgeschöpft ist.
+
+; Ablehnen ('''R'''efuser)
+: Vor jeder Investition den Bedarf an Hardware oder Software analysieren. Eine Bestandsaufnahme zeigt oft, dass eine Lösung bereits vorhanden ist.
+; Reduzieren ('''R'''éduire)
+: Die Investition mit dem erwarteten Nutzen vergleichen. Die Optionen und die installierten Anwendungen begrenzen, vor allem wenn sie nur gelegentlich genutzt werden.
+; Reparieren ('''R'''éparer)
+: Vor dem Kauf prüfen, ob sich das vorhandene Gerät reparieren oder aufrüsten lässt. Beim Kauf Reparierbarkeit, Erweiterbarkeit und Haltbarkeit als Kriterien berücksichtigen, zum Beispiel mit dem Reparierbarkeitsindex.
+; Wiederverwenden ('''R'''éutiliser)
+: Leihe, Miete und wiederaufbereitete Geräte in Betracht ziehen, bevor ein Neugerät gekauft wird. Geräte, die nicht mehr gebraucht werden, weitergeben: Die Wiederverwendung speist die [[Kreislaufwirtschaft|Kreislaufwirtschaft]], insbesondere über die Unternehmen der Sozial- und Solidarwirtschaft, die sich in der Digitaltechnik engagieren.
+; Recyceln ('''R'''ecycler)
+: Unbrauchbare Geräte dem Verwertungssystem für Elektro- und Elektronik-Altgeräte (WEEE) übergeben. Das Recycling kommt zuletzt: Es gewinnt nur einen Teil der Materialien zurück.
+
+== Siehe auch ==
+
+* [[Kreislaufwirtschaft]] · [[Geplante Obsoleszenz]]
+
+=== Weblinks ===
+
+* Inria: [https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie2/FichesConcept/FC2.4.1-Les5R.html Die 5R der Digitaltechnik, „Les 5R du numérique“] (auf Französisch)
+* INR, Juni 2020: [https://institutnr.org/votre-prochain-pc-sera-assurement-un-pc-reconditionne Ihr nächster PC wird mit Sicherheit ein wiederaufbereiteter PC sein, „Votre prochain PC sera assurément un PC reconditionné“] (auf Französisch), S. Le Brusq, OM Conseil
+* INR, März 2021: [https://institutnr.org/vos-vieux-mobiles-ont-encore-des-ressources Geben heißt helfen! Ihre alten Mobiltelefone haben noch so viele Ressourcen, „Donner c’est aider ! Vos vieux mobiles ont encore tellement de ressources“] (auf Französisch), L. Hurault
+
+== Einzelnachweise ==
+<references />
+
+[[Kategorie:Konzepte]]
+
+[[fr:5R]]
+[[en:5R]]
+[[es:5R]]
+[[nl:5R]]
