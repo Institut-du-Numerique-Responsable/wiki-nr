@@ -22,7 +22,7 @@ L'API du wiki a prévisualisé chaque page : aucune erreur de parsing, aucun lie
 ## Points à relire
 
 - **Loi REEN** : la liste des dispositions vient de la page Vie publique et de la fiche D1 du guide. Le texte de Légifrance n'a pas pu être relu (accès refusé aux robots).
-- **Équation de Kaya** : la date de 1990 vient du quatrième rapport du GIEC, qui cite Kaya (1990). Le guide BP-AIR indique 1993.
+- **Équation de Kaya** : la date de 1990 vient du quatrième rapport du GIEC, qui cite Kaya (1990). Le guide BP-AIR, qui indiquait 1993, porte la même date depuis le 19 décembre 2026.
 - Les six fiches n'existent qu'en français. Aucun lien de langue.
 
 ## Publication
