@@ -74,8 +74,9 @@ Les étiquettes permettent de trouver une tâche et de suivre son avancement.
 | Famille | Étiquettes | Usage |
 |---|---|---|
 | Langue | `langue : fr`, `langue : en`, `langue : es`, `langue : de`, `langue : nl` | Langue de la fiche concernée |
-| Type | `correction`, `traduction`, `nouvelle fiche`, `sources et chiffres`, `réglementation`, `liens de langue`, `outillage`, `seo` | Nature de la contribution |
-| Statut | `statut : à relire`, `statut : relecture native`, `statut : prêt à publier`, `statut : publié` | Avancement |
+| Type | `correction`, `traduction`, `nouvelle fiche`, `sources et chiffres`, `réglementation`, `liens de langue`, `outillage`, `seo`, `documentation` | Nature de la contribution |
+| Statut | `statut : à relire`, `statut : relecture native`, `statut : prêt à publier`, `statut : publié`, `statut : non retenu` | Avancement |
+| Tri | `question`, `doublon` | Question posée, sujet déjà traité ailleurs |
 | Accueil | `good first issue`, `help wanted` | Tâches pour débuter, besoin d’aide |
 
 Pour commencer, filtrez les issues [`good first issue`](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/labels/good%20first%20issue) ou celles de votre langue.
