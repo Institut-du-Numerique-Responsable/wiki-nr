@@ -1,6 +1,6 @@
 # Indice de Résilience Numérique : statut de l'aDRI, agréments et redirections IRN
 
-Statut : brouillon prêt à publier, prévisualisé le 19 décembre 2026.
+Statut : publié et vérifié le 19 décembre 2026. Les révisions figurent dans `published.json` ; l'instantané `content/` contient ces pages dans leur version publiée.
 
 ## Pages
 
@@ -16,12 +16,13 @@ Statut : brouillon prêt à publier, prévisualisé le 19 décembre 2026.
 
 ## Contrôles
 
-L'API de chaque wiki a prévisualisé les huit pages : aucun lien rouge, aucun avertissement de parsing, trois liens de langue par fiche. Les révisions de base correspondaient aux pages en ligne et à l'instantané `content/`. Les originaux sont dans `before/`.
+L'API de chaque wiki a prévisualisé les dix-huit pages : aucun lien rouge, aucun avertissement de parsing, trois liens de langue par fiche. Les révisions de base correspondaient aux pages en ligne et à l'instantané `content/`. Les originaux sont dans `before/`.
 
 ## Limites
 
 - Pages de l'aDRI lues : accueil (FR et EN), FAQ, association, mission, agenda, contact, IRN Flash, mentions légales, documents statutaires. Les PDF statutaires n'ont pas été lus.
 - Les versions EN, ES et DE sont des traductions automatiques.
+- Le résumé de modification enregistré dans l'historique des dix-huit révisions est celui du lot `2026-12-19-strategiques` : `safe-edit.php` a été copié sans mise à jour de ce texte.
 
 ## Liens vers le site AIR
 

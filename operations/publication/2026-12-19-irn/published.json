@@ -1,0 +1,110 @@
+[
+  {
+    "language": "fr",
+    "title": "Indice de Résilience Numérique",
+    "revision": 1054,
+    "base_revision": 1027
+  },
+  {
+    "language": "fr",
+    "title": "IRN",
+    "revision": 1055,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Digital Resilience Index",
+    "revision": 218,
+    "base_revision": 211
+  },
+  {
+    "language": "en",
+    "title": "IRN",
+    "revision": 219,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Índice de Resiliencia Digital",
+    "revision": 106,
+    "base_revision": 100
+  },
+  {
+    "language": "es",
+    "title": "IRN",
+    "revision": 107,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Index für digitale Resilienz",
+    "revision": 112,
+    "base_revision": 106
+  },
+  {
+    "language": "de",
+    "title": "IRN",
+    "revision": 113,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "3U",
+    "revision": 114,
+    "base_revision": 107
+  },
+  {
+    "language": "en",
+    "title": "Useful Usable Used",
+    "revision": 220,
+    "base_revision": 217
+  },
+  {
+    "language": "es",
+    "title": "Útil Utilizable Utilizado",
+    "revision": 108,
+    "base_revision": 105
+  },
+  {
+    "language": "fr",
+    "title": "Architecture Informatique Responsable",
+    "revision": 1056,
+    "base_revision": 1036
+  },
+  {
+    "language": "fr",
+    "title": "Dette d'intégration",
+    "revision": 1057,
+    "base_revision": 1037
+  },
+  {
+    "language": "fr",
+    "title": "Données ROT",
+    "revision": 1058,
+    "base_revision": 1038
+  },
+  {
+    "language": "fr",
+    "title": "Maturité Numérique Responsable",
+    "revision": 1059,
+    "base_revision": 1041
+  },
+  {
+    "language": "fr",
+    "title": "Utile Utilisable Utilisé",
+    "revision": 1060,
+    "base_revision": 1053
+  },
+  {
+    "language": "fr",
+    "title": "Équation de Kaya",
+    "revision": 1061,
+    "base_revision": 1047
+  },
+  {
+    "language": "nl",
+    "title": "Nuttig Bruikbaar Gebruikt",
+    "revision": 45,
+    "base_revision": 44
+  }
+]
