@@ -1,5 +1,7 @@
+L’'''Institut du Numérique Responsable''' ('''INR''') est une association française qui promeut un numérique respectueux de l’environnement, inclusif et éthique. Il publie des référentiels, des guides, des outils de mesure et des formations en accès libre.
+
 == Présentation ==
-Association loi 1901 dont l’objectif est d’être le lieu de réflexion, formation, recherche et innovation dans le domaine du numérique responsable.
+L’INR est une association loi 1901 dont l’objectif est d’être le lieu de réflexion, formation, recherche et innovation dans le domaine du numérique responsable.
 
 L'INR est un Think and Do tank, issu des travaux et collaborations du Club Green IT (2014 - 2018) et a été constitué sous sa forme actuelle en 2018. L'institut regroupe des entreprises et des organisations qui y partagent et promeuvent des expériences pour un numérique respectueux de l'environnement, inclusif, solidaire, éthique et régénératif.
 
@@ -36,7 +38,7 @@ Une [https://institutnr.org/charte-numerique-responsable charte numérique respo
 === Recommandations ===
 
 ==== [https://institutnr.org/referentiel-general-ecoconception-de-services-numeriques Référentiel Général d’Écoconception de Services Numériques] ====
-Ce référentiel est mené dans le cadre de la mission interministérielle « Green Tech » et co-pilotée par la Direction interministérielle du numérique ([https://www.numerique.gouv.fr/dinum/ DINUM]), le Ministère de la Transition Écologique, mais également l’ADEME et l’Institut du Numérique Responsable. Les objectifs sont de réduire la consommation de ressources informatiques et énergétiques et la contribution à l’obsolescence des équipements, qu’il s’agisse des équipements utilisateurs ou des équipements réseau ou serveur. Ce référentiel est issu d’un travail de tamisage du Guide de [https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/ Référence de Conception Responsable de Services Numériques] ([https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/ RGESN]) piloté par l’INR. Les recommandations conservées et transformées en critères sont celles qui sont prioritaires et les plus génériques possibles. Ce référentiel contient des critères qui sont tous vérifiables, génériques et intemporels. Le but étant de pouvoir réaliser un audit de conformité du service numérique (auto-audit ou audit externe indépendant). 
+Ce référentiel est mené dans le cadre de la mission interministérielle « Green Tech » et co-pilotée par la Direction interministérielle du numérique ([https://www.numerique.gouv.fr/dinum/ DINUM]), le Ministère de la Transition Écologique, mais également l’ADEME et l’Institut du Numérique Responsable. Les objectifs sont de réduire la consommation de ressources informatiques et énergétiques et la contribution à l’obsolescence des équipements, qu’il s’agisse des équipements utilisateurs ou des équipements réseau ou serveur. Ce référentiel, le [https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/ RGESN], est issu d’un travail de tamisage du Guide de Référence de Conception Responsable de Services Numériques ([[GR491]]), piloté par l’INR. Les recommandations conservées et transformées en critères sont celles qui sont prioritaires et les plus génériques possibles. Ce référentiel contient des critères qui sont tous vérifiables, génériques et intemporels. Le but étant de pouvoir réaliser un audit de conformité du service numérique (auto-audit ou audit externe indépendant). 
 
 ==== [https://institutnr.org/guide-bonnes-pratiques-nr Guide des Bonnes Pratiques Numérique Responsable] ====
 Le guide des bonnes pratiques numérique responsable est édité par le Direction interministérielle du numérique, en collaboration avec l’[[Institut du Numérique Responsable]]. Il s’appuie sur un travail effectué par le Club Green IT en 2021. Ce guide, répond à un besoin des organisations d’avoir un outil pour les accompagner dans la mise en œuvre de leur démarche et de leur plan d’action pour un numérique plus responsable. Il s’adresse à des organisations de toute taille et de tout type. L’objectif est, d’une part, de sensibiliser les différents acteurs aux impacts de certaines pratiques rencontrées au sein des organisations, et d’autre part, de partager des exemples de bonnes pratiques numérique responsable qui peuvent participer à la réduction de l’empreinte environnementale du numérique.
@@ -48,7 +50,7 @@ Ce guide, proposé par l’INR, donne un cadre à toutes les organisations qui s
 * '''Planet''' : Réduire l’empreinte environnementale du numérique
 * '''Prosperity''' : Le numérique en tant que levier de croissance, doit être une opportunité pour toutes et tous
 
-Le guide est composé de 57 recommandations et 498 réparties dans 8 « familles » projets. Il est aussi nommé "GR491" pour faire référence au nombre total de recommandations qui le composent. Cet outil répond aux enjeux du numérique et doit permettre à chaque acteur d’un projet d’entrer dans une démarche d’amélioration continue, de s’évaluer et de mettre en œuvre des recommandations concrètes tout au long des phases de conception d’un service numérique.
+Le guide compte 61 recommandations et 516 critères, répartis en 8 familles.<ref>[https://gr491.isit-europe.org/ GR491, page d’accueil, consultée le 19 décembre 2026].</ref> Son nom, [[GR491]], vient du nombre de recommandations que comptait sa première version. Cet outil répond aux enjeux du numérique et doit permettre à chaque acteur d’un projet d’entrer dans une démarche d’amélioration continue, de s’évaluer et de mettre en œuvre des recommandations concrètes tout au long des phases de conception d’un service numérique.
 
 ==== [https://institutnr.org/guide-pratique-achats-numerique-responsabl Guide pratique pour des  Achats Numérique Responsable] ====
 La fabrication des équipements concentre les principales sources d’impacts environnementaux et sociaux. Il est donc essentiel de s’emparer du sujet de l’achat numérique pour le rendre plus responsable.
@@ -81,13 +83,21 @@ Le [https://www.academie-nr.org/#mooc-nr MOOC NR complet] est composé de 4h30 d
 
 === Liens externes ===
 * Wikipédia - [https://fr.wikipedia.org/wiki/Institut_du_num%C3%A9rique_responsable Institut du Numérique Responsable]
-* [https://institutnr-ch.org Institut Numériques Responsable (CH)]
-* [https://institutnr.org Institut Numériques Responsable (FR)]
-* [https://isit-be.org/fr/bienvenue-a-linstitut-du-numerique-belge Institut Numériques Responsable (BE)]
+* [https://institutnr-ch.org Institut du Numérique Responsable (CH)]
+* [https://institutnr.org Institut du Numérique Responsable (FR)]
+* [https://isit-be.org/fr/bienvenue-a-linstitut-du-numerique-belge Institut du Numérique Responsable (BE)]
 * [https://www.academie-nr.org/sensibilisation/#/ MOOC Sensibilisation au NR]
 * [https://www.academie-nr.org/#mooc-nr MOOC NR Complet]
 * [https://institutnr.org/charte-numerique-responsable Charte Numérique Responsable]
 * [https://wenr.isit-europe.org WeNR - Outil de mesure de l'empreinte du SI]
 * [https://institutnr.org/guide-bonnes-pratiques-nr Guide des bonnes pratiques numérique responsable]
 
+== Références ==
+<references />
+
+[[Catégorie:Acteurs]]
+
 [[es:Instituto de TI Responsable]]
+[[en:Institute for Sustainable IT]]
+[[de:Institut für nachhaltige IT]]
+[[nl:Instituut voor Duurzame IT]]

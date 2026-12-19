@@ -2,6 +2,7 @@
 
 Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la page publiée.
 
+- [5R](5R.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/5R)
 - [Agent sprawl](Agent%20sprawl.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Agent_sprawl)
 - [Agentic AI](Agentic%20AI.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Agentic_AI)
 - [AI Act](AI%20Act.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/AI_Act)
@@ -49,6 +50,7 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Harness engineering](Harness%20engineering.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Harness_engineering)
 - [Human for IT](Human%20for%20IT.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Human_for_IT)
 - [Inference](Inference.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Inference)
+- [Institute for Sustainable IT](Institute%20for%20Sustainable%20IT.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Institute_for_Sustainable_IT)
 - [Intellectual debt](Intellectual%20debt.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Intellectual_debt)
 - [ISO 14064](ISO%2014064.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/ISO_14064)
 - [ISO 20125](ISO%2020125.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/ISO_20125)
@@ -80,10 +82,12 @@ Articles et catégories du wiki. Chaque entrée donne accès au fichier et à la
 - [Slop grenade](Slop%20grenade.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Slop_grenade)
 - [Sustainable IT](Sustainable%20IT.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT)
 - [Sustainable IT Charter](Sustainable%20IT%20Charter.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT_Charter)
+- [Sustainable IT Label](Sustainable%20IT%20Label.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT_Label)
 - [Sustainable IT Purchasing Guide](Sustainable%20IT%20Purchasing%20Guide.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT_Purchasing_Guide)
 - [Technical debt](Technical%20debt.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Technical_debt)
 - [Total cost of ownership](Total%20cost%20of%20ownership.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Total_cost_of_ownership)
 - [Training data](Training%20data.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Training_data)
+- [Useful Usable Used](Useful%20Usable%20Used.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Useful_Usable_Used)
 - [Vendor lock-in](Vendor%20lock-in.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Vendor_lock-in)
 - [Verification tax](Verification%20tax.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/Verification_tax)
 - [WCAG](WCAG.wiki) · [wiki](https://en.wiki.isit-europe.org/nr/WCAG)

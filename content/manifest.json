@@ -48,10 +48,10 @@
     "title": "5R",
     "pageid": 5,
     "namespace": 0,
-    "revision": 479,
-    "timestamp": "2023-12-30T14:15:45Z",
+    "revision": 1048,
+    "timestamp": "2026-12-19T15:48:43Z",
     "file": "fr/5R.wiki",
-    "sha256": "80597eb8575e5b9166ddf14fd2acc574017e261eb07d582023121a775ca565b2",
+    "sha256": "a69fad63f469f4d48f0d848ceb898b9c085cb014c8084123e7efe2ce197dea3c",
     "url": "https://fr.wiki.isit-europe.org/nr/5R"
   },
   {
@@ -2061,10 +2061,10 @@
     "title": "GR491",
     "pageid": 181,
     "namespace": 0,
-    "revision": 922,
-    "timestamp": "2026-10-17T20:52:46Z",
+    "revision": 1049,
+    "timestamp": "2026-12-19T15:48:43Z",
     "file": "fr/GR491.wiki",
-    "sha256": "8725af499a497c155eb1ccb8a95fbefec7948e7b931a361d111aa6838910eb86",
+    "sha256": "27eb4a02ff77fb3525196865e1d8c0edf412977f595ad72148de4540a7b0be1b",
     "url": "https://fr.wiki.isit-europe.org/nr/GR491"
   },
   {
@@ -2446,10 +2446,10 @@
     "title": "Institut du Numérique Responsable",
     "pageid": 68,
     "namespace": 0,
-    "revision": 939,
-    "timestamp": "2026-10-17T20:52:56Z",
+    "revision": 1050,
+    "timestamp": "2026-12-19T15:48:44Z",
     "file": "fr/Institut du Numérique Responsable.wiki",
-    "sha256": "44d79b579b3c2bd1c84c4e872b907a490adbef2813daf875511bc04d600da043",
+    "sha256": "6824e885d6e154b4ed8a9417f9a3e5c34c340154eb4fe63bf5332d153083281b",
     "url": "https://fr.wiki.isit-europe.org/nr/Institut_du_Num%C3%A9rique_Responsable"
   },
   {
@@ -2567,10 +2567,10 @@
     "title": "Label NR",
     "pageid": 75,
     "namespace": 0,
-    "revision": 729,
-    "timestamp": "2026-08-05T22:34:08Z",
+    "revision": 1051,
+    "timestamp": "2026-12-19T15:48:44Z",
     "file": "fr/Label NR.wiki",
-    "sha256": "d27e1b09738a499e3e24c34bed7cab306975da7a4a257fe56b18da5c30704dc0",
+    "sha256": "a4e40a8500a9979ebfd25afba8f1b735cdb03007bbbc4ffec278ffdc6585c105",
     "url": "https://fr.wiki.isit-europe.org/nr/Label_NR"
   },
   {
@@ -2743,10 +2743,10 @@
     "title": "Numérique Responsable",
     "pageid": 79,
     "namespace": 0,
-    "revision": 882,
-    "timestamp": "2026-09-10T18:00:50Z",
+    "revision": 1052,
+    "timestamp": "2026-12-19T15:48:44Z",
     "file": "fr/Numérique Responsable.wiki",
-    "sha256": "096dd8524844aed5c59b7d7e3222cfaa7c17de3fcbc4c514e31e8508c04e9d45",
+    "sha256": "9983a570880a433741835b6f7b0df4025c47f0c410b7e192bcbd9a49560ec342",
     "url": "https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable"
   },
   {
@@ -3843,10 +3843,10 @@
     "title": "Utile Utilisable Utilisé",
     "pageid": 3,
     "namespace": 0,
-    "revision": 850,
-    "timestamp": "2026-08-06T18:33:21Z",
+    "revision": 1053,
+    "timestamp": "2026-12-19T15:48:45Z",
     "file": "fr/Utile Utilisable Utilisé.wiki",
-    "sha256": "bfb80078194d62aa649a85e7a3b25d6989a4139512c1623a89fc8589ab82bcef",
+    "sha256": "ac2100d1098e5cfc0ff72cf791437057a3da7388b6553ae31e40e3d75e5e70bd",
     "url": "https://fr.wiki.isit-europe.org/nr/Utile_Utilisable_Utilis%C3%A9"
   },
   {
@@ -4134,6 +4134,17 @@
     "file": "fr/Catégorie-Sécurité.wiki",
     "sha256": "6265523eb04f0f2593574df1cd95f265f7307f81f27bd3bd257227c5e382574f",
     "url": "https://fr.wiki.isit-europe.org/nr/Cat%C3%A9gorie%3AS%C3%A9curit%C3%A9"
+  },
+  {
+    "language": "en",
+    "title": "5R",
+    "pageid": 93,
+    "namespace": 0,
+    "revision": 213,
+    "timestamp": "2026-12-19T15:48:45Z",
+    "file": "en/5R.wiki",
+    "sha256": "feb5feef6c5da0e473bfed37645bae0091d3df59863606b5410217c529050d22",
+    "url": "https://en.wiki.isit-europe.org/nr/5R"
   },
   {
     "language": "en",
@@ -4514,10 +4525,10 @@
     "title": "GR491",
     "pageid": 16,
     "namespace": 0,
-    "revision": 184,
-    "timestamp": "2026-10-17T20:52:46Z",
+    "revision": 214,
+    "timestamp": "2026-12-19T15:48:45Z",
     "file": "en/GR491.wiki",
-    "sha256": "ef80986bd8017c140fcaa7857fafa144b37f0454a90970244a3faeb60e461e8a",
+    "sha256": "ca05bf084695ddd90344fc1e51bd36ddb7d5acfa139bf528b3a484d76d8502dc",
     "url": "https://en.wiki.isit-europe.org/nr/GR491"
   },
   {
@@ -4651,6 +4662,17 @@
     "file": "en/Inference.wiki",
     "sha256": "7073a22415e7d640be15334c79e7121af8770559f173eb83c92c8b70aa61eecc",
     "url": "https://en.wiki.isit-europe.org/nr/Inference"
+  },
+  {
+    "language": "en",
+    "title": "Institute for Sustainable IT",
+    "pageid": 94,
+    "namespace": 0,
+    "revision": 215,
+    "timestamp": "2026-12-19T15:48:46Z",
+    "file": "en/Institute for Sustainable IT.wiki",
+    "sha256": "b387a70902789525fbbc0dafaef815ca346fa94fb7f1622bdb320189c0e2163f",
+    "url": "https://en.wiki.isit-europe.org/nr/Institute_for_Sustainable_IT"
   },
   {
     "language": "en",
@@ -4940,6 +4962,17 @@
   },
   {
     "language": "en",
+    "title": "Sustainable IT Label",
+    "pageid": 95,
+    "namespace": 0,
+    "revision": 216,
+    "timestamp": "2026-12-19T15:48:46Z",
+    "file": "en/Sustainable IT Label.wiki",
+    "sha256": "958d99da827e4fcdec7806f9c7c72633c8bea29ba9c1d6b1acfeb0e4aa92bdeb",
+    "url": "https://en.wiki.isit-europe.org/nr/Sustainable_IT_Label"
+  },
+  {
+    "language": "en",
     "title": "Sustainable IT Purchasing Guide",
     "pageid": 90,
     "namespace": 0,
@@ -4981,6 +5014,17 @@
     "file": "en/Training data.wiki",
     "sha256": "1828126fa3a499e2710f97582e66a1422baed8c3f7957e3d2d565117f62ef5aa",
     "url": "https://en.wiki.isit-europe.org/nr/Training_data"
+  },
+  {
+    "language": "en",
+    "title": "Useful Usable Used",
+    "pageid": 96,
+    "namespace": 0,
+    "revision": 217,
+    "timestamp": "2026-12-19T15:48:46Z",
+    "file": "en/Useful Usable Used.wiki",
+    "sha256": "b264b93e9431013ebfa9dae515f52912cf9910b08d0f7c4de12fa8b380edeaa3",
+    "url": "https://en.wiki.isit-europe.org/nr/Useful_Usable_Used"
   },
   {
     "language": "en",
@@ -5080,6 +5124,17 @@
     "file": "en/Category-Regulation.wiki",
     "sha256": "13b0c5f79fa91d14ed3172d8928f6db80287598db3041a98f404dd9e0ed83dc8",
     "url": "https://en.wiki.isit-europe.org/nr/Category%3ARegulation"
+  },
+  {
+    "language": "es",
+    "title": "5R",
+    "pageid": 62,
+    "namespace": 0,
+    "revision": 101,
+    "timestamp": "2026-12-19T15:48:47Z",
+    "file": "es/5R.wiki",
+    "sha256": "5a753a364f16e23db9afca5cae11d256509042d2ea5bed57a22be375a7a11540",
+    "url": "https://es.wiki.isit-europe.org/nr/5R"
   },
   {
     "language": "es",
@@ -5380,6 +5435,17 @@
   },
   {
     "language": "es",
+    "title": "GR491",
+    "pageid": 63,
+    "namespace": 0,
+    "revision": 102,
+    "timestamp": "2026-12-19T15:48:47Z",
+    "file": "es/GR491.wiki",
+    "sha256": "eec80e2c284cb237e1d6710b90eb088107ce7f94249e02216e7355755f86a31b",
+    "url": "https://es.wiki.isit-europe.org/nr/GR491"
+  },
+  {
+    "language": "es",
     "title": "Green IT",
     "pageid": 33,
     "namespace": 0,
@@ -5460,10 +5526,10 @@
     "title": "Instituto de TI Responsable",
     "pageid": 9,
     "namespace": 0,
-    "revision": 98,
-    "timestamp": "2026-10-17T20:52:56Z",
+    "revision": 103,
+    "timestamp": "2026-12-19T15:48:47Z",
     "file": "es/Instituto de TI Responsable.wiki",
-    "sha256": "dde2763d3adec85b6c983d07d765ccb574497ca748438cb5082d15db93b30b40",
+    "sha256": "00b56af781b35d01a74091fc289532b4cf59b35fa8e4e652b69f44afd72f5004",
     "url": "https://es.wiki.isit-europe.org/nr/Instituto_de_TI_Responsable"
   },
   {
@@ -5600,6 +5666,17 @@
   },
   {
     "language": "es",
+    "title": "Sello TI Responsable",
+    "pageid": 64,
+    "namespace": 0,
+    "revision": 104,
+    "timestamp": "2026-12-19T15:48:47Z",
+    "file": "es/Sello TI Responsable.wiki",
+    "sha256": "bbdd958c2d4610b64ce29d23b90f47e57d710276c828f15d359e8ce631e4c412",
+    "url": "https://es.wiki.isit-europe.org/nr/Sello_TI_Responsable"
+  },
+  {
+    "language": "es",
     "title": "Servicio digital",
     "pageid": 53,
     "namespace": 0,
@@ -5698,14 +5775,25 @@
     "url": "https://es.wiki.isit-europe.org/nr/%C3%8Dndice_de_Resiliencia_Digital"
   },
   {
+    "language": "es",
+    "title": "Útil Utilizable Utilizado",
+    "pageid": 65,
+    "namespace": 0,
+    "revision": 105,
+    "timestamp": "2026-12-19T15:48:48Z",
+    "file": "es/Útil Utilizable Utilizado.wiki",
+    "sha256": "88b4689d27127d2111b574cf67d641d4a3b3fd67360da4dd660f16021549228b",
+    "url": "https://es.wiki.isit-europe.org/nr/%C3%9Atil_Utilizable_Utilizado"
+  },
+  {
     "language": "de",
     "title": "3U",
     "pageid": 2,
     "namespace": 0,
-    "revision": 51,
-    "timestamp": "2026-08-06T18:40:36Z",
+    "revision": 107,
+    "timestamp": "2026-12-19T15:48:48Z",
     "file": "de/3U.wiki",
-    "sha256": "7449897e32d5ca24835e2431fb3c483bffbccb1bd1ed3aa9a2c4da8d72b51fd6",
+    "sha256": "20363eaf8f94b9519ea1819aee9304fbd84ff79cd8fbe84b5a59dd817cb8c97c",
     "url": "https://de.wiki.isit-europe.org/nr/3U"
   },
   {
@@ -5718,6 +5806,17 @@
     "file": "de/3uHauptseite.wiki",
     "sha256": "e804ec6dba79a5cba7c581b4cb80737af290e8cfb0ea1ecadd0c3c51dbcb26c0",
     "url": "https://de.wiki.isit-europe.org/nr/3uHauptseite"
+  },
+  {
+    "language": "de",
+    "title": "5R",
+    "pageid": 51,
+    "namespace": 0,
+    "revision": 108,
+    "timestamp": "2026-12-19T15:48:48Z",
+    "file": "de/5R.wiki",
+    "sha256": "f7a7bb8accdbd40ef4e114c0dacbaaaef013b8ddda7f358329515e27fe31a247",
+    "url": "https://de.wiki.isit-europe.org/nr/5R"
   },
   {
     "language": "de",
@@ -5886,6 +5985,17 @@
   },
   {
     "language": "de",
+    "title": "GR491",
+    "pageid": 52,
+    "namespace": 0,
+    "revision": 109,
+    "timestamp": "2026-12-19T15:48:49Z",
+    "file": "de/GR491.wiki",
+    "sha256": "5e3fa7b5938c7dcb31148c4ef1e1c93fc2481b973cb3058423f60d4d83688ded",
+    "url": "https://de.wiki.isit-europe.org/nr/GR491"
+  },
+  {
+    "language": "de",
     "title": "Geplante Obsoleszenz",
     "pageid": 17,
     "namespace": 0,
@@ -5963,6 +6073,17 @@
   },
   {
     "language": "de",
+    "title": "Institut für nachhaltige IT",
+    "pageid": 53,
+    "namespace": 0,
+    "revision": 110,
+    "timestamp": "2026-12-19T15:48:49Z",
+    "file": "de/Institut für nachhaltige IT.wiki",
+    "sha256": "8ed35a6f8b4eae450f96791cc159eeb5f3e51322d9b2ebeb4e3f491c7e2e866f",
+    "url": "https://de.wiki.isit-europe.org/nr/Institut_f%C3%BCr_nachhaltige_IT"
+  },
+  {
+    "language": "de",
     "title": "KI-Charta",
     "pageid": 8,
     "namespace": 0,
@@ -6004,6 +6125,17 @@
     "file": "de/Kreislaufwirtschaft.wiki",
     "sha256": "430f9782d9be584f226332b4e720c3e9b57ff07abe060526d1c57cce677e3773",
     "url": "https://de.wiki.isit-europe.org/nr/Kreislaufwirtschaft"
+  },
+  {
+    "language": "de",
+    "title": "Label für verantwortungsvolle Digitalisierung",
+    "pageid": 54,
+    "namespace": 0,
+    "revision": 111,
+    "timestamp": "2026-12-19T15:48:49Z",
+    "file": "de/Label für verantwortungsvolle Digitalisierung.wiki",
+    "sha256": "56539d84831407766b4fc5fe2c5fbe7e5b6ba8559d75bbde66a46d21e03a571b",
+    "url": "https://de.wiki.isit-europe.org/nr/Label_f%C3%BCr_verantwortungsvolle_Digitalisierung"
   },
   {
     "language": "de",
@@ -6183,6 +6315,17 @@
   },
   {
     "language": "nl",
+    "title": "5R",
+    "pageid": 21,
+    "namespace": 0,
+    "revision": 40,
+    "timestamp": "2026-12-19T15:48:50Z",
+    "file": "nl/5R.wiki",
+    "sha256": "c915d5884a8242b12c7a0bf966981036586d0f539ea07c6696cad5fbee2be26d",
+    "url": "https://nl.wiki.isit-europe.org/nr/5R"
+  },
+  {
+    "language": "nl",
     "title": "AI Act",
     "pageid": 14,
     "namespace": 0,
@@ -6271,6 +6414,17 @@
   },
   {
     "language": "nl",
+    "title": "GR491",
+    "pageid": 22,
+    "namespace": 0,
+    "revision": 41,
+    "timestamp": "2026-12-19T15:48:50Z",
+    "file": "nl/GR491.wiki",
+    "sha256": "b722aa3a343dd0f319eebae82ee0e3ee4b6cf0ec117670ea58d453b69d42bc50",
+    "url": "https://nl.wiki.isit-europe.org/nr/GR491"
+  },
+  {
+    "language": "nl",
     "title": "Green IT",
     "pageid": 19,
     "namespace": 0,
@@ -6312,6 +6466,39 @@
     "file": "nl/Hoofdpagina.wiki",
     "sha256": "bad6303bbca43f76b063d2a903b3616dab0c6f6902f12504537d18687a230d33",
     "url": "https://nl.wiki.isit-europe.org/nr/Hoofdpagina"
+  },
+  {
+    "language": "nl",
+    "title": "Instituut voor Duurzame IT",
+    "pageid": 23,
+    "namespace": 0,
+    "revision": 42,
+    "timestamp": "2026-12-19T15:48:50Z",
+    "file": "nl/Instituut voor Duurzame IT.wiki",
+    "sha256": "ae3c044c684ed73ad6f81d1e0059895da5ba36c2d996043ea9e66ebefc52e288",
+    "url": "https://nl.wiki.isit-europe.org/nr/Instituut_voor_Duurzame_IT"
+  },
+  {
+    "language": "nl",
+    "title": "Label Duurzame IT",
+    "pageid": 24,
+    "namespace": 0,
+    "revision": 43,
+    "timestamp": "2026-12-19T15:48:51Z",
+    "file": "nl/Label Duurzame IT.wiki",
+    "sha256": "24b0fdecfdf167230b054ba1d85e13a8f299e626a7f57247572a3c9ea608997c",
+    "url": "https://nl.wiki.isit-europe.org/nr/Label_Duurzame_IT"
+  },
+  {
+    "language": "nl",
+    "title": "Nuttig Bruikbaar Gebruikt",
+    "pageid": 25,
+    "namespace": 0,
+    "revision": 44,
+    "timestamp": "2026-12-19T15:48:51Z",
+    "file": "nl/Nuttig Bruikbaar Gebruikt.wiki",
+    "sha256": "32ec5d0748c0d752b5eb56f8c57182a9fc53a01832662890b1d7cb5c764b19b9",
+    "url": "https://nl.wiki.isit-europe.org/nr/Nuttig_Bruikbaar_Gebruikt"
   },
   {
     "language": "nl",

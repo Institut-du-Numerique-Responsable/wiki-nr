@@ -1,0 +1,36 @@
+Las '''5R de lo digital''' son cinco acciones ordenadas por prioridad para reducir la huella de los equipos y del software: '''r'''echazar, '''r'''educir, '''r'''eparar, '''r'''eutilizar, '''r'''eciclar. La [[TI Responsable|TI responsable]] adapta aquí la regla de las 5R del movimiento residuo cero (rechazar, reducir, reutilizar, reciclar, devolver a la tierra): «reparar» sustituye a «devolver a la tierra», que no se aplica a un equipo electrónico.<ref>[https://fr.wikipedia.org/wiki/R%C3%A8gle_des_5_R Wikipedia, «Règle des 5 R» (en francés), para la regla original].</ref>
+
+== Las 5R de lo digital ==
+
+El orden importa: cada acción solo se plantea cuando la anterior está agotada.
+
+; '''R'''echazar
+: Analizar la necesidad, de hardware o de software, antes de cualquier inversión. Un inventario de lo existente revela a menudo una solución que ya está en uso.
+; '''R'''educir
+: Comparar la inversión con el beneficio esperado. Limitar las opciones y las aplicaciones instaladas, sobre todo cuando su uso es ocasional.
+; '''R'''eparar
+: Antes de comprar, comprobar si el equipo existente se puede reparar o actualizar. En la compra, incluir la reparabilidad, la capacidad de evolución y la durabilidad entre los criterios, por ejemplo con el [[Índice de Reparabilidad|índice de reparabilidad]].
+; '''R'''eutilizar
+: Considerar el préstamo, el alquiler y el material [[Reacondicionamiento|reacondicionado]] antes que el nuevo. Donar el equipo que ya no se usa: la [[Reutilización|reutilización]] alimenta la [[Economía Circular|economía circular]], en particular a través de las empresas de la economía social y solidaria comprometidas con lo digital.
+; '''R'''eciclar
+: Entregar el material fuera de uso al circuito de los RAEE (residuos de aparatos eléctricos y electrónicos). El reciclaje va en último lugar: solo recupera una parte de los materiales.
+
+== Véase también ==
+
+* [[Economía Circular|Economía circular]] · [[Reacondicionamiento]] · [[Reutilización]] · [[Obsolescencia Programada|Obsolescencia programada]]
+
+=== Enlaces externos ===
+
+* Inria: [https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie2/FichesConcept/FC2.4.1-Les5R.html «Les 5R du numérique» (en francés)]
+* Instituto de TI Responsable (INR, ''Institut du Numérique Responsable''), junio de 2020: [https://institutnr.org/votre-prochain-pc-sera-assurement-un-pc-reconditionne «Votre prochain PC sera assurément un PC reconditionné» (en francés)], S. Le Brusq, OM Conseil
+* INR, marzo de 2021: [https://institutnr.org/vos-vieux-mobiles-ont-encore-des-ressources «Donner c’est aider ! Vos vieux mobiles ont encore tellement de ressources» (en francés)], L. Hurault
+
+== Referencias ==
+<references />
+
+[[Categoría:Conceptos]]
+
+[[fr:5R]]
+[[en:5R]]
+[[de:5R]]
+[[nl:5R]]

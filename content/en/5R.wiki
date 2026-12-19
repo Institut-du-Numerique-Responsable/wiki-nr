@@ -1,0 +1,36 @@
+The '''5Rs of digital technology''' are five actions ranked in order of priority to reduce the footprint of equipment and software: '''r'''efuse, '''r'''educe, '''r'''epair, '''r'''euse, '''r'''ecycle. Here [[Sustainable IT|sustainable IT]] adapts the 5R rule of the zero waste movement (refuse, reduce, reuse, recycle, rot, that is return to the earth): "repair" replaces "rot", which does not apply to electronic equipment.<ref>[https://fr.wikipedia.org/wiki/R%C3%A8gle_des_5_R French Wikipedia, "Règle des 5 R" (in French), for the original rule].</ref>
+
+== The 5Rs of digital technology ==
+
+The order matters: consider each action only once the previous one is exhausted.
+
+; '''R'''efuse
+: Analyse the need, hardware or software, before any investment. A review of what already exists often reveals a solution already in place.
+; '''R'''educe
+: Compare the investment with the expected benefit. Limit the options and the installed applications, especially when their use remains occasional.
+; '''R'''epair
+: Before buying, check whether the existing equipment can be repaired or upgraded. When buying, include repairability, upgradability and durability among the criteria, for example with the repairability index.
+; '''R'''euse
+: Consider lending, renting and refurbished equipment before new. Give away equipment that is no longer in use: reuse feeds the [[Circular economy|circular economy]], in particular through the social and solidarity economy organisations involved in digital technology.
+; '''R'''ecycle
+: Hand equipment that no longer works to the WEEE (waste electrical and electronic equipment) channel. Recycling comes last: it recovers only part of the materials.
+
+== See also ==
+
+* [[Circular economy]]
+
+=== External links ===
+
+* Inria: [https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie2/FichesConcept/FC2.4.1-Les5R.html The 5Rs of digital technology, "Les 5R du numérique" (in French)]
+* Institute for Sustainable IT (INR, Institut du Numérique Responsable), June 2020: [https://institutnr.org/votre-prochain-pc-sera-assurement-un-pc-reconditionne Your next PC will certainly be a refurbished PC, "Votre prochain PC sera assurément un PC reconditionné" (in French)], S. Le Brusq, OM Conseil
+* INR, March 2021: [https://institutnr.org/vos-vieux-mobiles-ont-encore-des-ressources Giving is helping! Your old mobile phones still have so many resources, "Donner c’est aider ! Vos vieux mobiles ont encore tellement de ressources" (in French)], L. Hurault
+
+== References ==
+<references />
+
+[[Category:Concepts]]
+
+[[fr:5R]]
+[[es:5R]]
+[[de:5R]]
+[[nl:5R]]

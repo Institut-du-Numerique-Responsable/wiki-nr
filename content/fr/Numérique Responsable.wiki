@@ -1,36 +1,60 @@
+Le '''numérique responsable''' ('''NR''') est une démarche d’amélioration continue qui vise à réduire l’empreinte écologique, économique et sociale des technologies de l’information et de la communication ([[TIC]]). En anglais, on parle de ''Sustainable IT''.
+
 == Définition ==
-La transformation digitale bouleverse et transforme le monde de l’entreprise. Or le numérique n’est pas une industrie immatérielle. Les défis environnementaux qui accompagnent la transformation numérique sont encore trop souvent mal traités. L’empreinte écologique du numérique risque de s’alourdir encore : consommation d’énergie en hausse, émissions de gaz à effet de serre, pollution des sols et de l’air, épuisement des ressources non renouvelables, érosion de la biodiversité. S’y ajoute la difficulté croissante à gérer l’extraction des matériaux et la fin de vie des équipements.    
 
-Le numérique responsable est une démarche d’amélioration continue qui vise à réduire l’empreinte écologique, économique et sociale des technologies de l’information et de la communication (TIC).        
+Le numérique n’est pas une industrie immatérielle. Sa croissance pèse sur l’environnement : consommation d’énergie en hausse, émissions de [[Gaz_à_Effet_de_Serre|gaz à effet de serre]], pollution des sols et de l’air, épuisement des ressources non renouvelables, érosion de la biodiversité. S’y ajoutent l’[[Extraction|extraction]] des matériaux et la [[Fin_de_Vie|fin de vie]] des équipements, de plus en plus difficiles à gérer.
 
-==== Termes souvent associés ====
-Numérique responsable n'est pas à confondre avec les termes décrit ci-dessous et qui ne couvrent pas la totalité des champs d'action associés au numérique responsable :     
+Le numérique responsable répond à ces défis sur trois plans, ceux du triptyque [[People_Planet_Profit|People, Planet, Profit]] :
 
-* Green IT : démarche de réduction de l’empreinte environnementale du SI,
-* IT for Green : démarche de mise à disposition de l'IT pour résoudre des problématiques environnementales,
-* Human for IT : démarche de mise à disposition du plus grand nombre du numérique ( favoriser l'inclusion numérique / réduire la fracture sociale induit par l'usage du numérique ),
-* IT for Human : qui vise à utiliser le numérique afin de limiter l'impact social d'autres activités.
-La traduction anglo-saxonne de numérique responsable se traduira en "Sustainable IT".
+* '''l’environnement''' : réduire l’empreinte du numérique sur tout son cycle de vie, par la [[Sobriété_Numérique|sobriété]], l’[[Ecoconception|écoconception]] et l’allongement de la durée de vie des équipements ;
+* '''les personnes''' : rendre le numérique accessible, inclusif et éthique, en luttant contre l’[[Illectronisme|illectronisme]] et la [[Fracture_Numérique|fracture numérique]] ;
+* '''l’économie''' : créer de la valeur durable, avec des services utiles et des achats maîtrisés.
+
+== Termes associés ==
+
+Quatre termes désignent chacun une partie du numérique responsable, sans le couvrir en entier :
+
+* '''[[Green_IT|Green IT]]''' : réduire l’empreinte environnementale du système d’information ;
+* '''[[IT_for_Green|IT for Green]]''' : mettre le numérique au service de la résolution de problèmes environnementaux ;
+* '''[[Human_for_IT|Human for IT]]''' : ouvrir le numérique au plus grand nombre, en favorisant l’inclusion et en réduisant la fracture sociale liée à ses usages ;
+* '''[[IT_for_Human|IT for Human]]''' : utiliser le numérique pour limiter l’impact social d’autres activités.
 
 == Origines ==
-La notion de responsable est à comprendre au sens de [https://fr.wikipedia.org/wiki/Hans_Jonas Hans JONAS] qui pose "[https://fr.wikipedia.org/wiki/Le_Principe_responsabilit%C3%A9 Le Principe responsabilité]" et qui propose une reformulation de l'éthique autour de l'idée de responsabilité. Ce principe introduit et inclus des idéaux de progrès et d'utopie, tout en dessinant une philosophie de "l'espérance responsable" fondée sur le respect. Le numérique responsable reprend le sens de ce principe posé par [https://fr.wikipedia.org/wiki/Hans_Jonas Hans JONAS] et propose de l'appliquer au numérique pour permettre à cette discipline de conjuguer progrès, transformation de la société , et durabilité de l'environnement pour une promesse d'un monde meilleur. 
 
-== Voir aussi  ==
+Le mot « responsable » se comprend au sens du philosophe [https://fr.wikipedia.org/wiki/Hans_Jonas Hans Jonas]. Dans ''[https://fr.wikipedia.org/wiki/Le_Principe_responsabilit%C3%A9 Le Principe responsabilité]'', il reformule l’éthique autour de l’idée de responsabilité et dessine une philosophie de « l’espérance responsable », fondée sur le respect. Le numérique responsable applique ce principe au numérique : conjuguer le progrès, la transformation de la société et la durabilité de l’environnement.
 
-=== Articles connexes ===
+== Mettre en œuvre une démarche ==
 
-* [[People Planet Profit]]
+L’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]] (INR) met à disposition des outils pour chaque étape :
+
+* s’engager : la [[Charte_Numérique_Responsable|Charte Numérique Responsable]] ;
+* se former : l’[[Académie_NR|Académie NR]] ;
+* mesurer : [[WeNR]], qui évalue l’empreinte et la maturité du système d’information ;
+* concevoir : le [[GR491]], guide de conception responsable de services numériques ;
+* acheter : le [[Guide_des_Achats_Numériques_Responsables|Guide des Achats Numériques Responsables]] et le [[Clausier_numérique_écoresponsable|clausier]] ;
+* architecturer : le guide [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] ;
+* faire reconnaître sa démarche : le [[Label_NR|label Numérique Responsable]].
+
+En France, la [[Loi_REEN|loi REEN]] de 2021 fixe le cadre légal de la réduction de l’empreinte environnementale du numérique.
+
+== Cybersécurité et durée de vie des services ==
+
+La [[Cybersécurité|cybersécurité]] intervient dans les choix de maintenance, de conservation des données, de sauvegarde et de réemploi. Une équipe IT peut réduire les fonctions inutilisées et retirer les systèmes abandonnés tout en maintenant les protections nécessaires. Le dossier [https://ecoresponsable.numerique.gouv.fr/publications/ecoconception-securite/ MiNumEco sur l’écoconception, la cybersécurité et la protection des données] (2022), élaboré avec la participation de l’INR, examine ces liens. La fiche dédiée développe les arbitrages, avec un exemple de reprise de service et des références opérationnelles.
+
+== Voir aussi ==
+
+* [[Sobriété_Numérique|Sobriété numérique]] · [[Ecoconception|Écoconception]] · [[IA_Responsable|IA responsable]] · [[Accessibilité_Numérique|Accessibilité numérique]] · [[5R]] · [[Utile_Utilisable_Utilisé|Règle des 3U]]
 
 === Liens externes ===
 
-* Wikipédia - [https://fr.wikipedia.org/wiki/Informatique_durable Informatique durable]
-* WWF - [https://www.wwf.fr/projets/numerique-responsable Pour un numérique plus responsable]
-* Vers un numérique responsable – Rencontre avec Vincent Courboulay : https://institutnr.org/publication-vers-un-numerique-responsable
-* INR - 2021 - Numérique plus responsable : que dit la loi ? https://institutnr.org/numerique-responsable-que-dit-la-loi
+* Wikipédia : [https://fr.wikipedia.org/wiki/Informatique_durable Informatique durable]
+* WWF : [https://www.wwf.fr/projets/numerique-responsable Pour un numérique plus responsable]
+* INR : [https://institutnr.org/publication-vers-un-numerique-responsable Vers un numérique responsable, rencontre avec Vincent Courboulay]
+* INR, 2021 : [https://institutnr.org/numerique-responsable-que-dit-la-loi Numérique plus responsable : que dit la loi ?]
+
+[[Catégorie:Concepts]]
+
 [[de:Verantwortungsvolle Digitalisierung]]
 [[en:Sustainable IT]]
 [[es:TI Responsable]]
 [[nl:Duurzame IT]]
-
-== Cybersécurité et durée de vie des services ==
-La [[Cybersécurité|cybersécurité]] intervient dans les choix de maintenance, de conservation des données, de sauvegarde et de réemploi. Une équipe IT peut réduire les fonctions inutilisées et retirer les systèmes abandonnés tout en maintenant les protections nécessaires. Le dossier [https://ecoresponsable.numerique.gouv.fr/publications/ecoconception-securite/ MiNumEco sur l'écoconception, la cybersécurité et la protection des données] (2022), élaboré avec la participation de l'INR, examine ces liens. La fiche dédiée développe les arbitrages, avec un exemple de reprise de service et des références opérationnelles.

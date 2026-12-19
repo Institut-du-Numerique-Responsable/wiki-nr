@@ -1,0 +1,53 @@
+El '''GR491''' es la ''Guía de Referencia de Diseño Responsable de Servicios Digitales'' (''Guide de Référence de Conception Responsable de Services Numériques'') publicada por el [[Instituto de TI Responsable]] (INR, ''Institut du Numérique Responsable''). Reúne las recomendaciones que permiten diseñar un [[Servicio digital|servicio digital]] más sobrio, más accesible y más respetuoso con las personas y con el medio ambiente.
+
+== Definición ==
+
+El GR491 es una herramienta libre y colaborativa. No se limita al [[Ecodiseño|ecodiseño]] ambiental: integra también las dimensiones sociales y éticas de la [[TI Responsable|TI responsable]], en particular la accesibilidad, la protección de los datos personales y la lucha contra las [[Dark pattern|interfaces engañosas]].
+
+Su nombre viene del número de recomendaciones que tenía su primera versión.
+
+== Estructura ==
+
+La guía se organiza en '''8 familias''' que siguen el ciclo de vida de un servicio digital:
+
+# Estrategia
+# Especificaciones
+# UX/UI
+# Contenidos
+# Arquitectura
+# Frontend
+# Backend
+# Alojamiento
+
+Propone '''61 recomendaciones''', desglosadas en '''516 criterios''' concretos. Cada criterio precisa qué hay que comprobar y cómo aplicarlo.
+
+== Licencia y acceso ==
+
+El GR491 se difunde bajo la '''Licence Ouverte v2.0''' (licencia abierta de Etalab), que autoriza su reutilización, su difusión y su adaptación. Se puede consultar en línea y se enriquece de forma colaborativa.
+
+== Diferencia con el RGESN ==
+
+El [[RGESN]] es un referencial público derivado de la ley francesa REEN (''loi REEN''), centrado en 78 criterios de ecodiseño. El GR491 es una guía asociativa, más amplia, cuyo alcance va más allá del medio ambiente y abarca todos los retos de la TI responsable.
+
+El [[RGESN]] sirve de parrilla de evaluación reglamentaria; el GR491 aporta el detalle operativo de las acciones que hay que llevar a cabo.
+
+== Véase también ==
+
+* [[RGESN]]
+* [[Ecodiseño]]
+* [[ISO/IEC TS 20125]]
+* [[Instituto de TI Responsable]]
+* [[TI Responsable]]
+* [[Sello TI Responsable]]
+
+=== Referencias externas ===
+
+* [https://gr491.isit-europe.org/ GR491: «Guide de Référence de Conception Responsable de Services Numériques»]
+* [https://institutnr.org/ Instituto de TI Responsable (''Institut du Numérique Responsable'')]
+
+[[Categoría:Referenciales]]
+
+[[fr:GR491]]
+[[en:GR491]]
+[[de:GR491]]
+[[nl:GR491]]
