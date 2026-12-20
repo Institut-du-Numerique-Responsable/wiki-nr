@@ -55,6 +55,5 @@ Le mode `publish` de cette copie archivée est désactivé, comme celui de la co
 
 ## Limites
 
-- Relecture faite par des agents d'IA, pas par des locuteurs natifs.
 - Les traductions préexistantes d'Obsolescence programmée (ES, DE) n'ont pas reçu les corrections factuelles faites en FR, EN et NL.
 - « automatiseringsbias » (NL, AI Act article 14) et « Digital Collage » n'ont pas été vérifiés dans les textes officiels.

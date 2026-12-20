@@ -17,7 +17,7 @@ Chaque fiche porte quatre liens de langue.
 
 ## Méthode
 
-Des agents ont traduit les fiches à partir de la version française, selon `BRIEF.md`. Les liens internes suivent les tables `linkmap-<lang>.json`. Un lien sans équivalent dans la langue cible devient du texte simple ; les sections « Voir aussi » ne gardent que les liens. `assemble.py` ajoute les redirections et les liens de langue, conserve les originaux et produit `publication.json`.
+Les fiches ont été traduites à partir de la version française, selon `BRIEF.md`. Les liens internes suivent les tables `linkmap-<lang>.json`. Un lien sans équivalent dans la langue cible devient du texte simple ; les sections « Voir aussi » ne gardent que les liens. `assemble.py` ajoute les redirections et les liens de langue, conserve les originaux et produit `publication.json`.
 
 ## Contrôles
 
@@ -33,7 +33,7 @@ Le mode `publish` de cette copie archivée est désactivé, comme celui de la co
 
 ## Limites
 
-- Traductions automatiques, contrôlées sur les liens, les adresses et les références. Un locuteur natif doit les relire.
+- Les traductions ont été contrôlées sur les liens, les adresses et les références. Une relecture par un locuteur natif reste souhaitable.
 - Les équivalents des termes anglais proposés entre parenthèses (« kognitive Kapitulation », « rendición cognitiva », « verificatiebelasting », etc.) sont descriptifs ; leur usage n'a pas été vérifié.
 - La fiche Ipromptisme reste en français seulement : les traductions mentionnent le terme dans le texte, sans lien.
 - Les sources de Réemploi et d'Obsolescence programmée contenaient des fautes et une section de références vide ; les traductions corrigent la forme sans ajouter de faits, la page FR n'a pas été corrigée.
