@@ -1,20 +1,20 @@
 # État et exploitation
 
-État du 19 décembre 2026.
+État du 21 décembre 2026.
 
 ## État des contenus
 
-L’instantané `content/` correspond au wiki en ligne au 19 décembre 2026, après l’application du lot `2026-12-19-seo` : un nouvel export public de 629 pages est identique, fichier par fichier, à la copie suivie dans Git.
+L’instantané `content/` correspond au wiki en ligne au 21 décembre 2026, après le lot `2026-12-21-accueil-compteur` : un nouvel export public de 712 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
 Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. Le 5 décembre, le lot `2026-12-05-suivi` a ajouté neuf pages anglaises et mis à jour dix pages françaises. Le même jour, l’instantané a intégré dix pages françaises enrichies en ligne le 12 novembre 2026 par le compte de l’administrateur, après relecture des différences : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR.
 
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
-| Français | 244 | 133 | 377 |
-| English | 83 | 12 | 95 |
-| Español | 59 | 10 | 69 |
-| Deutsch | 43 | 15 | 58 |
-| Nederlands | 20 | 10 | 30 |
+| Français | 247 | 137 | 384 |
+| English | 93 | 14 | 107 |
+| Español | 76 | 12 | 88 |
+| Deutsch | 63 | 17 | 80 |
+| Nederlands | 41 | 12 | 53 |
 
 Audit des liens de langue du 17 octobre 2026 : aucun lien vers une page absente et aucun lien non réciproque. Le lot `2026-10-17-language-links`, publié le même jour, a relié 26 articles EN, ES et DE qui n’avaient aucun lien de langue à leur équivalent français. Après publication, tous les articles EN, ES, DE et NL ont au moins un lien de langue.
 
@@ -52,8 +52,16 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-19-irn` | Indice de Résilience Numérique : statut de l’aDRI, agréments et nom anglais corrigés (FR, EN, ES, DE), redirections `IRN`, nouvelle adresse du site AIR sur dix pages | publié |
 | `2026-12-19-categories` | Plan de classement commun aux wikis EN, ES, DE et NL : 98 articles reclassés, 29 pages de catégorie créées, 5 pages de catégorie EN complétées, ligne de navigation sur les 4 pages d’accueil | publié |
 | `2026-12-19-seo` | Corrections SEO : liens de langue de neuf catégories françaises, compteurs des cinq pages d’accueil, hreflang des pages de catégorie | publié |
+| `2026-12-20-ipromptisme` | Nouvelle fiche Ipromptisme et liens depuis Prompt, Illectronisme et Cognitive surrender (FR) | publié |
+| `2026-12-20-geo-aeo` | Fiches Generative Engine Optimization et Answer Engine Optimization avec leurs incidences NR, quatre redirections, avertissement « notion en construction » sur Ipromptisme (FR) | publié |
+| `2026-12-20-relecture` | Relecture stylistique des fiches Ipromptisme, GEO et AEO (FR) | publié |
+| `2026-12-20-traductions` | 68 traductions (GEO, AEO, termes IA, concepts NR), 8 redirections, liens de langue sur 37 pages (EN, ES, DE, NL) | publié |
+| `2026-12-20-relecture-traductions` | Relecture des 68 traductions et corrections de quatre fiches sources FR (Réemploi, Obsolescence Programmée, Infobésité, Digital Cleanup Day) | publié |
+| `2026-12-21-nl-automation-bias` | Terme officiel de l’AI Act « automation bias » dans la fiche NL Cognitive surrender | publié |
+| `2026-12-21-es-digital-collage` | Nom international Digital Collage de la Fresque du numérique (ES) | publié |
+| `2026-12-21-accueil-compteur` | Compteur d’articles de la page d’accueil française (247) | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 19 décembre 2026.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 21 décembre 2026.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 
@@ -163,3 +171,7 @@ Contrôle : `curl -sIL -A "Mozilla/5.0" https://wiki.institutnr.org/RGPD` doit f
 nginx sert `/applis/wiki/www/robots_<langue>.txt` pour `/robots.txt`. Ces fichiers ne bloquent plus les pages spéciales, l'édition, l'historique, les diffs, les anciennes révisions ni la version imprimable : MediaWiki leur met `noindex`, et Google doit pouvoir le lire pour les retirer de l'index (675 URL « indexées malgré le blocage » dans la Search Console). Restent bloqués `api.php`, `rest.php` et `action=raw`, qui n'a pas de `noindex`.
 
 Fichiers avant et après et script de déploiement : `operations/seo/2026-12-18-robots/`. Sauvegardes sur rise dans `/root/seo-20261218/`.
+
+### Contrôle du 21 décembre 2026
+
+Après les lots du 20 et du 21 décembre, les sitemaps (cron horaire) et `llms.txt` (cron quotidien à 4 h 23) ont été régénérés à la main sur rise avec `/usr/local/bin/wiki-refresh-sitemaps` et `/usr/local/bin/wiki-generate-llms`. Les deux listent les nouvelles pages des cinq langues. `operations/seo/verify.py` passe.
