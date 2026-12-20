@@ -12,7 +12,7 @@ De auteurs onderscheiden cognitive surrender van '''cognitieve uitbesteding''' (
 
 Overgave is niet altijd schadelijk. Wanneer de AI betrouwbaar is voor de taak, verbetert vertrouwen erop de snelheid en juistheid van de antwoorden. Het probleem ligt in de '''kalibratie''': weten wanneer je het hulpmiddel kunt vertrouwen en wanneer je het moet tegenspreken.
 
-Het begrip sluit aan bij de '''automatiseringsbias''' (''automation bias''), die al lang bestudeerd wordt in de luchtvaart en de geneeskunde: de neiging om een automatische aanbeveling te volgen, ook wanneer ze fout is.
+Het begrip sluit aan bij de '''automation bias''', die al lang bestudeerd wordt in de luchtvaart en de geneeskunde: de neiging om een automatische aanbeveling te volgen, ook wanneer ze fout is.
 
 == Analyse vanuit duurzame IT ==
 
@@ -20,7 +20,7 @@ Het begrip sluit aan bij de '''automatiseringsbias''' (''automation bias''), die
 
 Een organisatie waarvan de leden de antwoorden van AI goedkeuren zonder ze te onderzoeken, erft de hallucinaties en de bias ervan, en neemt er de stelligheid nog bij. De fouten sijpelen door in beslissingen, documenten en uitwisselingen: individuele cognitieve overgave voedt collectieve [[Slop grenade|slop grenades]].
 
-De [[AI Act]] neemt dit risico serieus. Voor AI-systemen met een hoog risico eist de verordening dat de personen die met het menselijk toezicht belast zijn, zich bewust blijven van de neiging om te veel te vertrouwen op de geproduceerde output, wat de verordening “automatiseringsbias” noemt (artikel 14). Menselijk toezicht dat alleen goedkeurt, is geen toezicht.
+De [[AI Act]] neemt dit risico serieus. Voor AI-systemen met een hoog risico eist de verordening dat de personen die met het menselijk toezicht belast zijn, zich bewust blijven van de neiging om te veel te vertrouwen op de geproduceerde output, wat de verordening “automation bias” noemt (artikel 14). Menselijk toezicht dat alleen goedkeurt, is geen toezicht.
 
 === Vaardigheden en autonomie ===
 
