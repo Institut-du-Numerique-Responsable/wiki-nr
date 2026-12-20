@@ -1,0 +1,60 @@
+L’'''Answer Engine Optimization''' ('''AEO''', ou optimisation pour les moteurs de réponse) regroupe les pratiques qui visent à faire choisir un contenu comme '''réponse directe''' à une question, sans que l’internaute ait à ouvrir une page. Le terme vise les extraits mis en avant des moteurs de recherche, les assistants vocaux et, depuis 2023, les réponses rédigées par une [[IA_générative|IA générative]].
+
+== Définition ==
+
+L’AEO s’est développée avec les « extraits optimisés » (''featured snippets'') de Google : des encadrés qui inversent la présentation habituelle d’un résultat et affichent la réponse avant le lien<ref name="snippets">[https://developers.google.com/search/docs/appearance/featured-snippets Google Search Central, « Featured snippets and your website »], consulté le 20 décembre 2026.</ref>. Les assistants vocaux ont renforcé la logique : ils lisent une seule réponse, et une seule source en profite.
+
+Google précise qu’un éditeur ne peut pas désigner lui-même sa page comme extrait optimisé : les systèmes du moteur décident si elle répond bien à la question<ref name="snippets" />. Un éditeur pratique l’AEO en rendant la réponse facile à repérer : une question en titre, la réponse dans le premier paragraphe, des listes et des tableaux quand le sujet s’y prête, des données structurées.
+
+== AEO, GEO et SEO ==
+
+Le référencement naturel (SEO) vise un rang dans une liste de liens. L’AEO vise la réponse unique. La [[Generative_Engine_Optimization|GEO]] vise la citation dans une réponse qu’une IA rédige à partir de plusieurs sources. Les professionnels emploient ces sigles de façon variable, et beaucoup les confondent depuis l’arrivée des moteurs génératifs.
+
+Google considère que ses fonctions d’IA reposent sur ses systèmes de classement habituels et recommande de privilégier les bonnes pratiques de SEO plutôt que les « astuces AEO/GEO ». L’entreprise indique qu’aucun balisage schema.org particulier n’est nécessaire pour ses réponses générées<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, « Optimizing your website for generative AI features on Google Search »], consulté le 20 décembre 2026.</ref>.
+
+== Analyse au regard du numérique responsable ==
+
+=== Ce qui converge avec une démarche NR ===
+
+Une réponse claire placée en tête de page sert d’abord la personne qui cherche : elle trouve l’information sans parcourir la page, ce qui rejoint la [[Sobriété_Numérique|sobriété numérique]] et la lisibilité attendue par l’[[Accessibilité_Numérique|accessibilité numérique]]. Les titres explicites, les listes et les tableaux balisés aident aussi les lecteurs d’écran.
+
+=== Recherches sans clic ===
+
+Quand le moteur affiche la réponse, l’internaute ne visite plus la source. Pew Research a mesuré qu’avec un résumé d’IA dans les résultats Google, les internautes cliquaient sur un résultat classique dans 8 % des visites, contre 15 % sans résumé<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis et Anna Lieb, « Google users are less likely to click on links when an AI summary appears in the results »], Pew Research Center, 22 juillet 2025.</ref>. Le lecteur charge moins de pages et transfère moins de données. Quand une IA rédige la réponse, son [[Inférence|inférence]] remplace ce chargement ; aucune étude publique ne compare les deux, et le bilan environnemental reste inconnu. Pour les éditeurs, la perte de visites fragilise le financement de l’information.
+
+=== Une seule réponse ===
+
+Un extrait optimisé ou un assistant vocal présente une seule réponse comme la bonne : la personne ne voit ni les autres sources ni leurs désaccords. Si la source retenue se trompe, ou si l’IA déforme sa reformulation (voir [[Hallucination|hallucination]]), toutes les personnes qui posent la question reçoivent l’erreur. Le moteur réduit ainsi la [[Transparence|transparence]] sur les sources.
+
+=== Inflation de contenus ===
+
+Pour capter les réponses directes, des sites multiplient les pages de questions-réponses, souvent générées par IA, qui reprennent la même information sous des formulations voisines. Ces pages nourrissent l’[[AI_slop|AI slop]] et l’[[Infobésité|infobésité]], et chacune consomme stockage, exploration par les robots et indexation.
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Un fournisseur d’énergie reçoit chaque mois les mêmes questions sur la lecture de la facture. Plutôt que de créer une page par formulation possible, l’équipe rédige une seule page : chaque question devient un titre, suivi d’une réponse de deux phrases, puis du détail. Les moteurs reprennent ces réponses dans leurs extraits. L’équipe n’a plus qu’une page à tenir à jour.
+
+== Agir dans une démarche NR ==
+
+* Placer la réponse en tête : une question, une réponse courte, puis le détail.
+* Regrouper les questions voisines sur une seule page tenue à jour, datée et sourcée.
+* Baliser titres, listes et tableaux en HTML sémantique, au service de l’accessibilité comme des moteurs.
+* Ne pas produire de pages de questions-réponses en masse.
+* Suivre les recherches sans clic : une page reprise par un moteur reste utile, même si ses visites baissent.
+* Appliquer le [[RGESN]] et le [[GR491]] aux contenus éditoriaux.
+
+== Voir aussi ==
+
+* [[Generative_Engine_Optimization|Generative Engine Optimization (GEO)]] · [[IA_générative|IA générative]] · [[Inférence]] · [[AI_slop|AI slop]] · [[Infobésité]] · [[Hallucination]] · [[Transparence]] · [[Accessibilité_Numérique|Accessibilité numérique]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:Answer Engine Optimization]]
+[[es:Answer Engine Optimization]]
+[[de:Answer Engine Optimization]]
+[[nl:Answer Engine Optimization]]

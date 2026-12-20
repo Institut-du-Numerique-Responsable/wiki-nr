@@ -48,3 +48,6 @@ A public body has used a model for years to rank files for priority handling; re
 [[Category:Artificial intelligence]]
 
 [[fr:Intellectual debt]]
+[[es:Intellectual debt]]
+[[de:Intellectual debt]]
+[[nl:Intellectual debt]]

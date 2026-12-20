@@ -1,0 +1,70 @@
+La '''intellectual debt''' (en español: '''deuda intelectual''') designa la brecha que se abre cuando se usa una solución que funciona sin entender por qué funciona. La respuesta se obtiene de inmediato; la explicación se deja para más tarde, y a veces nunca llega.
+
+== Origen ==
+
+El jurista Jonathan Zittrain, profesor en Harvard, formuló la noción en 2019 en ''The New Yorker'' y después en un ensayo más largo publicado por el Berkman Klein Center<ref>[https://medium.com/berkman-klein-center/from-technical-debt-to-intellectual-debt-in-ai-e05ac56a502c J. Zittrain, « Intellectual Debt: With Great Power Comes Great Ignorance », Berkman Klein Center, julio de 2019]</ref><ref>[https://cyber.harvard.edu/story/2019-07/hidden-costs-automated-thinking J. Zittrain, « The Hidden Costs of Automated Thinking », The New Yorker, 23 de julio de 2019]</ref>.
+
+Parte de la [[Deuda técnica|deuda técnica]]: un atajo tomado hoy obliga a tenerlo en cuenta en cada decisión posterior. La deuda intelectual funciona del mismo modo, pero afecta al conocimiento. Zittrain pone el ejemplo de medicamentos eficaces cuyo mecanismo de acción aún se desconoce. Cada deuda, tomada por separado, puede ser razonable; el peligro viene de su acumulación.
+
+El [[Aprendizaje automático|aprendizaje automático]] acelera este fenómeno. Un modelo produce predicciones útiles a partir de correlaciones que nadie ha formulado ni verificado. Se usa porque los resultados son buenos, sin poder decir por qué lo son ni cuándo dejarán de serlo.
+
+== Por qué la deuda aumenta ==
+
+* '''Se acumula''': sistemas opacos se apoyan en otros sistemas opacos, y sus interacciones se vuelven imprevisibles.
+* '''Oculta fallos''': un modelo cuya lógica se desconoce puede ser engañado con datos diseñados para atraparlo, sin que se entienda el fallo.
+* '''Se revela tarde''': el modelo sigue respondiendo con aplomo cuando el contexto cambia, hasta que el error se hace visible.
+* '''No se salda sola''': nada incita a buscar la explicación mientras el resultado satisface.
+
+Zittrain propone llevar una especie de « balance contable » de la deuda intelectual: saber dónde se apoya la organización en sistemas que no entiende, y permitir que los investigadores los examinen.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Explicabilidad y control ===
+
+La deuda intelectual es el reverso de la explicabilidad. Una decisión basada en una [[Caja negra|caja negra]] no se justifica ni ante las personas afectadas ni ante un juez. El [[AI Act]] impone transparencia y supervisión humana para los sistemas de alto riesgo, y el RGPD regula las decisiones totalmente automatizadas. Estas exigencias obligan a saldar una parte de la deuda antes de desplegar.
+
+=== Sesgos ===
+
+Lo que no se entiende no se corrige. Un modelo puede reproducir discriminaciones contenidas en sus [[Datos de entrenamiento|datos de entrenamiento]] sin que nadie sepa en qué criterio se apoya. La deuda intelectual hace más difícil detectar los sesgos algorítmicos.
+
+=== Resiliencia ===
+
+Un sistema cuyos mecanismos se desconocen se avería de forma imprevisible y se repara mal. Cuando desaparece, y su proveedor con él, deja un servicio que nadie sabe reconstruir. La deuda intelectual debilita la resiliencia digital y refuerza la dependencia de los proveedores de modelos.
+
+=== Sobriedad ===
+
+Se optimiza mal lo que no se entiende. Sin saber qué datos o qué capacidades del modelo cuentan de verdad, se conserva todo: el modelo más grande, todos los datos, todos los tratamientos. La deuda intelectual empuja al sobredimensionamiento, en sentido opuesto a la [[Sobriedad Digital|sobriedad digital]]. Una solución que se entiende puede sustituirse a menudo por una regla simple, un cálculo clásico o un [[SLM|modelo pequeño]].
+
+=== Competencias ===
+
+A escala individual, la deuda intelectual toma la forma del [[Cognitive surrender|cognitive surrender]]: adoptar la respuesta de la IA sin entenderla. A escala de una organización, se traduce en saberes que desaparecen porque la máquina los ejerce en lugar de los equipos.
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+Un organismo usa desde hace varios años un modelo que clasifica los expedientes que deben tratarse con prioridad. Los resultados parecían buenos; nadie sabe en qué variables se apoya. Cuando cambia el formulario de solicitud, la calidad de la clasificación se degrada sin alerta, y expedientes urgentes esperan semanas. El análisis muestra que el modelo se basaba sobre todo en la longitud de las respuestas libres. Una regla explícita, basada en tres criterios documentados, da resultados comparables y puede controlarse y explicarse a los usuarios.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Inventariar las decisiones y los procesos que dependen de modelos que la organización no sabe explicar.
+* Reservar los modelos opacos para los usos en los que un error no tiene gravedad y es fácil de corregir.
+* Preferir, con un rendimiento comparable, el método más simple y más explicable.
+* Documentar lo que se sabe de un modelo, lo que se ignora y en qué condiciones se probó.
+* Prever un procedimiento alternativo si el modelo deja de estar disponible o se degrada.
+* Mantener internamente las competencias necesarias para verificar los resultados.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+== Véase también ==
+
+* [[Deuda técnica]] · [[Prompt debt]] · [[Cognitive surrender]] · [[Caja negra]] · [[IA Responsable|IA responsable]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Intellectual debt]]
+[[en:Intellectual debt]]
+[[de:Intellectual debt]]
+[[nl:Intellectual debt]]

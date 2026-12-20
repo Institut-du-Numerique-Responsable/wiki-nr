@@ -1,0 +1,87 @@
+== Definition ==
+'''Planned obsolescence''' refers to all the techniques by which a company placing a product on the market deliberately shortens its lifespan to increase its replacement rate. In France, it has been an offence punishable by law since 2015 (Art. L. 213-4-1.-l.). Obsolescence can be technical, software-related or aesthetic. To expose cases of obsolescence, the French association [https://www.halteobsolescence.org/ HOP] ('''H'''alte à l’'''O'''bsolescence '''P'''rogrammée, “Stop Planned Obsolescence”) carries out investigations and gathers evidence, for example on the obsolescence of printers, tights or washing machines. On 10 June 2021, the association published a report on the obsolescence of televisions (“Petit écran, grand gaspillage”, “Small screen, big waste”) to raise the alarm about these practices and propose sustainable solutions for manufacturers and consumers, with the help of public authorities. Finally, [https://www.halteobsolescence.org/ HOP] can file complaints against companies that break the law, such as Apple.
+
+Planned obsolescence can be defined as all the techniques aimed at deliberately shortening a product’s lifespan to increase its replacement rate.
+
+=== Hardware/technical obsolescence ===
+Technical obsolescence (sometimes called hardware obsolescence) is probably the best known. It means a shorter equipment lifespan following the failure or premature deterioration of a part considered essential. It reflects an intention to limit the life of a good or device to a limited period. In France, since 2015, it has been an offence punishable by two years’ imprisonment and a fine of 300,000 euros.
+
+=== Software obsolescence ===
+Software obsolescence can take several forms:
+
+* it slows down a device to make it gradually unusable,
+* it requires components and/or hardware performance that the device cannot provide,
+* it imposes software incompatibilities that then prevent the equipment from working.
+
+=== Aesthetic obsolescence ===
+Aesthetic obsolescence (sometimes called cultural obsolescence) aims to make a device look outdated when part of its use lies more in the social image it conveys than in its software or hardware functions. Replacing a phone with the latest fashionable smartphone is the perfect example. Here, the digital object follows a marketing logic by making devices in perfect working order look old-fashioned.
+
+== Why is obsolescence a problem? ==
+Obsolescence in the digital world was long seen as a natural consequence of technological progress. However, with the rise in the consumption of digital goods and equipment, this obsolescence, which favoured the renewal of hardware and software, now raises problems. Digital consumption is so high that the production of electronic equipment depletes the deposits of the materials needed to build it, and the renewal rate is such that excessive quantities of toxic waste pollute the soil.
+
+An average French person is estimated to produce up to 21 kg of electronic waste per year.
+
+According to a study by the manufacturer Fujitsu on a standard desktop computer<ref>https://www.greenit.fr/2011/02/10/quelle-est-l-empreinte-carbone-d-un-ordinateur/</ref>, its carbon footprint is 339 kg CO2 eq. It breaks down as follows:
+
+* Manufacturing of components: 302 kg CO2 eq.
+* Transport: 34 kg CO2 eq.
+* Assembly of components: 3 kg CO2 eq.
+
+Ademe, the French ecological transition agency, estimates that producing a flat screen emits 676 kg CO2 eq.
+
+The figures for smartphones are hardly better: building a smartphone takes no fewer than 70 materials<ref>https://presse.ademe.fr/wp-content/uploads/2017/09/guide-pratique-impacts-smartphone.pdf</ref>.
+
+== Obsolescence: what the law says ==
+
+=== Protecting consumers and the environment against planned obsolescence ===
+French law defines planned obsolescence as “all the techniques by which a company placing a product on the market aims to deliberately shorten its lifespan in order to increase its replacement rate”. Lawmakers wanted to protect consumers from manufacturers, and wrote this protection into law. It must be distinguished from a hidden defect (''vice caché'').
+
+* Article L 441-2 of the French Consumer Code defines planned obsolescence and prohibits the practice.
+* Article L 454-6 of the French Consumer Code lists the applicable penalties.
+
+=== Penalties for planned obsolescence ===
+In France, planned obsolescence is a deception punishable by up to two years’ imprisonment and a fine of 300,000 €.
+
+This fine can be increased in proportion to the benefits gained from the offence, up to 5% of the annual turnover calculated over the last three years. Individuals face additional penalties set out in the Criminal Code:
+
+* A ban on holding a public office, or on carrying out the professional or social activity in the course of which the offence was committed.
+* A ban on practising a commercial or industrial profession, or on running or managing a commercial or industrial company.
+
+The two bans can be combined.
+
+== Legal measures for a circular economy ==
+The measures of the AGEC law (anti-waste law for a circular economy) provide for a durability index in France in 2024 and repair and reuse funds in 2022, while a repairability index has been in place since January 2021. For the durability index, HOP proposes that it be applied according to reliability, repairability and upgradability criteria specific to each product.
+
+In June 2021, the French National Assembly finally adopted at first reading a law to reduce the environmental footprint of digital technology. It creates an “observatory of the environmental impacts of digital technology” and simplifies the definition of planned obsolescence. It bans techniques, including software techniques, that restrict the repair of a device or prevent users from installing the operating system of their choice after the warranty ends. Finally, it promotes the reuse of public-sector IT equipment. HOP welcomed these measures, but key articles were removed or weakened compared with the Senate’s initial proposal, such as the separation of updates, the private copying levy, a framework for the ecodesign of websites and the cultural obsolescence of devices.
+
+At European level, the ecodesign obligation for certain products has been in force since March 2021. A European Commission plan provides for a European repairability index, a right to repair and a ban on destroying unsold goods.
+
+== How to fight obsolescence ==
+
+=== Repairability index ===
+<ref>https://www.ecologie.gouv.fr/indice-reparabilite</ref>Since 1 January 2021, France has rolled out the repairability index on 5 pilot product categories, including smartphones and laptops. This tool will let consumers know whether their product can be repaired, and how difficult it is to have it repaired. They will thus have a simple, visual tool accessible to all. The goal within 5 years is to reach a 60% repair rate for electrical and electronic products.
+
+=== Encouraging repair and the use of spare parts ===
+To make repair easier and encourage the use of spare parts from the circular economy, consumers will receive information at the time of purchase on the availability and unavailability (new requirement) of spare parts.
+
+== See also ==
+
+=== Links ===
+
+* HOP association website: [https://www.halteobsolescence.org Halte à l'Obsolescence programmée]
+* French Senate: Pour une transition numérique écologique: http://www.senat.fr/rap/r19-555/r19-5555.html
+* INR: [https://institutnr.org/obsolescence-programmee-logicielle-et-cadre-reglementaire Obsolescence programmée logicielle et cadre réglementaire]
+* [https://librairie.ademe.fr/dechets-economie-circulaire/1204-comment-faire-durer-ses-objets-.html Comment faire durer ses objets], published by ADEME
+* The Negaoctet project has also published a practical sheet, “[https://negawatt.org/IMG/pdf/181112_faire-durer-son-ordinateur.pdf Comment faire durer son ordinateur ?]”
+* Club de la durabilité: https://www.clubdeladurabilite.fr/
+* Produits durables: https://www.produitsdurables.fr/
+
+=== References ===
+<references />
+
+[[Category:Equipment life cycle]]
+
+[[fr:Obsolescence Programmée]]
+[[es:Obsolescencia Programada]]
+[[de:Geplante Obsoleszenz]]
+[[nl:Geplande veroudering]]

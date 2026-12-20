@@ -60,3 +60,5 @@ L’[[AI_Act|AI Act]] ne vise pas les agents en tant que tels : il classe chaque
 
 [[en:Agentic AI]]
 [[es:IA agéntica]]
+[[de:Agentische KI]]
+[[nl:Agentische AI]]

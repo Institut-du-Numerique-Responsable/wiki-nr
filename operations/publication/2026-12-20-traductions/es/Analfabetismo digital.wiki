@@ -1,0 +1,55 @@
+== Definición ==
+El término francés ''illectronisme'', que aquí traducimos como '''analfabetismo digital''', es una contracción de ''illettrisme'' (analfabetismo funcional) y ''électronique'' (electrónica). El neologismo traslada el analfabetismo funcional al ámbito de la información electrónica.
+
+Elisabeth Noël, de la [https://www.enssib.fr École Nationale Supérieure des Sciences de l’Information et des Bibliothèques] (Francia), dio su definición: el analfabetismo digital corresponde a « una falta de conocimiento de las claves necesarias para utilizar los recursos digitales ». « Es no dominar las herramientas digitales », según Hervé Fernandez, director de la [http://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] francesa; « las personas pueden saber leer y escribir, pero se bloquean ante un ordenador »<ref>[https://www.senat.fr/presse/cp20200519a.html Communiqué de presse], Sénat, 19 de mayo de 2020.</ref>.
+
+=== Definición estadística ===
+El Insee, el instituto nacional de estadística francés, considera que una persona se encuentra en situación de analfabetismo digital cuando no ha usado Internet en los tres últimos meses, o cuando lo usa sin disponer de las competencias digitales básicas<ref name="insee2023">[https://insee.fr/fr/statistiques/7633654 « 15 % de la population est en situation d’illectronisme en 2021 »], ''Insee Première'' n.º 1953, junio de 2023.</ref>. El Insee obtiene esta medida de su encuesta « Tecnologías de la información y la comunicación » (TIC) a los hogares, armonizada a escala europea.
+
+== Alcance en Francia ==
+* En 2021, el '''15,4 %''' de las personas de 15 años o más que viven en Francia se encuentran en situación de analfabetismo digital: el 13,9 % no ha usado Internet en los tres últimos meses y el 1,5 % lo usa sin las competencias básicas<ref name="insee2023" />.
+* En 2023, la proporción alcanza el '''15,7 %''' de las personas de 15 años o más<ref name="insee2025">[https://www.insee.fr/fr/statistiques/8616801 « Compétences numériques de la population »], ''Insee Références'', octubre de 2025.</ref>.
+* La edad es el primer factor: en 2021, el 62 % de las personas de 75 años o más están afectadas, frente al 2 % de las de 15 a 24 años<ref name="insee2023" />. Después pesan el nivel de estudios y los ingresos.
+
+El Crédoc elabora cada año el [https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique] para la Arcep, el Conseil général de l’économie y la Agence nationale de la cohésion des territoires (ANCT), organismos públicos franceses. La edición de 2025 sitúa la falta de dominio a la cabeza de los frenos a los usos digitales<ref>[https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique, édition 2025], Arcep, CGE, ANCT, Crédoc, marzo de 2025. Datos abiertos en [https://www.data.gouv.fr/fr/datasets/barometre-du-numerique/ data.gouv.fr].</ref>.
+
+== Consecuencias ==
+El analfabetismo digital es una causa importante de la brecha digital. Cuando la administración digitaliza sus trámites, una persona en situación de analfabetismo digital puede renunciar a sus derechos. En su informe de 2022, el Défenseur des droits, la autoridad francesa de defensa de los derechos, constata que la digitalización sigue bloqueando el acceso a los servicios públicos, en primer lugar para las personas mayores, con poca formación, con discapacidad o con dificultades con la lectura y la escritura<ref>[https://www.vie-publique.fr/files/rapport/pdf/283832.pdf « Dématérialisation des services publics : trois ans après, où en est-on ? »], Défenseur des droits, febrero de 2022.</ref>.
+
+== Políticas públicas ==
+En 2020, la misión de información del Senado francés sobre la lucha contra el analfabetismo digital y por la inclusión digital formuló 45 propuestas. Pedía hacer de la inclusión digital una prioridad nacional, dotada de un fondo de mil millones de euros<ref>[https://www.senat.fr/presse/cp20200918b.html Rapport d’information n° 711 (2019-2020)], misión de información « Lutte contre l’illectronisme et pour l’inclusion numérique », Sénat, septiembre de 2020.</ref>.
+
+En Francia, el Estado actúa a través de la ANCT, los espacios France Services, los asesores digitales (''conseillers numériques'') y la [https://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] (ANLCI). Las asociaciones de mediación digital completan este dispositivo.
+
+== En el marco de las TI responsables ==
+Las [[TI Responsable|TI responsables]] actúan sobre el analfabetismo digital mediante su vertiente social (IT for Human):
+* diseñar servicios sencillos y accesibles (RGAA), que exijan pocas competencias;
+* mantener alternativas no digitales a los trámites en línea;
+* financiar la formación y la mediación digital al servicio de la inclusión.
+
+En Francia, las administraciones locales localizan los territorios más expuestos al analfabetismo digital gracias al índice de fragilidad digital.
+
+Con la IA generativa aparece otra dificultad en personas que se desenvuelven bien con lo digital: formular una petición a la IA y juzgar su respuesta. Romain Bailleul la denominó ''ipromptisme'' (ipromptismo) en 2025, por analogía con el analfabetismo funcional y el analfabetismo digital.
+
+== Véase también ==
+
+=== Referencias ===
+<references />
+
+=== Artículos relacionados ===
+* Brecha digital
+* Fragilidad digital
+* Inclusión
+* Accesibilidad digital
+
+=== Enlaces externos ===
+* [https://insee.fr/fr/statistiques/7633654 Insee Première n.º 1953: el analfabetismo digital en 2021 (en francés)]
+* [https://www.insee.fr/fr/statistiques/8616801 Insee Références: competencias digitales de la población (2025, en francés)]
+* [https://www.senat.fr/presse/cp20200918b.html Senado francés: misión de información sobre el analfabetismo digital (2020)]
+
+[[Categoría:Conceptos]]
+
+[[fr:Illectronisme]]
+[[en:Digital illiteracy]]
+[[de:Digitaler Analphabetismus]]
+[[nl:Digitale ongeletterdheid]]

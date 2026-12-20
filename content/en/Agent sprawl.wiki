@@ -57,3 +57,6 @@ In a local authority, three departments each create an agent that summarises the
 [[Category:Artificial intelligence]]
 
 [[fr:Agent sprawl]]
+[[es:Agent sprawl]]
+[[de:Agent sprawl]]
+[[nl:Agent sprawl]]

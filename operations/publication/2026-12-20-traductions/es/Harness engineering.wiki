@@ -1,0 +1,76 @@
+El '''harness engineering''' (del inglés ''harness'', « arnés ») designa el diseño del entorno de software que rodea a un modelo de IA para que un agente trabaje de forma fiable: instrucciones, herramientas, reglas, pruebas y controles. La fórmula que lo resume: '''agente = modelo + arnés'''. El arnés reúne todo lo que, en un agente, no es el modelo.
+
+== Origen ==
+
+El término se impuso a principios de 2026 con los agentes de programación, capaces de leer un repositorio de código, modificarlo y ejecutar comandos. Desplaza la atención: la calidad de un agente depende tanto de su entorno como del modelo que usa. El desarrollador Mitchell Hashimoto contribuyó a popularizarlo.
+
+Birgitta Böckeler, de Thoughtworks, propuso una descripción práctica en el sitio de Martin Fowler<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, « Harness engineering for coding agent users », martinfowler.com, 2 de abril de 2026]</ref>. Distingue dos familias de controles:
+
+* las '''guías''' actúan antes de la acción del agente para orientarlo: archivos de instrucciones, convenciones de código, documentación del proyecto;
+* los '''sensores''' actúan después para permitirle corregirse: compilador, linters, pruebas automatizadas, revisión.
+
+Cada control puede ser '''computacional''', es decir, determinista, rápido y ejecutado por un programa clásico, o '''inferencial''', es decir, confiado a un modelo de IA, como una revisión de código por una IA.
+
+Distingue también el arnés que el editor integra en su herramienta y el que un equipo construye para su propio proyecto. La definición sigue en debate; los trabajos de investigación sobre el tema son recientes y en su mayoría aún no han pasado una revisión por pares.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Una palanca de sobriedad ===
+
+El arnés determina directamente el número de inferencias que consume un agente. Un agente mal guiado va a tientas: relee archivos inútiles, prueba varias soluciones, falla las pruebas y vuelve a empezar. Cada intento cuesta llamadas al modelo. Unas guías precisas y unos sensores rápidos reducen estos bucles.
+
+La elección entre controles computacionales e inferenciales también cuenta. Un linter o una prueba unitaria se ejecuta en unos milisegundos en un procesador corriente; una revisión por IA moviliza un modelo en cada pasada. Confiar al cálculo determinista todo lo que sabe verificar, y reservar la inferencia al juicio que solo ella puede aportar, forma parte de la [[Sobriedad Digital|sobriedad digital]].
+
+Por último, un buen arnés permite usar un modelo más pequeño. Cuando el entorno aporta el contexto y verifica el resultado, un [[SLM|modelo pequeño]] suele bastar allí donde un modelo grande mal enmarcado fracasaría.
+
+=== Inclusión y accesibilidad ===
+
+Un agente de programación reproduce las prácticas que se le dan. Si el arnés no contiene ninguna regla de accesibilidad, el agente produce interfaces que la ignoran, a gran velocidad. Incluir los requisitos del RGAA o de las WCAG en las guías, y pruebas de accesibilidad automatizadas en los sensores, hace que se respeten en cada modificación. El mismo razonamiento vale para los criterios de ecodiseño del [[RGESN]].
+
+=== Calidad y verificación ===
+
+El arnés reduce el [[Verification tax|impuesto de verificación]]: los controles automáticos se encargan de una parte de la revisión, y la persona se concentra en lo que ellos no ven. Limita las [[Slop grenade|slop grenades]] al impedir que un cambio sin probar llegue al revisor.
+
+No lo resuelve todo. Las pruebas demuestran que un código supera las verificaciones previstas, no que el agente haya entendido la tarea. Unas pruebas generadas por la IA pueden validar un comportamiento erróneo. La supervisión humana sigue siendo necesaria.
+
+=== Una nueva forma de deuda ===
+
+Archivos de instrucciones, reglas y scripts de control se acumulan con los incidentes. Sin mantenimiento, el propio arnés se convierte en [[Prompt debt|prompt debt]]: consignas redundantes, contradictorias o que dejan de servir con un nuevo modelo. Un arnés se mantiene como el código: versionado, revisado, depurado.
+
+=== Seguridad ===
+
+El arnés define también lo que el agente tiene derecho a hacer: archivos accesibles, comandos autorizados, acceso a la red, entorno aislado. Estos límites protegen contra los errores del agente y contra la inyección de prompts (''prompt injection''). Reducen la superficie de ataque y forman parte de la gobernanza de la IA.
+
+=== Reversibilidad ===
+
+Un arnés basado en prácticas abiertas (pruebas, convenciones, documentación legible por todos) sigue siendo útil si se cambia de herramienta o de modelo. Un arnés construido en torno a las particularidades de un proveedor refuerza, en cambio, la dependencia del proveedor (''vendor lock-in''). Invertir en controles independientes de la herramienta preserva la reversibilidad.
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+Un equipo encarga a un agente la corrección de pequeñas anomalías en su aplicación. Sin consignas, el agente explora todo el repositorio en cada tarea, propone modificaciones que rompen las pruebas y vuelve a empezar hasta cinco veces. El equipo añade un archivo de instrucciones (arquitectura, comandos de prueba, convenciones), un linter y una prueba de accesibilidad que se ejecutan automáticamente tras cada modificación. Las tareas suelen salir bien al primer intento, con muchas menos llamadas al modelo, y un modelo de tamaño medio basta allí donde el equipo usaba el más grande disponible.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Documentar el proyecto para el agente como para una persona recién llegada: arquitectura, convenciones, comandos útiles.
+* Dar prioridad a los controles computacionales (compilación, pruebas, linters) y reservar los controles por IA a los casos en los que aportan un valor real.
+* Dar al agente respuestas rápidas y precisas para evitar los bucles de ensayo.
+* Elegir el modelo más sobrio que supere las pruebas del proyecto.
+* Restringir los derechos del agente a lo estrictamente necesario.
+* Revisar con regularidad las instrucciones y retirar las que ya no sirven.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+== Véase también ==
+
+* [[IA agéntica]] · [[Prompt debt]] · [[Verification tax]] · [[Agent sprawl]] · [[Prompting contextual]] · [[Ecodiseño]] · [[Sobriedad Digital|Sobriedad digital]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Harness engineering]]
+[[en:Harness engineering]]
+[[de:Harness engineering]]
+[[nl:Harness engineering]]

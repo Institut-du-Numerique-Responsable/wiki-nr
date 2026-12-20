@@ -1,0 +1,45 @@
+'''Cognitive surrender''' is adopting the answer of an [[Responsible AI|artificial intelligence]] in place of one's own judgement, without checking it and often without noticing the transfer. The person then presents the answer as their own conclusion.
+
+== Origin ==
+
+Steven Shaw and Gideon Nave, researchers at the Wharton School of the University of Pennsylvania, formulated the notion in 2026. They extend the classic distinction between intuitive "System 1" and deliberative "System 2" with a "System 3": external, automated artificial cognition to which part of reasoning is delegated<ref>[https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/ Wharton Executive Education, "Thinking Fast, Slow, Artificially: AI and Your Brain", May 2026]</ref>.
+
+Their experiments covered 1,372 participants and nearly 9,600 reasoning problems. When the AI gave the right answer, participants' accuracy rose 25 points above the no-AI group; when it was wrong, accuracy fell 15 points below that baseline. High trust in AI and low enjoyment of effortful thinking increased the tendency to defer to it<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, "High trust in AI leaves individuals vulnerable to 'cognitive surrender,' study finds", April 2026]</ref>.
+
+== Offloading or surrender ==
+
+Using a calculator is cognitive offloading: the person keeps control of the result. In surrender, the machine's judgement replaces the person's, and the signals that would normally prompt a check fade. Relying on a reliable tool improves speed and accuracy; the issue is '''calibration''': knowing when to trust the tool and when to contradict it. The notion joins '''automation bias''', long studied in aviation and medicine.
+
+== Sustainable IT analysis ==
+
+* '''Decisions and responsibility.''' An organisation whose members validate AI answers without examining them inherits their [[Hallucination|hallucinations]] and [[Algorithmic bias|biases]], with added confidence. For high-risk systems, the [[AI Act]] requires human overseers to remain aware of automation bias (Article 14).
+* '''Skills.''' Delegating reasoning systematically erodes practice and the ability to spot the tool's errors, especially for learners.
+* '''Inclusion.''' The tendency to defer varies between people; without training, AI can widen gaps between those who question it and those who follow it, extending the [[Digital divide|digital divide]].
+* '''Resilience.''' A team that can no longer reason without AI depends on the service, its provider and its pricing, which weakens [[Digital resilience|digital resilience]].
+* '''Footprint.''' Submitting every question to AI, including those one could settle alone, multiplies [[Inference|inferences]] for no real gain: a [[Rebound effect|rebound effect]].
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+An HR officer asks an AI assistant whether an employee is entitled to a particular leave. The answer is clear, confident and cites a statutory article, and she forwards it as is. The article exists, but the company's collective agreement provides a more favourable scheme the AI ignored. Forming her own hypothesis first and asking for the applicable source would have caught the error.
+
+== Acting responsibly ==
+
+* Train for calibration: know where the tool is reliable and where it often fails.
+* Form your own hypothesis before consulting the AI, then compare.
+* Require verifiable sources for any answer behind a decision, and check them.
+* Organise real human oversight: time, competence and legitimacy to contradict the machine.
+* Keep AI-free learning time, especially in initial training and onboarding.
+* Write these principles into the [[Responsible AI Charter|responsible AI charter]]; use the [[RGESN]] and [[GR491]] in service design.
+
+== See also ==
+
+* [[Responsible AI]] · [[Hallucination]] · [[Algorithmic bias]] · [[Slop grenade]] · [[Verification tax]] · [[Intellectual debt]] · [[AI governance]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Cognitive surrender]]

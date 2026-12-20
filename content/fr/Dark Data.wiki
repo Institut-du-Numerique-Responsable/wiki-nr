@@ -111,3 +111,8 @@ Avant d’annoncer un gain environnemental, mesurer : volumes supprimés, capaci
 <references />
 
 [[Catégorie:Concepts]]
+
+[[en:Dark Data]]
+[[es:Dark Data]]
+[[de:Dark Data]]
+[[nl:Dark Data]]

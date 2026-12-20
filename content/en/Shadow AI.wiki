@@ -27,3 +27,5 @@ Measure actual use before setting rules; understand the needs these tools meet; 
 
 [[fr:Shadow AI]]
 [[es:Shadow AI]]
+[[de:Shadow AI]]
+[[nl:Shadow AI]]

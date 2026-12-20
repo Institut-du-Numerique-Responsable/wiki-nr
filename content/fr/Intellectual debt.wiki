@@ -65,3 +65,6 @@ Un organisme utilise depuis plusieurs années un modèle qui classe les dossiers
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Intellectual debt]]
+[[es:Intellectual debt]]
+[[de:Intellectual debt]]
+[[nl:Intellectual debt]]

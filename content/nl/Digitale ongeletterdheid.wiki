@@ -1,0 +1,55 @@
+== Definitie ==
+Het Franse begrip ''illectronisme'' (digitale ongeletterdheid) is een samentrekking van ''illettrisme'' (functionele ongeletterdheid) en ''électronique'' (elektronica). Het neologisme past het begrip functionele ongeletterdheid toe op het domein van elektronische informatie.
+
+Elisabeth Noël, van de [https://www.enssib.fr École Nationale Supérieure des Sciences de l’Information et des Bibliothèques], gaf er de definitie van: digitale ongeletterdheid is “een gebrek aan kennis van de sleutels die nodig zijn om digitale middelen te gebruiken”. “Het is het niet beheersen van digitale tools”, aldus Hervé Fernandez, directeur van het [http://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] (Frans nationaal agentschap voor de bestrijding van laaggeletterdheid), “mensen kunnen lezen en schrijven, maar lopen vast voor een computer”<ref>[https://www.senat.fr/presse/cp20200519a.html Communiqué de presse], Sénat, 19 mei 2020.</ref>.
+
+=== Statistische definitie ===
+Het Insee (het Franse nationale statistiekbureau) beschouwt iemand als digitaal ongeletterd wanneer hij het internet de afgelopen drie maanden niet heeft gebruikt, of wanneer hij het gebruikt zonder over digitale basisvaardigheden te beschikken<ref name="insee2023">[https://insee.fr/fr/statistiques/7633654 « 15 % de la population est en situation d’illectronisme en 2021 »], ''Insee Première'' n° 1953, juni 2023.</ref>. Het Insee haalt deze meting uit zijn enquête “Informatie- en communicatietechnologie” (ICT) bij huishoudens, die op Europees niveau is geharmoniseerd.
+
+== Omvang in Frankrijk ==
+* In 2021 is '''15,4 %''' van de personen van 15 jaar of ouder die in Frankrijk wonen digitaal ongeletterd: 13,9 % heeft het internet de afgelopen drie maanden niet gebruikt en 1,5 % gebruikt het zonder basisvaardigheden<ref name="insee2023" />.
+* In 2023 bereikt het aandeel '''15,7 %''' van de personen van 15 jaar of ouder<ref name="insee2025">[https://www.insee.fr/fr/statistiques/8616801 « Compétences numériques de la population »], ''Insee Références'', oktober 2025.</ref>.
+* Leeftijd is de belangrijkste factor: in 2021 is 62 % van de 75-plussers getroffen, tegen 2 % van de 15- tot 24-jarigen<ref name="insee2023" />. Daarna wegen opleidingsniveau en inkomen.
+
+Het Crédoc stelt elk jaar de [https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique] (digitale barometer) op voor de Arcep (de Franse toezichthouder voor elektronische communicatie), de Conseil général de l’économie en het Agence nationale de la cohésion des territoires (ANCT). De editie 2025 plaatst het gebrek aan vaardigheid bovenaan de belemmeringen voor digitaal gebruik<ref>[https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique, édition 2025], Arcep, CGE, ANCT, Crédoc, maart 2025. Open data op [https://www.data.gouv.fr/fr/datasets/barometre-du-numerique/ data.gouv.fr].</ref>.
+
+== Gevolgen ==
+Digitale ongeletterdheid is een belangrijke oorzaak van de digitale kloof. Wanneer de overheid haar procedures digitaliseert, kan iemand die digitaal ongeletterd is van zijn rechten afzien. In zijn rapport van 2022 stelt de Défenseur des droits (de Franse ombudsman) vast dat de digitalisering de toegang tot openbare diensten nog steeds blokkeert, in de eerste plaats voor ouderen, laagopgeleiden, mensen met een beperking of mensen die moeite hebben met lezen en schrijven<ref>[https://www.vie-publique.fr/files/rapport/pdf/283832.pdf « Dématérialisation des services publics : trois ans après, où en est-on ? »], Défenseur des droits, februari 2022.</ref>.
+
+== Overheidsbeleid ==
+In 2020 formuleerde de informatiemissie van de Franse Senaat over de bestrijding van digitale ongeletterdheid en voor digitale inclusie 45 voorstellen. Ze vroeg om digitale inclusie tot nationale prioriteit te maken, met een fonds van een miljard euro<ref>[https://www.senat.fr/presse/cp20200918b.html Rapport d’information n° 711 (2019-2020)], mission d’information « Lutte contre l’illectronisme et pour l’inclusion numérique », Sénat, september 2020.</ref>.
+
+De Franse staat treedt op via het ANCT, de France Services-loketten, de digitale adviseurs (conseillers numériques) en het [https://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] (ANLCI). Verenigingen voor digitale bemiddeling vullen dit geheel aan.
+
+== In het kader van duurzame IT ==
+[[Duurzame IT]] pakt digitale ongeletterdheid aan via haar sociale luik (IT for Human):
+* eenvoudige en toegankelijke diensten ontwerpen (RGAA, de Franse toegankelijkheidsnorm) die weinig vaardigheden vragen;
+* niet-digitale alternatieven voor online procedures behouden;
+* opleiding en digitale bemiddeling financieren ten dienste van inclusie.
+
+Franse lokale overheden sporen de gebieden op die het meest blootstaan aan digitale ongeletterdheid met de index voor digitale kwetsbaarheid (indice de fragilité numérique).
+
+Met generatieve AI duikt een andere moeilijkheid op bij mensen die digitaal vaardig zijn: een vraag aan de AI formuleren en het antwoord beoordelen. Romain Bailleul noemde dit in 2025 ''ipromptisme'', naar analogie met ''illettrisme'' en ''illectronisme''.
+
+== Zie ook ==
+
+=== Referenties ===
+<references />
+
+=== Gerelateerde artikelen ===
+* Digitale kloof
+* Digitale kwetsbaarheid
+* Inclusie
+* Digitale toegankelijkheid
+
+=== Externe links ===
+* [https://insee.fr/fr/statistiques/7633654 Insee Première n° 1953: digitale ongeletterdheid in 2021]
+* [https://www.insee.fr/fr/statistiques/8616801 Insee Références: digitale vaardigheden van de bevolking (2025)]
+* [https://www.senat.fr/presse/cp20200918b.html Franse Senaat: informatiemissie over digitale ongeletterdheid (2020)]
+
+[[Categorie:Concepten]]
+
+[[fr:Illectronisme]]
+[[en:Digital illiteracy]]
+[[es:Analfabetismo digital]]
+[[de:Digitaler Analphabetismus]]

@@ -30,3 +30,6 @@ En todos los casos, el borrado certificado condiciona la salida.
 [[Categoría:Ciclo de vida de los equipos]]
 
 [[fr:Réemploi]]
+[[en:Reuse]]
+[[de:Wiederverwendung]]
+[[nl:Hergebruik]]

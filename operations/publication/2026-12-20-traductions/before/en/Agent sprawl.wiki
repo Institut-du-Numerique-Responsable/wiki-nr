@@ -1,0 +1,59 @@
+'''Agent sprawl''' is the uncontrolled multiplication of [[Agentic AI|AI agents]] in an organisation, with no inventory, no named owner and no overall governance. Each team deploys its own agents to automate a task, and nobody has a complete view of what is running, with which access and for what purpose.
+
+== Origin ==
+
+The term borrows "sprawl", already used for virtual servers and SaaS applications. It spread with agents able to act on their own: read and write in tools, trigger actions, call other agents. Identity and governance vendors popularised it<ref>[https://www.ibm.com/think/topics/ai-agent-sprawl IBM, "What is AI agent sprawl?"]</ref><ref>[https://www.okta.com/identity-101/what-is-agent-sprawl/ Okta, "What is agent sprawl?"]</ref>; these sources have a commercial interest in the notion.
+
+Agent sprawl differs from [[Shadow AI]]: the first describes lost visibility over agents that may be official; the second, the use of AI tools outside the authorised framework. A forgotten, unsecured agent ends up as both.
+
+== Symptoms ==
+
+* Several agents doing the same task in different teams.
+* Ownerless agents created by someone who has moved on.
+* Scheduled agents still running after their use has disappeared.
+* Broad credentials and access rights, never reviewed.
+* No up-to-date list of agents, their data or their costs.
+
+== Sustainable IT analysis ==
+
+=== Energy and hardware ===
+
+An agent consumes resources even when nobody watches it. Each run chains several [[Inference|inferences]], rereads its context and calls tools. An agent scheduled every hour runs more than 8,700 times a year. Duplicates, "zombie" agents and loops between agents multiply this consumption for nothing: the AI equivalent of servers nobody dares switch off. These inferences run on GPU servers in [[Data centre|data centres]], and most of their footprint comes from [[Manufacturing|manufacturing]]. The easier it becomes to create agents, the more of them exist: a [[Rebound effect|rebound effect]].
+
+=== Inclusion and fairness ===
+
+Only teams with the skills, budget and access create agents; others live with their effects. An agent that sorts requests or drafts replies to citizens may set aside unusual wording, less common languages or [[Digital accessibility|accessibility]] needs. A shared inventory shows which agent acts in a process and makes a human fallback possible.
+
+=== Security and compliance ===
+
+Each agent holds credentials; their multiplication widens the attack surface. An agent exposed to external content can be hijacked by [[Prompt injection|prompt injection]] and act with its own rights. An agent that reads emails or customer files processes personal data; without a register the organisation cannot show GDPR compliance, and the [[AI Act]] requires knowing which AI systems are in use.
+
+=== End of life ===
+
+Creating an agent takes minutes; nobody plans its removal. Retiring an agent means disabling it, revoking access and deleting data and logs that are no longer needed. Otherwise they stay stored without owner or qualification and become dark data nobody dares delete. See [[End of life]].
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+In a local authority, three departments each create an agent that summarises the local press every morning. A fourth agent, created by an intern who has since left, sends an hourly report on support tickets that nobody reads, with read access to the whole department mailbox. An inventory reveals the duplicates and the orphan: the authority keeps one shared press agent and deletes the other after revoking its access. Daily runs fall from more than twenty-five to one.
+
+== Acting responsibly ==
+
+* Keep a single inventory of agents: owner, purpose, data accessed, rights, run frequency, model used.
+* Validate each new agent lightly: real need, no duplicate, smallest model that does the job.
+* Give each agent minimal rights and its own identity, never a person's.
+* Review the fleet regularly and retire agents with no use or no owner.
+* Measure consumption per agent (runs, tokens, cost) and show it to teams.
+* Use the [[RGESN]] and [[GR491]] in design, and review agents at each stage of their life cycle.
+
+== See also ==
+
+* [[Agentic AI]] · [[Shadow AI]] · [[AI governance]] · [[Prompt injection]] · [[Prompt debt]] · [[Harness engineering]] · [[Digital sobriety]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Agent sprawl]]

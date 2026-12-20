@@ -56,3 +56,6 @@ A customer-service assistant starts with a 300-word system prompt. Eighteen mont
 [[Category:Artificial intelligence]]
 
 [[fr:Prompt debt]]
+[[es:Prompt debt]]
+[[de:Prompt debt]]
+[[nl:Prompt debt]]

@@ -53,3 +53,8 @@ Un fournisseur d’énergie reçoit chaque mois les mêmes questions sur la lect
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Answer Engine Optimization]]
+[[es:Answer Engine Optimization]]
+[[de:Answer Engine Optimization]]
+[[nl:Answer Engine Optimization]]

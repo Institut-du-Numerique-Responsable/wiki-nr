@@ -26,5 +26,8 @@ Probar la intención deliberada es difícil, lo que explica el reducido número 
 * [[Índice de Reparabilidad]] · [[Economía Circular]] · [[Reutilización]] · [[Reacondicionamiento]] · [[Fin de Vida]]
 
 [[Categoría:Ciclo de vida de los equipos]]
-[[de:Geplante Obsoleszenz]]
+
 [[fr:Obsolescence Programmée]]
+[[en:Planned obsolescence]]
+[[de:Geplante Obsoleszenz]]
+[[nl:Geplande veroudering]]

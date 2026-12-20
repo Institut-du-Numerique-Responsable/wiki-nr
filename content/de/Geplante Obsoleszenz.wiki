@@ -26,5 +26,8 @@ Die absichtliche Herbeiführung nachzuweisen ist schwierig, was die geringe Zahl
 * [[Kreislaufwirtschaft]] · [[Lebensende]] · [[Herstellung]] · [[Verantwortungsvolle Digitalisierung]]
 
 [[Kategorie:Lebenszyklus der Geräte]]
-[[fr:Obsolescence_Programmée]]
-[[es:Obsolescencia_Programada]]
+
+[[fr:Obsolescence Programmée]]
+[[en:Planned obsolescence]]
+[[es:Obsolescencia Programada]]
+[[nl:Geplande veroudering]]

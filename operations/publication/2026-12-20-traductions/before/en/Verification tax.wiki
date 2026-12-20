@@ -1,0 +1,45 @@
+The '''verification tax''' is the time and effort needed to reread, check, correct and sometimes redo content produced by [[Generative AI|generative AI]]. It reduces, or cancels, the time saving the tool promises.
+
+== Origin ==
+
+The phrase spread in 2026 in the business press. Accounting software vendor Sage used it to describe a finding from its surveys: some professionals say checking absorbs more than half the time AI saves them<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, "Time saved by AI partially canceled out by time spent checking AI"]</ref>. It applies especially to professions where errors carry liability: law, accounting, health, engineering. Related terms include ''AI rework tax'' and ''oversight tax''. Published figures come mostly from vendors and consultancies, and no measurement method is standard.
+
+== The real gain ==
+
+: '''real gain''' = task time without AI − (prompting time + generation time + checking time + correction time)
+
+AI pays off when checking costs far less than doing the work yourself: a short text in a field you master, or code covered by automated tests. It pays off less when checking means redoing the work: verifying a legal citation, recalculating a figure, rereading a long report in an unfamiliar field. An expert spots errors quickly; a beginner, who expects most from the tool, struggles to see them.
+
+== Sustainable IT analysis ==
+
+* '''Real usefulness.''' The verification tax forces us to judge AI on net value, not apparent speed: the "useful, usable, used" test. Deployment indicators should include checking time, not only user or request counts.
+* '''Footprint.''' When checking cancels the gain, the [[Inference|inference]] consumed energy and hardware for nothing, and rerunning the AI until the answer is acceptable makes it worse. This runs against [[Digital sobriety|digital sobriety]].
+* '''Dodging the tax.''' Whoever skips checking passes the tax to recipients (a [[Slop grenade|slop grenade]]) or trusts the AI blindly ([[Cognitive surrender|cognitive surrender]]). The tax does not disappear; others pay it, or it comes back later as errors.
+* '''Work quality.''' Rereading generated content is demanding and undervalued; moving from producing to permanent checking changes jobs.
+* '''Skills.''' To check, you must know how to do. If AI takes over beginners' learning, the organisation gradually loses the people able to check it, and the tax grows along with [[Intellectual debt|intellectual debt]].
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+A law firm tests an AI tool for drafting legal memos. Drafting drops from three hours to ten minutes, but each memo cites some twelve court decisions, some non-existent or misreported, and checking takes two and a half hours. The real gain is about twenty minutes, not two hours fifty. The firm ends up using the tool only to rephrase passages already verified.
+
+== Acting responsibly ==
+
+* Measure total time with and without AI, checking included, on a few typical tasks.
+* Reserve AI for tasks where checking is quick and reliable.
+* Require sourced answers, so you check sources rather than redo the reasoning.
+* Recognise checking time in work organisation instead of assuming it is zero.
+* Do not hand AI tasks you could not check yourself.
+* Use the [[RGESN]] and [[GR491]] in service design.
+
+== See also ==
+
+* [[Slop grenade]] · [[Cognitive surrender]] · [[Intellectual debt]] · [[Hallucination]] · [[Rebound effect]] · [[Generative AI]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Verification tax]]

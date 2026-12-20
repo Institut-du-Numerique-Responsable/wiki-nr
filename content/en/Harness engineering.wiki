@@ -50,3 +50,6 @@ A team asks an agent to fix small bugs. Without instructions, the agent explores
 [[Category:Artificial intelligence]]
 
 [[fr:Harness engineering]]
+[[es:Harness engineering]]
+[[de:Harness engineering]]
+[[nl:Harness engineering]]

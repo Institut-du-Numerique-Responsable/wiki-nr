@@ -1,0 +1,48 @@
+A '''slop grenade''' is content produced by [[Generative AI|generative AI]] and passed on to other people without being read or checked: an email, a message, meeting notes, a document or a code change. The sender saves time; the recipients inherit the work of reading, sorting and correcting.
+
+== Origin ==
+
+The term derives from [[AI slop]]. It names the act of throwing the content at someone else, not the content itself. It spread in 2026 after Shopify chief executive Tobi Lütke used it in an interview with Shane Parrish (Farnam Street)<ref>[https://fs.blog/slop-grenade/ Farnam Street, "Slop Grenade"]</ref>. The trade press then took it up to describe the effects of unreviewed AI on teamwork<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, "What Is a Slop Grenade? New AI Term Explained", September 2026]</ref>.
+
+== Common forms ==
+
+* A long, generic email where two sentences would do.
+* An AI answer pasted into a discussion with no sorting or personal view.
+* Meeting notes that repeat the model's errors or [[Hallucination|hallucinations]].
+* A generated code change submitted for review without being tested by its author.
+
+In each case the cost of checking moves from the author, who knows the context, to the recipient, who must rebuild it.
+
+== Sustainable IT analysis ==
+
+* '''A transfer, not a gain.''' The sender's time saving is paid for in reading time, back-and-forth and corrections for every recipient: a [[Rebound effect|rebound effect]] at team scale.
+* '''Footprint.''' The content cost an [[Inference|inference]] and often triggers more: recipients ask an AI to summarise it or draft a reply. Machines end up writing and reading text nobody reads. The messages are then stored, backed up and indexed; without sorting, they add to dark data nobody can qualify.
+* '''Wellbeing at work.''' Longer messages with less substance fragment attention and wear down trust.
+* '''Responsibility.''' Forwarding content means vouching for it, especially in a contract, a reply to a citizen or a decision.
+* '''Code.''' An unreviewed change accepted out of fatigue adds code nobody masters and increases [[Technical debt|technical debt]].
+* '''Inclusion.''' Long, verbose text penalises people for whom reading takes effort: fatigue, attention or reading disorders, non-native speakers. A short, clear message serves [[Digital accessibility|accessibility]] better.
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+A project manager asks an AI for meeting notes from the transcript and sends them straight to fifteen people. The two pages assign a decision to the wrong person and omit the main deadline. Three recipients reply with corrections, two ask their own AI to summarise the notes, and the next meeting opens with ten minutes of clarification. Five reviewed lines (decisions, owners, deadlines) would have cost the author a few minutes.
+
+== Acting responsibly ==
+
+* Read and check generated content before passing it on: the author signs what they send.
+* Keep only what the recipient needs to know or do.
+* Say when AI produced most of the content and what was checked.
+* Test and be able to explain a code change before requesting review.
+* Write these rules into the organisation's [[Responsible AI Charter|responsible AI charter]]; use the [[RGESN]] and [[GR491]] for service design.
+
+== See also ==
+
+* [[AI slop]] · [[Verification tax]] · [[Cognitive surrender]] · [[Hallucination]] · [[Rebound effect]] · [[Digital sobriety]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Slop grenade]]

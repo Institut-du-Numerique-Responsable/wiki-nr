@@ -30,3 +30,8 @@ Le guide du groupe de travail [[Architecture_Informatique_Responsable|Architectu
 <references />
 
 [[Catégorie:Concepts]]
+
+[[en:ROT data]]
+[[es:Datos ROT]]
+[[de:ROT-Daten]]
+[[nl:ROT-data]]

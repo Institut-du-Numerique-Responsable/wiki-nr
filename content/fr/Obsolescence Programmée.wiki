@@ -77,5 +77,8 @@ Afin de faciliter la réparation et favoriser l’utilisation de pièces détach
 * Produits durables  : https://www.produitsdurables.fr/
 
 === Références ===
-[[de:Geplante Obsoleszenz]]
+
+[[en:Planned obsolescence]]
 [[es:Obsolescencia Programada]]
+[[de:Geplante Obsoleszenz]]
+[[nl:Geplande veroudering]]

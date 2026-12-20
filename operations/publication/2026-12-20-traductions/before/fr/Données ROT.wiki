@@ -1,0 +1,32 @@
+Les '''données ROT''' sont les données '''R'''edondantes, '''O'''bsolètes ou '''T'''riviales d’une organisation. Leur contenu est connu, mais elles n’ont plus d’utilité : elles occupent du stockage, des sauvegardes et de l’énergie sans servir aucun usage.
+
+== Définition ==
+
+; Redondantes
+: des copies d’une donnée qui existe déjà ailleurs : doublons, exports, pièces jointes enregistrées plusieurs fois.
+; Obsolètes
+: des données périmées, remplacées par une version plus récente ou dont la durée de conservation est dépassée.
+; Triviales
+: des données sans valeur pour l’activité : fichiers temporaires, brouillons abandonnés, contenus personnels.
+
+== À ne pas confondre ==
+
+Les données ROT se distinguent des [[Dark_Data|dark data]]. Une donnée ROT est qualifiée : l’organisation sait qu’elle est inutile, et peut la supprimer. Une dark data n’est pas qualifiée : personne ne sait ce qu’elle contient ni si elle sert encore, et il faut l’explorer avant de décider.
+
+== Réduire les données ROT ==
+
+* tenir un catalogue des données, avec un responsable par domaine ;
+* fixer une durée de conservation dès la création de la donnée, en lien avec le [[Règlement_Général_sur_la_Protection_des_Données|RGPD]] pour les données personnelles ;
+* mener des campagnes de suppression validées par le responsable de la donnée ;
+* automatiser l’expiration, l’archivage et la purge.
+
+Le guide du groupe de travail [[Architecture_Informatique_Responsable|Architecture Informatique Responsable]] de l’INR détaille ces étapes dans sa fiche sur le cycle de vie des données.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, fiche C2 « Maîtriser le cycle de vie des données », consultée le 19 décembre 2026].</ref>
+
+== Voir aussi ==
+
+* [[Dark_Data|Dark data]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Infobésité]] · [[Open_Data|Open data]]
+
+== Références ==
+<references />
+
+[[Catégorie:Concepts]]

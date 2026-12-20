@@ -68,3 +68,6 @@ Une entreprise décide d’alimenter son blog par un article généré chaque jo
 [[Catégorie:Intelligence artificielle]]
 
 [[en:AI slop]]
+[[es:AI slop]]
+[[de:AI slop]]
+[[nl:AI slop]]

@@ -69,3 +69,8 @@ Une collectivité veut que les assistants d’IA citent ses démarches en ligne.
 <references />
 
 [[Catégorie:Intelligence artificielle]]
+
+[[en:Generative Engine Optimization]]
+[[es:Generative Engine Optimization]]
+[[de:Generative Engine Optimization]]
+[[nl:Generative Engine Optimization]]

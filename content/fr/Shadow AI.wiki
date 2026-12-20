@@ -117,3 +117,5 @@ La [[Charte_IA_Responsable|Charte IA Responsable]] de l’[[Institut_du_Numériq
 
 [[en:Shadow AI]]
 [[es:Shadow AI]]
+[[de:Shadow AI]]
+[[nl:Shadow AI]]

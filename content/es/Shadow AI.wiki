@@ -50,5 +50,8 @@ La [[Carta de IA Responsable]] del [[Instituto de TI Responsable]] ofrece un mar
 * [[IA Responsable]] · [[AI Act]] · [[IA agéntica]] · [[Sobriedad Digital]] · [[Ciberseguridad]]
 
 [[Categoría:Inteligencia artificial]]
+
 [[fr:Shadow AI]]
 [[en:Shadow AI]]
+[[de:Shadow AI]]
+[[nl:Shadow AI]]

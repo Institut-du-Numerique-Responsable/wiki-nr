@@ -43,3 +43,6 @@ An HR officer asks an AI assistant whether an employee is entitled to a particul
 [[Category:Artificial intelligence]]
 
 [[fr:Cognitive surrender]]
+[[es:Cognitive surrender]]
+[[de:Cognitive surrender]]
+[[nl:Cognitive surrender]]
