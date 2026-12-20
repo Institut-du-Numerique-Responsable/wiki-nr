@@ -1,0 +1,78 @@
+== Definición ==
+El '''Digital Cleanup Day''' (DCD) es una jornada mundial de sensibilización sobre la huella ambiental de lo digital a través de la acción, que se celebra cada año en marzo. Invita a todo el mundo (particulares, escuelas, administraciones locales, empresas, asociaciones) a llevar a cabo acciones concretas: limpiar sus datos, dar una segunda vida a los equipos olvidados en los cajones, llevar a reciclar los que ya no funcionan.
+
+En Francia, el [[Instituto de TI Responsable|INR]] y World Cleanup Day France impulsan el evento.
+
+El principio parte de una constatación sencilla: el almacenamiento masivo de datos satura los dispositivos, los ralentiza y acorta su vida útil, lo que acelera su sustitución. Ahora bien, la [[Fabricación|fabricación]] de los equipos concentra la mayor parte de los impactos ambientales de lo digital. Actuar sobre los datos es, por tanto, actuar sobre la vida útil del hardware.
+
+== Historia ==
+Todo empieza en Estonia en 2008: 50 000 personas se unen para limpiar calles y paisajes de todo tipo de residuos. Doce años después, este movimiento cívico reúne a más de 50 millones de voluntarios en 180 países bajo la bandera del « World Cleanup Day » y el lema « One Day to clean up our planet ».
+
+La versión digital es más reciente. Creada por el World Cleanup Day y el [[Instituto de TI Responsable|INR]], se lanza primero en Francia con el nombre de « Cyber World CleanUp Day » (CWCUD). Tras el éxito de las tres primeras ediciones impulsadas por Francia, el evento se convierte en un programa global y cambia de nombre y de identidad gráfica en 2023 para pasar a ser el '''Digital Cleanup Day'''.
+
+La edición de 2026, la séptima, reunió 1476 operaciones de Digital Cleanup. La próxima edición se celebrará '''del 15 al 20 de marzo de 2027'''.
+
+== Los cuatro tipos de operaciones ==
+Una operación de Digital Cleanup puede adoptar cuatro formas, combinables entre sí.
+
+=== Digital Cleanup Datos ===
+Taller de limpieza de los dispositivos: ordenadores, teléfonos, tabletas, espacios de almacenamiento en línea y buzones de correo. Se trata de eliminar archivos inútiles, duplicados y aplicaciones que no se usan, de tratar los [[Dark Data|datos inactivos]] y de luchar contra la [[Infoxicación|infoxicación]], con un enfoque de [[Sobriedad Digital|sobriedad digital]].
+
+=== Digital Cleanup Reutilización ===
+Taller de reparación y puesta a punto para dar una segunda vida a los equipos: diagnóstico, reparación, borrado de datos, donación o [[Reacondicionamiento|reacondicionamiento]]. Véase [[Reutilización]].
+
+=== Digital Cleanup Reciclaje ===
+Punto de recogida de los equipos al final de su uso, en colaboración con los organismos de gestión de residuos o los puntos limpios locales, para dirigir los residuos de aparatos eléctricos y electrónicos (RAEE) hacia los circuitos de tratamiento. Véanse reciclaje de residuos y [[Fin de Vida|fin de vida]].
+
+=== Digital Cleanup Sensibilización ===
+Momentos de información y de formación: reuniones, conferencias, juegos, talleres del tipo Fresque du numérique, para consolidar de forma duradera hábitos propios de las [[TI Responsable|TI responsables]].
+
+== Participar ==
+El evento está abierto a todo el mundo: particulares, organizaciones, escuelas, administraciones locales.
+
+# Localizar una operación cercana mediante el mapa o el directorio de eventos publicado en el sitio oficial.
+# Unirse al equipo que organiza esa operación.
+# Llevar a cabo las acciones propuestas, con el acompañamiento del organizador.
+# Enviar los resultados, que alimentan el balance de la operación.
+
+== Organizar ==
+Cualquier persona u organización puede crear su propia operación. El proceso se desarrolla en cinco fases:
+
+# '''Crear una cuenta''' en el sitio oficial para registrar el evento.
+# '''Obtener los recursos''' (guías, kits pedagógicos, materiales de comunicación) y compartirlos con el equipo.
+# '''Sensibilizar''' de antemano a los participantes sobre los retos de las TI responsables.
+# '''Actuar''': limpieza de datos, reparación, recogida de equipos al final de su uso.
+# '''Comunicar el balance''' de la operación, que se suma a los resultados nacionales y mundiales.
+
+Los organizadores inscritos acceden a guías paso a paso, seminarios web de preguntas y respuestas, kits pedagógicos, materiales de comunicación, plantillas para dinamizar las sesiones y hojas de cálculo para el seguimiento de los resultados.
+
+Un evento puede declararse '''público''' (abierto a todos y visible en el mapa), '''privado''' o '''secreto''' (reservado a los miembros de la organización).
+
+== En el marco de las TI responsables ==
+Todo el mundo tiene un papel en el Digital Cleanup Day, por el simple hecho de que todos tenemos relación con los datos: los consultamos, los producimos, los compartimos, los almacenamos. El trabajo consiste en reducir sus volúmenes, es decir, la [[Sobriedad Digital|sobriedad digital]], y en acortar su ciclo de vida eliminándolos cuando ya no sirven.
+
+Lo digital representa cerca del 4 % de las emisiones mundiales de gases de efecto invernadero. Prolongar la vida útil de los equipos mediante la [[Reutilización|reutilización]] y el mantenimiento sigue siendo la palanca más eficaz para reducir esta [[Huella de Carbono|huella de carbono]], con un enfoque de [[Economía Circular|economía circular]].
+
+== Véase también ==
+=== Artículos relacionados ===
+* [[Instituto de TI Responsable]]
+* [[Sobriedad Digital]]
+* [[Infoxicación]]
+* [[Dark Data]]
+* [[Reutilización]]
+* Reciclaje de residuos
+* [[TI Responsable]]
+
+=== Enlaces externos ===
+* Sitio oficial francés: https://digital-cleanup-day.fr/
+* Participar: https://digital-cleanup-day.fr/participer/
+* Organizar: https://digital-cleanup-day.fr/organiser/
+* Sitio internacional: https://www.digitalcleanupday.org/
+* World Cleanup Day: https://www.worldcleanupday.org/ y https://www.worldcleanupday.fr/en-france/
+
+[[Categoría:Conceptos]]
+
+[[fr:Digital Cleanup Day]]
+[[en:Digital Cleanup Day]]
+[[de:Digital Cleanup Day]]
+[[nl:Digital Cleanup Day]]

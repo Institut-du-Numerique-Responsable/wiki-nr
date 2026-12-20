@@ -25,7 +25,7 @@ Taller de reparación y puesta a punto para dar una segunda vida a los equipos: 
 Punto de recogida de los equipos al final de su uso, en colaboración con los organismos de gestión de residuos o los puntos limpios locales, para dirigir los residuos de aparatos eléctricos y electrónicos (RAEE) hacia los circuitos de tratamiento. Véanse reciclaje de residuos y [[Fin de Vida|fin de vida]].
 
 === Digital Cleanup Sensibilización ===
-Momentos de información y de formación: reuniones, conferencias, juegos, talleres del tipo Fresque du numérique, para consolidar de forma duradera hábitos propios de las [[TI Responsable|TI responsables]].
+Momentos de información y de formación: reuniones, conferencias, juegos, talleres del tipo Fresque du numérique (Digital Collage), para consolidar de forma duradera hábitos propios de las [[TI Responsable|TI responsables]].
 
 == Participar ==
 El evento está abierto a todo el mundo: particulares, organizaciones, escuelas, administraciones locales.
