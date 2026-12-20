@@ -17,7 +17,7 @@ Chaque fiche porte quatre liens de langue.
 
 ## Méthode
 
-Les fiches ont été traduites à partir de la version française, selon `BRIEF.md`. Les liens internes suivent les tables `linkmap-<lang>.json`. Un lien sans équivalent dans la langue cible devient du texte simple ; les sections « Voir aussi » ne gardent que les liens. `assemble.py` ajoute les redirections et les liens de langue, conserve les originaux et produit `publication.json`.
+Les fiches ont été traduites à partir de la version française. Les liens internes suivent les tables `linkmap-<lang>.json`. Un lien sans équivalent dans la langue cible devient du texte simple ; les sections « Voir aussi » ne gardent que les liens. `assemble.py` ajoute les redirections et les liens de langue, conserve les originaux et produit `publication.json`.
 
 ## Contrôles
 

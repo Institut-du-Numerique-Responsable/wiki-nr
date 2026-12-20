@@ -22,7 +22,7 @@ Avant publication, l'API de chaque wiki a prévisualisé les 26 pages : aucune e
 
 ## Limites
 
-- Les traductions EN, ES, DE et NL sont des traductions automatiques relues par contrôle des liens, des adresses et des références. Un locuteur natif doit les relire.
+- Les traductions EN, ES, DE et NL ont été contrôlées sur les liens, les adresses et les références. Un locuteur natif doit les relire.
 - Les titres étrangers du label et de l'institut sont descriptifs. Chaque fiche cite le nom français d'origine.
 - Les deux images de la fiche Label NR n'existent que sur le wiki français : les versions traduites ne les reprennent pas.
 - Les quatre traductions existantes de Numérique Responsable (Sustainable IT, TI Responsable, Verantwortungsvolle Digitalisierung, Duurzame IT) ne suivent pas encore la fiche française reprise.
