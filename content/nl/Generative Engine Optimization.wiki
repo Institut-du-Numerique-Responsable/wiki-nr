@@ -1,29 +1,29 @@
-'''Generative Engine Optimization''' ('''GEO''', optimalisatie voor generatieve zoekmachines) omvat de praktijken die ervoor moeten zorgen dat zoekmachines op basis van [[Generatieve AI|generatieve AI]] een inhoud overnemen en citeren in hun antwoorden: ChatGPT Search, Perplexity, de AI Overviews van Google of Copilot. GEO bouwt voort op zoekmachineoptimalisatie (''Search Engine Optimization'', SEO), die een pagina bovenaan een lijst met links wil plaatsen.
+'''Generative Engine Optimization''' ('''GEO''', optimalisatie voor generatieve zoekmachines) omvat de praktijken die ervoor moeten zorgen dat zoekmachines op basis van [[Generatieve AI|generatieve AI]] content overnemen en citeren in hun antwoorden: ChatGPT Search, Perplexity, de AI Overviews van Google of Copilot. GEO bouwt voort op zoekmachineoptimalisatie (''Search Engine Optimization'', SEO), die een pagina bovenaan een lijst met links wil plaatsen.
 
 == Oorsprong ==
 
 Pranjal Aggarwal en vijf coauteurs introduceerden de term in een artikel dat zij in augustus 2024 presenteerden op de KDD-conferentie<ref name="aggarwal">[https://arxiv.org/abs/2311.09735 Pranjal Aggarwal ''et al.'', “GEO: Generative Engine Optimization”], ''Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining'', Barcelona, augustus 2024 (eerste versie op arXiv geplaatst op 16 november 2023).</ref>. Zij beschrijven generatieve zoekmachines als hulpmiddelen die een zoekvraag beantwoorden door met een LLM meerdere bronnen samen te vatten.
 
-In hun testopstelling verhoogden drie methoden de zichtbaarheid van een inhoud in de gegenereerde antwoorden met 30 tot 40 %: bronnen vermelden, citaten toevoegen en statistieken toevoegen. Het volproppen met trefwoorden, een klassieke SEO-techniek, scoorde slechter dan helemaal niet optimaliseren<ref name="aggarwal" />.
+In hun testopstelling verhoogden drie methoden de zichtbaarheid van content in de gegenereerde antwoorden met 30 tot 40 %: bronnen vermelden, citaten toevoegen en statistieken toevoegen. Teksten volstoppen met trefwoorden, een klassieke SEO-techniek, scoorde slechter dan helemaal niet optimaliseren<ref name="aggarwal" />.
 
 == GEO, AEO en SEO ==
 
 De drie afkortingen overlappen en vakmensen gebruiken ze op uiteenlopende manieren:
 * '''SEO''' richt zich op de rangschikking van een pagina in de resultaten van een zoekmachine;
-* '''[[Answer Engine Optimization|AEO]]''' richt zich op de selectie van een inhoud als direct antwoord: uitgelicht fragment, spraakassistent en later AI-antwoord;
-* '''GEO''' richt zich op het overnemen en citeren van een inhoud in een antwoord dat een generatieve AI opstelt.
+* '''[[Answer Engine Optimization|AEO]]''' richt zich op de selectie van content als direct antwoord: uitgelicht fragment, spraakassistent en later AI-antwoord;
+* '''GEO''' richt zich op het overnemen en citeren van content in een antwoord dat een generatieve AI opstelt.
 
-Google stelt dat zijn AI-functies steunen op zijn gebruikelijke rangschikkingssystemen. Optimaliseren voor generatief zoeken “blijft SEO”, aldus het bedrijf. Google raadt aan de goede praktijken van zoekmachineoptimalisatie te volgen in plaats van “AEO/GEO-trucs”, en verduidelijkt dat geen apart bestand voor AI en geen bijzondere opmaak nodig is om in zijn antwoorden te verschijnen<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], geraadpleegd op 20 december 2026.</ref>. Andere partijen stellen eigen formaten voor, zoals het bestand <code>/llms.txt</code>, dat Jeremy Howard in september 2024 voorstelde om AI-agenten een Markdown-versie van de site te bieden<ref>[https://llmstxt.org/ Jeremy Howard, “The /llms.txt file”], 3 september 2024.</ref>.
+Google stelt dat zijn AI-functies steunen op zijn gebruikelijke rangschikkingssystemen. Optimaliseren voor generatief zoeken “blijft SEO”, aldus het bedrijf. Google raadt aan de gangbare SEO-praktijken te volgen in plaats van “AEO/GEO-trucs”, en verduidelijkt dat geen apart bestand voor AI en geen bijzondere opmaak nodig is om in zijn antwoorden te verschijnen<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], geraadpleegd op 20 december 2026.</ref>. Andere partijen stellen eigen formaten voor, zoals het bestand <code>/llms.txt</code>, dat Jeremy Howard in september 2024 voorstelde om AI-agenten een Markdown-versie van de site te bieden<ref>[https://llmstxt.org/ Jeremy Howard, “The /llms.txt file”], 3 september 2024.</ref>.
 
 == Analyse vanuit duurzame IT ==
 
 === Wat aansluit bij een aanpak van duurzame IT ===
 
-De methoden die de studie van Aggarwal en zijn coauteurs doeltreffend acht, sluiten aan bij de regels van kwaliteitsvolle informatie: beweringen onderbouwen met bronnen, gedateerde cijfers geven, de oorspronkelijke teksten citeren. Duidelijke titels en semantische HTML helpen zoekmachines, AI en schermlezers, wat de digitale toegankelijkheid (RGAA) ten goede komt. Informatie bundelen op één volledige en actuele pagina, in plaats van tien gelijkaardige pagina’s, past de principes van ecodesign uit het [[RGESN]] toe.
+De methoden die de studie van Aggarwal en zijn coauteurs doeltreffend acht, sluiten aan bij de regels voor betrouwbare informatie: beweringen onderbouwen met bronnen, gedateerde cijfers geven, de oorspronkelijke teksten citeren. Duidelijke titels en semantische HTML helpen zoekmachines, AI en schermlezers, wat de digitale toegankelijkheid (RGAA) ten goede komt. Informatie bundelen op één volledige en actuele pagina, in plaats van tien vergelijkbare pagina’s, past de principes van ecodesign uit het [[RGESN]] toe.
 
 === Inflatie van inhoud ===
 
-GEO zet sommige organisaties ertoe aan steeds meer pagina’s te maken om elke mogelijke vraag af te dekken, vaak met AI gegenereerd. Die pagina’s voeden [[AI slop]] en [[Informatie-overload|informatie-overload]]. De uitgever slaat elke pagina op, maakt er back-ups van en serveert ze, en robots crawlen ze, ook als niemand ze leest. Bestanden toevoegen die alleen voor AI bedoeld zijn, terwijl de beoogde zoekmachine ze niet gebruikt, heeft hetzelfde effect.
+GEO brengt sommige organisaties ertoe steeds meer pagina’s te maken om elke mogelijke vraag af te dekken, vaak door AI gegenereerd. Die pagina’s voeden [[AI slop]] en [[Informatie-overload|informatie-overload]]. De uitgever slaat elke pagina op, maakt er back-ups van en serveert ze, en robots crawlen ze, ook als niemand ze leest. Bestanden toevoegen die alleen voor AI bedoeld zijn, terwijl de beoogde zoekmachine ze niet gebruikt, heeft hetzelfde effect.
 
 === Belasting door crawlers ===
 
@@ -39,7 +39,7 @@ Wanneer een AI-antwoord verschijnt, klikken internetgebruikers minder op links. 
 
 === Betrouwbaarheid en manipulatie ===
 
-De grondleggende studie toont aan dat een eenvoudige herschrijving de plaats van een bron in het antwoord verandert<ref name="aggarwal" />. Hetzelfde mechanisme kan dienen om misleidende of commerciële inhoud in antwoorden te duwen die als neutraal worden voorgesteld. De hallucinaties en vooroordelen van de modellen komen bij dat risico. Wie een AI-antwoord leest, weet niet welke bronnen het hulpmiddel heeft weggelaten.
+De grondleggende studie toont aan dat een eenvoudige herschrijving de plaats van een bron in het antwoord verandert<ref name="aggarwal" />. Hetzelfde mechanisme kan dienen om misleidende of commerciële inhoud in antwoorden te duwen die als neutraal worden voorgesteld. De hallucinaties en de bias van de modellen komen daar nog bij. Wie een AI-antwoord leest, weet niet welke bronnen het hulpmiddel heeft weggelaten.
 
 === Afhankelijkheid ===
 
@@ -49,17 +49,17 @@ GEO stemt de productie van inhoud af op een klein aantal generatieve zoekmachine
 
 ''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
 
-Een lokale overheid wil dat AI-assistenten haar online procedures citeren. Een dienstverlener stelt voor 300 vraag-en-antwoordpagina’s en een bestand <code>llms.txt</code> te genereren. Het team kiest een andere weg: het herschrijft zijn twintig meest bezochte procedurepagina’s, met duidelijke titels, het antwoord bovenaan, de datum van de laatste bijwerking en de geciteerde referentietekst. In het <code>robots.txt</code>-bestand beperkt het de robots die geen bezoekers terugsturen. Gebruikers vinden het antwoord bovenaan de pagina, en zoekmachines, generatief of niet, nemen deze pagina’s over.
+Een lokale overheid wil dat AI-assistenten haar pagina’s over online aanvragen citeren. Een dienstverlener stelt voor 300 vraag-en-antwoordpagina’s en een <code>llms.txt</code>-bestand te genereren. Het team kiest een andere weg: het herschrijft de twintig meest bezochte pagina’s over aanvragen, met duidelijke titels, het antwoord bovenaan, de datum van de laatste update en een verwijzing naar de geldende regelgeving. In het <code>robots.txt</code>-bestand beperkt het de robots die geen bezoekers terugsturen. Gebruikers vinden het antwoord bovenaan de pagina, en zoekmachines, generatief of niet, nemen deze pagina’s over.
 
 == Handelen vanuit duurzame IT ==
 
 * Schrijven voor mensen: antwoord bovenaan, korte zinnen, vermelde bronnen, gedateerde cijfers.
-* Eén volledige en actuele pagina verkiezen boven meerdere gelijkaardige pagina’s; pagina’s zonder lezers verwijderen.
+* Eén volledige en actuele pagina verkiezen boven meerdere vergelijkbare pagina’s; pagina’s zonder lezers verwijderen.
 * Structureren in semantische HTML, wat tegelijk de toegankelijkheid, de vindbaarheid en AI ten goede komt.
-* Geen inhoud in massa genereren om generatieve zoekmachines aan te trekken.
+* Geen content massaal genereren om generatieve zoekmachines aan te trekken.
 * Het verkeer van robots meten en in <code>robots.txt</code> of op serverniveau beslissen welke toegelaten worden.
 * Een bestand of opmaak voor AI alleen toevoegen als een beoogde zoekmachine ze gebruikt.
-* Het [[RGESN]] en het [[GR491]] toepassen op inhoud zoals op code.
+* Het [[RGESN]] en het [[GR491]] toepassen op content, net als op code.
 
 == Zie ook ==
 

@@ -1,6 +1,6 @@
 Un '''prompt''' es la instrucción que se transmite a una [[IA generativa]] para obtener una respuesta.
 
-Su formulación determina en gran medida la calidad del resultado: un prompt vago produce una respuesta genérica, y el usuario vuelve a preguntar, y cada iteración consume una inferencia.
+Su formulación determina en gran medida la calidad del resultado: un prompt vago produce una respuesta genérica, y el usuario vuelve a preguntar; cada iteración consume una inferencia.
 
 Formular bien la petición es, por tanto, una cuestión tanto de eficacia como de sobriedad: obtener la respuesta correcta al primer intento cuesta menos que cinco intentos.
 
@@ -8,7 +8,7 @@ No saber formular una petición ni juzgar la respuesta tiene un nombre propuesto
 
 == Puntos de atención ==
 
-El contenido de un prompt sale del sistema de información. Lo que se introduce en él puede ser conservado o reutilizado por el proveedor (véase [[Shadow AI]]). Un prompt también puede ser desviado mediante inyección (''prompt injection'').
+El contenido de un prompt sale del sistema de información. El proveedor puede conservar o reutilizar lo que se introduce en él (véase [[Shadow AI]]). Un prompt también puede manipularse mediante inyección de prompts (''prompt injection'').
 
 == Véase también ==
 

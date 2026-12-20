@@ -1,37 +1,37 @@
-Een '''generatieve AI''' is een systeem van kunstmatige intelligentie dat nieuwe inhoud kan produceren (teksten, afbeeldingen, geluid, video’s, code) op basis van patronen die het heeft geleerd uit een grote verzameling voorbeelden. Grote taalmodellen (LLM) zijn de meest verspreide vorm.
+'''Generatieve AI''' omvat systemen van kunstmatige intelligentie die nieuwe inhoud kunnen produceren (tekst, afbeeldingen, geluid, video, code) op basis van patronen die ze hebben geleerd uit een grote verzameling voorbeelden. Grote taalmodellen (LLM) zijn de meest verspreide vorm.
 
 == Waarom dit thema in duurzame IT thuishoort ==
 
-Generatieve AI is in enkele jaren gewoon gebruik geworden: in Frankrijk gebruikte 48 % van de bevolking het in 2025, 15 procentpunten meer dan een jaar eerder<ref>[https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/equipements-et-usages-du-numerique-090226.html Baromètre du numérique 2026], Arcep, CGE, ANCT, Crédoc, februari 2026.</ref>. Deze massale verspreiding raakt de drie pijlers van [[Duurzame IT|duurzame IT]].
+Generatieve AI is in enkele jaren gemeengoed geworden: in Frankrijk gebruikte 48% van de bevolking ze in 2025, 15 procentpunten meer dan een jaar eerder<ref>[https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/equipements-et-usages-du-numerique-090226.html Baromètre du numérique 2026], Arcep, CGE, ANCT, Crédoc, februari 2026.</ref>. Deze massale verspreiding raakt de drie pijlers van [[Duurzame IT|duurzame IT]].
 
 ; Milieu
-: Generatieve AI is allesbehalve immaterieel. Het trainen van een groot model zet duizenden processoren maandenlang aan het werk, en elk antwoord start een inferentie in een datacenter. Per verzoek lijkt de impact klein; vermenigvuldigd met miljarden verzoeken wordt hij aanzienlijk. De Arcep (de Franse toezichthouder voor elektronische communicatie) benadrukt dat datacenters de impact van generatieve AI bepalen, en citeert het Internationaal Energieagentschap, volgens welk hun wereldwijde elektriciteitsverbruik tussen 2024 en 2030 zou kunnen verdubbelen<ref name="arcep">[https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html « Intelligence artificielle générative : quels défis environnementaux ? »], Arcep, mei 2026.</ref>. Het gebruiksgemak bevordert het reboundeffect: men genereert voor taken die een eenvoudige zoekopdracht of een klassieke tool goedkoper zouden afhandelen.
+: Generatieve AI is allesbehalve immaterieel. Het trainen van een groot model zet duizenden processoren maandenlang aan het werk, en elk antwoord start een inferentie in een datacenter. Per verzoek lijkt de impact klein; vermenigvuldigd met miljarden verzoeken wordt hij aanzienlijk. De Arcep (de Franse toezichthouder voor elektronische communicatie) benadrukt dat datacenters de impact van generatieve AI bepalen, en haalt het Internationaal Energieagentschap aan, volgens wie hun wereldwijde elektriciteitsverbruik tussen 2024 en 2030 zou kunnen verdubbelen<ref name="arcep">[https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html “Intelligence artificielle générative : quels défis environnementaux ?”], Arcep, mei 2026.</ref>. Het gebruiksgemak bevordert het reboundeffect: men genereert voor taken die een eenvoudige zoekopdracht of een gewone tool goedkoper zouden afhandelen.
 ; Mens en samenleving
-: Een generatief model produceert plausibele maar soms onjuiste inhoud (hallucinatie), reproduceert de vooroordelen in zijn data (algoritmische bias) en maakt het mogelijk misleidende inhoud te fabriceren (deepfakes). Het roept ook vragen op over auteursrecht, bescherming van persoonsgegevens en de verandering van werk.
+: Een generatief model produceert plausibele maar soms onjuiste inhoud (hallucinatie), reproduceert de vooroordelen in zijn data (algoritmische bias) en maakt het mogelijk misleidende inhoud te fabriceren (deepfakes). Het roept ook vragen op over auteursrecht, bescherming van persoonsgegevens en de veranderingen in het werk.
 ; Economie en governance
-: Werknemers nemen deze tools sneller in gebruik dan organisaties ze kunnen omkaderen ([[Shadow AI]]). De markt concentreert zich rond enkele aanbieders, grotendeels niet-Europees, wat vragen oproept over [[Digitale soevereiniteit|soevereiniteit]] en afhankelijkheid (vendor lock-in).
+: Werknemers nemen deze tools sneller in gebruik dan organisaties er regels voor kunnen opstellen ([[Shadow AI]]). De markt concentreert zich rond enkele aanbieders, grotendeels van buiten Europa, wat vragen oproept over [[Digitale soevereiniteit|soevereiniteit]] en afhankelijkheid (vendor lock-in).
 
 == Werking en grenzen ==
 
-Het model raadpleegt geen kennisbank: het produceert het meest waarschijnlijke vervolg op basis van wat het heeft geleerd. Uit dit mechanisme volgen direct twee gevolgen.
+Het model raadpleegt geen kennisbank: het produceert het meest waarschijnlijke vervolg op basis van wat het heeft geleerd. Uit dit mechanisme volgen rechtstreeks twee consequenties.
 
 '''Plausibel is niet hetzelfde als juist.''' Een onjuiste output kan perfect geformuleerd zijn. De gebruiker blijft verantwoordelijk voor de controle.
 
-'''Er is geen bron.''' Het model kan door zijn opbouw niet aangeven waar een bewering vandaan komt, tenzij een aanvullend systeem voor het opzoeken van documenten (RAG) wordt gebruikt.
+'''Er is geen bron.''' Het model kan uit zijn aard niet aangeven waar een bewering vandaan komt, tenzij een aanvullend systeem voor het opzoeken van documenten (RAG) wordt gebruikt.
 
-== Ordes van grootte voor het milieu ==
+== Milieu-impact: ordes van grootte ==
 
 De aanbieders publiceren weinig data, en volgens de Arcep beperkt dit gebrek aan transparantie de beoordeling van de voetafdruk van zowel training als inferentie<ref name="arcep" />. Enkele publicaties bieden toch houvast:
 
-* '''Mistral AI''' publiceerde in juli 2025 de levenscyclusanalyse van zijn model Mistral Large 2, uitgevoerd met Carbone 4 en het ADEME (het Franse agentschap voor de ecologische transitie). De training zou ongeveer 20 400 ton CO₂-equivalent hebben uitgestoten en 281 000 m³ water hebben verbruikt; een antwoord van 400 ''tokens'' zou ongeveer 1,14 g CO₂-equivalent en 45 mL water vertegenwoordigen<ref>[https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai « Our contribution to a global environmental standard for AI »], Mistral AI, juli 2025.</ref>.
-* '''Google''' meldde in augustus 2025 voor een mediaan tekstverzoek aan Gemini 0,24 Wh, 0,03 g CO₂-equivalent en 0,26 mL water. Deze afbakening sluit de training, het netwerk en het apparaat van de gebruiker uit, en geen onafhankelijke derde heeft ze gecontroleerd<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference « Measuring the environmental impact of AI inference »], Google Cloud, augustus 2025; [https://arxiv.org/abs/2508.15734 methodologisch artikel] (arXiv 2508.15734).</ref>.
+* '''Mistral AI''' publiceerde in juli 2025 de levenscyclusanalyse van zijn model Mistral Large 2, uitgevoerd met Carbone 4 en het ADEME (het Franse agentschap voor de ecologische transitie). De training zou ongeveer 20.400 ton CO₂-equivalent hebben uitgestoten en 281.000 m³ water hebben verbruikt; een antwoord van 400 ''tokens'' zou ongeveer 1,14 g CO₂-equivalent en 45 ml water vertegenwoordigen<ref>[https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai “Our contribution to a global environmental standard for AI”], Mistral AI, juli 2025.</ref>.
+* '''Google''' meldde in augustus 2025 voor een mediane tekstprompt aan Gemini 0,24 Wh, 0,03 g CO₂-equivalent en 0,26 ml water. Die afbakening laat de training, het netwerk en het apparaat van de gebruiker buiten beschouwing, en geen onafhankelijke partij heeft de cijfers geverifieerd<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference “Measuring the environmental impact of AI inference”], Google Cloud, augustus 2025; [https://arxiv.org/abs/2508.15734 methodologisch artikel] (arXiv 2508.15734).</ref>.
 * De tests van de Arcep en het PEReN tonen aan dat de grootste modellen de meeste energie verbruiken, terwijl sommige kleinere modellen vergelijkbare antwoorden geven<ref name="arcep" /><ref>[https://www.arcep.fr/fileadmin/user_upload/grands_dossiers/intelligence-artificielle/etude-IA-environnement-PEReN.pdf Étude IA et environnement], PEReN voor de Arcep, 2026.</ref>.
 
 Deze cijfers zijn niet direct vergelijkbaar: de afbakening (fabricage van servers, indirect water, training) verschilt per studie. Ze laten vooral zien dat de grootte van het model en het aantal verzoeken het zwaarst wegen.
 
 == Uitdagingen ==
 
-* '''Vertrouwelijkheid''': wat je invoert, kan de aanbieder bewaren of hergebruiken (zie [[Shadow AI]]). De AVG (RGPD) is van toepassing op doorgegeven persoonsgegevens;
+* '''Vertrouwelijkheid''': wat je invoert, kan de aanbieder bewaren of hergebruiken (zie [[Shadow AI]]). De AVG is van toepassing op doorgegeven persoonsgegevens;
 * '''Rechten''': zowel op de trainingsdata als op de geproduceerde inhoud. De [[AI Act]] verplicht aanbieders van AI-modellen voor algemene doeleinden een samenvatting te publiceren van de inhoud die voor de training is gebruikt;
 * '''Transparantie''': de AI Act verplicht gegenereerde inhoud te markeren en het publiek te informeren over deepfakes<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], artikelen 50 en 53.</ref>;
 * '''Beveiliging''': een model dat externe inhoud leest, kan worden gekaapt (prompt injection);
@@ -41,10 +41,10 @@ Deze cijfers zijn niet direct vergelijkbaar: de afbakening (fabricage van server
 
 * '''Vraag je af of generatieve AI nuttig is''' voor de taak: een zoekmachine, een documentsjabloon of een script kan volstaan ([[Nuttig Bruikbaar Gebruikt]]).
 * '''Kies het kleinste model''' dat bij de taak past (SLM), in plaats van standaard het krachtigste.
-* '''Formuleer precieze verzoeken''' ([[Prompt]]) om heen-en-weer en onnodig lange antwoorden te beperken.
+* '''Formuleer precieze verzoeken''' ([[Prompt]]) om herhaalde bijsturing en onnodig lange antwoorden te beperken.
 * '''Controleer''' de geproduceerde inhoud en vermeld de bronnen.
-* '''Vergelijk''' de modellen en hun impact: de openbare vergelijkingstool [https://comparia.beta.gouv.fr compar:IA] (Frans ministerie van Cultuur, DINUM) toont een schatting van het energieverbruik, berekend met de methode [https://ecologits.ai EcoLogits].
-* '''Omkader het gebruik''' in de organisatie met een duidelijk beleid en goedgekeurde tools, op basis van de principes van [[Verantwoorde AI|verantwoorde AI]].
+* '''Vergelijk''' de modellen en hun impact: de openbare vergelijkingstool [https://comparia.beta.gouv.fr compar:IA] (Frans ministerie van Cultuur, DINUM) toont een schatting van het energieverbruik, berekend met de methode van [https://ecologits.ai EcoLogits].
+* '''Stel kaders voor het gebruik''' in de organisatie met een duidelijk beleid en goedgekeurde tools, op basis van de principes van [[Verantwoorde AI|verantwoorde AI]].
 
 == Zie ook ==
 

@@ -1,0 +1,69 @@
+'''Cognitive surrender''' (etwa „kognitive Kapitulation“) bezeichnet die Übernahme der Antwort einer künstlichen Intelligenz anstelle des eigenen Urteils, ohne sie zu prüfen und oft ohne diese Verlagerung zu bemerken. Die Person gibt diese Antwort anschließend als ihre eigene Schlussfolgerung aus.
+
+== Ursprung ==
+
+Steven Shaw und Gideon Nave, Forscher an der Wharton School der University of Pennsylvania, formulierten das Konzept 2026. Sie erweitern die klassische Unterscheidung zwischen dem intuitiven „System 1“ und dem reflektierten „System 2“ um ein „System 3“: die künstliche, externe und automatisierte Kognition, an die man einen Teil des Denkens abgibt<ref>[https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/ Wharton Executive Education, „Thinking Fast, Slow, Artificially: AI and Your Brain“, Mai 2026]</ref>.
+
+Ihre Experimente umfassten 1.372 Teilnehmende und fast 9.600 Denkaufgaben. Gab die befragte KI die richtige Antwort, stieg die Genauigkeit der Teilnehmenden um 25 Prozentpunkte gegenüber der Gruppe ohne KI. Irrte sie, fiel die Genauigkeit um 15 Prozentpunkte unter dieses Referenzniveau. Hohes Vertrauen in die KI und geringe Freude an gedanklicher Anstrengung verstärkten die Neigung, sich auf sie zu verlassen<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, „High trust in AI leaves individuals vulnerable to "cognitive surrender," study finds“, April 2026]</ref>.
+
+== Auslagerung oder Kapitulation ==
+
+Die Autoren unterscheiden Cognitive surrender von der '''kognitiven Entlastung''' (''cognitive offloading''). Wer einen Taschenrechner oder einen Kalender nutzt, gibt eine Aufgabe ab und behält die Kontrolle über das Ergebnis. Bei der Kapitulation ersetzt das Urteil der Maschine das der Person: Die Signale, die sonst zur Prüfung anregen würden, etwa das Gefühl, dass etwas nicht stimmt, verschwinden.
+
+Die Kapitulation ist nicht immer schädlich. Ist die KI bei der Aufgabe zuverlässig, verbessert das Vertrauen in sie Geschwindigkeit und Richtigkeit der Antworten. Das Problem liegt in der '''Kalibrierung''': wissen, wann man dem Werkzeug vertraut und wann man ihm widerspricht.
+
+Das Konzept ist mit dem '''Automatisierungsbias''' verwandt, der in Luftfahrt und Medizin seit Langem untersucht wird, also der Neigung, einer automatischen Empfehlung zu folgen, auch wenn sie falsch ist.
+
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
+
+=== Qualität der Entscheidungen und Verantwortung ===
+
+Eine Organisation, deren Mitglieder die Antworten der KI ungeprüft bestätigen, erbt deren Halluzinationen und Verzerrungen und vertritt sie obendrein mit Überzeugung. Die Fehler wandern in Entscheidungen, Dokumente und Kommunikation: Die individuelle kognitive Kapitulation speist die kollektiven [[Slop grenade|Slop grenades]].
+
+Der [[AI Act]] nimmt dieses Risiko ernst. Für Hochrisiko-KI-Systeme verlangt er, dass die mit der menschlichen Aufsicht betrauten Personen sich der Neigung bewusst bleiben, sich übermäßig auf die erzeugten Ergebnisse zu verlassen, die er „Automatisierungsbias“ nennt (Artikel 14). Eine menschliche Aufsicht, die nur abnickt, beaufsichtigt nichts.
+
+=== Kompetenzen und Autonomie ===
+
+Wer das Denken systematisch abgibt, verliert die Übung und mit ihr die Fähigkeit, einen Fehler des Werkzeugs zu erkennen. Das Risiko betrifft besonders das Lernen: Eine Person, die eine Kompetenz nie erworben hat, kann nicht prüfen, was die KI an ihrer Stelle erzeugt. Die digitale Verwundbarkeit ändert dann ihre Form: Man kann das Werkzeug bedienen, aber nicht mehr darauf verzichten.
+
+=== Inklusion ===
+
+Die Studie zeigt, dass die Neigung, sich auf die KI zu verlassen, von Person zu Person schwankt. Ohne Schulung kann die KI die Unterschiede zwischen denen vergrößern, die sie zu hinterfragen wissen, und denen, die ihr einfach folgen. Damit erweitert sich die Frage der digitalen Kluft: Zugang zu den Werkzeugen genügt nicht mehr, man muss die Fähigkeit behalten, sie zu beurteilen.
+
+=== Resilienz und Abhängigkeit ===
+
+Ein Team, das ohne KI nicht mehr denken kann, wird abhängig von der Verfügbarkeit des Dienstes, von seinem Anbieter und dessen Preisbedingungen. Die kognitive Kapitulation schwächt die digitale Resilienz und die strategische Autonomie der Organisation.
+
+=== Ökologischer Fußabdruck ===
+
+Die Wirkung ist indirekt. Der Reflex, alles der KI vorzulegen, auch Fragen, die man allein entscheiden könnte, vervielfacht die Inferenzen ohne echten Gewinn. Das ist eine Form des [[Rebound-Effekt|Rebound-Effekts]]: Das Werkzeug, das Zeit sparen soll, wird zum Pflichtschritt jeder Überlegung. Die [[Digitale Suffizienz|digitale Suffizienz]] legt nahe, KI den Aufgaben vorzubehalten, bei denen sie einen überprüfbaren Mehrwert bringt.
+
+== Beispiel ==
+
+''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
+
+Eine Personalsachbearbeiterin fragt einen KI-Assistenten, ob ein Mitarbeiter Anspruch auf einen bestimmten Sonderurlaub hat. Die Antwort ist klar, selbstsicher und zitiert einen Gesetzesartikel. Sie leitet sie unverändert weiter. Der zitierte Artikel existiert, doch der Tarifvertrag des Unternehmens sieht eine günstigere Regelung vor, die die KI nicht kannte. Hätte sie zuerst ihre eigene Hypothese formuliert („der Tarifvertrag muss geprüft werden“) und die einschlägige Quelle verlangt, hätte sie den Fehler bemerkt.
+
+== Handeln im Sinne der verantwortungsvollen Digitalisierung ==
+
+* In Kalibrierung schulen: die Aufgaben kennen, bei denen das Werkzeug zuverlässig ist, und jene, bei denen es sich oft irrt.
+* Vor der Befragung der KI eine eigene Hypothese formulieren und dann vergleichen.
+* Für jede Antwort, die eine Entscheidung begründet, überprüfbare Quellen verlangen und sie prüfen.
+* Eine echte menschliche Aufsicht organisieren: Zeit, Kompetenz und Legitimität, der Maschine zu widersprechen.
+* Lernzeiten ohne KI bewahren, besonders in der Erstausbildung und bei der Einarbeitung in eine neue Stelle.
+* Diese Grundsätze in die [[KI-Charta|Charta für verantwortungsvolle KI]] der Organisation aufnehmen.
+* [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.
+
+== Siehe auch ==
+
+* [[Verantwortungsvolle KI]] · [[Slop grenade]] · [[Verification tax]] · [[Intellectual debt]] · [[RGESN]] · [[GR491]]
+
+=== Einzelnachweise ===
+<references />
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:Cognitive surrender]]
+[[en:Cognitive surrender]]
+[[es:Cognitive surrender]]
+[[nl:Cognitive surrender]]

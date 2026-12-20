@@ -1,0 +1,22 @@
+Een '''prompt''' is de instructie die je aan een [[Generatieve AI|generatief AI-systeem]] geeft om een antwoord te krijgen.
+
+De formulering bepaalt grotendeels de kwaliteit van het resultaat: een vage prompt levert een algemeen antwoord op, de gebruiker probeert het opnieuw, en elke poging kost een inferentie.
+
+Een vraag goed formuleren gaat dus net zo goed over efficiëntie als over soberheid: in één keer het juiste antwoord krijgen kost minder dan vijf pogingen.
+
+Voor het onvermogen om een vraag te formuleren en het antwoord te beoordelen werd in 2025 een naam voorgesteld: ''ipromptisme''.
+
+== Aandachtspunten ==
+
+De inhoud van een prompt verlaat het informatiesysteem. Wat je invoert, kan de aanbieder bewaren of hergebruiken (zie [[Shadow AI]]). Een prompt kan bovendien worden gekaapt via injectie (prompt injection).
+
+== Zie ook ==
+
+* [[Generatieve AI]] · [[Shadow AI]] · [[Prompt debt]]
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Prompt]]
+[[en:Prompt]]
+[[es:Prompt]]
+[[de:Prompt]]

@@ -4,7 +4,7 @@
 
 Der Begriff greift „sprawl“ (Ausuferung, Wildwuchs) auf, das bereits für die Vermehrung virtueller Server oder SaaS-Anwendungen verwendet wird. Er verbreitet sich mit dem Aufstieg von [[Agentische KI|Agenten]], die selbstständig handeln können: in Werkzeugen lesen und schreiben, Aktionen auslösen, andere Agenten aufrufen. Anbieter von Identitäts- und Governance-Lösungen haben ihn bekannt gemacht<ref>[https://www.ibm.com/think/topics/ai-agent-sprawl IBM, „What is AI agent sprawl?“]</ref><ref>[https://www.okta.com/identity-101/what-is-agent-sprawl/ Okta, „What is agent sprawl?“]</ref>; diese Quellen haben ein kommerzielles Interesse an dem Konzept.
 
-Agent sprawl unterscheidet sich von [[Shadow AI]], liegt aber nicht weit davon entfernt. Ersteres beschreibt den Verlust des Überblicks über Agenten, die mitunter offiziell sind; Letzteres die Nutzung von KI-Werkzeugen außerhalb des genehmigten Rahmens. Ein vergessener, ungesicherter Agent fällt schließlich unter beides.
+Agent sprawl unterscheidet sich von [[Shadow AI]], ist aber eng damit verwandt. Ersteres beschreibt den Verlust des Überblicks über Agenten, die mitunter offiziell sind; Letzteres die Nutzung von KI-Werkzeugen außerhalb des genehmigten Rahmens. Ein vergessener, ungesicherter Agent fällt schließlich unter beides.
 
 == Symptome ==
 
@@ -20,21 +20,21 @@ Agent sprawl unterscheidet sich von [[Shadow AI]], liegt aber nicht weit davon e
 
 Ein Agent verbraucht Ressourcen, auch wenn niemand hinsieht. Jede Ausführung beansprucht eine oder mehrere Inferenzen, oft teurer als eine einfache Frage an einen Assistenten: Ein Agent reiht Modellaufrufe aneinander, liest seinen Kontext erneut, ruft Werkzeuge und mitunter andere Agenten auf. Ein stündlich geplanter Agent läuft mehr als 8.700-mal im Jahr.
 
-Agent sprawl vervielfacht diesen Verbrauch ohne Gegenleistung: doppelte Agenten, „Zombie“-Agenten, deren Aufgabe keine Nutzenden mehr hat, Schleifen zwischen Agenten, die sich gegenseitig neu anstoßen. Das ist für die KI das Gegenstück zu den eingeschalteten Servern, die niemand abzuschalten wagt. Wie bei technischen Schulden lässt sich der tatsächliche Gewinn einer Bereinigung messen: Zahl der Ausführungen, Tokens und Aufrufe pro Agent.
+Agent sprawl vervielfacht diesen Verbrauch ohne Gegenleistung: doppelte Agenten, „Zombie“-Agenten, deren Aufgabe keine Nutzenden mehr hat, Schleifen zwischen Agenten, die sich gegenseitig neu anstoßen. Das ist für die KI das Gegenstück zu laufenden Servern, die niemand abzuschalten wagt. Wie bei technischen Schulden lässt sich der tatsächliche Gewinn einer Bereinigung messen: Zahl der Ausführungen, Tokens und Aufrufe pro Agent.
 
-Das Phänomen gehört auch zum [[Rebound-Effekt]]: Je leichter es wird, einen Agenten anzulegen, desto mehr legt man an, und der Gesamtverbrauch steigt trotz der Effizienz jedes einzelnen.
+Das Phänomen ist auch ein Beispiel für den [[Rebound-Effekt]]: Je leichter es wird, einen Agenten anzulegen, desto mehr legt man an, und der Gesamtverbrauch steigt trotz der Effizienz jedes einzelnen.
 
 === Materieller Fußabdruck ===
 
-Ein geplanter Agent, der stündlich läuft, beansprucht die Hardware dauerhaft, ob er noch gebraucht wird oder nicht. Diese Inferenzen laufen auf Servern mit Grafikprozessoren, in [[Rechenzentrum|Rechenzentren]], die zunehmend auf KI ausgerichtet sind. Der größte Teil des digitalen Fußabdrucks stammt jedoch aus der [[Herstellung]] der Geräte: Gewinnung der Metalle, Produktion der Chips, Montage. Grafikprozessoren werden in schnellem Rhythmus ersetzt, und ihre Kühlung beansprucht Strom und Wasser (siehe Wasserfußabdruck). Jede überflüssige Nutzung trägt dazu bei, neue Kapazitäten zu rechtfertigen, also neue Geräte, die hergestellt werden müssen. Siehe KI-Infrastruktur.
+Ein geplanter Agent, der stündlich läuft, beansprucht die Hardware dauerhaft, ob er noch gebraucht wird oder nicht. Diese Inferenzen laufen auf Servern mit Grafikprozessoren, in [[Rechenzentrum|Rechenzentren]], die zunehmend auf KI ausgerichtet sind. Der größte Teil des digitalen Fußabdrucks stammt jedoch aus der [[Herstellung]] der Geräte: Gewinnung der Metalle, Produktion der Chips, Montage. Grafikprozessoren werden in kurzen Abständen ersetzt, und ihre Kühlung beansprucht Strom und Wasser (siehe Wasserfußabdruck). Jede überflüssige Nutzung trägt dazu bei, neue Kapazitäten zu rechtfertigen, also neue Geräte, die hergestellt werden müssen. Siehe KI-Infrastruktur.
 
 === Inklusion und Gerechtigkeit ===
 
-Das Anlegen von Agenten bleibt den Teams vorbehalten, die über Kompetenzen, Budget und Zugänge verfügen. Die anderen erfahren ihre Wirkung, ohne sie verstehen oder anfechten zu können: Ein Agent, der Anfragen sortiert oder Antworten an Bürgerinnen und Bürger verfasst, kann ungewöhnliche Formulierungen, weniger verbreitete Sprachen oder Bedürfnisse der [[Digitale Barrierefreiheit|Barrierefreiheit]] übergehen. Ein gemeinsames Bestandsverzeichnis zeigt auch, welcher Agent in einem Verfahren mitwirkt, und erlaubt es, einen menschlichen Ansprechpartner vorzusehen.
+Das Anlegen von Agenten bleibt den Teams vorbehalten, die über Kompetenzen, Budget und Zugänge verfügen. Die anderen sind ihren Auswirkungen ausgesetzt, ohne sie verstehen oder anfechten zu können: Ein Agent, der Anfragen sortiert oder Antworten an Bürgerinnen und Bürger verfasst, kann ungewöhnliche Formulierungen, weniger verbreitete Sprachen oder Anforderungen an die [[Digitale Barrierefreiheit|Barrierefreiheit]] übergehen. Ein gemeinsames Bestandsverzeichnis zeigt auch, welcher Agent in einem Verfahren mitwirkt, und erlaubt es, eine menschliche Anlaufstelle vorzusehen.
 
 === Sicherheit ===
 
-Jeder Agent besitzt Zugangsdaten und Rechte für Werkzeuge oder Daten. Ihre Vermehrung vergrößert die Angriffsfläche. Ein Agent, der externen Inhalten ausgesetzt ist, kann durch Prompt Injection umgelenkt werden und mit seinen eigenen Rechten handeln. Ohne Bestandsverzeichnis können die IT-Sicherheitsverantwortlichen (CISO) die Zugänge weder prüfen noch widerrufen.
+Jeder Agent besitzt Zugangsdaten und Rechte für Werkzeuge oder Daten. Ihre Vermehrung vergrößert die Angriffsfläche. Ein Agent, der externen Inhalten ausgesetzt ist, kann durch Prompt Injection gekapert werden und mit seinen eigenen Rechten handeln. Ohne Bestandsverzeichnis können die IT-Sicherheitsverantwortlichen (CISO) die Zugänge weder prüfen noch widerrufen.
 
 === Personenbezogene Daten und Konformität ===
 
@@ -46,19 +46,19 @@ Handelt ein Agent selbstständig, muss klar sein, wer dafür einsteht. Der Wildw
 
 === Lebensende ===
 
-Einen Agenten anzulegen, dauert wenige Minuten; niemand plant, ihn wieder zu entfernen. Das [[Lebensende]] von Agenten muss wie das von Anwendungen organisiert werden: Deaktivierung, Widerruf der Zugänge, Löschung der nicht mehr benötigten Daten und Protokolle. Ohne diesen Rückbau bleiben diese Daten ohne Verantwortliche und ohne Einordnung gespeichert: Sie werden zu [[Dark Data]], die niemand zu löschen wagt, weil niemand ihren Inhalt kennt.
+Einen Agenten anzulegen, dauert wenige Minuten; niemand plant, ihn wieder zu entfernen. Das [[Lebensende]] von Agenten muss wie das von Anwendungen organisiert werden: Deaktivierung, Widerruf der Zugänge, Löschung der nicht mehr benötigten Daten und Protokolle. Ohne diesen Rückbau bleiben diese Daten ohne Verantwortliche und ohne Klassifizierung gespeichert: Sie werden zu [[Dark Data]], die niemand zu löschen wagt, weil niemand ihren Inhalt kennt.
 
 == Beispiel ==
 
 ''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
 
-In einer Kommune legen drei Abteilungen jeweils einen Agenten an, der jeden Morgen die Lokalpresse zusammenfasst. Ein vierter Agent, angelegt von einem inzwischen ausgeschiedenen Praktikanten, verschickt stündlich einen Bericht über Support-Tickets, den niemand mehr liest, mit Lesezugriff auf das gesamte E-Mail-Postfach der Abteilung. Eine Bestandsaufnahme deckt die Doppelungen und den verwaisten Agenten auf: Die Kommune behält einen einzigen, gemeinsam genutzten Presseschau-Agenten und löscht den anderen, nachdem sie seine Zugänge widerrufen hat. Die Zahl der täglichen Ausführungen sinkt von mehr als fünfundzwanzig auf eine.
+In einer Kommune legen drei Abteilungen jeweils einen Agenten an, der jeden Morgen die Lokalpresse zusammenfasst. Ein vierter Agent, angelegt von einem inzwischen ausgeschiedenen Praktikanten, verschickt stündlich einen Bericht über Support-Tickets, den niemand mehr liest, und hat dabei Lesezugriff auf das gesamte E-Mail-Postfach der Abteilung. Eine Bestandsaufnahme deckt die Doppelungen und den verwaisten Agenten auf: Die Kommune behält einen einzigen, gemeinsam genutzten Presseschau-Agenten und löscht den verwaisten Agenten, nachdem sie seine Zugänge widerrufen hat. Die Zahl der täglichen Ausführungen sinkt von mehr als fünfundzwanzig auf eine.
 
 == Handeln im Sinne der verantwortungsvollen Digitalisierung ==
 
 * Ein einziges Bestandsverzeichnis der Agenten führen: verantwortliche Person, Zweck, genutzte Daten, Rechte, Ausführungshäufigkeit, verwendetes Modell. Eine CMDB kann es aufnehmen.
 * Jeden neuen Agenten einer leichten Freigabe unterziehen: echter Bedarf, keine Doppelung, das sparsamste ausreichende Modell.
-* Jedem Agenten minimale Rechte und eine eigene Identität geben, nie die einer Person.
+* Jedem Agenten nur die minimal nötigen Rechte und eine eigene Identität geben, nie die einer Person.
 * Den Bestand regelmäßig überprüfen und Agenten ohne Nutzung oder ohne Verantwortliche entfernen.
 * Den Verbrauch pro Agent messen (Ausführungen, Tokens, Kosten) und für die Teams sichtbar machen.
 * Einen gemeinsamen, gewarteten Agenten mehreren lokalen Agenten vorziehen, die dasselbe tun.

@@ -3,7 +3,7 @@ Der '''Digital Cleanup Day''' (DCD) ist ein weltweiter Aktionstag, der durch kon
 
 In Frankreich tragen das [[Institut für nachhaltige IT|INR]] und World Cleanup Day France die Veranstaltung.
 
-Die Idee beruht auf einer einfachen Feststellung: Massenhaft gespeicherte Daten verstopfen die Geräte, verlangsamen sie und verkürzen ihre Nutzungsdauer, was ihren Austausch beschleunigt. Den Großteil der Umweltwirkungen der Digitalisierung verursacht aber die [[Herstellung]] der Geräte. Wer bei den Daten ansetzt, verlängert also die Lebensdauer der Hardware.
+Die Idee beruht auf einer einfachen Feststellung: Massenhaft gespeicherte Daten überfrachten die Geräte, verlangsamen sie und verkürzen ihre Nutzungsdauer, was ihren Austausch beschleunigt. Den Großteil der Umweltwirkungen der Digitalisierung verursacht aber die [[Herstellung]] der Geräte. Wer bei den Daten ansetzt, verlängert also die Lebensdauer der Hardware.
 
 == Geschichte ==
 Alles beginnt 2008 in Estland: 50 000 Menschen tun sich zusammen, um Straßen und Landschaften von Abfällen aller Art zu befreien. Zwölf Jahre später vereint diese Bürgerbewegung mehr als 50 Millionen Freiwillige in 180 Ländern unter dem Banner des „World Cleanup Day“ und dem Slogan „One Day to clean up our planet“.
@@ -16,16 +16,16 @@ Die Ausgabe 2026, die siebte, vereinte 1 476 Digital-Cleanup-Aktionen. Die näch
 Eine Digital-Cleanup-Aktion kann vier Formen annehmen, die sich kombinieren lassen.
 
 === Digital Cleanup Daten ===
-Workshop zum Entrümpeln von Geräten: Computer, Telefone, Tablets, Online-Speicher und E-Mail-Postfächer. Es geht darum, unnötige Dateien, Duplikate und ungenutzte Anwendungen zu löschen, [[Dark Data|ruhende Daten]] zu bearbeiten und der [[Informationsüberflutung]] entgegenzuwirken, im Sinne der [[Digitale Suffizienz|digitalen Suffizienz]].
+Workshop zum Entrümpeln von Geräten: Computer, Telefone, Tablets, Online-Speicher und E-Mail-Postfächer. Es geht darum, unnötige Dateien, Duplikate und ungenutzte Anwendungen zu löschen, sich um [[Dark Data|ruhende Daten]] zu kümmern und der [[Informationsüberflutung]] entgegenzuwirken, im Sinne der [[Digitale Suffizienz|digitalen Suffizienz]].
 
 === Digital Cleanup Wiederverwendung ===
-Workshop für Reparatur und Instandsetzung, um Geräten ein zweites Leben zu geben: Diagnose, Reparatur, Datenlöschung, Spende oder Wiederaufbereitung. Siehe [[Wiederverwendung]].
+Workshop für Reparatur und Instandsetzung, um Geräten ein zweites Leben zu geben: Diagnose, Reparatur, Datenlöschung, Spende oder Aufbereitung (Refurbishment). Siehe [[Wiederverwendung]].
 
 === Digital Cleanup Recycling ===
-Sammelstelle für Geräte am Ende ihrer Nutzung, in Zusammenarbeit mit den Öko-Organisationen (éco-organismes) oder den örtlichen Wertstoffhöfen, um Elektro- und Elektronik-Altgeräte (DEEE) den Verwertungswegen zuzuführen. Siehe Abfallrecycling und [[Lebensende]].
+Sammelstelle für Geräte am Ende ihrer Nutzung, in Zusammenarbeit mit den Öko-Organisationen (éco-organismes) oder den örtlichen Wertstoffhöfen, um Elektro- und Elektronik-Altgeräte (französisch DEEE) den Verwertungswegen zuzuführen. Siehe Abfallrecycling und [[Lebensende]].
 
 === Digital Cleanup Sensibilisierung ===
-Informations- und Schulungsangebote: Treffen, Vorträge, Spiele, Workshops wie das Klimapuzzle zur Digitalisierung (Fresque du numérique), um Gewohnheiten der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]] dauerhaft zu verankern.
+Informations- und Schulungsangebote: Treffen, Vorträge, Spiele, Workshops wie die Fresque du numérique (international: Digital Collage), um Gewohnheiten der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]] dauerhaft zu verankern.
 
 == Mitmachen ==
 Die Veranstaltung steht allen offen: Privatpersonen, Organisationen, Schulen, Kommunen.
@@ -38,18 +38,18 @@ Die Veranstaltung steht allen offen: Privatpersonen, Organisationen, Schulen, Ko
 == Organisieren ==
 Jede Person und jede Organisation kann eine eigene Aktion ins Leben rufen. Das Vorgehen umfasst fünf Phasen:
 
-# '''Ein Konto anlegen''' auf der offiziellen Website, um die eigene Veranstaltung einzutragen.
+# '''Ein Konto''' auf der offiziellen Website '''anlegen''', um die eigene Veranstaltung einzutragen.
 # '''Die Materialien abrufen''' (Leitfäden, pädagogische Kits, Kommunikationsmaterial) und mit dem eigenen Team teilen.
 # '''Sensibilisieren''': die Teilnehmenden vorab mit den Themen der verantwortungsvollen Digitalisierung vertraut machen.
 # '''Handeln''': Daten aufräumen, reparieren, Geräte am Ende ihrer Nutzung sammeln.
 # '''Die Bilanz melden''': Die Ergebnisse der Aktion fließen in die nationalen und weltweiten Ergebnisse ein.
 
-Angemeldete Organisatoren erhalten Schritt-für-Schritt-Leitfäden, Webinare mit Fragen und Antworten, pädagogische Kits, Kommunikationsmaterial, Moderationsvorlagen und Tabellen zur Erfassung der Ergebnisse.
+Angemeldete Organisatoren erhalten Schritt-für-Schritt-Leitfäden, Frage-und-Antwort-Webinare, pädagogische Kits, Kommunikationsmaterial, Moderationsvorlagen und Tabellen zur Erfassung der Ergebnisse.
 
 Eine Veranstaltung kann als '''öffentlich''' (für alle offen und auf der Karte sichtbar), '''privat''' oder '''geheim''' (den Mitgliedern der Organisation vorbehalten) angemeldet werden.
 
 == Im Rahmen der verantwortungsvollen Digitalisierung ==
-Alle sind am Digital Cleanup Day beteiligt, schon weil wir alle mit Daten umgehen: Wir rufen sie ab, erzeugen, teilen und speichern sie. Die Aufgabe besteht darin, ihre Mengen zu verringern (die [[Digitale Suffizienz|digitale Suffizienz]]) und ihren Lebenszyklus zu verkürzen, indem man sie löscht, wenn sie nicht mehr gebraucht werden.
+Alle sind am Digital Cleanup Day beteiligt, allein deshalb, weil wir alle mit Daten umgehen: Wir rufen sie ab, erzeugen, teilen und speichern sie. Die Aufgabe besteht darin, ihre Mengen zu verringern (die [[Digitale Suffizienz|digitale Suffizienz]]) und ihren Lebenszyklus zu verkürzen, indem man sie löscht, wenn sie nicht mehr gebraucht werden.
 
 Die Digitalisierung verursacht fast 4 % der weltweiten Treibhausgasemissionen. Die Nutzungsdauer der Geräte durch [[Wiederverwendung]] und Wartung zu verlängern, bleibt der wirksamste Hebel, um diesen [[CO₂-Fußabdruck]] zu verringern, im Sinne der [[Kreislaufwirtschaft]].
 

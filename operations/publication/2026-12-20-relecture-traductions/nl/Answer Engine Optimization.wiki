@@ -1,0 +1,60 @@
+'''Answer Engine Optimization''' ('''AEO''', optimalisatie voor antwoordmachines) omvat de praktijken die ervoor moeten zorgen dat content gekozen wordt als '''direct antwoord''' op een vraag, zonder dat de internetgebruiker een pagina hoeft te openen. De term slaat op de uitgelichte fragmenten van zoekmachines, op spraakassistenten en sinds 2023 op de antwoorden die een [[Generatieve AI|generatieve AI]] opstelt.
+
+== Definitie ==
+
+AEO ontwikkelde zich met de “uitgelichte fragmenten” (''featured snippets'') van Google: kaders die de gebruikelijke weergave van een resultaat omkeren en het antwoord vóór de link tonen<ref name="snippets">[https://developers.google.com/search/docs/appearance/featured-snippets Google Search Central, “Featured snippets and your website”], geraadpleegd op 20 december 2026.</ref>. Spraakassistenten versterkten die logica: ze lezen één antwoord voor, en maar één bron heeft er baat bij.
+
+Google verduidelijkt dat een uitgever zijn pagina niet zelf als uitgelicht fragment kan aanwijzen: de systemen van de zoekmachine beslissen of ze de vraag goed beantwoordt<ref name="snippets" />. Een uitgever past AEO toe door het antwoord makkelijk vindbaar te maken: een vraag als titel, het antwoord in de eerste alinea, lijsten en tabellen als het onderwerp zich ertoe leent, gestructureerde gegevens.
+
+== AEO, GEO en SEO ==
+
+Zoekmachineoptimalisatie (SEO) mikt op een positie in een lijst met links. AEO mikt op dat ene antwoord. [[Generative Engine Optimization|GEO]] mikt op een vermelding in een antwoord dat een AI uit meerdere bronnen opstelt. Vakmensen gebruiken deze afkortingen op uiteenlopende manieren, en velen halen ze door elkaar sinds de komst van generatieve zoekmachines.
+
+Google stelt dat zijn AI-functies steunen op zijn gebruikelijke rangschikkingssystemen en raadt aan de gangbare SEO-praktijken te volgen in plaats van “AEO/GEO-trucs”. Het bedrijf geeft aan dat geen bijzondere schema.org-opmaak nodig is voor zijn gegenereerde antwoorden<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], geraadpleegd op 20 december 2026.</ref>.
+
+== Analyse vanuit duurzame IT ==
+
+=== Wat aansluit bij een aanpak van duurzame IT ===
+
+Een duidelijk antwoord bovenaan de pagina helpt in de eerste plaats wie zoekt: die vindt de informatie zonder de hele pagina te doorlopen, wat aansluit bij [[Digitale soberheid|digitale soberheid]] en bij de leesbaarheid die digitale toegankelijkheid vraagt. Duidelijke titels en correct opgemaakte lijsten en tabellen helpen ook schermlezers.
+
+=== Zoekopdrachten zonder klik ===
+
+Wanneer de zoekmachine het antwoord toont, bezoekt de internetgebruiker de bron niet meer. Pew Research mat dat internetgebruikers bij een AI-samenvatting in de Google-resultaten in 8 % van de bezoeken op een klassiek resultaat klikten, tegenover 15 % zonder samenvatting<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis en Anna Lieb, “Google users are less likely to click on links when an AI summary appears in the results”], Pew Research Center, 22 juli 2025.</ref>. De lezer laadt minder pagina’s en er worden minder gegevens overgedragen. Wanneer een AI het antwoord opstelt, komt de inferentie in de plaats van dat laden; geen enkele openbare studie vergelijkt beide, en de milieubalans blijft onbekend. Voor uitgevers ondermijnt het verlies aan bezoeken de financiering van informatie.
+
+=== Eén antwoord ===
+
+Een uitgelicht fragment of een spraakassistent stelt één antwoord voor als het juiste: de gebruiker ziet de andere bronnen en hun meningsverschillen niet. Als de gekozen bron zich vergist, of als de AI de bron bij het herformuleren vervormt (zie hallucinatie), krijgt iedereen die de vraag stelt de fout te zien. De zoekmachine vermindert zo de transparantie over de bronnen.
+
+=== Inflatie van inhoud ===
+
+Om directe antwoorden binnen te halen, maken sites steeds meer vraag-en-antwoordpagina’s, vaak door AI gegenereerd, die dezelfde informatie in licht verschillende bewoordingen herhalen. Die pagina’s voeden [[AI slop]] en [[Informatie-overload|informatie-overload]], en elke pagina vraagt opslag, crawlen door robots en indexering.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een energieleverancier krijgt elke maand dezelfde vragen over hoe de factuur te lezen. In plaats van een pagina per mogelijke formulering te maken, schrijft het team één pagina: elke vraag wordt een titel, gevolgd door een antwoord van twee zinnen en daarna de details. Zoekmachines nemen deze antwoorden over in hun fragmenten. Het team hoeft nog maar één pagina bij te houden.
+
+== Handelen vanuit duurzame IT ==
+
+* Het antwoord bovenaan plaatsen: een vraag, een kort antwoord, daarna de details.
+* Vergelijkbare vragen bundelen op één pagina die actueel, gedateerd en met bronnen onderbouwd is.
+* Titels, lijsten en tabellen opmaken in semantische HTML, wat zowel de toegankelijkheid als de zoekmachines ten goede komt.
+* Geen vraag-en-antwoordpagina’s massaal produceren.
+* Zoekopdrachten zonder klik volgen: een pagina die een zoekmachine overneemt, blijft nuttig, ook als haar bezoekersaantal daalt.
+* Het [[RGESN]] en het [[GR491]] toepassen op redactionele inhoud.
+
+== Zie ook ==
+
+* [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[Generatieve AI|Generatieve AI]] · [[AI slop]] · [[Informatie-overload]] · [[Digitale soberheid]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Answer Engine Optimization]]
+[[en:Answer Engine Optimization]]
+[[es:Answer Engine Optimization]]
+[[de:Answer Engine Optimization]]

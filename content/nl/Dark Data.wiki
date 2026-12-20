@@ -1,34 +1,34 @@
-'''Dark data''' (in het Nederlands ook wel '''verborgen data''' of '''slapende data''') zijn de data die een organisatie tijdens haar activiteiten verzamelt, verwerkt en opslaat zonder ze daarna te benutten, en waarvan ze zowel de inhoud als de waarde niet kent. Ze nemen ruimte in, verbruiken middelen en brengen risico’s mee, zonder dat iemand weet of ze ergens toe dienen.
+'''Dark data''' (letterlijk “donkere data”, soms omschreven als slapende data) zijn de data die een organisatie tijdens haar activiteiten verzamelt, verwerkt en opslaat zonder ze daarna te benutten, en waarvan ze inhoud noch waarde kent. Ze nemen ruimte in, verbruiken middelen en brengen risico’s mee, zonder dat iemand weet of ze ergens toe dienen.
 
 == Definitie ==
 
-Het adviesbureau Gartner definieert ze als de informatiebestanden die een organisatie tijdens haar dagelijkse activiteiten verzamelt, verwerkt en opslaat, maar die ze meestal niet voor andere doeleinden gebruikt, zoals analyse of te gelde maken<ref>[https://web.archive.org/web/20260210093121/https://www.gartner.com/en/information-technology/glossary/dark-data Gartner, « Dark Data », glossaire (gearchiveerde kopie)]</ref>.
+Het adviesbureau Gartner definieert ze als de informatie-assets die een organisatie tijdens haar dagelijkse activiteiten verzamelt, verwerkt en opslaat, maar die ze meestal niet voor andere doeleinden gebruikt, zoals analyse of commerciële benutting<ref>[https://web.archive.org/web/20260210093121/https://www.gartner.com/en/information-technology/glossary/dark-data Gartner, “Dark Data”, glossaire (gearchiveerde kopie)]</ref>.
 
-Wat dark data kenmerkt, is niet hun slechte kwaliteit of hun nutteloosheid, maar het '''gebrek aan kennis'''. Niemand weet wat ze bevatten, van wie ze zijn of of ze nog dienen. De definitie blijft omstreden en de afbakening verschilt per auteur.
+Wat dark data kenmerkt, is niet hun slechte kwaliteit of hun nutteloosheid, maar het '''gebrek aan kennis'''. Niemand weet wat ze bevatten, van wie ze zijn of of ze nog worden gebruikt. De definitie blijft omstreden en de afbakening verschilt per auteur.
 
 == Niet te verwarren met ==
 
-Drie verwante begrippen worden vaak door elkaar gehaald. Ze vragen om verschillende antwoorden.
+Drie verwante begrippen worden vaak door elkaar gehaald. Ze vragen elk om een andere aanpak.
 
 {| class="wikitable"
-! Begrip !! Wat men van de data weet !! Probleem !! Antwoord
+! Begrip !! Wat men van de data weet !! Probleem !! Aanpak
 |-
-| '''Dark data''' || Niets, of bijna niets: inhoud, waarde en eigenaar onbekend || De data zijn niet gekwalificeerd || '''Onderzoeken en kwalificeren''', daarna beslissen
+| '''Dark data''' || Niets, of bijna niets: inhoud, waarde en eigenaar onbekend || De data zijn niet beoordeeld || '''Onderzoeken en beoordelen''', daarna beslissen
 |-
 | '''[[ROT-data]]''' (''redundant, obsolete, trivial'') || Ze zijn onderzocht en als redundant, verouderd of waardeloos beoordeeld || De data zijn bekend en nutteloos || '''Verwijderen''' volgens de bewaarregels
 |-
-| '''Data van slechte kwaliteit''' || Ze zijn bekend en worden gebruikt, maar zijn onjuist, onvolledig of inconsistent || De data dienen, maar slecht || '''Corrigeren''' en betrouwbaar maken bij de bron
+| '''Data van slechte kwaliteit''' || Ze zijn bekend en worden gebruikt, maar zijn onjuist, onvolledig of inconsistent || De data worden gebruikt, maar zijn gebrekkig || '''Corrigeren''' en betrouwbaar maken bij de bron
 |}
 
 Dark data zijn dus geen ROT-data: ROT-data zijn al als nutteloos aangemerkt, terwijl de waarde van dark data onbekend blijft. Het zijn ook geen data van slechte kwaliteit: die worden gebruikt, en hun gebrek blijkt uit de resultaten die ze opleveren.
 
-Eenmaal gekwalificeerd, vallen dark data uiteen in deze categorieën. Er zitten ROT-data tussen om te verwijderen, data van slechte kwaliteit om te corrigeren, maar ook nuttige, zelfs kritieke of gevoelige data waarvan de organisatie niet wist dat ze die bezat. Daarom mag je ze niet in één keer verwijderen zonder ze te onderzoeken.
+Eenmaal beoordeeld, vallen dark data uiteen in deze categorieën. Er zitten ROT-data tussen die weg kunnen en data van slechte kwaliteit die gecorrigeerd moeten worden, maar ook nuttige, zelfs kritieke of gevoelige data waarvan de organisatie niet wist dat ze die bezat. Daarom kun je ze niet in één keer verwijderen zonder ze eerst te onderzoeken.
 
 == Ordes van grootte ==
 
-De meest geciteerde schatting komt van softwareleverancier Veritas. Zijn “Databerg”-onderzoek uit 2016, bij meer dan 2 500 IT-verantwoordelijken in 22 landen, concludeerde dat gemiddeld 52 % van de door organisaties opgeslagen data dark data waren en 33 % ROT. Slechts 15 % werd als kritiek voor de bedrijfsvoering beschouwd<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, « Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT) », 15 maart 2016 (gearchiveerde kopie)]</ref>.
+De meest geciteerde schatting komt van softwareleverancier Veritas. Het “Databerg”-onderzoek uit 2016, gehouden onder meer dan 2.500 IT-verantwoordelijken in 22 landen, concludeerde dat gemiddeld 52% van de door organisaties opgeslagen data dark data waren en 33% ROT. Slechts 15% werd als kritiek voor de bedrijfsvoering beschouwd<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, “Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT)”, 15 maart 2016 (gearchiveerde kopie)]</ref>.
 
-Deze cijfers berusten op de verklaringen van de ondervraagden, niet op een meting van de data. Ze komen van een leverancier die oplossingen voor databeheer verkoopt. Ze geven een orde van grootte: in de meeste organisaties is het merendeel van de opgeslagen data niet gekwalificeerd. Het onderzoek onderscheidt de twee categorieën duidelijk: dark data, met onbekende waarde, en ROT, aangemerkt als nutteloos.
+Deze cijfers berusten op de opgaven van de respondenten, niet op een meting van de data. Ze komen van een leverancier die oplossingen voor databeheer verkoopt. Ze geven een orde van grootte: in de meeste organisaties is het merendeel van de opgeslagen data niet beoordeeld. Het onderzoek onderscheidt de twee categorieën duidelijk: dark data, met onbekende waarde, en ROT, aangemerkt als nutteloos.
 
 == Waar dark data vandaan komen ==
 
@@ -37,7 +37,7 @@ Deze cijfers berusten op de verklaringen van de ondervraagden, niet op een metin
 * '''Kopieën vermenigvuldigen zich''': bijlagen, opeenvolgende versies, synchronisaties, back-ups en testomgevingen dupliceren dezelfde bestanden.
 * '''Machines produceren continu''': technische logs, sensoren, verbonden apparaten (IoT) en monitoringtools genereren volumes die niemand leest.
 * '''Projecten stoppen, hun data niet''': een verlaten applicatie laat databases, bestanden en back-ups achter.
-* '''Niemand is verantwoordelijk''': zonder aangewezen eigenaar wordt geen enkel gegeven ooit verwijderd.
+* '''Niemand is verantwoordelijk''': zonder aangewezen eigenaar worden data nooit verwijderd.
 
 Kunstmatige intelligentie versterkt het fenomeen. Ze moedigt massale verzameling aan in de hoop op toekomstig gebruik, en produceert zelf grote volumes: logs van agents, gegenereerde inhoud, tussentijdse datasets.
 
@@ -45,11 +45,11 @@ Kunstmatige intelligentie versterkt het fenomeen. Ze moedigt massale verzameling
 
 === Waarom dark data tellen voor soberheid ===
 
-[[Digitale soberheid]] bestaat erin de middelen af te stemmen op de werkelijke behoefte. Dat veronderstelt dat je die behoefte kent. Dark data zijn de blinde vlek: je kunt een middel waarvan je het gebruik niet kent niet verminderen, verantwoorden of afwegen.
+[[Digitale soberheid]] houdt in dat je de middelen afstemt op de werkelijke behoefte. Dat veronderstelt dat je die behoefte kent. Dark data zijn de blinde vlek: je kunt een middel waarvan je het gebruik niet kent niet verminderen, verantwoorden of afwegen.
 
-Ze vormen vaak het grootste potentieel. ROT-data zijn eenmaal opgespoord makkelijk te verwijderen; data van slechte kwaliteit vallen op door hun fouten. Dark data vallen niet op: ze groeien geruisloos, jaar na jaar, en drijven alle dimensioneringen omhoog.
+Ze vormen vaak de grootste besparingsbron. ROT-data zijn eenmaal opgespoord makkelijk te verwijderen; data van slechte kwaliteit vallen op door hun fouten. Dark data vallen niet op: ze groeien geruisloos, jaar na jaar, en drijven overal de benodigde capaciteit op.
 
-Ze zijn ook een graadmeter. Een organisatie die dark data opstapelt, heeft geen bewaarregel, geen aangewezen eigenaars en geen opvolging van de volumes. Dark data aanpakken betekent de datagovernance invoeren zonder welke geen enkele aanpak van soberheid op lange termijn standhoudt.
+Ze zijn ook een indicator. Een organisatie die dark data opstapelt, heeft geen bewaarregel, geen aangewezen eigenaars en geen monitoring van de volumes. Dark data aanpakken betekent datagovernance invoeren, en zonder datagovernance houdt geen enkele soberheidsaanpak op lange termijn stand.
 
 === Aanzienlijke indirecte kosten ===
 
@@ -61,7 +61,7 @@ De kosten van een opgeslagen terabyte lijken laag. Maar opgeslagen data brengen 
 * '''Beveiliging''': versleuteling, virusscans, monitoring en beveiligingslicenties die per volume worden gefactureerd, gelden ook voor nutteloze data.
 * '''Naleving''': audits, antwoorden op verzoeken van betrokkenen, en het risico op sancties voor persoonsgegevens die zonder doel worden bewaard.
 * '''Migraties''': bij elke wissel van tool of leverancier moet men dark data overzetten, controleren en converteren, omdat men niet weet of ze weg mogen.
-* '''Menselijke tijd''': informatie zoeken in volle mappen, kiezen tussen duplicaten, aarzelen om te verwijderen.
+* '''Tijd van medewerkers''': informatie zoeken in overvolle mappen, kiezen tussen duplicaten, aarzelen om te verwijderen.
 * '''Cloudfacturatie''': opslag, uitgaande overdrachten en back-updiensten worden per volume betaald, maand na maand.
 * '''Vervanging van eindapparatuur''': volle computers en telefoons lijken traag en worden eerder vervangen.
 
@@ -69,36 +69,36 @@ Deze indirecte kosten zijn ook milieukosten: elk aangekocht apparaat, elke extra
 
 === Milieuvoetafdruk ===
 
-Opgeslagen data zijn niet immaterieel. Ze nemen schijven in beslag in datacenters of op eindapparatuur, die moeten worden gefabriceerd, gevoed, gekoeld en vervangen. Ze worden doorgaans meerdere keren gekopieerd: replicatie voor beschikbaarheid, back-ups, archieven. Elk nutteloos gegeven vermenigvuldigt deze kosten.
+Opgeslagen data zijn niet immaterieel. Ze nemen schijven in beslag in datacenters of op eindapparatuur, die moeten worden geproduceerd, van stroom voorzien, gekoeld en vervangen. Ze worden doorgaans meerdere keren gekopieerd: replicatie voor beschikbaarheid, back-ups, archieven. Elk nutteloos gegeven vermenigvuldigt deze kosten.
 
 De impact van één los bestand blijft zeer klein, en spectaculaire schattingen over de “vervuiling” van een e-mail verdienen wantrouwen. Het probleem zit in de opeenstapeling: volumes die elk jaar groeien, leiden tot de aankoop van nieuwe opslagcapaciteit. Omdat de [[Fabricage|fabricage]] het grootste deel van de digitale voetafdruk vertegenwoordigt, is '''geen nieuwe apparatuur hoeven te kopen''' de belangrijkste winst van datareductie.
 
 === Persoonsgegevens en naleving ===
 
-De AVG (RGPD) verplicht om alleen de noodzakelijke data te verzamelen (minimalisatie) en ze slechts voor een beperkte en vastgelegde termijn te bewaren<ref>[https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 CNIL, RGPD, chapitre II, article 5 : principes relatifs au traitement des données à caractère personnel]</ref>. Persoonsgegevens die op een server zijn vergeten, worden per definitie bewaard zonder doel of termijn: ze brengen de organisatie in overtreding. De organisatie kan ook geen verzoek om inzage of wissing beantwoorden voor data waarvan ze het bestaan niet kent.
+De AVG verplicht om alleen de noodzakelijke data te verzamelen (minimalisatie) en ze slechts voor een beperkte en vastgelegde termijn te bewaren<ref>[https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 CNIL, RGPD, chapitre II, article 5 : principes relatifs au traitement des données à caractère personnel]</ref>. Persoonsgegevens die op een server zijn vergeten, worden per definitie bewaard zonder doel of termijn: ze brengen de organisatie in overtreding. De organisatie kan ook geen verzoek om inzage of wissing beantwoorden voor data waarvan ze het bestaan niet kent.
 
 === Beveiliging ===
 
-Je beschermt niet wat je niet kent. Dark data vergroten het aanvalsoppervlak: onversleutelde bestanden, toegangsrechten die nooit zijn herzien, kopieën op vergeten locaties. Bij een lek verergeren ze de gevolgen, vooral wanneer ze gevoelige gegevens bevatten. Hun inventarisatie hoort bij het werk van de CISO en van de [[Cyberbeveiliging|cyberbeveiliging]].
+Je beschermt niet wat je niet kent. Dark data vergroten het aanvalsoppervlak: onversleutelde bestanden, toegangsrechten die nooit zijn herzien, kopieën op vergeten locaties. Bij een lek verergeren ze de gevolgen, vooral wanneer ze gevoelige gegevens bevatten. Ze inventariseren hoort bij het werk van de CISO en bij [[Cyberbeveiliging|cyberbeveiliging]].
 
 === Kwaliteit en kunstmatige intelligentie ===
 
-Niet-gekwalificeerde data verslechteren de beslissingen en de modellen die ermee worden gevoed: dat is het principe van ''garbage in, garbage out''. Een AI-model trainen op data waarvan je de herkomst en de inhoud niet kent, stelt bloot aan vooroordelen, fouten en schendingen van de rechten van personen. De selectie van trainingsdata begint bij de kennis van wat je bezit.
+Niet-beoordeelde data verslechteren de beslissingen en de modellen die ermee worden gevoed: dat is het principe van ''garbage in, garbage out''. Een AI-model trainen op data waarvan je de herkomst en de inhoud niet kent, brengt het risico mee van vooroordelen, fouten en schendingen van de rechten van personen. De selectie van trainingsdata begint met weten wat je in huis hebt.
 
 === Kosten en organisatie ===
 
-Nutteloze data opslaan, back-uppen en beveiligen kost direct geld, en de facturatie per gebruik van de cloud maakt dat zichtbaarder. Dark data bemoeilijken ook migraties, omkeerbaarheid en de uitfasering van applicaties aan het [[Einde levensduur|einde van hun levensduur]]: men aarzelt om te verwijderen wat men niet begrijpt. Ze vormen een vorm van technische schuld.
+Nutteloze data opslaan, back-uppen en beveiligen kost direct geld, en de betaling per gebruik in de cloud maakt dat zichtbaarder. Dark data bemoeilijken ook migraties, het overstappen naar een andere leverancier (omkeerbaarheid) en de uitfasering van applicaties aan het [[Einde levensduur|einde van hun levensduur]]: men aarzelt om te verwijderen wat men niet begrijpt. Ze zijn een vorm van technische schuld.
 
 == Handelen vanuit duurzame IT ==
 
-* '''Kwalificeren vóór handelen''': binnen de onbekende data onderscheiden wat ROT is, wat gecorrigeerd moet worden en wat nuttig of gevoelig is.
+* '''Beoordelen vóór handelen''': binnen de onbekende data onderscheiden wat ROT is, wat gecorrigeerd moet worden en wat nuttig of gevoelig is.
 * '''In kaart brengen''': de opslaglocaties inventariseren, met hun volumes, hun eigenaars en de datum van de laatste toegang tot de bestanden.
 * '''Verantwoordelijken aanwijzen''': elke dataset heeft een eigenaar die over bewaren of verwijderen beslist.
 * '''Bewaartermijnen vastleggen''' voor elk type data, en de toepassing ervan automatiseren. Voor persoonsgegevens is deze stap een verplichting.
 * '''ROT verwijderen''': duplicaten, tussenversies, eenmalige exports, verlaten testomgevingen.
 * '''Archiveren op een geschikt medium''': data die bewaard moeten blijven maar zelden worden geraadpleegd, horen niet op snelle, gerepliceerde opslag.
 * '''De verzameling beperken''' tot wat nodig is, vooral voor technische logs en sensordata.
-* '''Het lot van de data vastleggen''' vanaf het ontwerp van een project en bij de beëindiging ervan.
+* '''Bepalen wat er met de data gebeurt''', vanaf het ontwerp van een project en bij de beëindiging ervan.
 * '''Teams bewust maken''', bijvoorbeeld tijdens de [[Digital Cleanup Day]] die elk jaar in maart plaatsvindt.
 
 Meet eerst voordat je een milieuwinst aankondigt: verwijderde volumes, vrijgekomen opslagcapaciteit, vermeden hardwareaankopen. Bestanden verwijderen op opslag die al is gekocht, verkleint de voetafdruk alleen als het de aankoop van nieuwe apparatuur uitstelt of voorkomt.

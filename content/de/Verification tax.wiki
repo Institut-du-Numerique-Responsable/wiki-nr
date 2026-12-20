@@ -2,41 +2,41 @@ Die '''Verification tax''' (etwa „Prüfsteuer“ oder Prüfaufwand) bezeichnet
 
 == Ursprung ==
 
-Der Ausdruck verbreitete sich 2026 in der Fachpresse. Der Anbieter von Unternehmenssoftware Sage verwendete ihn, um ein Ergebnis seiner Umfragen zu beschreiben: Ein Teil der befragten Fachleute gibt an, dass die Prüfung mehr als die Hälfte der durch KI gewonnenen Zeit aufzehrt<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, „Time saved by AI partially canceled out by time spent checking AI“]</ref>. Der Begriff trifft besonders auf Berufe zu, in denen ein Fehler Haftung nach sich zieht: Recht, Rechnungswesen, Gesundheit, Ingenieurwesen.
+Der Ausdruck verbreitete sich 2026 in der Fachpresse. Der Unternehmenssoftware-Anbieter Sage verwendete ihn, um ein Ergebnis seiner Umfragen zu beschreiben: Ein Teil der befragten Fachleute gibt an, dass die Prüfung mehr als die Hälfte der durch KI gewonnenen Zeit aufzehrt<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, „Time saved by AI partially canceled out by time spent checking AI“]</ref>. Der Begriff trifft besonders auf Berufe zu, in denen ein Fehler Haftung nach sich zieht: Recht, Rechnungswesen, Gesundheitswesen, Ingenieurwesen.
 
-Verwandte Begriffe kursieren ebenfalls, etwa ''AI rework tax'' oder ''oversight tax''. Sie beschreiben dasselbe Phänomen. Die veröffentlichten Zahlen stammen vor allem von Softwareanbietern und Beratungsfirmen, und keine Messmethode gilt als Referenz.
+Verwandte Begriffe kursieren ebenfalls, etwa ''AI rework tax'' oder ''oversight tax''. Sie beschreiben dasselbe Phänomen. Die veröffentlichten Zahlen stammen vor allem von Softwareanbietern und Beratungsfirmen, und eine anerkannte Messmethode gibt es nicht.
 
-== Die tatsächliche Gewinnrechnung ==
+== Den tatsächlichen Zeitgewinn berechnen ==
 
-Den Gewinn eines KI-Werkzeugs misst man nicht an der Generierungszeit, sondern an der vollständigen Bilanz:
+Den Zeitgewinn eines KI-Werkzeugs misst man nicht an der Generierungszeit, sondern an der vollständigen Bilanz:
 
-: '''tatsächlicher Gewinn''' = Zeit für die Aufgabe ohne KI − (Zeit für die Formulierung + Generierungszeit + Prüfzeit + Korrekturzeit)
+: '''tatsächlicher Zeitgewinn''' = Zeit für die Aufgabe ohne KI − (Zeit für die Formulierung + Generierungszeit + Prüfzeit + Korrekturzeit)
 
-KI lohnt sich, wenn Prüfen deutlich weniger kostet als selbst Erstellen. Das gilt für einen kurzen Text in einem Fachgebiet, das man beherrscht, oder für Code, den automatische Tests abdecken. Sie lohnt sich weniger, wenn die Prüfung die Arbeit wiederholt: ein juristisches Zitat prüfen, eine Zahl nachrechnen, einen langen Bericht in einem wenig vertrauten Gebiet lesen.
+KI lohnt sich, wenn Prüfen deutlich weniger kostet als selbst Erstellen. Das gilt für einen kurzen Text in einem Fachgebiet, das man beherrscht, oder für Code, den automatische Tests abdecken. Sie lohnt sich weniger, wenn man zum Prüfen die Arbeit noch einmal machen muss: ein juristisches Zitat prüfen, eine Zahl nachrechnen, einen langen Bericht in einem wenig vertrauten Gebiet lesen.
 
-Die Steuer hängt also weniger vom Werkzeug ab als von der Aufgabe und der Person. Eine Expertin erkennt Fehler schnell; eine Anfängerin, die am meisten vom Werkzeug erwartet, sieht sie nur schwer.
+Der Prüfaufwand hängt also weniger vom Werkzeug ab als von der Aufgabe und der Person. Wer sich im Fach auskennt, erkennt Fehler schnell; wer neu im Fach ist und sich am meisten vom Werkzeug erhofft, erkennt sie nur schwer.
 
 == Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
 
 === Den tatsächlichen Nutzen messen ===
 
-Die Verification tax zwingt dazu, KI nach ihrem Nettowert zu beurteilen, nicht nach ihrer scheinbaren Geschwindigkeit. Das ist der Sinn des Ansatzes [[3U|nützlich, nutzbar, genutzt]]: Ein Werkzeug, das bei der Generierung Zeit spart, bei der Prüfung aber Zeit kostet, ist nicht nützlich. Die Kennzahlen für den KI-Einsatz sollten die Kontrollzeit einbeziehen, nicht nur die Zahl der Nutzenden oder Anfragen.
+Die Verification tax zwingt dazu, KI nach ihrem Nettowert zu beurteilen, nicht nach ihrer scheinbaren Geschwindigkeit. Das ist der Sinn der [[3U|3U-Regel (nützlich, nutzbar, benutzt)]]: Ein Werkzeug, das bei der Generierung Zeit spart, bei der Prüfung aber Zeit kostet, ist nicht nützlich. Die Kennzahlen für den KI-Einsatz sollten die Kontrollzeit einbeziehen, nicht nur die Zahl der Nutzenden oder Anfragen.
 
 === Ökologischer Fußabdruck ===
 
-Hebt die Prüfung den Gewinn auf, hat die Inferenz Energie und Hardware ohne Gegenleistung verbraucht. Die Versuchung, die KI immer wieder neu anzustoßen, bis eine annehmbare Antwort kommt, verschlechtert die Bilanz. KI bei Aufgaben mit hoher Steuer einzusetzen, fügt Verbrauch hinzu, ohne menschliche Arbeit zu verringern: das Gegenteil der [[Digitale Suffizienz|digitalen Suffizienz]].
+Hebt die Prüfung den Zeitgewinn auf, hat die Inferenz Energie und Hardware ohne Gegenleistung verbraucht. Die Versuchung, die KI immer wieder neu anzustoßen, bis eine annehmbare Antwort kommt, verschlechtert die Bilanz. KI bei Aufgaben mit hohem Prüfaufwand einzusetzen, fügt Verbrauch hinzu, ohne menschliche Arbeit zu verringern: das Gegenteil der [[Digitale Suffizienz|digitalen Suffizienz]].
 
-=== Die Steuer umgehen: ein Risiko ===
+=== Den Prüfaufwand umgehen: ein Risiko ===
 
-Prüfen ist mühsam, und die Versuchung ist groß, es zu lassen. Wer nicht prüft, überträgt die Steuer auf die Empfänger: Das ist die [[Slop grenade]]. Wer sich ungeprüft auf die KI verlässt, verfällt dem [[Cognitive surrender]]. Die Steuer verschwindet nicht; sie verlagert sich auf andere Personen oder wird später in Form von Fehlern bezahlt.
+Prüfen ist mühsam, und die Versuchung ist groß, es zu lassen. Wer nicht prüft, überträgt den Prüfaufwand auf die Empfänger: Das ist die [[Slop grenade]]. Wer sich ungeprüft auf die KI verlässt, verfällt dem [[Cognitive surrender]]. Der Aufwand verschwindet nicht; er verlagert sich auf andere Personen oder wird später in Form von Fehlern bezahlt.
 
-=== Qualität des Arbeitslebens ===
+=== Lebensqualität am Arbeitsplatz ===
 
-Generierte Inhalte zu lesen, ist anspruchsvolle und wenig anerkannte Arbeit. Der Wechsel von der Produktion zur ständigen Prüfung verändert die Berufe und kann die Arbeit verarmen lassen. Diese Effekte betreffen die Qualität des Arbeitslebens und müssen geprüft werden, bevor ein Werkzeug flächendeckend eingeführt wird.
+Generierte Inhalte zu lesen, ist anspruchsvolle und wenig anerkannte Arbeit. Der Wechsel von der Produktion zur ständigen Prüfung verändert die Berufe und kann die Arbeit inhaltlich verarmen lassen. Diese Effekte betreffen die Lebensqualität am Arbeitsplatz und müssen geprüft werden, bevor ein Werkzeug flächendeckend eingeführt wird.
 
 === Kompetenzen ===
 
-Um zu prüfen, muss man es selbst können. Übernimmt die KI das Lernen der Anfänger, verliert die Organisation nach und nach die Menschen, die ihre Ergebnisse kontrollieren können. Die Steuer steigt dann mit der Zeit, zusammen mit der [[Intellectual debt|intellektuellen Schuld]].
+Um zu prüfen, muss man es selbst können. Übernimmt die KI die Aufgaben, an denen Berufseinsteiger lernen, verliert die Organisation nach und nach die Menschen, die ihre Ergebnisse kontrollieren können. Der Prüfaufwand steigt dann mit der Zeit, zusammen mit den [[Intellectual debt|intellektuellen Schulden]].
 
 == Beispiel ==
 
@@ -48,15 +48,15 @@ Eine Kanzlei testet ein KI-Werkzeug für juristische Zusammenfassungen. Das Verf
 
 * An einigen typischen Aufgaben die Gesamtzeit mit und ohne KI messen, einschließlich der Prüfung.
 * KI den Aufgaben vorbehalten, bei denen die Kontrolle schnell und zuverlässig ist: automatische Tests, beherrschtes Fachgebiet, leicht überprüfbare Quellen.
-* Antworten mit Quellenangaben verlangen, um die Quellen zu prüfen, statt die Überlegung zu wiederholen.
-* Die Prüfzeit in der Arbeitsorganisation anerkennen, statt sie als null anzunehmen.
+* Antworten mit Quellenangaben verlangen, um die Quellen zu prüfen, statt die gesamte Herleitung zu wiederholen.
+* Die Prüfzeit in der Arbeitsorganisation anerkennen, statt sie stillschweigend mit null anzusetzen.
 * Der KI keine Aufgaben übertragen, die man selbst nicht prüfen könnte.
-* Regelmäßig neu bewerten: Die Steuer verändert sich mit den Modellen, den Aufgaben und den Kompetenzen der Teams.
+* Regelmäßig neu bewerten: Der Prüfaufwand verändert sich mit den Modellen, den Aufgaben und den Kompetenzen der Teams.
 * [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.
 
 == Siehe auch ==
 
-* [[Slop grenade]] · [[Cognitive surrender]] · [[Intellectual debt]] · [[Rebound-Effekt]] · [[3U|Nützlich, nutzbar, genutzt (3U)]] · [[Generative KI]] · [[RGESN]] · [[GR491]]
+* [[Slop grenade]] · [[Cognitive surrender]] · [[Intellectual debt]] · [[Rebound-Effekt]] · [[3U|3U-Regel]] · [[Generative KI]] · [[RGESN]] · [[GR491]]
 
 === Einzelnachweise ===
 <references />

@@ -4,11 +4,11 @@ El '''cognitive surrender''' (que puede traducirse como '''rendición cognitiva'
 
 Steven Shaw y Gideon Nave, investigadores de la Wharton School de la Universidad de Pensilvania, formularon la noción en 2026. Prolongan la distinción clásica entre el « sistema 1 », intuitivo, y el « sistema 2 », deliberativo, añadiendo un « sistema 3 »: la cognición artificial, externa y automatizada, en la que se delega una parte del razonamiento<ref>[https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/ Wharton Executive Education, « Thinking Fast, Slow, Artificially: AI and Your Brain », mayo de 2026]</ref>.
 
-Sus experimentos abarcaron a 1372 participantes y cerca de 9600 problemas de razonamiento. Cuando la IA consultada daba la respuesta correcta, la precisión de los participantes aumentaba 25 puntos con respecto al grupo sin IA. Cuando se equivocaba, caía 15 puntos por debajo de ese nivel de referencia. Una fuerte confianza en la IA y un escaso gusto por el esfuerzo de reflexión aumentaban la tendencia a confiar en ella<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, « High trust in AI leaves individuals vulnerable to "cognitive surrender," study finds », abril de 2026]</ref>.
+Sus experimentos incluyeron a 1372 participantes y cerca de 9600 problemas de razonamiento. Cuando la IA consultada daba la respuesta correcta, la precisión de los participantes aumentaba 25 puntos con respecto al grupo sin IA. Cuando se equivocaba, caía 15 puntos por debajo de ese nivel de referencia. Una fuerte confianza en la IA y una escasa disposición al esfuerzo de reflexión aumentaban la tendencia a delegar en ella<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, « High trust in AI leaves individuals vulnerable to "cognitive surrender," study finds », abril de 2026]</ref>.
 
 == Delegación o rendición ==
 
-Los autores distinguen el cognitive surrender de la '''delegación cognitiva''' (''cognitive offloading''). Usar una calculadora o una agenda es delegar una tarea sin perder el control del resultado. En la rendición, el juicio de la máquina sustituye al de la persona: las señales que de ordinario incitarían a verificar, como la sensación de que algo no encaja, se borran.
+Los autores distinguen el cognitive surrender de la '''delegación cognitiva''' (''cognitive offloading''). Usar una calculadora o una agenda es delegar una tarea sin perder el control del resultado. En la rendición, el juicio de la máquina sustituye al de la persona: las señales que de ordinario incitarían a verificar, como la sensación de que algo no encaja, se desvanecen.
 
 La rendición no siempre es perjudicial. Cuando la IA es fiable en la tarea, confiar en ella mejora la rapidez y el acierto de las respuestas. El problema está en la '''calibración''': saber cuándo confiar en la herramienta y cuándo contradecirla.
 
@@ -18,21 +18,21 @@ La noción enlaza con el '''sesgo de automatización''', estudiado desde hace ti
 
 === Calidad de las decisiones y responsabilidad ===
 
-Una organización cuyos miembros validan las respuestas de la IA sin examinarlas hereda sus alucinaciones y sus sesgos, con el aplomo añadido. Los errores suben a las decisiones, los documentos y los intercambios: la rendición cognitiva individual alimenta las [[Slop grenade|slop grenades]] colectivas.
+Una organización cuyos miembros validan las respuestas de la IA sin examinarlas hereda sus alucinaciones y sus sesgos, además con total aplomo. Los errores se trasladan a las decisiones, los documentos y los intercambios: la rendición cognitiva individual alimenta las [[Slop grenade|slop grenades]] colectivas.
 
 El [[AI Act]] se toma este riesgo en serio. Para los sistemas de IA de alto riesgo, exige que las personas encargadas de la supervisión humana sean conscientes de la tendencia a confiar en exceso en los resultados producidos, que denomina « sesgo de automatización » (artículo 14). Una supervisión humana que se limita a validar no supervisa nada.
 
 === Competencias y autonomía ===
 
-Delegar sistemáticamente el razonamiento hace perder la práctica y, con ella, la capacidad de detectar un error de la herramienta. El riesgo afecta en particular al aprendizaje: una persona que nunca adquirió una competencia no puede verificar lo que la IA produce en su lugar. La fragilidad digital cambia entonces de forma: se sabe usar la herramienta, pero ya no prescindir de ella.
+Delegar sistemáticamente el razonamiento hace perder la práctica y, con ella, la capacidad de detectar un error de la herramienta. El riesgo afecta en particular al aprendizaje: una persona que nunca adquirió una competencia no puede verificar lo que la IA produce en su lugar. La vulnerabilidad digital cambia entonces de forma: se sabe usar la herramienta, pero ya no se sabe prescindir de ella.
 
 === Inclusión ===
 
-El estudio muestra que la tendencia a confiar en la IA varía según las personas. Sin formación, la IA puede ahondar las diferencias entre quienes saben cuestionarla y quienes la siguen. La cuestión prolonga la de la brecha digital: ya no basta con tener acceso a las herramientas, hay que conservar la capacidad de juzgarlas.
+El estudio muestra que la tendencia a delegar en la IA varía según las personas. Sin formación, la IA puede ahondar las diferencias entre quienes saben cuestionarla y quienes la siguen. La cuestión prolonga la de la brecha digital: ya no basta con tener acceso a las herramientas, hay que conservar la capacidad de juzgarlas.
 
 === Resiliencia y dependencia ===
 
-Un equipo que ya no sabe razonar sin IA pasa a depender de la disponibilidad del servicio, de su proveedor y de sus condiciones de precio. La rendición cognitiva debilita la resiliencia digital y la autonomía estratégica de la organización.
+Un equipo que ya no sabe razonar sin IA pasa a depender de la disponibilidad del servicio, de su proveedor y de sus condiciones tarifarias. La rendición cognitiva debilita la resiliencia digital y la autonomía estratégica de la organización.
 
 === Huella ambiental ===
 

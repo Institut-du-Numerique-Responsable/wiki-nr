@@ -1,4 +1,4 @@
-'''ROT-data''' zijn de '''R'''edundante, '''O'''bsolete of '''T'''riviale data van een organisatie. Hun inhoud is bekend, maar ze hebben geen nut meer: ze nemen opslag, back-ups en energie in beslag zonder enig gebruik te dienen.
+'''ROT-data''' zijn de '''R'''edundante, '''O'''bsolete of '''T'''riviale data van een organisatie. Hun inhoud is bekend, maar ze hebben geen nut meer: ze nemen opslag, back-ups en energie in beslag zonder ergens voor te worden gebruikt.
 
 == Definitie ==
 
@@ -7,20 +7,20 @@
 ; Obsoleet
 : verouderde data, vervangen door een recentere versie of waarvan de bewaartermijn is verstreken.
 ; Triviaal
-: data zonder waarde voor de bedrijfsvoering: tijdelijke bestanden, verlaten concepten, persoonlijke inhoud.
+: data zonder waarde voor de bedrijfsvoering: tijdelijke bestanden, achtergelaten concepten, persoonlijke inhoud.
 
 == Niet te verwarren met ==
 
-ROT-data verschillen van [[Dark Data|dark data]]. ROT-data zijn gekwalificeerd: de organisatie weet dat ze nutteloos zijn en kan ze verwijderen. Dark data zijn niet gekwalificeerd: niemand weet wat ze bevatten of of ze nog dienen, en je moet ze eerst onderzoeken voordat je beslist.
+ROT-data verschillen van [[Dark Data|dark data]]. ROT-data zijn beoordeeld: de organisatie weet dat ze nutteloos zijn en kan ze verwijderen. Dark data zijn niet beoordeeld: niemand weet wat ze bevatten of of ze nog worden gebruikt, en je moet ze eerst onderzoeken voordat je beslist.
 
 == ROT-data verminderen ==
 
 * houd een datacatalogus bij, met een verantwoordelijke per domein;
-* leg een bewaartermijn vast zodra de data worden aangemaakt, in lijn met de AVG (RGPD) voor persoonsgegevens;
-* voer verwijdercampagnes uit die de dataverantwoordelijke goedkeurt;
+* leg een bewaartermijn vast zodra de data worden aangemaakt, in lijn met de AVG voor persoonsgegevens;
+* voer verwijdercampagnes uit met goedkeuring van de verantwoordelijke voor de data;
 * automatiseer het verlopen, archiveren en opschonen.
 
-De gids van de werkgroep Architecture Informatique Responsable (verantwoorde IT-architectuur) van het INR beschrijft deze stappen in detail in zijn fiche over de levenscyclus van data.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, fiche C2 « Maîtriser le cycle de vie des données », geraadpleegd op 19 december 2026].</ref>
+De gids van de werkgroep Architecture Informatique Responsable (verantwoorde IT-architectuur) van het Instituut voor Duurzame IT (INR) beschrijft deze stappen in detail in de fiche over de levenscyclus van data.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, fiche C2 “Maîtriser le cycle de vie des données”, geraadpleegd op 19 december 2026].</ref>
 
 == Zie ook ==
 

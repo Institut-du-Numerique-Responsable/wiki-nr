@@ -1,0 +1,76 @@
+'''Harness engineering''' (von englisch ''harness'', „Geschirr“, „Gurtzeug“) bezeichnet die Gestaltung der Softwareumgebung, die ein KI-Modell umgibt, damit ein Agent zuverlässig arbeitet: Anweisungen, Werkzeuge, Regeln, Tests und Kontrollen. Zusammengefasst lautet die Formel: '''Agent = Modell + Harness'''. Der Harness umfasst alles an einem Agenten, was nicht das Modell ist.
+
+== Ursprung ==
+
+Der Begriff setzte sich Anfang 2026 mit den Programmieragenten durch, die ein Code-Repository lesen, ändern und Befehle ausführen können. Er verlagert den Fokus: Die Qualität eines Agenten hängt ebenso von seiner Umgebung ab wie von dem Modell, das er nutzt. Der Entwickler Mitchell Hashimoto hat zu seiner Verbreitung beigetragen.
+
+Birgitta Böckeler von Thoughtworks hat auf der Website von Martin Fowler eine praktische Beschreibung vorgeschlagen<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, „Harness engineering for coding agent users“, martinfowler.com, 2. April 2026]</ref>. Sie unterscheidet zwei Arten von Kontrollen:
+
+* '''Leitlinien''' (''guides'') wirken vor der Aktion des Agenten, um ihn zu lenken: Anweisungsdateien, Code-Konventionen, Projektdokumentation;
+* '''Sensoren''' (''sensors'') wirken danach, damit er sich korrigieren kann: Compiler, Linter, automatisierte Tests, Code-Review.
+
+Jede Kontrolle kann '''rechnerisch''' (''computational'') sein, also deterministisch, schnell und von einem klassischen Programm ausgeführt, oder '''inferenziell''' (''inferential''), also einem KI-Modell übertragen, wie ein Code-Review durch eine KI.
+
+Sie unterscheidet außerdem den Harness, den der Anbieter in sein Werkzeug einbaut, und den, den ein Team für sein eigenes Projekt aufbaut. Die Definition wird noch diskutiert; die Forschungsarbeiten zum Thema sind neu und haben größtenteils noch kein Peer-Review durchlaufen.
+
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
+
+=== Ein Hebel für Suffizienz ===
+
+Der Harness bestimmt direkt die Zahl der Inferenzen, die ein Agent verbraucht. Ein schlecht geführter Agent arbeitet nach Versuch und Irrtum: Er liest unnötige Dateien, probiert mehrere Lösungen aus, scheitert an den Tests und beginnt von vorn. Jeder Versuch kostet Modellaufrufe. Präzise Leitlinien und schnelle Sensoren verringern diese Schleifen.
+
+Auch die Wahl zwischen rechnerischen und inferenziellen Kontrollen zählt. Ein Linter oder ein Unit-Test läuft in wenigen Millisekunden auf einem gewöhnlichen Prozessor; ein Review durch KI beansprucht bei jedem Durchlauf ein Modell. Der deterministischen Berechnung alles zu übertragen, was sie prüfen kann, und die Inferenz dem Urteil vorzubehalten, das nur sie fällen kann, gehört zur [[Digitale Suffizienz|digitalen Suffizienz]].
+
+Ein guter Harness erlaubt schließlich ein kleineres Modell. Liefert die Umgebung den Kontext und prüft das Ergebnis, genügt oft ein [[SLM|kleines Modell]], wo ein großes Modell ohne guten Rahmen scheitern würde.
+
+=== Inklusion und Barrierefreiheit ===
+
+Ein Programmieragent reproduziert die Praktiken, die man ihm vorgibt. Enthält der Harness keine Regel zur [[Digitale Barrierefreiheit|Barrierefreiheit]], erzeugt der Agent Oberflächen, die sie missachten, und das in hohem Tempo. Die Anforderungen des französischen RGAA oder der WCAG in die Leitlinien aufzunehmen und automatisierte Barrierefreiheitstests in die Sensoren, sorgt dafür, dass sie bei jeder Änderung eingehalten werden. Dieselbe Überlegung gilt für die Ökodesign-Kriterien des [[RGESN]].
+
+=== Qualität und Prüfung ===
+
+Der Harness verringert die [[Verification tax]]: Die automatischen Kontrollen übernehmen einen Teil der Prüfung, und der Mensch konzentriert sich auf das, was diese Kontrollen nicht erfassen. Er begrenzt [[Slop grenade|Slop grenades]], indem er verhindert, dass eine ungetestete Änderung bis zur prüfenden Person gelangt.
+
+Er löst nicht alles. Tests belegen, dass Code die vorgesehenen Prüfungen besteht, nicht, dass der Agent die Aufgabe verstanden hat. Von der KI generierte Tests können falsches Verhalten bestätigen. Die menschliche Kontrolle bleibt nötig.
+
+=== Eine neue Form von Schulden ===
+
+Anweisungsdateien, Regeln und Kontrollskripte sammeln sich mit jedem Vorfall an. Ohne Pflege wird der Harness selbst zu [[Prompt debt]]: redundante, widersprüchliche oder mit einem neuen Modell überflüssig gewordene Anweisungen. Ein Harness wird wie Code gepflegt: versioniert, geprüft, ausgedünnt.
+
+=== Sicherheit ===
+
+Der Harness legt auch fest, was der Agent tun darf: zugängliche Dateien, erlaubte Befehle, Netzwerkzugang, isolierte Umgebung. Diese Grenzen schützen vor Fehlern des Agenten und vor Prompt Injection. Sie verkleinern die Angriffsfläche und gehören zur KI-Governance.
+
+=== Reversibilität ===
+
+Ein Harness, der auf offenen Praktiken beruht (Tests, Konventionen, für alle lesbare Dokumentation), bleibt nützlich, wenn man Werkzeug oder Modell wechselt. Ein Harness, der um die Eigenheiten eines Anbieters herum gebaut ist, verstärkt dagegen den Vendor-Lock-in. In werkzeugunabhängige Kontrollen zu investieren, bewahrt die Reversibilität.
+
+== Beispiel ==
+
+''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
+
+Ein Team überträgt einem Agenten die Behebung kleiner Fehler in seiner Anwendung. Ohne Anweisungen durchsucht der Agent bei jeder Aufgabe das gesamte Repository, schlägt Änderungen vor, an denen die Tests scheitern, und beginnt bis zu fünfmal von vorn. Das Team fügt eine Anweisungsdatei (Architektur, Testbefehle, Konventionen), einen Linter und einen Barrierefreiheitstest hinzu, die nach jeder Änderung automatisch laufen. Die Aufgaben gelingen in der Regel beim ersten Versuch, mit deutlich weniger Modellaufrufen, und ein mittelgroßes Modell genügt, wo das Team zuvor das größte verfügbare nutzte.
+
+== Handeln im Sinne der verantwortungsvollen Digitalisierung ==
+
+* Das Projekt für den Agenten dokumentieren wie für neue Teammitglieder: Architektur, Konventionen, nützliche Befehle.
+* Rechnerische Kontrollen (Kompilierung, Tests, Linter) bevorzugen und KI-Kontrollen den Fällen vorbehalten, in denen sie echten Mehrwert bringen.
+* Dem Agenten schnelle und präzise Rückmeldungen geben, um Versuchsschleifen zu vermeiden.
+* Das sparsamste Modell wählen, das die Tests des Projekts besteht.
+* Die Rechte des Agenten auf das unbedingt Nötige beschränken.
+* Die Anweisungen regelmäßig überprüfen und entfernen, was nicht mehr gebraucht wird.
+* [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.
+
+== Siehe auch ==
+
+* [[Agentische KI]] · [[Prompt debt]] · [[Verification tax]] · [[Agent sprawl]] · [[Kontextuelles Prompting]] · [[Ökodesign]] · [[Digitale Suffizienz]] · [[RGESN]] · [[GR491]]
+
+=== Einzelnachweise ===
+<references />
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:Harness engineering]]
+[[en:Harness engineering]]
+[[es:Harness engineering]]
+[[nl:Harness engineering]]

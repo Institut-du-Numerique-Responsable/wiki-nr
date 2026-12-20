@@ -1,0 +1,121 @@
+'''Shadow AI''' (schaduw-AI) is het gebruik van tools op basis van kunstmatige intelligentie binnen een organisatie zonder goedkeuring of medeweten van de IT-afdeling.
+
+Het begrip bouwt voort op ''shadow IT'', met een wezenlijk verschil: shadow IT betreft tools die data opslaan of verwerken; Shadow AI voegt daar de overdracht van die data aan een derde aan toe, die ze kan gebruiken om zijn modellen te trainen, en de productie van inhoud of beslissingen die niemand heeft gecontroleerd.
+
+== Omvang ==
+
+Het fenomeen is massaal. Volgens een onderzoek van Microsoft en LinkedIn uit 2024 brengt 78% van de mensen die AI op het werk gebruiken hun eigen tools mee, een aandeel dat in kleine en middelgrote ondernemingen 80% bereikt<ref>[https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part Microsoft en LinkedIn, “2024 Work Trend Index Annual Report: AI at Work Is Here. Now Comes the Hard Part”, mei 2024]</ref>. Dit cijfer komt uit een zelfrapportage-enquête van een softwareleverancier en geeft een orde van grootte.
+
+In 2023 voerden ingenieurs van Samsung interne broncode in een AI-assistent voor consumenten in. Het bedrijf beperkte daarna het gebruik van zulke tools op zijn apparatuur<ref>[https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ TechCrunch, “Samsung bans use of generative AI tools like ChatGPT after April internal data leak”, 2 mei 2023]</ref>. Het voorval werd het schoolvoorbeeld van het risico op datalekken.
+
+== Vormen van Shadow AI ==
+
+* '''AI-assistenten voor consumenten''', gebruikt in een browser met een persoonlijk account, gratis of door de persoon zelf betaald.
+* '''Browserextensies''' en applicaties die geopende pagina’s, e-mails of documenten lezen.
+* '''Ingebouwde AI-functies''' in bestaande software, geactiveerd door een update zonder besluit van de organisatie: samenvattingen van vergaderingen, schrijfhulp, transcriptie.
+* '''Persoonlijke API-sleutels''' in scripts of interne tools.
+* '''Agents''' die teams bouwen om taken te automatiseren, met toegang tot de tools van de organisatie, zonder inventaris (zie [[Agent sprawl|agent sprawl]]).
+* '''Lokaal geïnstalleerde modellen''' op een werkcomputer, zonder goedkeuring.
+
+Ingebouwde functies zijn het moeilijkst op te sporen: de tool is toegestaan, maar het nieuwe gedrag ervan niet.
+
+== Waarom het ontstaat ==
+
+Shadow AI komt zelden voort uit de bedoeling om regels te omzeilen. De gebruikelijke oorzaken:
+
+* er is geen officiële tool, terwijl de behoefte bestaat;
+* de goedkeuringsprocedure is trager dan het werktempo;
+* de tool werkt in een browser, zonder installatie of beheerdersrechten;
+* omdat de tool gratis lijkt, loopt niets via de inkoopafdeling;
+* de aangeboden tools worden als minder goed beschouwd dan de tools voor consumenten.
+
+Een algeheel verbod bereikt meestal het omgekeerde van wat het beoogt: het gebruik verschuift naar persoonlijke apparaten, waar het onzichtbaar wordt.
+
+== Risico’s ==
+
+=== Datalekken ===
+
+Dit is het grootste risico. Broncode, klantgegevens, contractuele documenten of persoonsgegevens die in een dienst voor consumenten worden ingevoerd, verlaten de omgeving die de organisatie beheerst. Afhankelijk van de gebruiksvoorwaarden kan de aanbieder ze bewaren, inzien voor moderatie of gebruiken voor training.
+
+=== Naleving ===
+
+Een verwerking van persoonsgegevens door een tool die nergens is geïnventariseerd, staat in geen enkel register. De organisatie kan de rechtsgrond niet documenteren, de bewaartermijnen niet garanderen en geen verzoek tot uitoefening van rechten beantwoorden. Zie de AVG en de CNIL (de Franse toezichthouder voor gegevensbescherming)<ref>[https://www.cnil.fr/fr/intelligence-artificielle/ia-comment-etre-en-conformite-avec-le-rgpd CNIL, “IA : comment être en conformité avec le RGPD ?”]</ref>.
+
+De [[AI Act]] legt daarnaast verplichtingen op naargelang het risiconiveau van het gebruik. Een systeem dat niet is geïnventariseerd, kan niet worden ingedeeld en dus ook niet conform worden gemaakt.
+
+=== Beveiliging ===
+
+Niet-goedgekeurde tools ontsnappen aan de beveiligingscontroles. Een extensie kan gevoelige data lezen; een agent met toegangsrechten kan worden gekaapt via prompt injection. Het ANSSI (het Franse nationale agentschap voor informatiebeveiliging) heeft beveiligingsaanbevelingen voor generatieve AI-systemen gepubliceerd, die veronderstellen dat je weet welke systemen in gebruik zijn<ref>[https://cyber.gouv.fr/publications/recommandations-de-securite-pour-un-systeme-dia-generative ANSSI, “Recommandations de sécurité pour un système d’IA générative”]</ref>. Zie [[Cyberbeveiliging]] en aanvalsoppervlak.
+
+=== Kwaliteit en aansprakelijkheid ===
+
+Ongecontroleerde output kan terechtkomen in een beslissing, een contractueel document of opgeleverde code, met de hallucinaties en vooroordelen die erin zitten. De organisatie blijft aansprakelijk, ook als de tool niet was toegestaan.
+
+== Analyse vanuit duurzame IT ==
+
+=== Niet-gemeten milieuvoetafdruk ===
+
+Niet-geïnventariseerd gebruik telt in geen enkele Bilan Carbone (Franse methode voor broeikasgasbalansen) mee en valt buiten elke aanpak van [[Digitale soberheid|digitale soberheid]]. Daar komt redundantie bij: meerdere gelijkwaardige diensten naast elkaar, elk met zijn eigen inferentiekosten, zonder dat iemand heeft afgewogen of de toepassing werkelijk nuttig is. Zonder collectieve keuze gebruikt iedereen het krachtigste beschikbare model, ook voor eenvoudige taken die een zuiniger model even goed zou uitvoeren.
+
+=== Data buiten controle ===
+
+Ingevoerde en gegenereerde inhoud blijft in persoonlijke accounts en in de gespreksgeschiedenis van de aanbieders, buiten het informatiesysteem. De organisatie weet niet wat die inhoud bevat of waar die staat; ze kan die niet beschermen, niet verwijderen en niet onder haar bewaarregels brengen. Men spreekt soms van ''shadow data''.
+
+Dit zijn geen [[Dark Data|dark data]] in strikte zin: die slaat de organisatie zelf op, zonder de inhoud of de waarde ervan te kennen. Toch produceert Shadow AI ze ook: gegenereerde bestanden die in gedeelde mappen belanden, zonder eigenaar of bewaarregel, worden data die niemand classificeert en die men “voor het geval dat” bewaart.
+
+=== Inclusie en gelijke kansen ===
+
+Shadow AI creëert ongelijkheid tussen collega’s: sommigen betalen een persoonlijk abonnement, anderen hebben daar niet de middelen, de vaardigheden of de durf voor. De verschillen in productiviteit en beoordeling die daaruit volgen, raken aan gelijke kansen op het werk en trekken de digitale kloof door tot binnen de organisatie.
+
+=== Toegankelijkheid ===
+
+Sommige mensen gebruiken AI-tools als hulpmiddel: transcriptie, tekst-naar-spraak, herformuleren, leeshulp. Een algemeen verbod kan hen een middel ontnemen om een beperking te compenseren. Het officiële alternatief moet deze toepassingen dekken en voldoen aan de eisen van digitale toegankelijkheid.
+
+=== Soevereiniteit ===
+
+De diensten voor consumenten worden grotendeels geëxploiteerd door niet-Europese partijen, en ingevoerde data kunnen buiten de Europese Unie worden verwerkt. Shadow AI omzeilt de keuzes voor hosting en leverancier die de organisatie heeft gemaakt om redenen van [[Digitale soevereiniteit|digitale soevereiniteit]].
+
+== Aanpak ==
+
+Eerst in kaart brengen, dan kaders stellen:
+
+# '''Meten''' van het werkelijke gebruik: logs van de proxy of de firewall, uitgaven op zakelijke creditcards, inventaris van extensies en van de AI-functies die in bestaande software zijn geactiveerd, gesprekken met de teams;
+# '''Begrijpen''' aan welke behoeften deze tools beantwoorden, in plaats van ze meteen als tekortkomingen te bestempelen;
+# '''Aanbieden''' van een goedgekeurd alternatief dat deze behoeften dekt, met een vergelijkbaar dienstniveau, ook voor toegankelijkheidstoepassingen;
+# '''Kaders stellen''' met expliciete gebruiksregels: wat mag worden ingevoerd, wat nooit, wie een nieuwe tool goedkeurt en binnen welke termijn;
+# '''Opleiden''' over de grenzen van modellen, vertrouwelijkheid en het controleren van de output;
+# '''Monitoren''' op de lange termijn: aandeel van het gebruik dat naar goedgekeurde tools is verschoven, gemelde nieuwe behoeften, doorlooptijd van de goedkeuring.
+
+Een eenvoudige dataclassificatie helpt bij het beslissen: openbare informatie mag met elke tool, interne informatie alleen met goedgekeurde tools, gevoelige of persoonlijke informatie is uitgesloten of valt onder strikte voorwaarden.
+
+Een kortere goedkeuringstermijn werkt vaak beter dan strengere controle: een snel proces voor toepassingen met een laag risico laat minder ruimte om regels te omzeilen.
+
+De AI Act behandelt ook de AI-geletterdheid van het personeel van aanbieders en gebruiksverantwoordelijken (artikel 4), waarvan de reikwijdte is herzien in het kader van de digitale omnibus<ref>[https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers Commission européenne, “AI Literacy – Questions & Answers”]</ref>. Teams opleiden blijft in elk geval de beste preventie.
+
+Het [[Verantwoorde AI Charter]] van het [[Instituut voor Duurzame IT]] biedt een kader voor deze aanpak, in het bijzonder voor de opleiding van teams en de toetsing van het nut van toepassingen.
+
+== Zie ook ==
+
+* Kunstmatige intelligentie
+* [[Verantwoorde AI]]
+* [[Verantwoorde AI Charter]]
+* AI-governance
+* [[AI Act]]
+* Persoonsgegevens
+* Algemene verordening gegevensbescherming
+* [[Cyberbeveiliging]]
+* Prompt injection
+* [[Agent sprawl]]
+* [[Dark Data]]
+* [[Digitale soberheid]]
+* Bring Your Own Device
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Shadow AI]]
+[[en:Shadow AI]]
+[[es:Shadow AI]]
+[[de:Shadow AI]]

@@ -1,15 +1,15 @@
-Eine '''Slop grenade''' (wörtlich „Breigranate“) bezeichnet einen Inhalt, den eine [[Generative KI|generative KI]] erzeugt hat und der an andere Personen weitergegeben wird, ohne gelesen oder geprüft worden zu sein: E-Mail, Nachricht, Protokoll, Dokument oder Code-Vorschlag. Der Absender spart Zeit; die Empfänger erben die Arbeit des Lesens, Sortierens und Korrigierens.
+Eine '''Slop grenade''' (wörtlich „Breigranate“) bezeichnet einen Inhalt, den eine [[Generative KI|generative KI]] erzeugt hat und der an andere Personen weitergegeben wird, ohne gelesen oder geprüft worden zu sein: E-Mail, Nachricht, Protokoll, Dokument oder Code-Vorschlag. Der Absender spart Zeit; die Empfänger erben die Arbeit des Lesens, Sichtens und Korrigierens.
 
 == Ursprung ==
 
-Der Begriff leitet sich von [[AI slop]] ab, womit massenhaft, mit wenig Aufwand und geringem Wert erzeugte KI-Inhalte gemeint sind. Die Slop grenade bezeichnet nicht den Inhalt selbst, sondern die Geste, ihn jemand anderem zuzuwerfen.
+Der Begriff leitet sich von [[AI slop]] ab, womit massenhaft, mit wenig Aufwand und geringem Wert erzeugte KI-Inhalte gemeint sind. Die Slop grenade bezeichnet nicht den Inhalt selbst, sondern den Akt, ihn jemand anderem zuzuwerfen.
 
-Der Ausdruck verbreitete sich 2026, nachdem Tobi Lütke, Chef von Shopify, ihn in einem Interview mit Shane Parrish (Farnam Street) verwendet hatte<ref>[https://fs.blog/slop-grenade/ Farnam Street, „Slop Grenade“]</ref>. Die Fachpresse griff ihn anschließend auf, um die Folgen ungeprüfter KI-Inhalte für die Teamarbeit zu beschreiben<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, „What Is a Slop Grenade? New AI Term Explained“, September 2026]</ref>.
+Der Ausdruck verbreitete sich 2026, nachdem Tobi Lütke, CEO von Shopify, ihn in einem Interview mit Shane Parrish (Farnam Street) verwendet hatte<ref>[https://fs.blog/slop-grenade/ Farnam Street, „Slop Grenade“]</ref>. Die Fachpresse griff ihn anschließend auf, um die Folgen ungeprüfter KI-Inhalte für die Teamarbeit zu beschreiben<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, „What Is a Slop Grenade? New AI Term Explained“, September 2026]</ref>.
 
 == Häufige Formen ==
 
 * Eine lange, allgemeine E-Mail oder Nachricht, wo zwei Sätze genügt hätten.
-* Eine KI-Antwort, unverändert in eine Diskussion kopiert, ohne Auswahl und ohne eigene Einschätzung.
+* Eine KI-Antwort, unverändert in eine Diskussion kopiert, ungefiltert und ohne eigene Einschätzung.
 * Ein Protokoll oder eine Notiz, die Fehler oder Halluzinationen des Modells übernimmt.
 * Ein generierter Code-Vorschlag, der zur Prüfung eingereicht wird, ohne dass sein Autor ihn getestet hat.
 
@@ -27,17 +27,17 @@ Der Inhalt hat bei seiner Generierung bereits eine Inferenz gekostet. Oft löst 
 
 Diese Inhalte landen dann in Messaging-Diensten, gemeinsamen Ablagen und Code-Repositorys, wo sie ohne Nutzwert gespeichert, gesichert und indexiert werden. Ohne Bereinigung vergrößern sie die [[Dark Data]]: aufbewahrte Nachrichten und Dateien, von denen niemand mehr weiß, was sie enthalten und ob sie noch gebraucht werden. Die Wirkung im Einzelfall bleibt gering; entscheidend ist die Wiederholung im Maßstab einer Organisation, und die lässt sich schlecht messen.
 
-=== Informationsüberflutung und Arbeitsqualität ===
+=== Informationsüberflutung und Lebensqualität am Arbeitsplatz ===
 
-Die Slop grenade verschärft die [[Informationsüberflutung]]: mehr Nachrichten, längere Nachrichten, weniger Inhalt. Sie zersplittert die Aufmerksamkeit und fügt eine mentale Last des Sortierens hinzu. Sie zehrt auch am Vertrauen: Weiß ein Empfänger nicht mehr, ob der Autor gelesen hat, was er verschickt, liest er alles misstrauisch nach. Diese Effekte betreffen die Qualität des Arbeitslebens.
+Die Slop grenade verschärft die [[Informationsüberflutung]]: mehr Nachrichten, längere Nachrichten, weniger Inhalt. Sie zersplittert die Aufmerksamkeit und erhöht die mentale Belastung durch das Sichten. Sie zehrt auch am Vertrauen: Weiß ein Empfänger nicht mehr, ob der Autor gelesen hat, was er verschickt, liest er alles misstrauisch nach. Diese Effekte betreffen die Lebensqualität am Arbeitsplatz.
 
 === Verantwortung und Zuverlässigkeit ===
 
-Wer einen Inhalt weitergibt, steht für ihn ein. Ein ungeprüft weitergeleiteter Fehler verpflichtet den Absender und die Organisation, besonders in einem Vertragsdokument, einer Antwort an Bürgerinnen und Bürger oder einer Entscheidung. Die Praxis wirft auch eine Frage der Transparenz auf: Der Empfänger muss wissen, welcher Teil des Inhalts von einer KI stammt. Diese Fragen gehören zur [[Verantwortungsvolle KI|verantwortungsvollen KI]] und zur Ethik.
+Wer einen Inhalt weitergibt, steht für ihn ein. Ein ungeprüft weitergeleiteter Fehler fällt auf den Absender und die Organisation zurück, besonders in einem Vertragsdokument, einer Antwort an Bürgerinnen und Bürger oder einer Entscheidung. Die Praxis wirft auch eine Frage der Transparenz auf: Der Empfänger muss wissen, welcher Teil des Inhalts von einer KI stammt. Diese Fragen gehören zur [[Verantwortungsvolle KI|verantwortungsvollen KI]] und zur Ethik.
 
 === Code und technische Schulden ===
 
-Ein ungeprüfter Code-Vorschlag schiebt das Verständnis der Änderung auf den Prüfenden ab. Aus Ermüdung angenommen, bringt er Code ein, den niemand beherrscht, und vergrößert die technischen Schulden.
+Ein ungeprüfter Code-Vorschlag schiebt die Arbeit, die Änderung zu verstehen, auf die prüfende Person ab. Wird er aus Überdruss angenommen, bringt er Code ein, den niemand beherrscht, und vergrößert die technischen Schulden.
 
 === Inklusion ===
 
@@ -51,7 +51,7 @@ Ein Projektleiter lässt eine KI aus dem Transkript ein Besprechungsprotokoll er
 
 == Handeln im Sinne der verantwortungsvollen Digitalisierung ==
 
-* Jeden generierten Inhalt lesen und prüfen, bevor man ihn weitergibt: Der Autor unterschreibt, was er verschickt.
+* Jeden generierten Inhalt lesen und prüfen, bevor man ihn weitergibt: Wer etwas verschickt, steht dafür ein.
 * Kürzen: nur behalten, was der Empfänger wissen oder tun muss.
 * Angeben, wenn eine KI den Großteil eines Inhalts erzeugt hat, und was geprüft wurde.
 * Bei Code den Vorschlag selbst testen und erklären können, bevor man um eine Prüfung bittet.

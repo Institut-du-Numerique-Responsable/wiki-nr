@@ -4,12 +4,12 @@ Una '''slop grenade''' (literalmente « granada de bazofia ») designa un conten
 
 El término deriva del [[AI slop]], que designa los contenidos de IA producidos en masa, con poco esfuerzo y poco valor. La slop grenade no designa el contenido en sí, sino el gesto de lanzárselo a otra persona.
 
-La expresión se difundió en 2026 después de que Tobi Lütke, director de Shopify, la empleara en una entrevista con Shane Parrish (Farnam Street)<ref>[https://fs.blog/slop-grenade/ Farnam Street, « Slop Grenade »]</ref>. La prensa especializada la retomó después para describir los efectos de la IA sin revisar en el trabajo en equipo<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, « What Is a Slop Grenade? New AI Term Explained », septiembre de 2026]</ref>.
+La expresión se difundió en 2026 después de que Tobi Lütke, director ejecutivo de Shopify, la empleara en una entrevista con Shane Parrish (Farnam Street)<ref>[https://fs.blog/slop-grenade/ Farnam Street, « Slop Grenade »]</ref>. La prensa especializada la adoptó después para describir los efectos de la IA sin revisar en el trabajo en equipo<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, « What Is a Slop Grenade? New AI Term Explained », septiembre de 2026]</ref>.
 
 == Formas habituales ==
 
 * Un correo o un mensaje largo y genérico, donde bastaban dos frases.
-* Una respuesta de IA pegada tal cual en una conversación, sin filtrar ni opinión personal.
+* Una respuesta de IA pegada tal cual en una conversación, sin filtrar y sin aportar una opinión propia.
 * Un acta o una nota que reproduce errores o alucinaciones del modelo.
 * Una propuesta de código generada y enviada a revisión sin que su autor la haya probado.
 
@@ -19,13 +19,13 @@ El punto común: el coste de verificación pasa del autor, que conoce el context
 
 === Una transferencia de carga, no una ganancia ===
 
-La slop grenade ilustra un [[Efecto Rebote|efecto rebote]] a escala de un equipo. El ahorro de tiempo es real para el remitente, pero se paga en tiempo de lectura, idas y vueltas y correcciones en cada destinatario. Cuanto más circula el mensaje, más supera el coste total al tiempo ahorrado.
+La slop grenade ilustra un [[Efecto Rebote|efecto rebote]] a escala de un equipo. El ahorro de tiempo es real para el remitente, pero se paga en tiempo de lectura, idas y vueltas y correcciones para cada destinatario. Cuanto más circula el mensaje, más supera el coste total al tiempo ahorrado.
 
 === Huella ambiental ===
 
 El contenido ya costó una inferencia al generarse. A menudo desencadena otras: un destinatario pide a una IA que resuma el texto, otro que reformule la respuesta. Las máquinas acaban produciendo y leyendo textos que nadie lee de verdad.
 
-Estos contenidos se suman después a las mensajerías, los espacios compartidos y los repositorios de código, donde se almacenan, se respaldan y se indexan sin valor de uso. Si nadie los clasifica, engrosan los [[Dark Data|dark data]]: mensajes y archivos conservados de los que ya nadie sabe qué contienen ni si siguen sirviendo. El impacto unitario es bajo; lo que cuenta es la repetición a escala de una organización, y esta se mide mal.
+Estos contenidos se suman después a los buzones de correo, las aplicaciones de mensajería, los espacios compartidos y los repositorios de código, donde se almacenan, se respaldan y se indexan sin valor de uso. Si nadie los clasifica, engrosan los [[Dark Data|dark data]]: mensajes y archivos conservados de los que ya nadie sabe qué contienen ni si siguen sirviendo. El impacto unitario es bajo; lo que cuenta es la repetición a escala de una organización, y esta se mide mal.
 
 === Infoxicación y calidad de vida en el trabajo ===
 
@@ -33,7 +33,7 @@ La slop grenade agrava la [[Infoxicación|infoxicación]]: más mensajes, más l
 
 === Responsabilidad y fiabilidad ===
 
-Transmitir un contenido es responder de él. Un error transmitido sin verificar compromete al remitente y a la organización, en particular en un documento contractual, una respuesta a un usuario o una decisión. La práctica plantea también una cuestión de transparencia: el destinatario debe saber qué parte del contenido procede de una IA. Estas cuestiones enlazan con las de la [[IA Responsable|IA responsable]] y de la ética.
+Transmitir un contenido es hacerse responsable de él. Un error transmitido sin verificar compromete al remitente y a la organización, en particular en un documento contractual, una respuesta a un usuario o una decisión. La práctica plantea también una cuestión de transparencia: el destinatario debe saber qué parte del contenido procede de una IA. Estas cuestiones enlazan con las de la [[IA Responsable|IA responsable]] y de la ética.
 
 === Código y deuda técnica ===
 

@@ -1,27 +1,27 @@
-'''Harness engineering''' (von englisch ''harness'', „Geschirr“, „Gurtzeug“) bezeichnet die Gestaltung der Softwareumgebung, die ein KI-Modell umgibt, damit ein Agent zuverlässig arbeitet: Anweisungen, Werkzeuge, Regeln, Tests und Kontrollen. Die Formel, die es zusammenfasst: '''Agent = Modell + Harness'''. Der Harness umfasst alles an einem Agenten, was nicht das Modell ist.
+'''Harness engineering''' (von englisch ''harness'', „Geschirr“, „Gurtzeug“) bezeichnet die Gestaltung der Softwareumgebung, die ein KI-Modell umgibt, damit ein Agent zuverlässig arbeitet: Anweisungen, Werkzeuge, Regeln, Tests und Kontrollen. Zusammengefasst lautet die Formel: '''Agent = Modell + Harness'''. Der Harness umfasst alles an einem Agenten, was nicht das Modell ist.
 
 == Ursprung ==
 
-Der Begriff setzte sich Anfang 2026 mit den Programmieragenten durch, die ein Code-Repository lesen, ändern und Befehle ausführen können. Er verschiebt den Blick: Die Qualität eines Agenten hängt ebenso von seiner Umgebung ab wie von dem Modell, das er nutzt. Der Entwickler Mitchell Hashimoto hat zu seiner Verbreitung beigetragen.
+Der Begriff setzte sich Anfang 2026 mit den Programmieragenten durch, die ein Code-Repository lesen, ändern und Befehle ausführen können. Er verlagert den Fokus: Die Qualität eines Agenten hängt ebenso von seiner Umgebung ab wie von dem Modell, das er nutzt. Der Entwickler Mitchell Hashimoto hat zu seiner Verbreitung beigetragen.
 
 Birgitta Böckeler von Thoughtworks hat auf der Website von Martin Fowler eine praktische Beschreibung vorgeschlagen<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, „Harness engineering for coding agent users“, martinfowler.com, 2. April 2026]</ref>. Sie unterscheidet zwei Arten von Kontrollen:
 
 * '''Leitlinien''' (''guides'') wirken vor der Aktion des Agenten, um ihn zu lenken: Anweisungsdateien, Code-Konventionen, Projektdokumentation;
 * '''Sensoren''' (''sensors'') wirken danach, damit er sich korrigieren kann: Compiler, Linter, automatisierte Tests, Code-Review.
 
-Jede Kontrolle kann '''rechnerisch''' sein, also deterministisch, schnell und von einem klassischen Programm ausgeführt, oder '''inferenziell''', also einem KI-Modell übertragen, wie ein Code-Review durch eine KI.
+Jede Kontrolle kann '''rechnerisch''' (''computational'') sein, also deterministisch, schnell und von einem klassischen Programm ausgeführt, oder '''inferenziell''' (''inferential''), also einem KI-Modell übertragen, wie ein Code-Review durch eine KI.
 
-Sie unterscheidet außerdem den Harness, den der Anbieter in sein Werkzeug einbaut, und den, den ein Team für sein eigenes Projekt aufbaut. Die Definition bleibt umstritten; die Forschungsarbeiten zum Thema sind neu und größtenteils noch nicht begutachtet.
+Sie unterscheidet außerdem den Harness, den der Anbieter in sein Werkzeug einbaut, und den, den ein Team für sein eigenes Projekt aufbaut. Die Definition wird noch diskutiert; die Forschungsarbeiten zum Thema sind neu und haben größtenteils noch kein Peer-Review durchlaufen.
 
 == Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
 
 === Ein Hebel für Suffizienz ===
 
-Der Harness bestimmt direkt die Zahl der Inferenzen, die ein Agent verbraucht. Ein schlecht geführter Agent tastet sich vor: Er liest unnötige Dateien, probiert mehrere Lösungen aus, scheitert an den Tests und beginnt von vorn. Jeder Versuch kostet Modellaufrufe. Präzise Leitlinien und schnelle Sensoren verringern diese Schleifen.
+Der Harness bestimmt direkt die Zahl der Inferenzen, die ein Agent verbraucht. Ein schlecht geführter Agent arbeitet nach Versuch und Irrtum: Er liest unnötige Dateien, probiert mehrere Lösungen aus, scheitert an den Tests und beginnt von vorn. Jeder Versuch kostet Modellaufrufe. Präzise Leitlinien und schnelle Sensoren verringern diese Schleifen.
 
 Auch die Wahl zwischen rechnerischen und inferenziellen Kontrollen zählt. Ein Linter oder ein Unit-Test läuft in wenigen Millisekunden auf einem gewöhnlichen Prozessor; ein Review durch KI beansprucht bei jedem Durchlauf ein Modell. Der deterministischen Berechnung alles zu übertragen, was sie prüfen kann, und die Inferenz dem Urteil vorzubehalten, das nur sie fällen kann, gehört zur [[Digitale Suffizienz|digitalen Suffizienz]].
 
-Ein guter Harness erlaubt schließlich ein kleineres Modell. Liefert die Umgebung den Kontext und prüft das Ergebnis, genügt oft ein [[SLM|kleines Modell]], wo ein großes, schlecht eingebettetes Modell scheitern würde.
+Ein guter Harness erlaubt schließlich ein kleineres Modell. Liefert die Umgebung den Kontext und prüft das Ergebnis, genügt oft ein [[SLM|kleines Modell]], wo ein großes Modell ohne guten Rahmen scheitern würde.
 
 === Inklusion und Barrierefreiheit ===
 
@@ -29,13 +29,13 @@ Ein Programmieragent reproduziert die Praktiken, die man ihm vorgibt. Enthält d
 
 === Qualität und Prüfung ===
 
-Der Harness verringert die [[Verification tax]]: Die automatischen Kontrollen übernehmen einen Teil der Prüfung, und der Mensch konzentriert sich auf das, was sie nicht sehen. Er begrenzt [[Slop grenade|Slop grenades]], indem er verhindert, dass eine ungetestete Änderung bis zum Prüfenden gelangt.
+Der Harness verringert die [[Verification tax]]: Die automatischen Kontrollen übernehmen einen Teil der Prüfung, und der Mensch konzentriert sich auf das, was diese Kontrollen nicht erfassen. Er begrenzt [[Slop grenade|Slop grenades]], indem er verhindert, dass eine ungetestete Änderung bis zur prüfenden Person gelangt.
 
-Er löst nicht alles. Tests belegen, dass ein Code die vorgesehenen Prüfungen besteht, nicht, dass der Agent die Aufgabe verstanden hat. Von der KI generierte Tests können falsches Verhalten bestätigen. Die menschliche Kontrolle bleibt nötig.
+Er löst nicht alles. Tests belegen, dass Code die vorgesehenen Prüfungen besteht, nicht, dass der Agent die Aufgabe verstanden hat. Von der KI generierte Tests können falsches Verhalten bestätigen. Die menschliche Kontrolle bleibt nötig.
 
 === Eine neue Form von Schulden ===
 
-Anweisungsdateien, Regeln und Kontrollskripte häufen sich mit den Vorfällen an. Ohne Pflege wird der Harness selbst zu [[Prompt debt]]: redundante, widersprüchliche oder mit einem neuen Modell überflüssig gewordene Anweisungen. Ein Harness wird wie Code gepflegt: versioniert, geprüft, ausgedünnt.
+Anweisungsdateien, Regeln und Kontrollskripte sammeln sich mit jedem Vorfall an. Ohne Pflege wird der Harness selbst zu [[Prompt debt]]: redundante, widersprüchliche oder mit einem neuen Modell überflüssig gewordene Anweisungen. Ein Harness wird wie Code gepflegt: versioniert, geprüft, ausgedünnt.
 
 === Sicherheit ===
 
@@ -43,17 +43,17 @@ Der Harness legt auch fest, was der Agent tun darf: zugängliche Dateien, erlaub
 
 === Reversibilität ===
 
-Ein Harness, der auf offenen Praktiken beruht (Tests, Konventionen, für alle lesbare Dokumentation), bleibt nützlich, wenn man Werkzeug oder Modell wechselt. Ein Harness, der um die Eigenheiten eines Anbieters herum gebaut ist, verstärkt dagegen den Lock-in. In werkzeugunabhängige Kontrollen zu investieren, bewahrt die Reversibilität.
+Ein Harness, der auf offenen Praktiken beruht (Tests, Konventionen, für alle lesbare Dokumentation), bleibt nützlich, wenn man Werkzeug oder Modell wechselt. Ein Harness, der um die Eigenheiten eines Anbieters herum gebaut ist, verstärkt dagegen den Vendor-Lock-in. In werkzeugunabhängige Kontrollen zu investieren, bewahrt die Reversibilität.
 
 == Beispiel ==
 
 ''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
 
-Ein Team überträgt einem Agenten die Behebung kleiner Fehler in seiner Anwendung. Ohne Anweisungen durchsucht der Agent bei jeder Aufgabe das gesamte Repository, schlägt Änderungen vor, die die Tests brechen, und beginnt bis zu fünfmal von vorn. Das Team fügt eine Anweisungsdatei (Architektur, Testbefehle, Konventionen), einen Linter und einen Barrierefreiheitstest hinzu, die nach jeder Änderung automatisch laufen. Die Aufgaben gelingen in der Regel beim ersten Versuch, mit deutlich weniger Modellaufrufen, und ein mittelgroßes Modell genügt, wo das Team zuvor das größte verfügbare nutzte.
+Ein Team überträgt einem Agenten die Behebung kleiner Fehler in seiner Anwendung. Ohne Anweisungen durchsucht der Agent bei jeder Aufgabe das gesamte Repository, schlägt Änderungen vor, an denen die Tests scheitern, und beginnt bis zu fünfmal von vorn. Das Team fügt eine Anweisungsdatei (Architektur, Testbefehle, Konventionen), einen Linter und einen Barrierefreiheitstest hinzu, die nach jeder Änderung automatisch laufen. Die Aufgaben gelingen in der Regel beim ersten Versuch, mit deutlich weniger Modellaufrufen, und ein mittelgroßes Modell genügt, wo das Team zuvor das größte verfügbare nutzte.
 
 == Handeln im Sinne der verantwortungsvollen Digitalisierung ==
 
-* Das Projekt für den Agenten dokumentieren wie für eine neue Kollegin: Architektur, Konventionen, nützliche Befehle.
+* Das Projekt für den Agenten dokumentieren wie für neue Teammitglieder: Architektur, Konventionen, nützliche Befehle.
 * Rechnerische Kontrollen (Kompilierung, Tests, Linter) bevorzugen und KI-Kontrollen den Fällen vorbehalten, in denen sie echten Mehrwert bringen.
 * Dem Agenten schnelle und präzise Rückmeldungen geben, um Versuchsschleifen zu vermeiden.
 * Das sparsamste Modell wählen, das die Tests des Projekts besteht.

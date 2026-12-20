@@ -1,4 +1,4 @@
-'''Dark Data''' (deutsch etwa: '''dunkle Daten''' oder '''ruhende Daten''') sind Daten, die eine Organisation im Rahmen ihrer Tätigkeit erhebt, verarbeitet und speichert, ohne sie danach zu nutzen, und deren Inhalt und Wert sie nicht kennt. Sie belegen Speicherplatz, verbrauchen Ressourcen und bergen Risiken, ohne dass jemand weiß, ob sie zu etwas dienen.
+'''Dark Data''' (deutsch etwa: '''dunkle Daten''' oder '''ruhende Daten''') sind Daten, die eine Organisation im Rahmen ihrer Tätigkeit erhebt, verarbeitet und speichert, ohne sie danach zu nutzen, und deren Inhalt und Wert sie nicht kennt. Sie belegen Speicherplatz, verbrauchen Ressourcen und bergen Risiken, ohne dass jemand weiß, ob sie zu irgendetwas nützen.
 
 == Definition ==
 
@@ -17,7 +17,7 @@ Drei verwandte Begriffe werden oft vermischt. Sie verlangen unterschiedliche Ant
 |-
 | '''ROT-Daten''' (''redundant, obsolete, trivial'') || Sie wurden geprüft und als redundant, veraltet oder belanglos eingestuft || Die Daten sind bekannt und nutzlos || '''Löschen''' nach den Aufbewahrungsregeln
 |-
-| '''Daten schlechter Qualität''' || Sie sind bekannt und werden genutzt, sind aber fehlerhaft, unvollständig oder widersprüchlich || Die Daten dienen, aber schlecht || '''Korrigieren''' und an der Quelle verlässlich machen
+| '''Daten schlechter Qualität''' || Sie sind bekannt und werden genutzt, sind aber fehlerhaft, unvollständig oder widersprüchlich || Die Daten werden genutzt, erfüllen ihren Zweck aber schlecht || '''Korrigieren''' und an der Quelle verlässlich machen
 |}
 
 Dark Data sind also keine ROT-Daten: ROT-Daten wurden bereits als nutzlos erkannt, während der Wert von Dark Data unbekannt bleibt. Sie sind auch keine Daten schlechter Qualität: Diese werden genutzt, und ihr Mangel zeigt sich in den Ergebnissen, die sie liefern.
@@ -26,9 +26,9 @@ Nach der Einordnung verteilen sich Dark Data auf diese Kategorien. Man findet da
 
 == Größenordnungen ==
 
-Die meistzitierte Schätzung stammt vom Softwarehersteller Veritas. Seine Umfrage „Databerg“ von 2016 unter mehr als 2 500 IT-Verantwortlichen in 22 Ländern kam zu dem Ergebnis, dass im Durchschnitt 52 % der von Organisationen gespeicherten Daten dunkel waren und 33 % zu ROT gehörten. Nur 15 % galten als geschäftskritisch<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, „Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT)“, 15. März 2016 (archivierte Kopie)]</ref>.
+Die meistzitierte Schätzung stammt vom Softwarehersteller Veritas. Seine Umfrage „Databerg“ von 2016 unter mehr als 2 500 IT-Verantwortlichen in 22 Ländern kam zu dem Ergebnis, dass im Durchschnitt 52 % der von Organisationen gespeicherten Daten zu den Dark Data zählten und 33 % zu ROT. Nur 15 % galten als geschäftskritisch<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, „Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT)“, 15. März 2016 (archivierte Kopie)]</ref>.
 
-Diese Zahlen beruhen auf den Angaben der Befragten, nicht auf einer Messung der Daten. Sie stammen von einem Hersteller, der Lösungen für Datenmanagement verkauft. Sie geben eine Größenordnung: In den meisten Organisationen ist der Großteil der gespeicherten Daten nicht eingeordnet. Die Umfrage trennt die beiden Kategorien klar: Dark Data mit unbekanntem Wert und ROT, das als nutzlos erkannt ist.
+Diese Zahlen beruhen auf den Angaben der Befragten, nicht auf einer Messung der Daten. Sie stammen von einem Hersteller, der Lösungen für Datenmanagement verkauft. Sie vermitteln eine Größenordnung: In den meisten Organisationen ist der Großteil der gespeicherten Daten nicht eingeordnet. Die Umfrage trennt die beiden Kategorien klar: Dark Data mit unbekanntem Wert und ROT, das als nutzlos erkannt ist.
 
 == Woher Dark Data kommen ==
 
@@ -41,13 +41,13 @@ Diese Zahlen beruhen auf den Angaben der Befragten, nicht auf einer Messung der 
 
 Künstliche Intelligenz verstärkt das Phänomen. Sie fördert massenhaftes Sammeln in der Hoffnung auf künftige Nutzung und erzeugt selbst große Mengen: Protokolle von Agenten, generierte Inhalte, Zwischendatensätze.
 
-== Bewertung aus Sicht der verantwortungsvollen Digitalisierung ==
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
 
-=== Warum Dark Data für die Suffizienz zählen ===
+=== Warum Dark Data für die Suffizienz wichtig sind ===
 
 [[Digitale Suffizienz]] heißt, Ressourcen an den tatsächlichen Bedarf anzupassen. Das setzt voraus, diesen Bedarf zu kennen. Dark Data sind ihr blinder Fleck: Eine Ressource, deren Nutzung man nicht kennt, kann man weder verringern noch rechtfertigen noch abwägen.
 
-Sie sind oft das größte Potenzial. ROT-Daten lassen sich nach dem Auffinden leicht löschen; Daten schlechter Qualität machen sich durch ihre Fehler bemerkbar. Dark Data dagegen machen sich nicht bemerkbar: Sie wachsen still, Jahr für Jahr, und treiben jede Dimensionierung nach oben.
+Sie bergen oft das größte Einsparpotenzial. ROT-Daten lassen sich nach dem Auffinden leicht löschen; Daten schlechter Qualität machen sich durch ihre Fehler bemerkbar. Dark Data dagegen machen sich nicht bemerkbar: Sie wachsen still, Jahr für Jahr, und treiben jede Dimensionierung nach oben.
 
 Sie sind auch ein Indikator. Eine Organisation, die Dark Data anhäuft, hat keine Aufbewahrungsregeln, keine benannten Eigentümer und keine Überwachung der Datenmengen. Sich um Dark Data zu kümmern heißt, die Daten-Governance aufzubauen, ohne die kein Suffizienzansatz auf Dauer trägt.
 
@@ -56,14 +56,14 @@ Sie sind auch ein Indikator. Eine Organisation, die Dark Data anhäuft, hat kein
 Die Kosten eines gespeicherten Terabytes wirken gering. Gespeicherte Daten ziehen aber viele weitere Ausgaben nach sich, die schwerer wiegen und selten den Daten selbst zugerechnet werden:
 
 * '''Mehrfache Kopien''': Replikation, Sicherungen, Archive und Testumgebungen vervielfachen die tatsächlich gespeicherte Menge.
-* '''Vorgezogene Anschaffungen''': Wachsende Datenmengen führen zum Kauf neuer Speichersysteme, Server und Lizenzen und zur Erweiterung der Räume.
+* '''Vorgezogene Anschaffungen''': Wachsende Datenmengen führen zum Kauf neuer Speichersysteme, Server und Lizenzen und zur Erweiterung der Serverräume.
 * '''Längere Sicherungen''': Mehr Volumen bedeutet längere Sicherungsfenster und Wiederherstellungszeiten, also eine langsamere Wiederaufnahme nach einem Vorfall.
 * '''Sicherheit''': Verschlüsselung, Virenprüfung, Überwachung und volumenabhängig abgerechnete Sicherheitslizenzen gelten auch für nutzlose Daten.
 * '''Compliance''': Audits, Antworten auf Anfragen betroffener Personen und das Risiko von Sanktionen für personenbezogene Daten, die ohne Zweck aufbewahrt werden.
 * '''Migrationen''': Jeder Wechsel von Werkzeug oder Anbieter zwingt dazu, Dark Data zu übertragen, zu prüfen und zu konvertieren, weil man nicht weiß, ob man sie aufgeben kann.
 * '''Arbeitszeit''': Suche nach Informationen in überfüllten Ablagen, Abgleich von Duplikaten, Zögern beim Löschen.
 * '''Cloud-Abrechnung''': Speicher, ausgehende Datenübertragungen und Sicherungsdienste werden nach Volumen bezahlt, Monat für Monat.
-* '''Erneuerung der Endgeräte''': Volle Rechner und Telefone wirken langsam und werden früher ersetzt.
+* '''Erneuerung der Endgeräte''': Rechner und Telefone mit vollem Speicher wirken langsam und werden früher ersetzt.
 
 Diese indirekten Kosten sind auch Umweltkosten: Jedes gekaufte Gerät, jede zusätzliche Kopie, jede Übertragung beansprucht Hardware und Energie.
 
@@ -71,7 +71,7 @@ Diese indirekten Kosten sind auch Umweltkosten: Jedes gekaufte Gerät, jede zus�
 
 Gespeicherte Daten sind nicht immateriell. Sie belegen Festplatten in [[Rechenzentrum|Rechenzentren]] oder auf Endgeräten, die hergestellt, mit Strom versorgt, gekühlt und ersetzt werden müssen. Sie werden in der Regel mehrfach kopiert: Replikation für die Verfügbarkeit, Sicherungen, Archive. Jeder nutzlose Datensatz vervielfacht diese Kosten.
 
-Die Wirkung einer einzelnen Datei bleibt sehr gering, und spektakulären Schätzungen zur „Verschmutzung“ durch eine E-Mail ist mit Vorsicht zu begegnen. Entscheidend ist die Anhäufung: Jährlich wachsende Mengen führen zum Kauf neuer Speicherkapazitäten. Da die [[Herstellung]] den Großteil des digitalen Fußabdrucks ausmacht, ist '''der Verzicht auf neue Geräte''' der wichtigste Gewinn einer Datenreduktion.
+Die Wirkung einer einzelnen Datei bleibt sehr gering, und spektakulären Schätzungen zur „Verschmutzung“ durch eine E-Mail ist mit Vorsicht zu begegnen. Entscheidend ist die Anhäufung: Jährlich wachsende Mengen führen zum Kauf neuer Speicherkapazitäten. Da die [[Herstellung]] den Großteil des digitalen Fußabdrucks ausmacht, ist es der wichtigste Gewinn einer Datenreduktion, '''keine neuen Geräte kaufen zu müssen'''.
 
 === Personenbezogene Daten und Compliance ===
 
@@ -94,14 +94,14 @@ Nutzlose Daten zu speichern, zu sichern und zu schützen verursacht direkte Kost
 * '''Einordnen vor dem Handeln''': unter den unbekannten Daten unterscheiden, was ROT ist, was korrigiert werden muss und was nützlich oder sensibel ist.
 * '''Kartieren''': Speicherorte, ihre Mengen, ihre Eigentümer und das Datum des letzten Dateizugriffs erfassen.
 * '''Verantwortliche benennen''': Jeder Datenbestand hat einen Eigentümer, der über Aufbewahrung oder Löschung entscheidet.
-* '''Aufbewahrungsfristen festlegen''' für jede Datenart und ihre Anwendung automatisieren. Für personenbezogene Daten ist dieser Schritt Pflicht.
+* '''Aufbewahrungsfristen''' für jede Datenart '''festlegen''' und ihre Anwendung automatisieren. Für personenbezogene Daten ist dieser Schritt Pflicht.
 * '''ROT löschen''': Duplikate, Zwischenversionen, einmalige Exporte, aufgegebene Testumgebungen.
 * '''Auf einem geeigneten Medium archivieren''': Daten, die aufbewahrt, aber selten abgerufen werden, gehören nicht auf schnellen, replizierten Speicher.
-* '''Erhebung begrenzen''' auf das Nötige, besonders bei technischen Protokollen und Sensordaten.
+* '''Erhebung auf das Nötige begrenzen''', besonders bei technischen Protokollen und Sensordaten.
 * '''Den Verbleib der Daten planen''', schon bei der Konzeption eines Projekts und bei seiner Einstellung.
-* '''Sensibilisieren''' der Teams, zum Beispiel beim [[Digital Cleanup Day]], der jedes Jahr im März stattfindet.
+* '''Teams sensibilisieren''', zum Beispiel beim [[Digital Cleanup Day]], der jedes Jahr im März stattfindet.
 
-Vor der Ankündigung eines ökologischen Gewinns messen: gelöschte Mengen, freigewordene Speicherkapazitäten, vermiedene Hardwarekäufe. Das Löschen von Dateien auf bereits gekauftem Speicher verringert den Fußabdruck nur, wenn es den Kauf neuer Geräte verzögert oder vermeidet.
+Vor der Ankündigung eines ökologischen Gewinns messen: gelöschte Mengen, frei gewordene Speicherkapazitäten, vermiedene Hardwarekäufe. Das Löschen von Dateien auf bereits gekauftem Speicher verringert den Fußabdruck nur, wenn es den Kauf neuer Geräte verzögert oder vermeidet.
 
 == Siehe auch ==
 

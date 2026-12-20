@@ -6,11 +6,11 @@ Der Begriff knüpft an die Idee der ''Shadow IT'' an, mit einem grundlegenden Un
 
 Das Phänomen ist weit verbreitet. Laut einer 2024 veröffentlichten Umfrage von Microsoft und LinkedIn bringen 78 % der Menschen, die KI bei der Arbeit nutzen, ihre eigenen Werkzeuge mit; in kleinen und mittleren Unternehmen sind es 80 %<ref>[https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part Microsoft und LinkedIn, „2024 Work Trend Index Annual Report: AI at Work Is Here. Now Comes the Hard Part“, Mai 2024]</ref>. Die Zahl stammt aus einer Befragung auf Grundlage von Selbstauskünften, durchgeführt von einem Softwarehersteller. Sie gibt eine Größenordnung an.
 
-2023 gaben Ingenieure von Samsung internen Quellcode in einen öffentlich verfügbaren KI-Assistenten ein. Das Unternehmen schränkte danach die Nutzung solcher Werkzeuge auf seinen Geräten ein<ref>[https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ TechCrunch, „Samsung bans use of generative AI tools like ChatGPT after April internal data leak“, 2. Mai 2023]</ref>. Der Vorfall gilt seitdem als Paradebeispiel für das Risiko eines Datenabflusses.
+2023 gaben Ingenieure von Samsung internen Quellcode in einen frei zugänglichen KI-Assistenten für Endnutzer ein. Das Unternehmen schränkte danach die Nutzung solcher Werkzeuge auf seinen Geräten ein<ref>[https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ TechCrunch, „Samsung bans use of generative AI tools like ChatGPT after April internal data leak“, 2. Mai 2023]</ref>. Der Vorfall gilt seitdem als Paradebeispiel für das Risiko eines Datenabflusses.
 
 == Formen der Shadow AI ==
 
-* '''Öffentliche Assistenten''', die im Browser mit einem persönlichen Konto genutzt werden, kostenlos oder von der Person selbst bezahlt.
+* '''Frei zugängliche Assistenten''' für Endnutzer, die im Browser mit einem persönlichen Konto genutzt werden, kostenlos oder von der Person selbst bezahlt.
 * '''Browsererweiterungen''' und Anwendungen, die geöffnete Seiten, E-Mails oder Dokumente lesen.
 * '''Eingebaute KI-Funktionen''' in bereits vorhandener Software, die ein Update ohne Entscheidung der Organisation aktiviert: Zusammenfassung von Besprechungen, unterstütztes Schreiben, Transkription.
 * '''Persönliche API-Schlüssel''', die in Skripten oder internen Werkzeugen verwendet werden.
@@ -23,11 +23,11 @@ Eingebaute Funktionen sind am schwersten zu erkennen: Das Werkzeug ist zugelasse
 
 Shadow AI entsteht selten aus der Absicht, Regeln zu umgehen. Die üblichen Ursachen:
 
-* Es gibt kein offizielles Werkzeug, obwohl der Bedarf besteht;
+* es gibt kein offizielles Werkzeug, obwohl der Bedarf besteht;
 * das Freigabeverfahren ist langsamer als der Arbeitsrhythmus;
 * das Werkzeug ist im Browser erreichbar, ohne Installation und ohne Administratorrechte;
 * die scheinbare Kostenfreiheit umgeht den Einkauf;
-* die angebotenen Werkzeuge gelten als weniger leistungsfähig als öffentliche Werkzeuge.
+* die angebotenen Werkzeuge gelten als weniger leistungsfähig als frei zugängliche Werkzeuge für Endnutzer.
 
 Ein striktes Verbot bewirkt meist das Gegenteil: Die Nutzung verlagert sich auf private Geräte und wird unsichtbar.
 
@@ -35,13 +35,13 @@ Ein striktes Verbot bewirkt meist das Gegenteil: Die Nutzung verlagert sich auf 
 
 === Datenabfluss ===
 
-Das ist das Hauptrisiko. Quellcode, Kundendaten, Vertragsdokumente oder personenbezogene Daten, die in einen öffentlichen Dienst eingegeben werden, verlassen den kontrollierten Bereich. Je nach Nutzungsbedingungen kann der Anbieter sie speichern, zur Moderation einsehen oder für das Training verwenden.
+Das ist das Hauptrisiko. Quellcode, Kundendaten, Vertragsdokumente oder personenbezogene Daten, die in einen frei zugänglichen Dienst eingegeben werden, verlassen den kontrollierten Bereich. Je nach Nutzungsbedingungen kann der Anbieter sie speichern, zur Moderation einsehen oder für das Training verwenden.
 
 === Compliance ===
 
-Eine Verarbeitung personenbezogener Daten durch ein nicht erfasstes Werkzeug erscheint in keinem Verzeichnis. Die Organisation kann weder die Rechtsgrundlage dokumentieren noch Aufbewahrungsfristen garantieren noch auf einen Antrag auf Ausübung von Betroffenenrechten antworten. Siehe DSGVO und CNIL (französische Datenschutzbehörde)<ref>[https://www.cnil.fr/fr/intelligence-artificielle/ia-comment-etre-en-conformite-avec-le-rgpd CNIL, „IA : comment être en conformité avec le RGPD ?“]</ref>.
+Eine Verarbeitung personenbezogener Daten durch ein nicht erfasstes Werkzeug taucht in keinem Verarbeitungsverzeichnis auf. Die Organisation kann weder die Rechtsgrundlage dokumentieren noch Speicherfristen gewährleisten noch Anträge auf Wahrnehmung der Betroffenenrechte beantworten. Siehe DSGVO und CNIL (französische Datenschutzbehörde)<ref>[https://www.cnil.fr/fr/intelligence-artificielle/ia-comment-etre-en-conformite-avec-le-rgpd CNIL, „IA : comment être en conformité avec le RGPD ?“]</ref>.
 
-Der [[AI Act|AI Act]] legt zudem Pflichten je nach Risikostufe der Nutzung fest. Ein nicht erfasstes System lässt sich nicht einstufen und damit nicht in Übereinstimmung mit den Vorgaben bringen.
+Der [[AI Act|AI Act]] legt zudem Pflichten je nach Risikostufe der Nutzung fest. Ein nicht erfasstes System lässt sich nicht einstufen und damit auch nicht regelkonform betreiben.
 
 === Sicherheit ===
 
@@ -51,7 +51,7 @@ Nicht freigegebene Werkzeuge entziehen sich den Sicherheitskontrollen. Eine Erwe
 
 Ein ungeprüftes Ergebnis kann in eine Entscheidung, ein Vertragsdokument oder ausgelieferten Code einfließen, samt seinen Halluzinationen und Verzerrungen. Die Verantwortung bleibt bei der Organisation, auch wenn das Werkzeug nicht zugelassen war.
 
-== Bewertung aus Sicht der verantwortungsvollen Digitalisierung ==
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
 
 === Nicht gemessener ökologischer Fußabdruck ===
 
@@ -73,7 +73,7 @@ Manche Menschen nutzen KI-Werkzeuge als Hilfsmittel: Transkription, Sprachausgab
 
 === Souveränität ===
 
-Die öffentlichen Dienste werden überwiegend von außereuropäischen Unternehmen betrieben, und eingegebene Daten können außerhalb der Europäischen Union verarbeitet werden. Shadow AI umgeht die Entscheidungen zu Hosting und Anbieter, die die Organisation aus Gründen der [[Digitale Souveränität|digitalen Souveränität]] getroffen hat.
+Die frei zugänglichen Dienste für Endnutzer werden überwiegend von außereuropäischen Unternehmen betrieben, und eingegebene Daten können außerhalb der Europäischen Union verarbeitet werden. Shadow AI umgeht die Entscheidungen zu Hosting und Anbieter, die die Organisation aus Gründen der [[Digitale Souveränität|digitalen Souveränität]] getroffen hat.
 
 == Umgang damit ==
 
@@ -84,13 +84,13 @@ Erst erfassen, dann regeln:
 # '''Anbieten''' einer freigegebenen Alternative, die diese Bedürfnisse mit vergleichbarer Dienstqualität abdeckt, auch für Nutzungen im Bereich Barrierefreiheit;
 # '''Regeln''' durch eine klare Richtlinie: was eingegeben werden darf, was nie, wer ein neues Werkzeug freigibt und in welcher Frist;
 # '''Schulen''' zu den Grenzen der Modelle, zur Vertraulichkeit und zur Prüfung der Ergebnisse;
-# '''Begleiten''' auf Dauer: Anteil der Nutzungen, die auf freigegebene Werkzeuge umgestellt sind, neu gemeldete Bedürfnisse, Freigabedauer.
+# '''Nachverfolgen''' über längere Zeit: Anteil der Nutzungen, die auf freigegebene Werkzeuge umgestellt sind, neu gemeldete Bedürfnisse, Freigabedauer.
 
 Eine einfache Klassifizierung der Daten hilft bei der Entscheidung: öffentliche Informationen dürfen mit jedem Werkzeug genutzt werden, interne Informationen nur mit freigegebenen Werkzeugen, sensible oder personenbezogene Informationen sind ausgeschlossen oder unterliegen strengen Bedingungen.
 
 Eine kürzere Freigabedauer wirkt oft besser als verschärfte Kontrolle: Ein schnelles Verfahren für Nutzungen mit geringem Risiko lässt weniger Raum für Umgehungen.
 
-Der AI Act behandelt auch die KI-Kompetenz des Personals von Anbietern und Betreibern (Artikel 4), deren Tragweite im Rahmen des digitalen Omnibus überarbeitet wurde<ref>[https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers Europäische Kommission, „AI Literacy – Questions & Answers“]</ref>. Die Schulung der Teams bleibt in jedem Fall die beste Vorbeugung.
+Der AI Act behandelt auch die KI-Kompetenz des Personals von Anbietern und Betreibern (Artikel 4), deren Tragweite im Rahmen des digitalen Omnibus-Pakets überarbeitet wurde<ref>[https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers Europäische Kommission, „AI Literacy – Questions & Answers“]</ref>. Die Schulung der Teams bleibt in jedem Fall die beste Vorbeugung.
 
 Die [[KI-Charta|Charta für verantwortungsvolle KI]] des [[Institut für nachhaltige IT|Instituts für nachhaltige IT]] (INR) bietet einen Rahmen für dieses Vorgehen, insbesondere zur Schulung der Teams und zur Prüfung des Nutzens von Anwendungsfällen.
 

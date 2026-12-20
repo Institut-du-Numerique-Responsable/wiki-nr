@@ -1,0 +1,76 @@
+'''Generative Engine Optimization''' ('''GEO''') covers the practices that aim to get content picked up and cited in the answers of search engines built on [[Generative AI|generative AI]]: ChatGPT Search, Perplexity, Google’s AI Overviews and Copilot. It extends search engine optimisation (SEO), which seeks to place a page at the top of a list of links.
+
+== Origin ==
+
+Pranjal Aggarwal and five co-authors introduced the term in a paper presented at the KDD conference in August 2024<ref name="aggarwal">[https://arxiv.org/abs/2311.09735 Pranjal Aggarwal ''et al.'', “GEO: Generative Engine Optimization”], ''Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining'', Barcelona, August 2024 (first version posted on arXiv on 16 November 2023).</ref>. They describe generative engines as tools that answer a query by synthesising several sources with an [[LLM]].
+
+On their benchmark, three methods increased the visibility of content in generated answers by 30 to 40%: citing sources, adding quotations and adding statistics. Keyword stuffing, a classic SEO technique, performed worse than no optimisation at all<ref name="aggarwal" />.
+
+== GEO, AEO and SEO ==
+
+The three acronyms overlap, and practitioners use them in different ways:
+* '''SEO''' targets the ranking of a page in a search engine’s results;
+* '''[[Answer Engine Optimization|AEO]]''' targets the selection of content as a direct answer: featured snippet, voice assistant, then AI answer;
+* '''GEO''' targets the reuse and citation of content in an answer written by generative AI.
+
+Google states that its AI features rely on its usual ranking systems. According to the company, optimising for generative search “is still SEO”. It recommends focusing on good SEO practices rather than “AEO/GEO tricks”, and states that no AI-specific file or special markup is needed to appear in its answers<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], accessed 20 December 2026.</ref>. Others promote dedicated formats, such as the <code>/llms.txt</code> file, suggested by Jeremy Howard in September 2024 to give AI agents a Markdown version of a website<ref>[https://llmstxt.org/ Jeremy Howard, “The /llms.txt file”], 3 September 2024.</ref>.
+
+== Analysis from a sustainable IT perspective ==
+
+=== What converges with a sustainable IT approach ===
+
+The methods that Aggarwal and his co-authors found effective match the rules of quality information: sourcing claims, giving dated figures, citing original texts. Explicit headings and semantic HTML help search engines, AI systems and screen readers, which serves [[Digital accessibility|digital accessibility]] ([[RGAA]]). Gathering information on one complete, up-to-date page, instead of ten similar pages, applies the [[Ecodesign|ecodesign]] principles of the [[RGESN]].
+
+=== Content inflation ===
+
+GEO leads some organisations to churn out pages to cover every possible question, often by generating them with AI. These pages feed [[AI slop]] and [[Information overload|information overload]]. The publisher stores, backs up and serves each of them, and crawlers fetch them, even when nobody reads them. Adding files meant only for AI, when the target engine does not use them, has the same effect.
+
+=== Crawler load ===
+
+AI companies’ crawlers fetch far more pages than they send visitors back. According to Cloudflare, in July 2025, Anthropic crawled about 38,000 pages for each visit it referred to a site, OpenAI about 1,100 and Perplexity about 200<ref name="cloudflare">[https://blog.cloudflare.com/crawlers-click-ai-bots-training/ João Tomé, “The crawl-to-click gap: Cloudflare data on AI bots, training, and referrals”], Cloudflare, 29 August 2025.</ref>. The Wikimedia Foundation reports that at least 65% of the traffic that costs its data centres the most comes from bots, which account for only about 35% of page views<ref name="wikimedia">[https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/ Birgit Mueller, Chris Danis and Giuseppe Lavagetto, “How crawlers impact the operations of the Wikimedia projects”], Wikimedia Foundation, 1 April 2025.</ref>. Publishers pay for this traffic in servers, bandwidth and energy, and get no visits in return.
+
+=== Energy cost of answers ===
+
+A generated answer adds an [[Inference|inference]] to the search. Estimates per text query vary by a factor of ten: about 0.24 Wh for a median query in the Gemini app according to Google (May 2025, figure not verified by a third party)<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference Amin Vahdat and Jeff Dean, “How much energy does Google’s AI use? We did the math”], Google Cloud, 21 August 2025.</ref>, about 0.3 Wh for ChatGPT according to Epoch AI, compared with 3 Wh in an earlier estimate by Alex de Vries (2023). The same analysis puts a query with a very long context at about 40 Wh<ref name="epoch">[https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use Josh You, “How much energy does ChatGPT use?”], Epoch AI, 7 February 2025.</ref>. These figures do not cover AI Overviews, whose footprint is not published.
+
+=== Traffic, business model and commons ===
+
+When an AI answer appears, users click on links less often. Analysing the Google searches of 900 US adults in March 2025, Pew Research found that users clicked on a traditional result in 8% of visits with an AI summary, compared with 15% without one. Links cited in the summary received 1% of visits<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis and Anna Lieb, “Google users are less likely to click on links when an AI summary appears in the results”], Pew Research Center, 22 July 2025.</ref>. The sites that produce the information, including [[Digital commons|digital commons]] such as Wikipedia, bear the cost of crawling and lose the visits that fund them.
+
+=== Reliability and manipulation ===
+
+The original study shows that a simple rewrite changes a source’s position in the answer<ref name="aggarwal" />. The same mechanism can push misleading or commercial content into answers presented as neutral. Model [[Hallucination|hallucinations]] and [[Algorithmic bias|biases]] add to this risk. A person reading an AI answer does not know which sources the tool left out.
+
+=== Dependence ===
+
+GEO aligns content production with a small number of generative engines, whose rules change without notice. The issue affects the [[Digital sovereignty|digital sovereignty]] of organisations and the diversity of information.
+
+== Example ==
+
+''Illustrative case, built for this article: it does not describe a real situation.''
+
+A local authority wants AI assistants to cite its online procedures. A contractor offers to generate 300 question-and-answer pages and an <code>llms.txt</code> file. The team takes a different approach: it rewrites its twenty most visited procedure pages, with clear headings, the answer first, the date of the last update and a citation of the reference text. In <code>robots.txt</code>, it restricts the crawlers that send no visits back. Users find the answer at the top of the page, and engines, generative or not, pick up these pages.
+
+== Taking action in a sustainable IT approach ==
+
+* Write for people: answer first, short sentences, cited sources, dated figures.
+* Prefer one complete, up-to-date page to several similar pages; delete pages with no readers.
+* Structure content in semantic HTML, which serves accessibility, search and AI alike.
+* Do not mass-generate content to win over generative engines.
+* Measure crawler traffic and decide, in <code>robots.txt</code> or at server level, which crawlers to allow.
+* Add an AI-specific file or markup only if a target engine uses it.
+* Apply the [[RGESN]] and [[GR491]] to content as well as to code.
+
+== See also ==
+
+* [[Answer Engine Optimization|Answer Engine Optimization (AEO)]] · [[Generative AI]] · [[LLM]] · [[Inference]] · [[AI slop]] · [[Information overload]] · [[Hallucination]] · [[Digital commons]] · [[Digital sovereignty]] · [[Ecodesign]] · [[Digital sobriety]] · [[RGESN]] · [[GR491]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Generative Engine Optimization]]
+[[es:Generative Engine Optimization]]
+[[de:Generative Engine Optimization]]
+[[nl:Generative Engine Optimization]]

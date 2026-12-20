@@ -1,4 +1,4 @@
-La '''Generative Engine Optimization''' ('''GEO''', u optimización para motores generativos) reúne las prácticas que buscan que las respuestas de los buscadores basados en [[IA generativa]] retomen y citen un contenido: ChatGPT Search, Perplexity, los AI Overviews de Google o Copilot. Prolonga el posicionamiento orgánico (''Search Engine Optimization'', SEO), que intenta situar una página en lo alto de una lista de enlaces.
+La '''Generative Engine Optimization''' ('''GEO''', u optimización para motores generativos) reúne las prácticas que buscan que las respuestas de los buscadores basados en [[IA generativa]] recojan y citen un contenido: ChatGPT Search, Perplexity, los AI Overviews de Google o Copilot. Prolonga el posicionamiento orgánico (''Search Engine Optimization'', SEO), que intenta situar una página en los primeros puestos de una lista de enlaces.
 
 == Origen ==
 
@@ -9,9 +9,9 @@ En su banco de pruebas, tres métodos aumentaban entre un 30 y un 40 % la visibi
 == GEO, AEO y SEO ==
 
 Las tres siglas se solapan y los profesionales las usan de forma variable:
-* el '''SEO''' busca la clasificación de una página en los resultados de un buscador;
+* el '''SEO''' busca posicionar una página en los resultados de un buscador;
 * la '''[[Answer Engine Optimization|AEO]]''' busca que un contenido se seleccione como respuesta directa: fragmento destacado, asistente de voz y, después, respuesta de IA;
-* la '''GEO''' busca que una respuesta redactada por una IA generativa retome y cite un contenido.
+* la '''GEO''' busca que una respuesta redactada por una IA generativa recoja y cite un contenido.
 
 Google considera que sus funciones de IA se apoyan en sus sistemas de clasificación habituales. Según la empresa, optimizar para la búsqueda generativa « sigue siendo SEO ». Recomienda dar prioridad a las buenas prácticas de posicionamiento antes que a los « trucos AEO/GEO », y precisa que no hace falta ningún archivo dedicado a las IA ni marcado especial para aparecer en sus respuestas<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, « Optimizing your website for generative AI features on Google Search »], consultado el 20 de diciembre de 2026.</ref>. Otros actores proponen formatos específicos, como el archivo <code>/llms.txt</code>, propuesto por Jeremy Howard en septiembre de 2024 para ofrecer a los agentes de IA una versión del sitio en Markdown<ref>[https://llmstxt.org/ Jeremy Howard, « The /llms.txt file »], 3 de septiembre de 2024.</ref>.
 
@@ -23,15 +23,15 @@ Los métodos que el estudio de Aggarwal y sus coautores considera eficaces coinc
 
 === Inflación de contenidos ===
 
-La GEO lleva a algunas organizaciones a multiplicar las páginas para cubrir cada pregunta posible, a menudo generándolas con IA. Estas páginas alimentan el [[AI slop]] y la [[Infoxicación|infoxicación]]. El editor almacena, respalda y sirve cada una de ellas, y los robots las rastrean aunque nadie las lea. Añadir archivos destinados solo a las IA, cuando el motor al que se apunta no los usa, produce el mismo efecto.
+La GEO lleva a algunas organizaciones a multiplicar las páginas para cubrir cada pregunta posible, a menudo generándolas con IA. Estas páginas alimentan el [[AI slop]] y la [[Infoxicación|infoxicación]]. El editor del sitio almacena, respalda y sirve cada una de ellas, y los robots las rastrean aunque nadie las lea. Añadir archivos destinados solo a las IA, cuando el motor al que se apunta no los usa, produce el mismo efecto.
 
 === Carga de los robots de rastreo ===
 
-Los robots de las empresas de IA rastrean muchas más páginas de las que devuelven en visitantes. Según Cloudflare, en julio de 2025, Anthropic rastreaba unas 38 000 páginas por cada visita que devolvía a un sitio, OpenAI unas 1100 y Perplexity unas 200<ref name="cloudflare">[https://blog.cloudflare.com/crawlers-click-ai-bots-training/ João Tomé, « The crawl-to-click gap: Cloudflare data on AI bots, training, and referrals »], Cloudflare, 29 de agosto de 2025.</ref>. La Wikimedia Foundation indica que al menos el 65 % de su tráfico más costoso para sus centros de datos procede de robots, que solo representan alrededor del 35 % de las páginas vistas<ref name="wikimedia">[https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/ Birgit Mueller, Chris Danis y Giuseppe Lavagetto, « How crawlers impact the operations of the Wikimedia projects »], Wikimedia Foundation, 1 de abril de 2025.</ref>. Los editores pagan este tráfico en servidores, ancho de banda y energía, sin obtener visitas a cambio.
+Los robots de las empresas de IA rastrean muchas más páginas que visitas remiten a los sitios. Según Cloudflare, en julio de 2025, Anthropic rastreaba unas 38 000 páginas por cada visita que remitía a un sitio, OpenAI unas 1100 y Perplexity unas 200<ref name="cloudflare">[https://blog.cloudflare.com/crawlers-click-ai-bots-training/ João Tomé, « The crawl-to-click gap: Cloudflare data on AI bots, training, and referrals »], Cloudflare, 29 de agosto de 2025.</ref>. La Wikimedia Foundation indica que al menos el 65 % de su tráfico más costoso para sus centros de datos procede de robots, que solo representan alrededor del 35 % de las páginas vistas<ref name="wikimedia">[https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/ Birgit Mueller, Chris Danis y Giuseppe Lavagetto, « How crawlers impact the operations of the Wikimedia projects »], Wikimedia Foundation, 1 de abril de 2025.</ref>. Los editores de los sitios pagan este tráfico en servidores, ancho de banda y energía, sin obtener visitas a cambio.
 
 === Coste energético de las respuestas ===
 
-Una respuesta generada añade una inferencia a la búsqueda. Las estimaciones por consulta de texto varían en un factor diez: unos 0,24 Wh para una consulta mediana en la aplicación Gemini según Google (mayo de 2025, cifra no verificada por terceros)<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference Amin Vahdat y Jeff Dean, « How much energy does Google’s AI use? We did the math »], Google Cloud, 21 de agosto de 2025.</ref>, unos 0,3 Wh para ChatGPT según Epoch AI, frente a 3 Wh en una estimación anterior de Alex de Vries (2023). El mismo análisis calcula unos 40 Wh para una consulta acompañada de un contexto muy largo<ref name="epoch">[https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use Josh You, « How much energy does ChatGPT use? »], Epoch AI, 7 de febrero de 2025.</ref>. Estas cifras no se refieren a los AI Overviews, cuya huella no se ha publicado.
+Una respuesta generada añade una inferencia a la búsqueda. Las estimaciones por consulta de texto varían en un factor de diez: unos 0,24 Wh para una consulta mediana en la aplicación Gemini según Google (mayo de 2025, cifra no verificada por terceros)<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference Amin Vahdat y Jeff Dean, « How much energy does Google’s AI use? We did the math »], Google Cloud, 21 de agosto de 2025.</ref>, unos 0,3 Wh para ChatGPT según Epoch AI, frente a 3 Wh en una estimación anterior de Alex de Vries (2023). El mismo análisis calcula unos 40 Wh para una consulta acompañada de un contexto muy largo<ref name="epoch">[https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use Josh You, « How much energy does ChatGPT use? »], Epoch AI, 7 de febrero de 2025.</ref>. Estas cifras no se refieren a los AI Overviews, cuya huella no se ha publicado.
 
 === Tráfico, modelo económico y bienes comunes ===
 
@@ -39,17 +39,17 @@ Cuando aparece una respuesta de IA, los internautas hacen menos clic en los enla
 
 === Fiabilidad y manipulación ===
 
-El estudio fundacional muestra que una simple reescritura cambia el lugar de una fuente en la respuesta<ref name="aggarwal" />. El mismo mecanismo puede servir para colar contenidos engañosos o comerciales en respuestas presentadas como neutras. Las alucinaciones y los sesgos de los modelos se suman a este riesgo. Quien lee una respuesta de IA no sabe qué fuentes descartó la herramienta.
+El estudio pionero muestra que una simple reescritura cambia el lugar de una fuente en la respuesta<ref name="aggarwal" />. El mismo mecanismo puede servir para introducir contenidos engañosos o comerciales en respuestas presentadas como neutras. Las alucinaciones y los sesgos de los modelos se suman a este riesgo. Quien lee una respuesta de IA no sabe qué fuentes descartó la herramienta.
 
 === Dependencia ===
 
-La GEO alinea la producción de contenidos con un pequeño número de motores generativos, cuyas reglas cambian sin previo aviso. La cuestión afecta a la [[Soberanía Digital|soberanía digital]] de las organizaciones y a la diversidad de la información.
+La GEO supedita la producción de contenidos a un pequeño número de motores generativos, cuyas reglas cambian sin previo aviso. La cuestión afecta a la [[Soberanía Digital|soberanía digital]] de las organizaciones y a la diversidad de la información.
 
 == Ejemplo ==
 
 ''Caso ilustrativo, construido para la ficha: no describe una situación real.''
 
-Una administración local quiere que los asistentes de IA citen sus trámites en línea. Un proveedor propone generar 300 páginas de preguntas y respuestas y un archivo <code>llms.txt</code>. El equipo elige otra vía: reescribe sus veinte páginas de trámites más consultadas, con títulos claros, la respuesta al principio, la fecha de actualización y la cita del texto de referencia. Limita en el <code>robots.txt</code> los robots que no devuelven visitas. Los usuarios encuentran la respuesta al principio de la página, y los buscadores, generativos o no, retoman estas páginas.
+Una administración local quiere que los asistentes de IA citen sus trámites en línea. Un proveedor propone generar 300 páginas de preguntas y respuestas y un archivo <code>llms.txt</code>. El equipo elige otra vía: reescribe sus veinte páginas de trámites más consultadas, con títulos claros, la respuesta al principio, la fecha de actualización y la cita del texto de referencia. Limita en el <code>robots.txt</code> los robots que no generan visitas. Los usuarios encuentran la respuesta al principio de la página, y los buscadores, generativos o no, recogen estas páginas.
 
 == Actuar con un enfoque de TI responsable ==
 

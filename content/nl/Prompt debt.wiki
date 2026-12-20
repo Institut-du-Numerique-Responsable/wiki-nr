@@ -1,13 +1,13 @@
-'''Prompt debt''' ('''promptschuld''') is de opeenstapeling, in een systeem op basis van een LLM, van [[Prompt|prompts]] en instructies die gaandeweg zijn toegevoegd, zonder eigenaar, zonder tests en zonder documentatie. Net als technische schuld maakt ze elke wijziging duurder: van model veranderen, een gedrag corrigeren of gewoon begrijpen waarom het systeem zo antwoordt.
+'''Prompt debt''' ('''promptschuld''') is de opeenstapeling, in een systeem op basis van een LLM, van [[Prompt|prompts]] en instructies die gaandeweg zijn toegevoegd, zonder eigenaar, zonder tests en zonder documentatie. Net als technische schuld maakt ze elke wijziging duurder: van model veranderen, bepaald gedrag corrigeren of gewoon begrijpen waarom het systeem zo antwoordt.
 
 == Oorsprong en definities ==
 
-Het begrip bouwt voort op het werk van Google over de verborgen schuld van systemen voor machinaal leren<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., “Hidden Technical Debt in Machine Learning Systems”, NeurIPS, 2015]</ref>. Er bestaan twee gebruiken naast elkaar.
+Het begrip bouwt voort op het werk van Google over de verborgen schuld van systemen voor machinaal leren<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., “Hidden Technical Debt in Machine Learning Systems”, NeurIPS, 2015]</ref>. Er bestaan twee betekenissen naast elkaar.
 
 * In het onderzoek bestudeerden Ahmed Aljohani en Hyunsook Do de schuld die ontwikkelaars zelf melden in opensourceprojecten die LLM’s gebruiken. Het ontwerp en de configuratie van prompts komen daarin naar voren als de belangrijkste bron van schuld die eigen is aan deze systemen<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani en H. Do, “PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects”, arXiv, september 2025]</ref>.
-* Bij praktijkmensen maakte Drew Breunig de uitdrukking populair om de verborgen kosten te benoemen die een team opbouwt wanneer het tegen het aangeleerde gedrag van het model vecht in plaats van erop te steunen<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, “The Problem Is Prompt Debt”, O’Reilly Radar, juli 2026]</ref>.
+* Bij praktijkmensen maakte Drew Breunig de uitdrukking populair om de verborgen kosten te benoemen die een team opbouwt wanneer het tegen het aangeleerde gedrag van het model vecht in plaats van erop voort te bouwen<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, “The Problem Is Prompt Debt”, O’Reilly Radar, juli 2026]</ref>.
 
-De definitie ligt nog niet vast. In het Frans wordt de term nog weinig gebruikt.
+De definitie ligt nog niet vast.
 
 == Symptomen ==
 
@@ -21,11 +21,11 @@ De definitie ligt nog niet vast. In het Frans wordt de term nog weinig gebruikt.
 
 === Milieuvoetafdruk ===
 
-Elk verzoek verwerkt de systeemprompt opnieuw, bovenop de vraag. Een zwaardere prompt verhoogt dus het aantal verwerkte tokens bij elke inferentie, op volumes die miljoenen aanroepen kunnen bereiken. Het verschijnsel doet denken aan bloatware: opeenvolgende lagen die worden toegevoegd zonder ooit de oude te verwijderen.
+Elk verzoek verwerkt de systeemprompt opnieuw, bovenop de vraag. Een zwaardere prompt verhoogt dus het aantal verwerkte tokens bij elke inferentie, bij volumes die kunnen oplopen tot miljoenen aanroepen. Het verschijnsel doet denken aan bloatware: opeenvolgende lagen die worden toegevoegd zonder ooit de oude te verwijderen.
 
-Het verband tussen de lengte van de prompt en het energieverbruik is niet lineair en hangt af van het model, de infrastructuur en de caching van herhaalde prefixen, die verschillende leveranciers aanbieden. Net als bij technische schuld moet men meten voordat men tot een winst besluit: het aantal tokens per verzoek en het percentage herhaalde verzoeken geven een eerste indicator.
+Het verband tussen de lengte van de prompt en het energieverbruik is niet lineair en hangt af van het model, de infrastructuur en de caching van herhaalde prefixen, die meerdere leveranciers aanbieden. Net als bij technische schuld moet men eerst meten voordat men van een winst spreekt: het aantal tokens per verzoek en het percentage herhaalde verzoeken geven een eerste indicatie.
 
-Promptschuld heeft ook een indirect effect. Slechtere antwoorden zetten de gebruiker aan tot herformuleren, wat de inferenties vermenigvuldigt. Ze leidt ten slotte tot overdimensionering: omdat het team de instructies niet kan ontwarren, kiest het een groter model in plaats van een klein taalmodel dat volstaat voor de taak.
+Promptschuld heeft ook een indirect effect. Slechtere antwoorden zetten de gebruiker aan tot herformuleren, waardoor het aantal inferenties toeneemt. Ze leidt ten slotte tot overdimensionering: omdat het team de instructies niet kan ontwarren, kiest het een groter model in plaats van een klein taalmodel dat volstaat voor de taak.
 
 === Materiële voetafdruk ===
 
@@ -33,11 +33,11 @@ Een zware prompt die miljoenen keren verstuurd wordt, verhoogt de rekenlast en, 
 
 === Afhankelijkheid en omkeerbaarheid ===
 
-Een prompt die maandenlang voor een bepaald model is bijgesteld, neemt de eigenaardigheden ervan over. Van leverancier of versie veranderen dwingt om alles te herschrijven en opnieuw te testen. Promptschuld versterkt zo de vendor lock-in en vermindert de omkeerbaarheid van de dienst.
+Een prompt die maandenlang voor een bepaald model is bijgesteld, neemt de eigenaardigheden ervan over. Wie van leverancier of versie verandert, moet alles herschrijven en opnieuw testen. Promptschuld versterkt zo de vendor lock-in en vermindert de omkeerbaarheid van de dienst.
 
 === Governance en beveiliging ===
 
-Verspreide en niet-gedocumenteerde prompts ontsnappen aan de controle van de organisatie, net als [[Shadow AI]]. Een ondoorzichtige prompt is moeilijk na te lezen: hij bemoeilijkt het opsporen van kwetsbaarheden voor prompt injection, de uitlegbaarheid van de antwoorden en de AI-governance.
+Verspreide en niet-gedocumenteerde prompts onttrekken zich aan de controle van de organisatie, net als [[Shadow AI]]. Een ondoorzichtige prompt is moeilijk na te lezen: hij bemoeilijkt het opsporen van kwetsbaarheden voor prompt injection, de uitlegbaarheid van de antwoorden en de AI-governance.
 
 === Inclusie en toegankelijkheid ===
 
@@ -45,25 +45,25 @@ De instructies die zich opstapelen om incidenten te verhelpen, richten zich vaak
 
 === Menselijke dimensie ===
 
-De kennis van het werkelijke gedrag van het systeem berust vaak bij één of twee personen. Hun vertrek laat een dienst achter die niemand kan laten evolueren, of netjes kan buiten gebruik stellen aan het [[Einde levensduur|einde van de levensduur]].
+De kennis van het werkelijke gedrag van het systeem berust vaak bij één of twee personen. Als zij vertrekken, blijft er een dienst achter die niemand verder kan ontwikkelen of aan het [[Einde levensduur|einde van de levensduur]] netjes buiten gebruik kan stellen.
 
 == Voorbeeld ==
 
 ''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
 
-De systeemprompt van een klantenserviceassistent telt bij de lancering 300 woorden. Achttien maanden later, na een veertigtal incidenten die telkens met een extra instructie werden opgelost, telt hij er 4.000; verschillende instructies spreken elkaar tegen en andere waren bedoeld voor een model dat sindsdien vervangen is. Het team begint opnieuw met een minimale prompt, laat hem lopen op een set van 200 echte vragen en voegt alleen de instructies opnieuw toe die de resultaten verbeteren. De uiteindelijke prompt telt 900 woorden, en een kleiner model slaagt voor dezelfde tests.
+De systeemprompt van een klantenserviceassistent telt bij de lancering 300 woorden. Achttien maanden later, na een veertigtal incidenten die telkens met een extra instructie werden opgelost, telt hij er 4.000; meerdere instructies spreken elkaar tegen en andere waren bedoeld voor een model dat sindsdien vervangen is. Het team begint opnieuw met een minimale prompt, test hem op een set van 200 echte vragen en voegt alleen de instructies opnieuw toe die de resultaten verbeteren. De uiteindelijke prompt telt 900 woorden, en een kleiner model slaagt voor dezelfde tests.
 
 == Handelen vanuit duurzame IT ==
 
-* Prompts behandelen als code: met versiebeheer, nagelezen, toegewezen aan een verantwoordelijke.
+* Prompts behandelen als code: onder versiebeheer, gereviewd en toegewezen aan een verantwoordelijke.
 * Een testset samenstellen die de kwaliteit van de antwoorden meet vóór en na elke wijziging.
-* Bij elke modelwissel vertrekken van de minimale prompt en alleen de instructies opnieuw toevoegen waarvan de tests het nut aantonen.
+* Bij elke modelwissel uitgaan van de minimale prompt en alleen de instructies opnieuw toevoegen waarvan de tests het nut aantonen.
 * Het aantal tokens per verzoek en het percentage herformuleringen volgen als indicatoren van soberheid.
 * Het kleinste model verkiezen dat voor de tests slaagt, en een RAG verkiezen boven een prompt die de hele documentatie meedraagt.
 * De prompts inventariseren die in de organisatie gebruikt worden, ook buiten de officiële tools.
-* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te onderzoeken, van de afbakening tot de buitengebruikstelling.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te toetsen, van de afbakening tot de buitengebruikstelling.
 
-Deze maatregelen horen bij het ecodesign van AI-diensten. Ze verbeteren de onderhoudbaarheid; hun effect op de voetafdruk moet geval per geval gemeten worden.
+Deze maatregelen horen bij het ecodesign van AI-diensten. Ze verbeteren de onderhoudbaarheid; hun effect op de voetafdruk moet per geval gemeten worden.
 
 == Zie ook ==
 

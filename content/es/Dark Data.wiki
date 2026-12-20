@@ -2,7 +2,7 @@ Los '''dark data''' (en español: '''datos oscuros''' o '''datos inactivos''') d
 
 == Definición ==
 
-La consultora Gartner los define como los activos de información que una organización recoge, trata y almacena en sus actividades habituales, pero que en general no utiliza para otros fines, como el análisis o la valorización<ref>[https://web.archive.org/web/20260210093121/https://www.gartner.com/en/information-technology/glossary/dark-data Gartner, « Dark Data », glosario (copia archivada)]</ref>.
+La consultora Gartner los define como los activos de información que una organización recoge, trata y almacena en sus actividades habituales, pero que en general no utiliza para otros fines, como el análisis o el aprovechamiento económico<ref>[https://web.archive.org/web/20260210093121/https://www.gartner.com/en/information-technology/glossary/dark-data Gartner, « Dark Data », glosario (copia archivada)]</ref>.
 
 Lo que caracteriza a los dark data no es su mala calidad ni su inutilidad: es la '''falta de conocimiento'''. Nadie sabe qué contienen, a quién pertenecen ni si siguen sirviendo. La definición sigue en debate y sus contornos varían según los autores.
 
@@ -17,7 +17,7 @@ A menudo se mezclan tres nociones cercanas. Requieren respuestas distintas.
 |-
 | '''Datos ROT''' (''redundant, obsolete, trivial'') || Se ha examinado y considerado redundante, obsoleto o sin interés || El dato se conoce y es inútil || '''Eliminar''' según las reglas de conservación
 |-
-| '''Datos de mala calidad''' || Se conoce y se usa, pero es erróneo, incompleto o incoherente || El dato sirve, pero mal || '''Corregir''' y hacer fiable en el origen
+| '''Datos de mala calidad''' || Se conoce y se usa, pero es erróneo, incompleto o incoherente || El dato sirve, pero mal || '''Corregir''' y garantizar su fiabilidad desde el origen
 |}
 
 Los dark data no son, por tanto, datos ROT: los datos ROT ya se han identificado como inútiles, mientras que el valor de los dark data sigue siendo desconocido. Tampoco son datos de mala calidad: estos se explotan, y su defecto se ve en los resultados que producen.
@@ -26,9 +26,9 @@ Una vez clasificados, los dark data se reparten entre estas categorías. Se encu
 
 == Órdenes de magnitud ==
 
-La estimación más citada procede del editor de software Veritas. Su encuesta « Databerg » de 2016, realizada a más de 2500 responsables de informática en 22 países, concluía que, de media, el 52 % de los datos almacenados por las organizaciones eran oscuros y el 33 % eran ROT. Solo el 15 % se consideraba crítico para la actividad<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, « Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT) », 15 de marzo de 2016 (copia archivada)]</ref>.
+La estimación más citada procede del proveedor de software Veritas. Su encuesta « Databerg » de 2016, realizada a más de 2500 responsables de TI en 22 países, concluía que, de media, el 52 % de los datos almacenados por las organizaciones eran oscuros y el 33 % eran ROT. Solo el 15 % se consideraba crítico para la actividad<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, « Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT) », 15 de marzo de 2016 (copia archivada)]</ref>.
 
-Estas cifras se basan en las declaraciones de las personas encuestadas, y no en una medición de los datos. Proceden de un editor que vende soluciones de gestión de datos. Dan un orden de magnitud: en la mayoría de las organizaciones, la mayor parte de los datos almacenados no está clasificada. La encuesta distingue bien las dos categorías: los dark data, de valor desconocido, y los ROT, identificados como inútiles.
+Estas cifras se basan en las declaraciones de las personas encuestadas, y no en una medición de los datos. Proceden de una empresa que vende soluciones de gestión de datos. Dan un orden de magnitud: en la mayoría de las organizaciones, la mayor parte de los datos almacenados no está clasificada. La encuesta distingue bien las dos categorías: los dark data, de valor desconocido, y los ROT, identificados como inútiles.
 
 == De dónde proceden los dark data ==
 
@@ -47,21 +47,21 @@ La inteligencia artificial amplifica el fenómeno. Fomenta la recogida masiva co
 
 La [[Sobriedad Digital|sobriedad digital]] consiste en ajustar los recursos a la necesidad real. Supone conocer esa necesidad. Los dark data son su punto ciego: no se puede reducir, justificar ni arbitrar un recurso cuyo uso se desconoce.
 
-A menudo representan el mayor yacimiento. Los datos ROT, una vez localizados, se eliminan con facilidad; los datos de mala calidad se delatan por sus errores. Los dark data, en cambio, no se delatan: crecen en silencio, año tras año, y elevan todos los dimensionamientos.
+A menudo representan el mayor potencial de reducción. Los datos ROT, una vez localizados, se eliminan con facilidad; los datos de mala calidad se delatan por sus errores. Los dark data, en cambio, no se delatan: crecen en silencio, año tras año, e inflan el dimensionamiento de toda la infraestructura.
 
-También son un indicador. Una organización que acumula dark data no tiene regla de conservación, ni propietarios designados, ni seguimiento de los volúmenes. Tratar los dark data es instaurar la gobernanza de datos sin la cual ningún enfoque de sobriedad se sostiene en el tiempo.
+También son un síntoma revelador. Una organización que acumula dark data no tiene regla de conservación, ni propietarios designados, ni seguimiento de los volúmenes. Tratar los dark data es instaurar la gobernanza de datos sin la cual ningún enfoque de sobriedad se sostiene en el tiempo.
 
 === Costes indirectos importantes ===
 
 El coste de un terabyte almacenado parece bajo. Pero un dato almacenado conlleva muchos otros gastos, que pesan más y que rara vez se atribuyen a los propios datos:
 
 * '''Copias múltiples''': replicación, copias de seguridad, archivos y entornos de prueba multiplican el volumen realmente almacenado.
-* '''Compras anticipadas''': el crecimiento de los volúmenes lleva a volver a comprar cabinas de almacenamiento, servidores y licencias, y a ampliar las salas.
+* '''Compras anticipadas''': el crecimiento de los volúmenes lleva a comprar más cabinas de almacenamiento, servidores y licencias, y a ampliar las salas.
 * '''Copias de seguridad más largas''': más volumen significa ventanas de copia de seguridad y tiempos de restauración más largos y, por tanto, una recuperación más lenta tras un incidente.
-* '''Seguridad''': el cifrado, el análisis antivirus, la vigilancia y las licencias de seguridad facturadas por volumen se aplican también a los datos inútiles.
+* '''Seguridad''': el cifrado, el análisis antivirus, la monitorización y las licencias de seguridad facturadas por volumen se aplican también a los datos inútiles.
 * '''Cumplimiento''': auditorías, respuestas a las solicitudes de las personas y riesgo de sanción por datos personales conservados sin finalidad.
 * '''Migraciones''': cada cambio de herramienta o de proveedor obliga a transferir, controlar y convertir los dark data, al no saber si se pueden abandonar.
-* '''Tiempo humano''': búsqueda de información en espacios saturados, duplicados que desempatar, dudas a la hora de eliminar.
+* '''Tiempo humano''': búsqueda de información en espacios saturados, duplicados entre los que hay que elegir, dudas a la hora de eliminar.
 * '''Facturación de la nube''': almacenamiento, transferencias salientes y servicios de copia de seguridad se pagan por volumen, mes tras mes.
 * '''Renovación de los terminales''': ordenadores y teléfonos saturados parecen lentos y se sustituyen antes.
 
@@ -75,7 +75,7 @@ El impacto de un archivo aislado es muy bajo, y conviene desconfiar de las estim
 
 === Datos personales y cumplimiento ===
 
-El RGPD exige recoger solo los datos necesarios (minimización) y conservarlos solo durante un plazo limitado y definido<ref>[https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 CNIL, RGPD, chapitre II, article 5 : principes relatifs au traitement des données à caractère personnel]</ref>. Unos datos personales olvidados en un servidor se conservan, por naturaleza, sin finalidad ni plazo: sitúan a la organización en infracción. La organización tampoco puede responder a una solicitud de acceso o de supresión sobre datos cuya existencia desconoce.
+El RGPD exige recoger solo los datos necesarios (minimización) y conservarlos solo durante un plazo limitado y definido<ref>[https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 CNIL, RGPD, chapitre II, article 5 : principes relatifs au traitement des données à caractère personnel]</ref>. Unos datos personales olvidados en un servidor se conservan, por naturaleza, sin finalidad ni plazo: colocan a la organización en situación de incumplimiento. La organización tampoco puede responder a una solicitud de acceso o de supresión sobre datos cuya existencia desconoce.
 
 === Seguridad ===
 

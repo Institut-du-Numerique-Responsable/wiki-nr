@@ -7,13 +7,13 @@ La noción prolonga los trabajos de Google sobre la deuda oculta de los sistemas
 * En investigación, Ahmed Aljohani y Hyunsook Do estudiaron la deuda que los propios desarrolladores señalan en proyectos de código abierto que usan LLM. El diseño y la configuración de los prompts aparecen como la primera fuente de deuda propia de estos sistemas<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani y H. Do, « PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects », arXiv, septiembre de 2025]</ref>.
 * Entre los profesionales, Drew Breunig popularizó la expresión para designar los costes ocultos que acumula un equipo cuando lucha contra los comportamientos aprendidos del modelo en lugar de apoyarse en ellos<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, « The Problem Is Prompt Debt », O’Reilly Radar, julio de 2026]</ref>.
 
-La definición todavía no está asentada. En francés, el término apenas se usa.
+La definición todavía no está asentada.
 
 == Síntomas ==
 
 * Un prompt de sistema que se alarga con cada incidente, con consignas redundantes o contradictorias.
 * Instrucciones que compensaban los defectos de un modelo anterior y empeoran las respuestas del siguiente.
-* Prompts dispersos en el código, las herramientas y los puestos de trabajo, sin versión ni responsable.
+* Prompts dispersos en el código, las herramientas y los puestos de trabajo, sin control de versiones ni responsable.
 * La ausencia de un conjunto de pruebas: nadie sabe si una modificación mejora o empeora el servicio.
 * Un prompt que ya nadie se atreve a modificar, por desconocer sus efectos.
 
@@ -21,7 +21,7 @@ La definición todavía no está asentada. En francés, el término apenas se us
 
 === Huella ambiental ===
 
-Cada consulta vuelve a procesar el prompt de sistema además de la pregunta. Un prompt sobrecargado aumenta, por tanto, el número de tokens procesados en cada inferencia, con volúmenes que pueden alcanzar millones de llamadas. El fenómeno recuerda al bloatware: capas sucesivas añadidas sin retirar nunca las anteriores.
+Cada consulta vuelve a procesar el prompt de sistema además de la pregunta. Un prompt sobrecargado aumenta, por tanto, el número de tokens procesados en cada inferencia, con volúmenes que pueden alcanzar millones de llamadas. El fenómeno recuerda al software sobrecargado (''bloatware''): capas sucesivas añadidas sin retirar nunca las anteriores.
 
 La relación entre la longitud del prompt y el consumo de energía no es lineal y depende del modelo, de la infraestructura y del almacenamiento en caché de los prefijos repetidos, que ofrecen varios proveedores. Como con la deuda técnica, hay que medir antes de concluir que hay una ganancia: el número de tokens por consulta y la tasa de reformulación dan un primer indicador.
 
@@ -37,7 +37,7 @@ Un prompt ajustado durante meses para un modelo concreto reproduce sus particula
 
 === Gobernanza y seguridad ===
 
-Los prompts dispersos y sin documentar escapan al control de la organización, como el [[Shadow AI]]. Un prompt opaco se relee mal: complica la detección de los fallos de inyección (''prompt injection''), la explicabilidad de las respuestas y la gobernanza de la IA.
+Los prompts dispersos y sin documentar escapan al control de la organización, como el [[Shadow AI]]. Un prompt opaco es difícil de revisar: complica la detección de vulnerabilidades de inyección de prompts (''prompt injection''), la explicabilidad de las respuestas y la gobernanza de la IA.
 
 === Inclusión y accesibilidad ===
 
@@ -45,20 +45,20 @@ Las consignas acumuladas para corregir incidentes se dirigen a menudo a los caso
 
 === Dimensión humana ===
 
-El conocimiento del comportamiento real del sistema descansa a menudo en una o dos personas. Su marcha deja un servicio que nadie sabe hacer evolucionar ni desmantelar correctamente al llegar al [[Fin de Vida|fin de vida]].
+El conocimiento del comportamiento real del sistema descansa a menudo en una o dos personas. Su marcha deja un servicio que nadie sabe hacer evolucionar ni retirar correctamente al llegar al [[Fin de Vida|fin de vida]].
 
 == Ejemplo ==
 
 ''Caso ilustrativo, construido para la ficha: no describe una situación real.''
 
-El prompt de sistema de un asistente de atención al cliente tiene 300 palabras en el lanzamiento. Dieciocho meses después, tras una cuarentena de incidentes corregidos cada uno con una consigna más, tiene 4000; varias consignas se contradicen y otras apuntaban a un modelo sustituido desde entonces. El equipo vuelve a empezar desde un prompt mínimo, lo prueba con un conjunto de 200 preguntas reales y solo reintroduce las consignas que mejoran los resultados. El prompt final cabe en 900 palabras, y un modelo más pequeño supera las mismas pruebas.
+El prompt de sistema de un asistente de atención al cliente tiene 300 palabras en el lanzamiento. Dieciocho meses después, tras unos cuarenta incidentes corregidos cada uno con una consigna más, tiene 4000; varias consignas se contradicen y otras apuntaban a un modelo sustituido desde entonces. El equipo vuelve a empezar desde un prompt mínimo, lo prueba con un conjunto de 200 preguntas reales y solo reintroduce las consignas que mejoran los resultados. El prompt final cabe en 900 palabras, y un modelo más pequeño supera las mismas pruebas.
 
 == Actuar con un enfoque de TI responsable ==
 
 * Tratar los prompts como código: versionados, revisados, asignados a un responsable.
 * Crear un conjunto de pruebas que mida la calidad de las respuestas antes y después de cada modificación.
 * En cada cambio de modelo, partir del prompt mínimo y solo reintroducir las consignas cuya utilidad demuestren las pruebas.
-* Seguir el número de tokens por consulta y la tasa de reformulación como indicadores de sobriedad.
+* Hacer seguimiento del número de tokens por consulta y la tasa de reformulación como indicadores de sobriedad.
 * Preferir el modelo más pequeño que supere las pruebas, y un [[RAG]] a un prompt que incluya toda la documentación.
 * Inventariar los prompts usados en la organización, también fuera de las herramientas oficiales.
 * Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.

@@ -1,0 +1,69 @@
+El '''verification tax''' (en español: '''impuesto de verificación''') designa el tiempo y el esfuerzo necesarios para releer, controlar, corregir y a veces rehacer un contenido producido por una [[IA generativa]]. Reduce, o incluso anula, el ahorro de tiempo que promete la herramienta.
+
+== Origen ==
+
+La expresión se difundió en 2026 en la prensa profesional. La empresa de software de gestión Sage la empleó para describir una conclusión de sus encuestas: una parte de los profesionales encuestados declara que la verificación absorbe más de la mitad del tiempo ganado gracias a la IA<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, « Time saved by AI partially canceled out by time spent checking AI »]</ref>. El término se aplica en particular a los oficios en los que un error compromete la responsabilidad profesional: derecho, contabilidad, salud, ingeniería.
+
+Circulan otros términos cercanos, como ''AI rework tax'' u ''oversight tax''. Describen el mismo fenómeno. Las cifras publicadas proceden sobre todo de proveedores de software y consultoras, y no existe ningún método de medición de referencia.
+
+== El cálculo real de la ganancia ==
+
+La ganancia de una herramienta de IA no se mide por el tiempo de generación, sino por el balance completo:
+
+: '''ganancia real''' = tiempo de la tarea sin IA − (tiempo de formulación + tiempo de generación + tiempo de verificación + tiempo de corrección)
+
+La IA resulta rentable cuando verificar cuesta mucho menos que producir uno mismo. Es el caso de un texto corto en un ámbito que se domina, o de un código cubierto por pruebas automáticas. Lo es menos cuando la verificación exige rehacer el trabajo: verificar una cita jurídica, recalcular una cifra, releer un informe largo en un ámbito poco conocido.
+
+El impuesto depende, por tanto, menos de la herramienta que de la tarea y de la persona. Una persona experta detecta rápido los errores; una persona principiante, que es quien más espera de la herramienta, tiene dificultades para verlos.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Medir la utilidad real ===
+
+El verification tax obliga a evaluar la IA por su valor neto, no por su rapidez aparente. Es el sentido del enfoque [[Útil Utilizable Utilizado|útil, utilizable, utilizado]]: una herramienta que hace ganar tiempo en la generación pero lo hace perder en la verificación no es útil. Los indicadores de despliegue de la IA deberían incluir el tiempo de control, y no solo el número de usuarios o de consultas.
+
+=== Huella ambiental ===
+
+Cuando la verificación anula la ganancia, la inferencia ha consumido energía y equipos sin contrapartida. La tentación de volver a consultar a la IA hasta obtener una respuesta aceptable empeora el balance. Desplegar la IA en tareas donde el impuesto es alto equivale a añadir un consumo sin reducir el trabajo humano: lo contrario de la [[Sobriedad Digital|sobriedad digital]].
+
+=== Esquivar el impuesto: un riesgo ===
+
+La verificación es tediosa, y la tentación de evitarla es grande. Quien no verifica traslada el impuesto a sus destinatarios: es la [[Slop grenade|slop grenade]]. Quien confía en la IA sin examinar sus respuestas cae en el [[Cognitive surrender|cognitive surrender]]. El impuesto no desaparece; se traslada a otras personas o se paga más tarde en forma de errores.
+
+=== Calidad de vida en el trabajo ===
+
+Releer contenidos generados es un trabajo exigente y poco valorado. Pasar de la producción a la verificación permanente cambia la naturaleza de los oficios y puede empobrecer el trabajo. Estos efectos atañen a la calidad de vida en el trabajo y deben examinarse antes de generalizar una herramienta.
+
+=== Competencias ===
+
+Para verificar, hay que saber hacer el trabajo uno mismo. Si la IA se encarga del aprendizaje de los principiantes, la organización pierde poco a poco a las personas capaces de controlar sus resultados. El impuesto aumenta entonces con el tiempo, al mismo ritmo que la [[Intellectual debt|deuda intelectual]].
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+Un despacho prueba una herramienta de IA para redactar notas de síntesis jurídicas. La redacción pasa de tres horas a diez minutos. Pero cada nota cita de media doce resoluciones judiciales, algunas inexistentes o mal reproducidas: la verificación lleva dos horas y media. La ganancia real es de unos veinte minutos, no de dos horas y cincuenta minutos. El despacho reserva finalmente la herramienta a la reformulación de pasajes ya verificados, donde la revisión es rápida.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Medir, en algunas tareas tipo, el tiempo total con y sin IA, incluida la verificación.
+* Reservar la IA para las tareas en las que el control es rápido y fiable: pruebas automáticas, ámbito dominado, fuentes fáciles de verificar.
+* Exigir respuestas con fuentes, para verificar las fuentes en lugar de rehacer el razonamiento.
+* Tener en cuenta el tiempo de verificación en la organización del trabajo en lugar de suponerlo nulo.
+* No confiar a la IA las tareas que uno no sería capaz de verificar.
+* Reevaluar con regularidad: el impuesto evoluciona con los modelos, las tareas y las competencias de los equipos.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+== Véase también ==
+
+* [[Slop grenade]] · [[Cognitive surrender]] · [[Intellectual debt]] · [[Efecto Rebote|Efecto rebote]] · [[Útil Utilizable Utilizado]] · [[IA generativa]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Verification tax]]
+[[en:Verification tax]]
+[[de:Verification tax]]
+[[nl:Verification tax]]

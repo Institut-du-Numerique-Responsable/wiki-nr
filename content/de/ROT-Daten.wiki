@@ -1,4 +1,4 @@
-'''ROT-Daten''' sind die '''r'''edundanten, '''o'''bsoleten (veralteten) oder '''t'''rivialen Daten einer Organisation. Ihr Inhalt ist bekannt, aber sie haben keinen Nutzen mehr: Sie belegen Speicher, Sicherungen und Energie, ohne irgendeinem Zweck zu dienen.
+'''ROT-Daten''' sind die '''r'''edundanten, '''o'''bsoleten (veralteten) oder '''t'''rivialen Daten einer Organisation. Ihr Inhalt ist bekannt, aber sie haben keinen Nutzen mehr: Sie belegen Speicherplatz, verursachen Sicherungsaufwand und verbrauchen Energie, ohne irgendeinem Zweck zu dienen.
 
 == Definition ==
 
@@ -7,7 +7,7 @@
 ; Obsolet
 : veraltete Daten, die durch eine neuere Version ersetzt sind oder deren Aufbewahrungsfrist abgelaufen ist.
 ; Trivial
-: Daten ohne Wert für die Tätigkeit: temporäre Dateien, aufgegebene Entwürfe, private Inhalte.
+: Daten ohne Wert für den Geschäftsbetrieb: temporäre Dateien, aufgegebene Entwürfe, private Inhalte.
 
 == Nicht zu verwechseln ==
 
@@ -18,7 +18,7 @@ ROT-Daten unterscheiden sich von [[Dark Data]]. ROT-Daten sind eingeordnet: Die 
 * einen Datenkatalog führen, mit einer verantwortlichen Person pro Bereich;
 * schon bei der Erzeugung der Daten eine Aufbewahrungsfrist festlegen, bei personenbezogenen Daten im Einklang mit der DSGVO;
 * Löschkampagnen durchführen, die die für die Daten verantwortliche Person freigibt;
-* Ablauf, Archivierung und Bereinigung automatisieren.
+* Fristablauf, Archivierung und endgültige Löschung automatisieren.
 
 Der Leitfaden der INR-Arbeitsgruppe „Architecture Informatique Responsable“ (verantwortungsvolle IT-Architektur) beschreibt diese Schritte in seinem Merkblatt zum Lebenszyklus von Daten.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, Merkblatt C2 „Maîtriser le cycle de vie des données“, abgerufen am 19. Dezember 2026].</ref>
 

@@ -1,10 +1,10 @@
 == Definition ==
-'''Planned obsolescence''' refers to all the techniques by which a company placing a product on the market deliberately shortens its lifespan to increase its replacement rate. In France, it has been an offence punishable by law since 2015 (Art. L. 213-4-1.-l.). Obsolescence can be technical, software-related or aesthetic. To expose cases of obsolescence, the French association [https://www.halteobsolescence.org/ HOP] ('''H'''alte à l’'''O'''bsolescence '''P'''rogrammée, “Stop Planned Obsolescence”) carries out investigations and gathers evidence, for example on the obsolescence of printers, tights or washing machines. On 10 June 2021, the association published a report on the obsolescence of televisions (“Petit écran, grand gaspillage”, “Small screen, big waste”) to raise the alarm about these practices and propose sustainable solutions for manufacturers and consumers, with the help of public authorities. Finally, [https://www.halteobsolescence.org/ HOP] can file complaints against companies that break the law, such as Apple.
+'''Planned obsolescence''' refers to all the techniques by which a company placing a product on the market deliberately shortens its lifespan to increase its replacement rate. In France, it has been an offence punishable by law since 2015 (Article L. 441-2 of the French Consumer Code, formerly Article L. 213-4-1). Obsolescence can be technical, software-related or aesthetic. To expose cases of obsolescence, the French non-profit [https://www.halteobsolescence.org/ HOP] ('''H'''alte à l’'''O'''bsolescence '''P'''rogrammée, “Stop Planned Obsolescence”) carries out investigations and gathers evidence, for example on the obsolescence of printers, tights or washing machines. On 10 June 2021, the association published a report on the obsolescence of televisions (“Petit écran, grand gaspillage”, “Small screen, big waste”) to raise the alarm about these practices and propose sustainable solutions for manufacturers and consumers, with the help of public authorities. Finally, [https://www.halteobsolescence.org/ HOP] can file complaints against companies that break the law, such as Apple.
 
 Planned obsolescence can be defined as all the techniques aimed at deliberately shortening a product’s lifespan to increase its replacement rate.
 
 === Hardware/technical obsolescence ===
-Technical obsolescence (sometimes called hardware obsolescence) is probably the best known. It means a shorter equipment lifespan following the failure or premature deterioration of a part considered essential. It reflects an intention to limit the life of a good or device to a limited period. In France, since 2015, it has been an offence punishable by two years’ imprisonment and a fine of 300,000 euros.
+Technical obsolescence (sometimes called hardware obsolescence) is probably the best known. It means a shorter equipment lifespan following the failure or premature deterioration of a part considered essential. It reflects a deliberate intention to cap the life of a product or device. In France, since 2015, it has been an offence punishable by two years’ imprisonment and a fine of €300,000.
 
 === Software obsolescence ===
 Software obsolescence can take several forms:
@@ -14,10 +14,10 @@ Software obsolescence can take several forms:
 * it imposes software incompatibilities that then prevent the equipment from working.
 
 === Aesthetic obsolescence ===
-Aesthetic obsolescence (sometimes called cultural obsolescence) aims to make a device look outdated when part of its use lies more in the social image it conveys than in its software or hardware functions. Replacing a phone with the latest fashionable smartphone is the perfect example. Here, the digital object follows a marketing logic by making devices in perfect working order look old-fashioned.
+Aesthetic obsolescence (sometimes called cultural obsolescence) aims to make a device look outdated when part of its use lies more in the social image it conveys than in its software or hardware functions. Replacing a phone with the latest fashionable smartphone is the perfect embodiment of this. Here, the digital object follows a marketing logic by making devices in perfect working order look old-fashioned.
 
 == Why is obsolescence a problem? ==
-Obsolescence in the digital world was long seen as a natural consequence of technological progress. However, with the rise in the consumption of digital goods and equipment, this obsolescence, which favoured the renewal of hardware and software, now raises problems. Digital consumption is so high that the production of electronic equipment depletes the deposits of the materials needed to build it, and the renewal rate is such that excessive quantities of toxic waste pollute the soil.
+Obsolescence in the digital world was long seen as a natural consequence of technological progress. However, with the rise in the consumption of digital goods and equipment, this obsolescence, which encouraged frequent replacement of hardware and software, has now become a problem. Digital consumption is so high that the production of electronic equipment depletes the reserves of the materials needed to build it, and devices are replaced so often that huge quantities of toxic waste pollute the soil.
 
 An average French person is estimated to produce up to 21 kg of electronic waste per year.
 
@@ -40,19 +40,19 @@ French law defines planned obsolescence as “all the techniques by which a comp
 * Article L 454-6 of the French Consumer Code lists the applicable penalties.
 
 === Penalties for planned obsolescence ===
-In France, planned obsolescence is a deception punishable by up to two years’ imprisonment and a fine of 300,000 €.
+In France, planned obsolescence is a deception punishable by up to two years’ imprisonment and a fine of €300,000.
 
-This fine can be increased in proportion to the benefits gained from the offence, up to 5% of the annual turnover calculated over the last three years. Individuals face additional penalties set out in the Criminal Code:
+This fine can be increased in proportion to the benefits gained from the offence, up to 5% of the annual turnover calculated over the last three years. Natural persons face additional penalties set out in the Criminal Code:
 
 * A ban on holding a public office, or on carrying out the professional or social activity in the course of which the offence was committed.
 * A ban on practising a commercial or industrial profession, or on running or managing a commercial or industrial company.
 
-The two bans can be combined.
+Both bans can be imposed together.
 
 == Legal measures for a circular economy ==
 The measures of the AGEC law (anti-waste law for a circular economy) provide for a durability index in France in 2024 and repair and reuse funds in 2022, while a repairability index has been in place since January 2021. For the durability index, HOP proposes that it be applied according to reliability, repairability and upgradability criteria specific to each product.
 
-In June 2021, the French National Assembly finally adopted at first reading a law to reduce the environmental footprint of digital technology. It creates an “observatory of the environmental impacts of digital technology” and simplifies the definition of planned obsolescence. It bans techniques, including software techniques, that restrict the repair of a device or prevent users from installing the operating system of their choice after the warranty ends. Finally, it promotes the reuse of public-sector IT equipment. HOP welcomed these measures, but key articles were removed or weakened compared with the Senate’s initial proposal, such as the separation of updates, the private copying levy, a framework for the ecodesign of websites and the cultural obsolescence of devices.
+The French law to reduce the environmental footprint of digital technology (Law No. 2021-1485 of 15 November 2021, known as the REEN law) creates an “observatory of the environmental impacts of digital technology” and simplifies the definition of planned obsolescence. It bans techniques, including software techniques, that restrict the repair of a device or prevent users from installing the operating system of their choice after the warranty ends. Finally, it promotes the reuse of public-sector IT equipment. HOP welcomed these measures, but key articles were removed or weakened compared with the Senate’s initial proposal, such as the separation of updates, the private copying levy, a framework for the ecodesign of websites and the cultural obsolescence of devices.
 
 At European level, the ecodesign obligation for certain products has been in force since March 2021. A European Commission plan provides for a European repairability index, a right to repair and a ban on destroying unsold goods.
 
@@ -68,11 +68,11 @@ To make repair easier and encourage the use of spare parts from the circular eco
 
 === Links ===
 
-* HOP association website: [https://www.halteobsolescence.org Halte à l'Obsolescence programmée]
-* French Senate: Pour une transition numérique écologique: http://www.senat.fr/rap/r19-555/r19-5555.html
+* HOP website: [https://www.halteobsolescence.org Halte à l'Obsolescence programmée]
+* French Senate: Pour une transition numérique écologique: https://www.senat.fr/rap/r19-555/r19-555.html
 * INR: [https://institutnr.org/obsolescence-programmee-logicielle-et-cadre-reglementaire Obsolescence programmée logicielle et cadre réglementaire]
 * [https://librairie.ademe.fr/dechets-economie-circulaire/1204-comment-faire-durer-ses-objets-.html Comment faire durer ses objets], published by ADEME
-* The Negaoctet project has also published a practical sheet, “[https://negawatt.org/IMG/pdf/181112_faire-durer-son-ordinateur.pdf Comment faire durer son ordinateur ?]”
+* A practical guide published on the négaWatt website: “[https://negawatt.org/IMG/pdf/181112_faire-durer-son-ordinateur.pdf Comment faire durer son ordinateur ?]”
 * Club de la durabilité: https://www.clubdeladurabilite.fr/
 * Produits durables: https://www.produitsdurables.fr/
 
