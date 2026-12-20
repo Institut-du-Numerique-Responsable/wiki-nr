@@ -1,0 +1,79 @@
+El '''agent sprawl''' (en español: '''proliferación de agentes''') designa la multiplicación descontrolada de agentes de [[IA agéntica]] en una organización, sin inventario, sin responsable identificado ni gobernanza de conjunto. Cada equipo despliega sus propios agentes para automatizar una tarea, y ya nadie tiene una visión completa de lo que se ejecuta, con qué accesos y para qué uso.
+
+== Origen ==
+
+El término toma prestado « sprawl » (expansión descontrolada), ya empleado para la proliferación de servidores virtuales o de aplicaciones SaaS. Se difunde con el auge de los [[IA agéntica|agentes]] capaces de actuar solos: leer y escribir en herramientas, desencadenar acciones, llamar a otros agentes. Lo popularizaron proveedores de soluciones de identidad y gobernanza<ref>[https://www.ibm.com/think/topics/ai-agent-sprawl IBM, « What is AI agent sprawl? »]</ref><ref>[https://www.okta.com/identity-101/what-is-agent-sprawl/ Okta, « What is agent sprawl? »]</ref>; estas fuentes tienen un interés comercial en la noción.
+
+El agent sprawl se distingue del [[Shadow AI]], aunque ambos conceptos son cercanos. El primero describe la pérdida de visibilidad sobre agentes a veces oficiales; el segundo, el uso de herramientas de IA fuera del marco autorizado. Un agente olvidado y sin proteger acaba entrando en ambas categorías.
+
+== Síntomas ==
+
+* Varios agentes que realizan la misma tarea en equipos distintos.
+* Agentes sin propietario, creados por una persona que cambió de puesto o dejó la organización.
+* Agentes programados que siguen ejecutándose aunque su uso haya desaparecido.
+* Credenciales y derechos de acceso concedidos de forma amplia y nunca revisados.
+* Ninguna lista actualizada de los agentes, de sus datos ni de sus costes.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Huella ambiental ===
+
+Un agente consume recursos aunque nadie lo mire. Cada ejecución moviliza una o varias inferencias, a menudo más costosas que una simple pregunta a un asistente: un agente encadena llamadas al modelo, relee su contexto, llama a herramientas y a veces a otros agentes. Un agente programado cada hora se ejecuta más de 8700 veces al año.
+
+El agent sprawl multiplica estos consumos sin contrapartida: agentes duplicados, agentes « zombis » cuya tarea ya no tiene usuario, bucles entre agentes que se relanzan. Es el equivalente, para la IA, de los servidores encendidos que nadie se atreve a apagar. Como con la [[Deuda técnica|deuda técnica]], la ganancia real de una limpieza se mide: número de ejecuciones, de tokens y de llamadas por agente.
+
+El fenómeno responde también al [[Efecto Rebote|efecto rebote]]: cuanto más fácil resulta crear un agente, más se crean, y el consumo total aumenta pese a la eficiencia de cada uno.
+
+=== Huella material ===
+
+Un agente programado que se ejecuta cada hora hace trabajar el hardware de forma continua, siga siendo útil o no. Estas inferencias se ejecutan en servidores equipados con procesadores gráficos, en [[Centro de Datos|centros de datos]] cada vez más dedicados a la IA. Ahora bien, la mayor parte de la huella de lo digital procede de la [[Fabricación|fabricación]] de los equipos: extracción de metales, producción de chips, ensamblaje. Los procesadores gráficos se sustituyen a un ritmo rápido, y su refrigeración consume electricidad y agua (véase [[Huella de Agua|huella de agua]]). Cada uso superfluo contribuye a justificar nuevas capacidades y, por tanto, nuevos equipos que fabricar. Véase infraestructura de IA.
+
+=== Inclusión y equidad ===
+
+La creación de agentes sigue reservada a los equipos que disponen de las competencias, el presupuesto y los accesos. Los demás sufren sus efectos sin poder entenderlos ni impugnarlos: un agente que clasifica las solicitudes o redacta las respuestas a los usuarios puede descartar formulaciones atípicas, lenguas menos extendidas o necesidades de accesibilidad. Un inventario compartido permite también saber qué agente interviene en un trámite y prever la posibilidad de recurrir a una persona.
+
+=== Seguridad ===
+
+Cada agente posee credenciales y derechos sobre herramientas o datos. Su multiplicación amplía la superficie de ataque. Un agente expuesto a contenidos externos puede ser manipulado mediante inyección de prompts (''prompt injection'') y actuar con sus propios derechos. Sin inventario, el responsable de seguridad de la información (RSSI) no puede auditar ni revocar los accesos.
+
+=== Datos personales y cumplimiento ===
+
+Un agente que lee correos, expedientes o bases de clientes trata datos personales. Sin registro, la organización no puede demostrar que cumple el RGPD, ni responder a una solicitud de acceso o de supresión. El [[AI Act]] exige además conocer los sistemas de IA utilizados para evaluar su nivel de riesgo.
+
+=== Responsabilidad ===
+
+Cuando un agente actúa solo, hay que saber quién responde por él. La proliferación diluye esta responsabilidad: una acción errónea o una decisión impugnada se remonta a un agente cuya configuración nadie conoce. La gobernanza de la IA exige un responsable humano para cada agente.
+
+=== Fin de vida ===
+
+Crear un agente lleva unos minutos; nadie prevé retirarlo. El [[Fin de Vida|fin de vida]] de los agentes debe organizarse como el de las aplicaciones: desactivación, revocación de los accesos, supresión de los datos y de los registros que ya no sirven. Sin esta retirada, esos datos quedan almacenados sin propietario ni clasificación: se suman a los [[Dark Data|dark data]], que nadie se atreve a borrar por desconocer su contenido.
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+En una administración local, tres servicios crean cada uno un agente que resume la prensa local cada mañana. Un cuarto agente, creado por un becario que ya se marchó, envía cada hora un informe sobre los tickets de soporte que ya nadie lee, con acceso de lectura a todo el correo electrónico del servicio. Un inventario revela los duplicados y el agente huérfano: la administración conserva un solo agente de resumen de prensa, compartido, y elimina el otro tras revocar sus accesos. El número de ejecuciones diarias pasa de más de veinticinco a una.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Llevar un inventario único de los agentes: propietario, finalidad, datos a los que accede, derechos, frecuencia de ejecución, modelo utilizado. Una CMDB puede alojarlo.
+* Someter cada nuevo agente a una validación ligera: necesidad real, ausencia de duplicado, el modelo más sobrio que sea suficiente.
+* Conceder a cada agente los mínimos derechos y una identidad propia, nunca la de una persona.
+* Revisar con regularidad el conjunto de agentes y retirar los agentes sin uso o sin responsable.
+* Medir el consumo por agente (ejecuciones, tokens, coste) y hacerlo visible a los equipos.
+* Preferir un agente compartido y mantenido a varios agentes locales que hacen lo mismo.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+== Véase también ==
+
+* [[IA agéntica]] · [[Shadow AI]] · [[Prompt debt]] · [[Slop grenade]] · [[Sobriedad Digital|Sobriedad digital]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Agent sprawl]]
+[[en:Agent sprawl]]
+[[de:Agent sprawl]]
+[[nl:Agent sprawl]]

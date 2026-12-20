@@ -1,8 +1,8 @@
 == Definición ==
-Se habla de infoxicación para designar toda situación de « sobrecarga informativa ». En francés, el neologismo equivalente, ''infobésité'', procede de Quebec. Decimos que una persona sufre sobrecarga informativa cuando recibe tal cantidad de información que ya no está en condiciones de procesarla toda.
+Se habla de infoxicación para designar toda situación de « sobrecarga informativa ». En francés, el neologismo equivalente, ''infobésité'', procede de Quebec. Se dice que una persona sufre sobrecarga informativa cuando recibe tal cantidad de información que ya no está en condiciones de procesarla toda.
 
 == Infoxicación y TI responsables ==
-Trasladada a las [[TI Responsable|TI responsables]], la infoxicación describe un sistema de información sobrecargado. El [[Digital Cleanup Day]] ([https://digital-cleanup-day.fr/ sitio oficial]) le opone reglas elementales: plazo de conservación del dato, control de su volumen, número de copias, número de destinatarios.
+Trasladada a las [[TI Responsable|TI responsables]], la infoxicación describe un sistema de información sobrecargado. El [[Digital Cleanup Day]] ([https://digital-cleanup-day.fr/ sitio oficial]) propone frente a ella reglas elementales: plazo de conservación del dato, control de su volumen, número de copias, número de destinatarios.
 
 Por ejemplo, ¿necesita una empresa que almacena sus datos en la nube añadir, a la copia de seguridad diaria que el proveedor de alojamiento le garantiza por contrato, otra copia en sus propios servidores, a su vez replicados? En ese caso, el dato queda copiado en tres [[Centro de Datos|centros de datos]] distintos. Corresponde al propietario del dato plantearse la pregunta.
 

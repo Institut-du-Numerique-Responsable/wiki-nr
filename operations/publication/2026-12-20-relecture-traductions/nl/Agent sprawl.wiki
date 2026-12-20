@@ -1,0 +1,79 @@
+'''Agent sprawl''' ('''wildgroei van agenten''') is de ongecontroleerde toename van [[Agentische AI|AI-agenten]] in een organisatie, zonder inventaris, zonder aangewezen verantwoordelijke en zonder overkoepelende governance. Elk team zet zijn eigen agenten in om een taak te automatiseren, en niemand heeft nog een volledig overzicht van wat er draait, met welke toegangsrechten en voor welk doel.
+
+== Oorsprong ==
+
+De term neemt “sprawl” (wildgroei, uitdijing) over, dat al gebruikt werd voor de wildgroei van virtuele servers of SaaS-applicaties. Hij verspreidt zich met de opkomst van [[Agentische AI|agenten]] die zelfstandig kunnen handelen: lezen en schrijven in tools, acties starten, andere agenten aanroepen. Leveranciers van oplossingen voor identiteitsbeheer en governance maakten hem populair<ref>[https://www.ibm.com/think/topics/ai-agent-sprawl IBM, “What is AI agent sprawl?”]</ref><ref>[https://www.okta.com/identity-101/what-is-agent-sprawl/ Okta, “What is agent sprawl?”]</ref>; deze bronnen hebben een commercieel belang bij het begrip.
+
+Agent sprawl verschilt van [[Shadow AI]], al liggen ze dicht bij elkaar. Het eerste beschrijft het verlies aan zicht op agenten die soms officieel zijn; het tweede het gebruik van AI-tools buiten het toegestane kader. Een vergeten en onbeveiligde agent valt uiteindelijk onder beide.
+
+== Symptomen ==
+
+* Meerdere agenten die in verschillende teams dezelfde taak uitvoeren.
+* Agenten zonder eigenaar, aangemaakt door iemand die van functie veranderd is of de organisatie verlaten heeft.
+* Ingeplande agenten die blijven draaien terwijl niemand ze nog gebruikt.
+* Inloggegevens en toegangsrechten die ruim zijn toegekend en nooit herzien.
+* Geen actuele lijst van de agenten, hun gegevens en hun kosten.
+
+== Analyse vanuit duurzame IT ==
+
+=== Milieuvoetafdruk ===
+
+Een agent verbruikt middelen, ook als niemand ernaar kijkt. Elke uitvoering vraagt een of meer inferenties, vaak duurder dan een eenvoudige vraag aan een assistent: een agent roept het model herhaaldelijk aan, herleest zijn context, roept tools en soms andere agenten aan. Een agent die elk uur ingepland is, draait meer dan 8.700 keer per jaar.
+
+Agent sprawl vermenigvuldigt dit verbruik zonder dat er iets tegenover staat: dubbele agenten, “zombie”-agenten waarvan de taak geen gebruiker meer heeft, lussen tussen agenten die elkaar steeds opnieuw aanroepen. Het is voor AI het equivalent van servers die aan blijven staan omdat niemand ze nog durft uit te zetten. Net als bij technische schuld is de werkelijke winst van een opschoning meetbaar: aantal uitvoeringen, tokens en aanroepen per agent.
+
+Het verschijnsel is ook een vorm van reboundeffect: hoe makkelijker een agent aanmaken wordt, hoe meer er worden aangemaakt, en het totale verbruik stijgt ondanks de efficiëntie van elke afzonderlijke agent.
+
+=== Materiële voetafdruk ===
+
+Een ingeplande agent die elk uur draait, belast de apparatuur voortdurend, of hij nog nut heeft of niet. Die inferenties draaien op servers met grafische processors, in datacenters die steeds vaker voor AI bestemd zijn. Het grootste deel van de voetafdruk van digitale technologie komt echter van de [[Fabricage|fabricage]] van de apparatuur: winning van metalen, productie van chips, assemblage. Grafische processors worden snel vervangen, en hun koeling vraagt elektriciteit en water (zie watervoetafdruk). Elk overbodig gebruik helpt nieuwe capaciteit te rechtvaardigen, en dus nieuwe apparatuur die gefabriceerd moet worden. Zie AI-infrastructuur.
+
+=== Inclusie en gelijkheid ===
+
+Het aanmaken van agenten blijft voorbehouden aan teams die over de vaardigheden, het budget en de toegangsrechten beschikken. De anderen ondergaan de gevolgen zonder ze te kunnen begrijpen of betwisten: een agent die verzoeken sorteert of antwoorden aan gebruikers opstelt, kan atypische formuleringen, minder verspreide talen of toegankelijkheidsbehoeften uitsluiten. Een gedeelde inventaris maakt het ook mogelijk te weten welke agent bij een procedure betrokken is, en ervoor te zorgen dat men zich altijd tot een mens kan wenden.
+
+=== Beveiliging ===
+
+Elke agent heeft inloggegevens en rechten op tools of gegevens. Hoe meer agenten, hoe groter het aanvalsoppervlak. Een agent die aan externe inhoud wordt blootgesteld, kan via prompt injection gekaapt worden en met zijn eigen rechten handelen. Zonder inventaris kan de CISO de toegangsrechten niet auditen of intrekken.
+
+=== Persoonsgegevens en naleving ===
+
+Een agent die e-mails, dossiers of klantdatabases leest, verwerkt persoonsgegevens. Zonder register kan de organisatie niet aantonen dat ze de AVG naleeft, en kan ze niet ingaan op een verzoek om inzage of verwijdering. De [[AI Act]] vereist bovendien dat men de gebruikte AI-systemen kent om hun risiconiveau te kunnen beoordelen.
+
+=== Verantwoordelijkheid ===
+
+Wanneer een agent zelfstandig handelt, moet men weten wie ervoor verantwoordelijk is. De wildgroei verdunt die verantwoordelijkheid: een foutieve actie of een betwiste beslissing leidt terug naar een agent waarvan niemand de configuratie kent. AI-governance vereist een menselijke verantwoordelijke voor elke agent.
+
+=== Einde levensduur ===
+
+Een agent aanmaken duurt enkele minuten; niemand denkt na over het verwijderen ervan. Het [[Einde levensduur|einde van de levensduur]] van agenten moet georganiseerd worden zoals dat van applicaties: deactivatie, intrekking van toegangsrechten, verwijdering van gegevens en logboeken die overbodig zijn geworden. Zonder die verwijdering blijven deze gegevens opgeslagen zonder eigenaar en zonder classificatie: ze gaan deel uitmaken van de [[Dark Data|dark data]], die niemand durft te verwijderen omdat niemand de inhoud kent.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+In een lokale overheid maken drie diensten elk een agent aan die elke ochtend de lokale pers samenvat. Een vierde agent, aangemaakt door een stagiair die intussen vertrokken is, stuurt elk uur een rapport over helpdesktickets dat niemand nog leest, met leestoegang tot de volledige mailbox van de dienst. Een inventaris brengt de dubbele agenten en de verweesde agent aan het licht: de lokale overheid behoudt één gedeelde agent voor het persoverzicht en verwijdert de andere nadat ze zijn toegangsrechten heeft ingetrokken. Het aantal dagelijkse uitvoeringen daalt van meer dan vijfentwintig naar één.
+
+== Handelen vanuit duurzame IT ==
+
+* Eén centrale inventaris van de agenten bijhouden: eigenaar, doel, geraadpleegde gegevens, rechten, uitvoeringsfrequentie, gebruikt model. Een CMDB kan die inventaris bevatten.
+* Elke nieuwe agent onderwerpen aan een lichte validatie: echte behoefte, geen overlap met bestaande agenten, het zuinigste model dat volstaat.
+* Elke agent minimale rechten en een eigen identiteit geven, nooit die van een persoon.
+* Het agentenbestand regelmatig doorlichten en agenten zonder gebruik of zonder verantwoordelijke verwijderen.
+* Het verbruik per agent meten (uitvoeringen, tokens, kosten) en zichtbaar maken voor de teams.
+* Eén gedeelde en onderhouden agent verkiezen boven meerdere lokale agenten die hetzelfde doen.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te toetsen, van de afbakening tot de buitengebruikstelling.
+
+== Zie ook ==
+
+* [[Agentische AI]] · [[Shadow AI]] · [[Prompt debt]] · [[Slop grenade]] · [[Digitale soberheid]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Agent sprawl]]
+[[en:Agent sprawl]]
+[[es:Agent sprawl]]
+[[de:Agent sprawl]]

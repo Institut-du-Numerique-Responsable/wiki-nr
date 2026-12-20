@@ -1,0 +1,74 @@
+Een '''slop grenade''' (letterlijk “brijgranaat”) is inhoud die een [[Generatieve AI|generatieve AI]] heeft geproduceerd en die naar andere mensen wordt doorgestuurd zonder dat ze gelezen of gecontroleerd is: een e-mail, bericht, verslag, document of codevoorstel. De afzender bespaart tijd; de ontvangers krijgen het lees-, selectie- en correctiewerk op hun bord.
+
+== Oorsprong ==
+
+De term is afgeleid van [[AI slop]], dat verwijst naar AI-inhoud die massaal geproduceerd wordt, met weinig moeite en weinig waarde. De slop grenade verwijst niet naar de inhoud zelf, maar naar het gebaar waarmee iemand die inhoud naar een ander gooit.
+
+De uitdrukking verspreidde zich in 2026 nadat Tobi Lütke, topman van Shopify, ze gebruikte in een gesprek met Shane Parrish (Farnam Street)<ref>[https://fs.blog/slop-grenade/ Farnam Street, “Slop Grenade”]</ref>. De vakpers nam ze vervolgens over om de gevolgen van niet-nagelezen AI voor teamwerk te beschrijven<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, “What Is a Slop Grenade? New AI Term Explained”, september 2026]</ref>.
+
+== Veelvoorkomende vormen ==
+
+* Een lange en algemene e-mail of een lang bericht, waar twee zinnen volstonden.
+* Een AI-antwoord dat ongewijzigd in een discussie geplakt wordt, zonder schifting of eigen mening.
+* Een verslag of notitie met fouten of hallucinaties van het model.
+* Een gegenereerd codevoorstel dat ter review wordt ingediend zonder dat de auteur het getest heeft.
+
+Wat ze gemeen hebben: de kosten van controle verschuiven van de auteur, die de context kent, naar de ontvanger, die die context moet reconstrueren.
+
+== Analyse vanuit duurzame IT ==
+
+=== Een verschuiving van de last, geen winst ===
+
+De slop grenade illustreert een reboundeffect op teamniveau. De tijdwinst is echt voor de afzender, maar wordt betaald met leestijd, heen-en-weerberichten en correcties bij elke ontvanger. Hoe verder het bericht circuleert, hoe meer de totale kosten de bespaarde tijd overstijgen.
+
+=== Milieuvoetafdruk ===
+
+De inhoud heeft bij het genereren al een inferentie gekost. Vaak volgen er nog meer: een ontvanger vraagt een AI om de tekst samen te vatten, een ander om het antwoord te herformuleren. Uiteindelijk produceren en lezen machines teksten die niemand echt leest.
+
+Deze inhoud komt daarna terecht in mailboxen, gedeelde ruimtes en coderepository’s, waar ze zonder gebruikswaarde opgeslagen, geback-upt en geïndexeerd wordt. Zonder opschoning groeit daardoor de hoeveelheid [[Dark Data|dark data]]: bewaarde berichten en bestanden waarvan niemand nog weet wat ze bevatten of of ze nog dienen. De impact per eenheid blijft klein; wat telt, is de herhaling op de schaal van een organisatie, en die is moeilijk te meten.
+
+=== Informatie-overload en welzijn op het werk ===
+
+De slop grenade verergert [[Informatie-overload|informatie-overload]]: meer berichten, langere berichten, met minder inhoud. Hij versnippert de aandacht en voegt een mentale last van sorteren toe. Hij tast ook het vertrouwen aan: wanneer een ontvanger niet meer weet of de auteur gelezen heeft wat hij verstuurt, leest hij alles wantrouwig opnieuw. Deze gevolgen raken aan het welzijn op het werk.
+
+=== Verantwoordelijkheid en betrouwbaarheid ===
+
+Wie inhoud doorstuurt, staat ervoor in. Voor een fout die zonder controle wordt doorgegeven, zijn de afzender en de organisatie verantwoordelijk, vooral in een contractueel document, een antwoord aan een burger of een beslissing. De praktijk roept ook een kwestie van transparantie op: de ontvanger moet weten welk deel van de inhoud van een AI komt. Deze kwesties sluiten aan bij die van [[Verantwoorde AI|verantwoorde AI]] en van ethiek.
+
+=== Code en technische schuld ===
+
+Een niet-nagelezen codevoorstel legt het begrijpen van de wijziging bij de reviewer. Wordt het uit vermoeidheid aanvaard, dan introduceert het code die niemand beheerst en verzwaart het de technische schuld.
+
+=== Inclusie ===
+
+Een lange, wollige en algemene tekst benadeelt in de eerste plaats mensen voor wie lezen inspanning vraagt: vermoeidheid, aandachts- of leesstoornissen, een andere moedertaal. Een kort en duidelijk bericht dient de toegankelijkheid beter dan een lange lap tekst.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een projectleider vraagt een AI om een vergaderverslag op basis van de transcriptie en stuurt het meteen naar vijftien mensen. De tekst is twee pagina’s lang, schrijft een beslissing toe aan de verkeerde persoon en laat de belangrijkste deadline weg. Drie ontvangers antwoorden om te corrigeren, twee vragen hun eigen AI om het samen te vatten, en de volgende vergadering begint met tien minuten om alles recht te zetten. Vijf nagelezen regels (beslissingen, verantwoordelijken, deadlines) hadden de auteur enkele minuten gekost en vijftien mensen tijd bespaard.
+
+== Handelen vanuit duurzame IT ==
+
+* Alle gegenereerde inhoud lezen en controleren voordat je ze doorstuurt: wie iets verstuurt, staat ervoor in.
+* Inkorten: alleen behouden wat de ontvanger moet weten of doen.
+* Vermelden wanneer een AI het grootste deel van een tekst heeft geproduceerd en wat gecontroleerd is.
+* Voor code: het voorstel zelf testen en het kunnen uitleggen voordat je om een review vraagt.
+* Deze regels opnemen in het [[Verantwoorde AI Charter|charter voor verantwoorde AI]] van de organisatie en ze behandelen tijdens AI-opleidingen.
+* AI niet gebruiken om op AI-inhoud te antwoorden zonder die gelezen te hebben.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te toetsen, van de afbakening tot de buitengebruikstelling.
+
+== Zie ook ==
+
+* [[Generatieve AI]] · [[Informatie-overload]] · [[AI slop]] · [[Verification tax]] · [[Cognitive surrender]] · [[Verantwoorde AI Charter|Charter voor verantwoorde AI]] · [[Digitale soberheid]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Slop grenade]]
+[[en:Slop grenade]]
+[[es:Slop grenade]]
+[[de:Slop grenade]]

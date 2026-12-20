@@ -1,0 +1,22 @@
+== Definitie ==
+Men spreekt van '''informatie-overload''' (in het Frans ''infobésité'') voor elke situatie van “informatieoverbelasting”. Het Franse neologisme komt uit Québec. Iemand heeft last van informatieoverbelasting wanneer hij of zij zoveel informatie ontvangt dat het niet meer lukt om die allemaal te verwerken.
+
+== Informatie-overload en duurzame IT ==
+Toegepast op [[Duurzame IT|duurzame IT]] beschrijft informatie-overload een overbelast informatiesysteem. De [[Digital Cleanup Day]] ([https://digital-cleanup-day.fr/ officiële website]) stelt daar eenvoudige basisregels tegenover: bewaartermijn van de data, beheersing van het volume, aantal kopieën, aantal ontvangers.
+
+Is het bijvoorbeeld nodig dat een bedrijf dat zijn data in de cloud opslaat, naast de dagelijkse back-up die de hostingprovider contractueel garandeert, nog een back-up maakt op zijn eigen servers, die zelf ook gerepliceerd worden? De data staan in dat geval in drie verschillende datacenters. Het is aan de eigenaar van de data om zich die vraag te stellen.
+
+== Zie ook ==
+
+* [[AI slop]] · [[Slop grenade]]
+
+=== Externe links ===
+
+* The Conversation, “Bonnes feuilles : Apocalypse cognitive” (in het Frans): https://theconversation.com/bonnes-feuilles-apocalypse-cognitive-155247?utm_term=Autofeed&utm_medium=Social&utm_source=LinkedIn#Echobox=1613973985
+
+[[Categorie:Concepten]]
+
+[[fr:Infobésité]]
+[[en:Information overload]]
+[[es:Infoxicación]]
+[[de:Informationsüberflutung]]

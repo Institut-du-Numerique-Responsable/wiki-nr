@@ -4,11 +4,11 @@ La '''Answer Engine Optimization''' ('''AEO''', u optimización para motores de 
 
 La AEO se desarrolló con los « fragmentos destacados » (''featured snippets'') de Google: recuadros que invierten la presentación habitual de un resultado y muestran la respuesta antes del enlace<ref name="snippets">[https://developers.google.com/search/docs/appearance/featured-snippets Google Search Central, « Featured snippets and your website »], consultado el 20 de diciembre de 2026.</ref>. Los asistentes de voz reforzaron esta lógica: leen una sola respuesta, y solo una fuente se beneficia.
 
-Google precisa que un editor no puede designar él mismo su página como fragmento destacado: los sistemas del buscador deciden si responde bien a la pregunta<ref name="snippets" />. Un editor practica la AEO haciendo que la respuesta sea fácil de localizar: una pregunta como título, la respuesta en el primer párrafo, listas y tablas cuando el tema lo permite, datos estructurados.
+Google precisa que el editor de un sitio web no puede designar por sí mismo su página como fragmento destacado: los sistemas del buscador deciden si responde bien a la pregunta<ref name="snippets" />. Un editor web practica la AEO haciendo que la respuesta sea fácil de localizar: una pregunta como título, la respuesta en el primer párrafo, listas y tablas cuando el tema lo permite, datos estructurados.
 
 == AEO, GEO y SEO ==
 
-El posicionamiento orgánico (SEO) busca un puesto en una lista de enlaces. La AEO busca la respuesta única. La [[Generative Engine Optimization|GEO]] busca la cita en una respuesta que una IA redacta a partir de varias fuentes. Los profesionales usan estas siglas de forma variable, y muchos las confunden desde la llegada de los motores generativos.
+El posicionamiento orgánico (SEO) busca una buena posición en una lista de enlaces. La AEO busca la respuesta única. La [[Generative Engine Optimization|GEO]] busca que el contenido aparezca citado en una respuesta que una IA redacta a partir de varias fuentes. Los profesionales usan estas siglas de forma variable, y muchos las confunden desde la llegada de los motores generativos.
 
 Google considera que sus funciones de IA se apoyan en sus sistemas de clasificación habituales y recomienda dar prioridad a las buenas prácticas de SEO antes que a los « trucos AEO/GEO ». La empresa indica que no hace falta ningún marcado schema.org especial para sus respuestas generadas<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, « Optimizing your website for generative AI features on Google Search »], consultado el 20 de diciembre de 2026.</ref>.
 
@@ -16,7 +16,7 @@ Google considera que sus funciones de IA se apoyan en sus sistemas de clasificac
 
 === Lo que converge con un enfoque de TI responsable ===
 
-Una respuesta clara al principio de la página sirve primero a quien busca: encuentra la información sin recorrer la página, lo que coincide con la [[Sobriedad Digital|sobriedad digital]] y con la legibilidad que exige la accesibilidad digital. Los títulos explícitos, las listas y las tablas bien marcadas también ayudan a los lectores de pantalla.
+Una respuesta clara al principio de la página sirve primero a quien busca: encuentra la información sin recorrer la página, lo que coincide con la [[Sobriedad Digital|sobriedad digital]] y con la legibilidad que exige la accesibilidad digital. Los títulos explícitos, las listas y las tablas correctamente etiquetadas también ayudan a los lectores de pantalla.
 
 === Búsquedas sin clic ===
 
@@ -34,15 +34,15 @@ Para captar las respuestas directas, algunos sitios multiplican las páginas de 
 
 ''Caso ilustrativo, construido para la ficha: no describe una situación real.''
 
-Un proveedor de energía recibe cada mes las mismas preguntas sobre cómo leer la factura. En lugar de crear una página por cada formulación posible, el equipo redacta una sola página: cada pregunta se convierte en un título, seguido de una respuesta de dos frases y luego del detalle. Los buscadores retoman estas respuestas en sus fragmentos. El equipo solo tiene que mantener actualizada una página.
+Un proveedor de energía recibe cada mes las mismas preguntas sobre cómo leer la factura. En lugar de crear una página por cada formulación posible, el equipo redacta una sola página: cada pregunta se convierte en un título, seguido de una respuesta de dos frases y luego del detalle. Los buscadores reproducen estas respuestas en sus fragmentos destacados. El equipo solo tiene que mantener actualizada una página.
 
 == Actuar con un enfoque de TI responsable ==
 
 * Poner la respuesta al principio: una pregunta, una respuesta corta y luego el detalle.
 * Reunir las preguntas parecidas en una sola página actualizada, fechada y con fuentes.
-* Marcar títulos, listas y tablas en HTML semántico, al servicio tanto de la accesibilidad como de los buscadores.
+* Etiquetar títulos, listas y tablas en HTML semántico, al servicio tanto de la accesibilidad como de los buscadores.
 * No producir páginas de preguntas y respuestas en masa.
-* Seguir las búsquedas sin clic: una página que un buscador retoma sigue siendo útil, aunque bajen sus visitas.
+* Hacer seguimiento de las búsquedas sin clic: una página que un buscador reproduce sigue siendo útil, aunque bajen sus visitas.
 * Aplicar el [[RGESN]] y el [[GR491]] a los contenidos editoriales.
 
 == Véase también ==

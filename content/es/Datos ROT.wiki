@@ -1,4 +1,4 @@
-Los '''datos ROT''' (del inglés ''Redundant, Obsolete, Trivial'') son los datos '''R'''edundantes, '''O'''bsoletos o '''T'''riviales de una organización. Su contenido se conoce, pero ya no tienen utilidad: ocupan almacenamiento, copias de seguridad y energía sin servir a ningún uso.
+Los '''datos ROT''' (del inglés ''Redundant, Obsolete, Trivial'') son los datos '''R'''edundantes, '''O'''bsoletos o '''T'''riviales de una organización. Su contenido se conoce, pero ya no tienen utilidad: ocupan almacenamiento, copias de seguridad y energía sin servir para nada.
 
 == Definición ==
 
@@ -11,12 +11,12 @@ Los '''datos ROT''' (del inglés ''Redundant, Obsolete, Trivial'') son los datos
 
 == No confundir ==
 
-Los datos ROT se distinguen de los [[Dark Data|dark data]]. Un dato ROT está clasificado: la organización sabe que es inútil y puede eliminarlo. Un dark data no está clasificado: nadie sabe qué contiene ni si sigue sirviendo, y hay que explorarlo antes de decidir.
+Los datos ROT se distinguen de los [[Dark Data|dark data]]. Un dato ROT está clasificado: la organización sabe que es inútil y puede eliminarlo. Un dato de tipo dark data no está clasificado: nadie sabe qué contiene ni si sigue sirviendo, y hay que explorarlo antes de decidir.
 
 == Reducir los datos ROT ==
 
 * llevar un catálogo de los datos, con un responsable por ámbito;
-* fijar un plazo de conservación desde la creación del dato, en relación con el RGPD para los datos personales;
+* fijar un plazo de conservación desde la creación del dato, de acuerdo con el RGPD para los datos personales;
 * llevar a cabo campañas de eliminación validadas por el responsable del dato;
 * automatizar la caducidad, el archivo y la purga.
 

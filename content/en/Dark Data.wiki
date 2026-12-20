@@ -1,4 +1,4 @@
-'''Dark data''' refers to the data an organisation collects, processes and stores in the course of its activities without using it afterwards, and whose content and value it does not know. It takes up space, consumes resources and creates risks, while nobody knows whether it serves any purpose.
+'''Dark data''' (in French, ''données obscures'' or ''données dormantes'') refers to the data an organisation collects, processes and stores in the course of its activities without using it afterwards, and whose content and value it does not know. It takes up space, consumes resources and creates risks, while nobody knows whether it serves any purpose.
 
 == Definition ==
 
@@ -13,7 +13,7 @@ Three related notions are often mixed up. Each calls for a different response.
 {| class="wikitable"
 ! Notion !! What is known about the data !! Problem !! Response
 |-
-| '''Dark data''' || Nothing, or almost nothing: content, value and owner unknown || The data is not qualified || '''Explore and qualify''', then decide
+| '''Dark data''' || Nothing, or almost nothing: content, value and owner unknown || The data has not been assessed || '''Explore and assess''', then decide
 |-
 | '''[[ROT data]]''' (''redundant, obsolete, trivial'') || It has been examined and judged redundant, obsolete or of no interest || The data is known and useless || '''Delete''' according to retention rules
 |-
@@ -22,13 +22,13 @@ Three related notions are often mixed up. Each calls for a different response.
 
 Dark data is therefore not ROT data: ROT data has already been identified as useless, whereas the value of dark data remains unknown. Nor is it poor-quality data: poor-quality data is in use, and its defects show in the results it produces.
 
-Once qualified, dark data falls into these categories. It includes ROT data to delete and poor-quality data to correct, but also useful, even critical or sensitive data that the organisation did not know it held. This is why it cannot be deleted in bulk without examination.
+Once assessed, dark data falls into these categories. It includes ROT data to delete and poor-quality data to correct, but also useful, even critical or sensitive data that the organisation did not know it held. This is why it cannot be deleted in bulk without examination.
 
 == Orders of magnitude ==
 
 The most widely cited estimate comes from the software vendor Veritas. Its 2016 “Databerg” survey of more than 2,500 IT decision-makers in 22 countries concluded that, on average, 52% of the data stored by organisations was dark and 33% was ROT. Only 15% was considered business-critical<ref>[https://web.archive.org/web/20260705202302/https://www.veritas.com/news-releases/2016-03-15-veritas-global-databerg-report-finds-85-percent-of-stored-data Veritas, “Veritas Global Databerg Report Finds 85 Percent of Stored Data Is Either Dark or Redundant, Obsolete, or Trivial (ROT)”, 15 March 2016 (archived copy)]</ref>.
 
-These figures rest on what respondents reported, not on a measurement of the data. They come from a vendor that sells data management solutions. They give an order of magnitude: in most organisations, most of the stored data is not qualified. The survey clearly separates the two categories: dark data, of unknown value, and ROT, identified as useless.
+These figures rest on what respondents reported, not on a measurement of the data. They come from a vendor that sells data management solutions. They give an order of magnitude: in most organisations, most of the stored data has never been assessed. The survey clearly separates the two categories: dark data, of unknown value, and ROT, identified as useless.
 
 == Where dark data comes from ==
 
@@ -43,20 +43,20 @@ Artificial intelligence amplifies the phenomenon. It encourages mass collection 
 
 == Analysis from a sustainable IT perspective ==
 
-=== Why dark data matters for sobriety ===
+=== Why dark data matters for digital sobriety ===
 
 [[Digital sobriety]] means matching resources to actual needs. It requires knowing those needs. Dark data is its blind spot: nobody can reduce, justify or prioritise a resource whose use is unknown.
 
-It often represents the largest potential for savings. Once identified, ROT data is easy to delete; poor-quality data reveals itself through its errors. Dark data does not reveal itself: it grows silently, year after year, and pushes up every sizing decision.
+It is often the largest untapped source of savings. Once identified, ROT data is easy to delete; poor-quality data reveals itself through its errors. Dark data does not reveal itself: it grows silently, year after year, and inflates every capacity estimate.
 
-It also acts as an indicator. An organisation that accumulates dark data has no retention rules, no designated owners and no tracking of volumes. Dealing with dark data means setting up the data governance without which no sobriety approach lasts.
+It is also a telltale sign. An organisation that accumulates dark data has no retention rules, no designated owners and no tracking of volumes. Dealing with dark data means setting up the data governance without which no digital sobriety effort can last.
 
 === Significant indirect costs ===
 
 The cost of a stored terabyte looks low. But stored data leads to many other expenses, which weigh more and are rarely attributed to the data itself:
 
 * '''Multiple copies''': replication, backups, archives and test environments multiply the volume actually stored.
-* '''Early purchases''': growing volumes lead to buying more storage arrays, servers and licences, and to enlarging server rooms.
+* '''Brought-forward purchases''': growing volumes lead to buying more storage arrays, servers and licences, and to enlarging server rooms.
 * '''Longer backups''': more volume means longer backup windows and restore times, and therefore slower recovery after an incident.
 * '''Security''': encryption, antivirus scanning, monitoring and security licences billed by volume also apply to useless data.
 * '''Compliance''': audits, responses to data subject requests, and the risk of penalties for personal data kept without a purpose.
@@ -79,11 +79,11 @@ The GDPR requires collecting only the data that is necessary (data minimisation)
 
 === Security ===
 
-Nobody can protect what they do not know about. Dark data widens the attack surface: unencrypted files, access rights never reviewed, copies in forgotten storage spaces. In the event of a leak, it makes the consequences worse, especially when it contains sensitive data. Its inventory is part of the work of the chief information security officer (CISO) and of [[Cybersecurity|cybersecurity]].
+You cannot protect what you do not know you have. Dark data widens the attack surface: unencrypted files, access rights never reviewed, copies in forgotten storage spaces. In the event of a leak, it makes the consequences worse, especially when it contains sensitive data. Taking stock of it is part of the job of the chief information security officer (CISO) and of [[Cybersecurity|cybersecurity]] teams.
 
 === Quality and artificial intelligence ===
 
-Unqualified data degrades the decisions and models that rely on it: this is the principle of garbage in, garbage out. Training an AI model on data of unknown origin and content exposes it to biases, errors and violations of people’s rights. Selecting [[Training data|training data]] starts with knowing what one holds.
+Unassessed data degrades the decisions and models that rely on it: this is the principle of garbage in, garbage out. Training an AI model on data of unknown origin and content creates a risk of bias, errors and violations of people’s rights. Selecting [[Training data|training data]] starts with knowing what the organisation holds.
 
 === Cost and organisation ===
 
@@ -91,14 +91,14 @@ Storing, backing up and securing useless data has a direct cost, which pay-as-yo
 
 == Taking action in a sustainable IT approach ==
 
-* '''Qualify before acting''': among unknown data, distinguish what is ROT, what needs correcting and what is useful or sensitive.
+* '''Assess before acting''': among unknown data, distinguish what is ROT, what needs correcting and what is useful or sensitive.
 * '''Map''': inventory storage spaces, their volumes, their owners and the date files were last accessed.
 * '''Appoint owners''': each dataset has an owner who decides whether to keep or delete it.
 * '''Set retention periods''' for each type of data, and automate their application. For personal data, this step is mandatory.
-* '''Delete ROT''': duplicates, intermediate versions, one-off exports, abandoned test environments.
-* '''Archive on suitable media''' the data that must be kept but is rarely consulted, instead of keeping it on fast, replicated storage.
+* '''Delete ROT data''': duplicates, intermediate versions, one-off exports, abandoned test environments.
+* '''Archive on suitable media''' any data that must be kept but is rarely accessed, rather than keeping it on fast, replicated storage.
 * '''Limit collection''' to what is needed, especially for technical logs and sensor data.
-* '''Plan what happens to data''' from the design of a project and when it ends.
+* '''Plan what happens to data''' from the design stage of a project and when it is shut down.
 * '''Raise awareness''' among teams, for example during the [[Digital Cleanup Day]] held every year in March.
 
 Before announcing an environmental gain, measure: volumes deleted, storage capacity freed, hardware purchases avoided. Deleting files on storage already bought reduces the footprint only if it delays or avoids buying new equipment.

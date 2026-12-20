@@ -1,0 +1,73 @@
+'''AI slop''' (von englisch ''slop'', „Brei“, „Fraß“) bezeichnet minderwertige digitale Inhalte, die eine [[Generative KI|generative KI]] massenhaft erzeugt: Texte, Bilder, Videos oder Musik, die mit wenig Aufwand und oft ohne echte Nachfrage hergestellt und verbreitet werden, um Raum zu besetzen statt zu informieren.
+
+== Ursprung ==
+
+Das Wort kursiert seit 2022 in Foren und sozialen Netzwerken und verbreitete sich 2024 als Bezeichnung für die Flut generierter Inhalte, die Suchmaschinen und Newsfeeds überschwemmt. Das amerikanische Wörterbuch Merriam-Webster kürte „slop“ zum Wort des Jahres 2025, mit folgender Definition: minderwertiger digitaler Inhalt, der in der Regel in großer Menge mithilfe künstlicher Intelligenz erzeugt wird. Das australische Wörterbuch Macquarie wählte im selben Jahr den Ausdruck „AI slop“<ref>[https://techcrunch.com/2025/12/15/merriam-webster-names-slop-the-word-of-the-year/ TechCrunch, „Merriam-Webster names "slop" the word of the year“, 15. Dezember 2025]</ref>.
+
+Der Begriff klingt eher spöttisch als besorgt. Er unterscheidet sich von der [[Slop grenade]], die das Weiterleiten ungeprüfter KI-Inhalte an Kolleginnen und Kollegen bezeichnet.
+
+== Häufige Formen ==
+
+* Websites mit am Fließband generierten Inhalten, die Suchmaschinenverkehr und Werbeeinnahmen abschöpfen sollen.
+* Virale Bilder und Videos, die für Engagement in sozialen Netzwerken hergestellt werden.
+* Automatisch generierte Bücher, Ratgeber und Kundenbewertungen auf Verkaufsplattformen.
+* Kommentare und berufliche Beiträge, die in Serie produziert werden, um eine Online-Präsenz zu pflegen.
+* Generierte Musik, die massenhaft auf Streaming-Plattformen veröffentlicht wird.
+
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
+
+=== Ökologischer Fußabdruck ===
+
+Jeder generierte Inhalt hat eine Inferenz gekostet. Nicht alle Inferenzen kosten gleich viel: Eine Studie von Hugging Face und der Carnegie Mellon University hat gemessen, dass die Bildgenerierung im Durchschnitt mehr als 60-mal so viel Energie verbraucht wie die Textgenerierung, nämlich 2,9 kWh gegenüber 0,047 kWh für 1.000 Generierungen, mit starken Unterschieden je nach Modell und Bildgröße<ref name="luccioni">[https://arxiv.org/abs/2311.16863 A. S. Luccioni, Y. Jernite und E. Strubell (Hugging Face, Carnegie Mellon University), „Power Hungry Processing: Watts Driving the Cost of AI Deployment?“, ACM FAccT, 2024]</ref>. Videos, die diese Studie nicht gemessen hat, bestehen aus Dutzenden Bildern pro Sekunde. AI slop verursacht danach Kosten über seine gesamte Lebensdauer: Speicherung, Replikation in [[Rechenzentrum|Rechenzentren]], Indexierung durch Suchmaschinen, Übertragung über Netze, Anzeige auf Endgeräten. All das für Inhalte mit geringem oder gar keinem Nutzwert.
+
+Das Phänomen veranschaulicht den [[Rebound-Effekt]]: Wenn die Produktion eines Inhalts fast nichts mehr kostet, produziert man viel mehr davon. Die sinkenden Stückkosten führen zu explodierenden Mengen. In einer Organisation werden diese Inhalte oft ungeprüft aufbewahrt. Sobald sie als nutzlos erkannt sind, gehören sie zu den ROT-Daten (redundant, obsolet, trivial) und können gelöscht werden; ohne Prüfung und ohne Verantwortliche vergrößern sie die [[Dark Data]], deren Inhalt und Wert niemand mehr kennt.
+
+=== Materieller Fußabdruck ===
+
+AI slop entsteht massenhaft: Millionen Bilder, Videos und Texte werden jeden Tag generiert. Diese Inferenzen laufen auf Servern mit Grafikprozessoren, in [[Rechenzentrum|Rechenzentren]], die zunehmend auf KI ausgerichtet sind. Der größte Teil des digitalen Fußabdrucks stammt jedoch aus der [[Herstellung]] der Geräte: Gewinnung der Metalle, Produktion der Chips, Montage. Grafikprozessoren werden in kurzen Abständen ersetzt, und ihre Kühlung beansprucht Strom und Wasser (siehe Wasserfußabdruck). Jede überflüssige Nutzung trägt dazu bei, neue Kapazitäten zu rechtfertigen, also neue Geräte, die hergestellt werden müssen. Siehe KI-Infrastruktur.
+
+=== Informationsverschmutzung ===
+
+AI slop verschärft die [[Informationsüberflutung]] und gedeiht in der Aufmerksamkeitsökonomie, die Menge und Engagement belohnt statt Qualität. Er überdeckt verlässliche Quellen, verlängert die Informationssuche und verwischt die Grenze zwischen geprüfter Information und Erfindung. Fehler und Halluzinationen der Modelle verbreiten sich darin unkontrolliert.
+
+=== Verschlechterung der Modelle selbst ===
+
+KI-Modelle werden mit Daten aus dem Web trainiert. Je mehr generierte Inhalte das Web enthält, desto mehr lernen die nachfolgenden Modelle aus KI-Erzeugnissen. Forschende haben gezeigt, dass wiederholtes Training mit generierten Daten die Modelle verschlechtert: Sie verlieren die Vielfalt der ursprünglichen Daten<ref>[https://www.nature.com/articles/s41586-024-07566-y I. Shumailov et al., „AI models collapse when trained on recursively generated data“, Nature, Juli 2024]</ref>. Die Qualität der [[Trainingsdaten]] wird zu einem Gemeingut, das es zu schützen gilt.
+
+=== Soziale Dimension ===
+
+AI slop konkurriert mit Kreativen, Autorinnen und Autoren sowie Künstlerinnen und Künstlern, oft mit Modellen, die mit deren eigenen Werken trainiert wurden. Er untergräbt das Vertrauen in Online-Inhalte so weit, dass authentische Inhalte unter Verdacht geraten, generiert zu sein. Menschen mit wenig digitaler Erfahrung, die von digitaler Verwundbarkeit betroffen sind, sind irreführenden Inhalten am stärksten ausgesetzt.
+
+=== Verantwortung der Organisationen ===
+
+Eine Organisation kann AI slop produzieren, ohne es zu wollen: Blogartikel, die für die Suchmaschinenoptimierung generiert werden oder damit generative Suchmaschinen sie zitieren (siehe [[Generative Engine Optimization|GEO]]), automatisierte Veröffentlichungen, aufgeblähte Dokumentation. Diese Praktiken verbrauchen Ressourcen, schaden dem Ansehen der Organisation und widersprechen dem Ziel der [[Digitale Suffizienz|digitalen Suffizienz]]. Weniger, aber besser zu veröffentlichen, gehört auch zur gesellschaftlichen Verantwortung von Unternehmen.
+
+== Beispiel ==
+
+''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
+
+Ein Unternehmen beschließt, seinen Blog jeden Tag mit einem generierten Artikel und einem generierten Bild zu bestücken, um sein Suchmaschinenranking zu verbessern. In einem Jahr veröffentlicht es 365 Artikel, die wenige Menschen lesen und von denen einige Fehler über die eigenen Produkte enthalten. Jeder Artikel wird gespeichert, gesichert, indexiert und an die Crawler der Suchmaschinen ausgeliefert. Ein verantwortungsvoller Ansatz kehrt die Logik um: einige Artikel pro Monat, geschrieben oder geprüft von einer Person, die das Thema kennt, illustriert mit vorhandenen Bildern, und eine jährliche Bereinigung der Inhalte, die niemand mehr aufruft.
+
+== Handeln im Sinne der verantwortungsvollen Digitalisierung ==
+
+* Einen generierten Inhalt nur veröffentlichen, wenn er einem festgestellten Bedarf entspricht und ein Mensch ihn geprüft hat.
+* Einen kurzen, geprüften Inhalt mehreren generierten Inhalten vorziehen.
+* Den Anteil der KI an veröffentlichten Inhalten kennzeichnen.
+* Auf die Generierung von Bildern und Videos verzichten, wenn eine vorhandene Ressource oder ein Text genügt.
+* Veröffentlichte Inhalte regelmäßig sichten und löschen, was nicht mehr gebraucht wird.
+* Diese Grundsätze in die [[KI-Charta|Charta für verantwortungsvolle KI]] und die Redaktionsrichtlinien der Organisation aufnehmen.
+* [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.
+
+== Siehe auch ==
+
+* [[Slop grenade]] · [[Informationsüberflutung]] · [[Rebound-Effekt]] · [[Generative KI]] · [[Verification tax]] · [[Digitale Suffizienz]] · [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[Answer Engine Optimization|Answer Engine Optimization (AEO)]] · [[RGESN]] · [[GR491]]
+
+=== Einzelnachweise ===
+<references />
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:AI slop]]
+[[en:AI slop]]
+[[es:AI slop]]
+[[nl:AI slop]]

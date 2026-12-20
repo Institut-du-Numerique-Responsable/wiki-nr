@@ -1,0 +1,87 @@
+== Definitie ==
+Geplande veroudering is het geheel van technieken waarmee een partij die een product op de markt brengt de levensduur ervan bewust verkort om het vervangingstempo te verhogen. In Frankrijk is het sinds 2015 een wettelijk strafbaar feit (artikel L. 441-2 van de Franse Code de la consommation, voorheen artikel L. 213-4-1). Veroudering kan technisch, softwarematig of esthetisch zijn. Om gevallen van veroudering aan te tonen, voert de Franse vereniging [https://www.halteobsolescence.org/ HOP] ('''H'''alte à l’'''O'''bsolescence '''P'''rogrammée, ‘Stop geplande veroudering’) onderzoeken uit en verzamelt ze bewijs, bijvoorbeeld over de veroudering van printers, panty’s of wasmachines. De vereniging bracht op 10 juni 2021 een rapport uit over de veroudering van televisies (“Petit écran, grand gaspillage”, ‘Klein scherm, grote verspilling’) om de praktijken aan te kaarten en duurzame oplossingen voor te stellen voor fabrikanten en consumenten, met hulp van de overheid. Tot slot kan [https://www.halteobsolescence.org/ HOP] een klacht indienen tegen bedrijven die de wet niet naleven, zoals Apple.
+
+Geplande veroudering kan worden gedefinieerd als het geheel van technieken waarmee men de levensduur van een product bewust probeert te verkorten om het vervangingstempo te verhogen.
+
+=== Materiële/technische veroudering ===
+Technische veroudering (soms materiële veroudering genoemd) is waarschijnlijk de bekendste vorm. Ze bestaat uit een verkorte levensduur van het apparaat door een defect of de voortijdige slijtage van een onderdeel dat als essentieel geldt. Ze berust op de opzet om de levensduur van een goed of apparaat tot een korte periode te beperken. In Frankrijk is dit sinds 2015 een strafbaar feit, bestraft met twee jaar gevangenisstraf en 300.000 euro boete.
+
+=== Softwarematige veroudering ===
+Softwarematige veroudering kan verschillende vormen aannemen:
+
+* ze vertraagt de werking van een apparaat om het geleidelijk onbruikbaar te maken,
+* ze vereist componenten of hardwareprestaties waaraan het apparaat niet kan voldoen,
+* ze veroorzaakt software-incompatibiliteiten die de werking van het apparaat verhinderen.
+
+=== Esthetische veroudering ===
+Esthetische veroudering (soms culturele veroudering genoemd) wil een apparaat uit de mode laten raken waarvan het gebruik deels meer te maken heeft met de sociale status die het geeft dan met de software of hardware. Telkens de nieuwste trendy smartphone kopen is daar het schoolvoorbeeld van. Het digitale object gehoorzaamt hier aan de wetten van de marketing en maakt apparaten die perfect werken ouderwets.
+
+== Waarom is veroudering een probleem? ==
+Veroudering in de digitale wereld gold lang als een natuurlijk gevolg van technologische vooruitgang. Met de groei van de consumptie van digitale goederen en apparatuur wordt deze veroudering, die de vervanging van hardware en software in de hand werkte, echter een probleem. De digitale consumptie is zo groot dat de productie van elektronische apparatuur de voorraden van de benodigde grondstoffen uitput, en de vervanging gaat zo snel dat buitensporige hoeveelheden giftig afval de bodem vervuilen.
+
+Naar schatting produceert een gemiddelde Fransman tot 21 kg elektronisch afval per jaar.
+
+Volgens een studie van fabrikant Fujitsu over een standaard desktopcomputer<ref>https://www.greenit.fr/2011/02/10/quelle-est-l-empreinte-carbone-d-un-ordinateur/</ref> bedraagt de koolstofvoetafdruk 339 kg CO₂-eq. Die is als volgt opgebouwd:
+
+* Fabricage van de componenten: 302 kg CO₂-eq.
+* Transport: 34 kg CO₂-eq.
+* Assemblage van de componenten: 3 kg CO₂-eq.
+
+Het ADEME (het Franse agentschap voor de ecologische transitie) schat dat de productie van een plat beeldscherm 676 kg CO₂-eq. uitstoot.
+
+De cijfers over de impact van smartphones zijn nauwelijks beter: er zijn niet minder dan 70 materialen nodig om een smartphone te bouwen<ref>https://presse.ademe.fr/wp-content/uploads/2017/09/guide-pratique-impacts-smartphone.pdf</ref>.
+
+== Veroudering: wat zegt de wet in Frankrijk ==
+
+=== Bescherming van consument en milieu tegen geplande veroudering ===
+Geplande veroudering wordt gedefinieerd als “het geheel van technieken waarmee een partij die een product op de markt brengt de levensduur ervan bewust probeert te verkorten om het vervangingstempo te verhogen”. De Franse wetgever wilde de consumenten beschermen tegen de industrie. Die bescherming staat in de wet. Ze moet worden onderscheiden van het verborgen gebrek.
+
+* Artikel L 441-2 van de Franse Code de la consommation (consumentenwetboek) geeft de definitie van geplande veroudering en verbiedt de praktijk.
+* Artikel L 454-6 van de Code de la consommation somt de toepasselijke sancties op.
+
+=== Sanctie bij geplande veroudering ===
+Geplande veroudering is in Frankrijk een vorm van bedrog, strafbaar met maximaal twee jaar gevangenisstraf en 300.000 € boete.
+
+Deze boete kan worden verhoogd in verhouding tot de voordelen die uit het misdrijf zijn gehaald, tot 5% van de jaaromzet berekend over de laatste drie jaar. Natuurlijke personen riskeren bijkomende straffen uit het Franse wetboek van strafrecht:
+
+* Verbod om een openbaar ambt, een beroepsmatige of maatschappelijke functie uit te oefenen bij of naar aanleiding van de uitoefening waarvan het misdrijf is gepleegd.
+* Verbod om een handels- of industrieel beroep uit te oefenen, of een handels- of industriële onderneming te besturen of te beheren.
+
+Beide verboden kunnen worden gecombineerd.
+
+== Juridische maatregelen voor een circulaire economie ==
+De maatregelen van de AGEC-wet (anti-gaspillage économie circulaire, tegen verspilling en voor een circulaire economie) voorzien in Frankrijk in een duurzaamheidsindex in 2024 en in fondsen voor reparatie en [[Hergebruik|hergebruik]] in 2022, terwijl een repareerbaarheidsindex al sinds januari 2021 bestaat. Voor de duurzaamheidsindex stelt HOP voor dat die wordt toegepast op basis van criteria voor betrouwbaarheid, repareerbaarheid en verbetering die eigen zijn aan elk product.
+
+De Franse wet om de milieuvoetafdruk van digitale technologie te verkleinen (wet nr. 2021-1485 van 15 november 2021, de zogenoemde REEN-wet) richt een “observatorium voor de milieu-impact van digitale technologie” op en vereenvoudigt de definitie van geplande veroudering. Ze verbiedt technieken, met name softwaretechnieken, die de reparatie van een apparaat beperken of verhinderen dat men na afloop van de garantie het besturingssysteem naar keuze installeert. Daarnaast bevordert ze het hergebruik van IT-apparatuur van de overheid. HOP is blij met deze maatregelen, maar kernartikelen zijn geschrapt of afgezwakt ten opzichte van het oorspronkelijke voorstel van de Senaat, zoals het scheiden van updates, de kwestie van de thuiskopieheffing, een referentiekader voor ecodesign van websites en de culturele veroudering van eindapparatuur.
+
+Op Europees niveau geldt sinds maart 2021 de verplichting tot ecodesign van bepaalde producten. Een plan van de Europese Commissie voorziet in een Europese repareerbaarheidsindex, een recht op reparatie en een verbod op de vernietiging van onverkochte goederen.
+
+== Veroudering tegengaan ==
+
+=== Repareerbaarheidsindex ===
+<ref>https://www.ecologie.gouv.fr/indice-reparabilite</ref>Sinds 1 januari 2021 wordt de repareerbaarheidsindex in Frankrijk toegepast op 5 proefcategorieën van producten, waaronder smartphones en laptops. Met dit hulpmiddel weet de consument of zijn product repareerbaar is en hoe moeilijk het is om het te laten repareren. Zo beschikt hij over een eenvoudig, visueel hulpmiddel dat voor iedereen toegankelijk is. Het doel is om binnen 5 jaar een reparatiepercentage van 60% te bereiken voor elektrische en elektronische producten.
+
+=== Reparatie en het gebruik van reserveonderdelen bevorderen ===
+Om reparatie te vergemakkelijken en het gebruik van reserveonderdelen uit de circulaire economie te bevorderen, krijgt de consument bij de aankoop van zijn product in Frankrijk informatie over de beschikbaarheid en de onbeschikbaarheid (nieuw) van reserveonderdelen.
+
+== Zie ook ==
+
+=== Externe links ===
+
+* Website van de vereniging HOP: [https://www.halteobsolescence.org Halte à l'Obsolescence programmée]
+* Franse Senaat: Pour une transition numérique écologique: https://www.senat.fr/rap/r19-555/r19-555.html
+* INR: [https://institutnr.org/obsolescence-programmee-logicielle-et-cadre-reglementaire Obsolescence programmée logicielle et cadre réglementaire]
+* [https://librairie.ademe.fr/dechets-economie-circulaire/1204-comment-faire-durer-ses-objets-.html Comment faire durer ses objets], uitgegeven door het ADEME
+* Een praktische fiche op de website van négaWatt: “[https://negawatt.org/IMG/pdf/181112_faire-durer-son-ordinateur.pdf Comment faire durer son ordinateur ?]”
+* Le club de la durabilité: https://www.clubdeladurabilite.fr/
+* Produits durables: https://www.produitsdurables.fr/
+
+=== Referenties ===
+<references />
+
+[[Categorie:Levenscyclus van apparatuur]]
+
+[[fr:Obsolescence Programmée]]
+[[en:Planned obsolescence]]
+[[es:Obsolescencia Programada]]
+[[de:Geplante Obsoleszenz]]

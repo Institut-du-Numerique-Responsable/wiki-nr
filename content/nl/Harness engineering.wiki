@@ -4,10 +4,10 @@
 
 De term raakte begin 2026 ingeburgerd met programmeeragenten, die een coderepository kunnen lezen, wijzigen en er commando’s in kunnen uitvoeren. Hij verlegt de aandacht: de kwaliteit van een agent hangt evenveel af van zijn omgeving als van het model dat hij gebruikt. Ontwikkelaar Mitchell Hashimoto hielp de term populair te maken.
 
-Birgitta Böckeler van Thoughtworks gaf er een praktische beschrijving van op de site van Martin Fowler<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, “Harness engineering for coding agent users”, martinfowler.com, 2 april 2026]</ref>. Ze onderscheidt twee families van controles:
+Birgitta Böckeler van Thoughtworks gaf er een praktische beschrijving van op de site van Martin Fowler<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, “Harness engineering for coding agent users”, martinfowler.com, 2 april 2026]</ref>. Ze onderscheidt twee soorten controles:
 
-* '''gidsen''' werken vóór de actie van de agent om hem te sturen: instructiebestanden, codeconventies, projectdocumentatie;
-* '''sensoren''' werken erna, zodat de agent zichzelf kan corrigeren: compiler, linters, geautomatiseerde tests, review.
+* '''gidsen''' (''guides'') werken vóór de actie van de agent om hem te sturen: instructiebestanden, codeconventies, projectdocumentatie;
+* '''sensoren''' (''sensors'') werken erna, zodat de agent zichzelf kan corrigeren: compiler, linters, geautomatiseerde tests, review.
 
 Elke controle kan '''computationeel''' zijn, dat wil zeggen deterministisch, snel en uitgevoerd door een klassiek programma, of '''inferentieel''', dat wil zeggen toevertrouwd aan een AI-model, zoals een codereview door een AI.
 
@@ -17,25 +17,25 @@ Ze onderscheidt ook de harness die de leverancier in zijn tool inbouwt en de har
 
 === Een hefboom voor soberheid ===
 
-De harness bepaalt rechtstreeks hoeveel inferenties een agent verbruikt. Een slecht gestuurde agent tast in het duister: hij herleest overbodige bestanden, probeert meerdere oplossingen, faalt voor de tests en begint opnieuw. Elke poging kost aanroepen van het model. Precieze gidsen en snelle sensoren verminderen die lussen.
+De harness bepaalt rechtstreeks hoeveel inferenties een agent verbruikt. Een slecht gestuurde agent tast in het duister: hij herleest overbodige bestanden, probeert meerdere oplossingen, slaagt niet voor de tests en begint opnieuw. Elke poging kost aanroepen van het model. Precieze gidsen en snelle sensoren verminderen die lussen.
 
-De keuze tussen computationele en inferentiële controles telt ook. Een linter of een unittest draait in enkele milliseconden op een gewone processor; een review door AI zet bij elke doorgang een model in. Alles wat deterministische berekening kan controleren daaraan toevertrouwen, en inferentie voorbehouden aan het oordeel dat alleen zij kan vellen, hoort bij [[Digitale soberheid|digitale soberheid]].
+De keuze tussen computationele en inferentiële controles doet er ook toe. Een linter of een unittest draait in enkele milliseconden op een gewone processor; een review door AI zet bij elke doorgang een model in. Alles wat deterministische berekening kan controleren daaraan toevertrouwen, en inferentie voorbehouden aan het oordeel dat alleen zij kan vellen, hoort bij [[Digitale soberheid|digitale soberheid]].
 
-Een goede harness maakt het ten slotte mogelijk een kleiner model te gebruiken. Wanneer de omgeving de context levert en het resultaat controleert, volstaat vaak een klein taalmodel waar een groot model zonder goede omkadering zou falen.
+Een goede harness maakt het ten slotte mogelijk een kleiner model te gebruiken. Wanneer de omgeving de context levert en het resultaat controleert, volstaat vaak een klein taalmodel waar een groot model zonder goede begeleiding zou falen.
 
 === Inclusie en toegankelijkheid ===
 
-Een programmeeragent reproduceert de praktijken die men hem geeft. Als de harness geen enkele toegankelijkheidsregel bevat, produceert de agent interfaces die toegankelijkheid negeren, en dat op hoge snelheid. Wie de eisen van de RGAA of de WCAG in de gidsen opneemt, en geautomatiseerde toegankelijkheidstests in de sensoren, laat ze bij elke wijziging naleven. Dezelfde redenering geldt voor de ecodesigncriteria van het [[RGESN]].
+Een programmeeragent reproduceert de praktijken die men hem aanreikt. Als de harness geen enkele toegankelijkheidsregel bevat, produceert de agent interfaces die toegankelijkheid negeren, en dat op hoge snelheid. Wie de eisen van het RGAA of de WCAG in de gidsen opneemt, en geautomatiseerde toegankelijkheidstests in de sensoren, zorgt dat ze bij elke wijziging worden nageleefd. Dezelfde redenering geldt voor de ecodesigncriteria van het [[RGESN]].
 
 === Kwaliteit en controle ===
 
-De harness verlaagt de [[Verification tax|verification tax]]: de automatische controles nemen een deel van de review over, en de mens concentreert zich op wat alleen hij ziet. Hij beperkt [[Slop grenade|slop grenades]] door te verhinderen dat een niet-geteste wijziging bij de reviewer terechtkomt.
+De harness verlaagt de [[Verification tax|verification tax]]: de automatische controles nemen een deel van de review over, en de mens concentreert zich op wat die controles zelf niet zien. Hij beperkt [[Slop grenade|slop grenades]] door te verhinderen dat een niet-geteste wijziging bij de reviewer terechtkomt.
 
-Hij lost niet alles op. Tests bewijzen dat code door de voorziene controles komt, niet dat de agent de taak begrepen heeft. Door AI gegenereerde tests kunnen het verkeerde gedrag goedkeuren. Menselijk toezicht blijft nodig.
+Hij lost niet alles op. Tests bewijzen dat code door de geplande controles komt, niet dat de agent de taak begrepen heeft. Door AI gegenereerde tests kunnen het verkeerde gedrag goedkeuren. Menselijk toezicht blijft nodig.
 
 === Een nieuwe vorm van schuld ===
 
-Instructiebestanden, regels en controlescripts stapelen zich op naarmate er incidenten zijn. Zonder onderhoud wordt de harness zelf een [[Prompt debt|prompt debt]]: overbodige, tegenstrijdige of met een nieuw model nutteloos geworden instructies. Een harness onderhoud je als code: met versiebeheer, nagelezen, gesnoeid.
+Instructiebestanden, regels en controlescripts stapelen zich op naarmate er incidenten optreden. Zonder onderhoud wordt de harness zelf een [[Prompt debt|prompt debt]]: overbodige, tegenstrijdige of met een nieuw model nutteloos geworden instructies. Een harness onderhoud je als code: onder versiebeheer, gereviewd en gesnoeid.
 
 === Beveiliging ===
 
@@ -43,7 +43,7 @@ De harness bepaalt ook wat de agent mag doen: toegankelijke bestanden, toegestan
 
 === Omkeerbaarheid ===
 
-Een harness op basis van open praktijken (tests, conventies, documentatie die iedereen kan lezen) blijft nuttig als men van tool of model verandert. Een harness die rond de eigenaardigheden van een leverancier gebouwd is, versterkt daarentegen de lock-in. Investeren in controles die onafhankelijk zijn van de tool, bewaart de omkeerbaarheid.
+Een harness op basis van open praktijken (tests, conventies, documentatie die iedereen kan lezen) blijft nuttig als men van tool of model verandert. Een harness die rond de eigenaardigheden van een leverancier gebouwd is, versterkt daarentegen de lock-in. Investeren in controles die onafhankelijk zijn van de tool, houdt de omkeerbaarheid in stand.
 
 == Voorbeeld ==
 
@@ -56,10 +56,10 @@ Een team vertrouwt een agent het verhelpen van kleine fouten in zijn applicatie 
 * Het project voor de agent documenteren zoals voor een nieuwe collega: architectuur, conventies, nuttige commando’s.
 * Computationele controles (compilatie, tests, linters) voorrang geven en controles door AI voorbehouden aan gevallen waarin ze echte waarde toevoegen.
 * De agent snelle en precieze feedback geven om lussen van pogingen te vermijden.
-* Het meest sobere model kiezen dat slaagt voor de tests van het project.
+* Het zuinigste model kiezen dat slaagt voor de tests van het project.
 * De rechten van de agent beperken tot het strikt noodzakelijke.
 * De instructies regelmatig herzien en verwijderen wat niet meer dient.
-* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te onderzoeken, van de afbakening tot de buitengebruikstelling.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te toetsen, van de afbakening tot de buitengebruikstelling.
 
 == Zie ook ==
 

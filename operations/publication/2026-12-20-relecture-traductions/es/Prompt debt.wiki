@@ -1,0 +1,80 @@
+La '''prompt debt''' (en español: '''deuda de prompts''') designa la acumulación, en un sistema basado en un LLM, de [[Prompt|prompts]] e instrucciones añadidos sobre la marcha, sin responsable, sin pruebas ni documentación. Como la [[Deuda técnica|deuda técnica]], encarece cada evolución: cambiar de modelo, corregir un comportamiento o simplemente entender por qué el sistema responde así.
+
+== Origen y definiciones ==
+
+La noción prolonga los trabajos de Google sobre la deuda oculta de los sistemas de aprendizaje automático<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., « Hidden Technical Debt in Machine Learning Systems », NeurIPS, 2015]</ref>. Conviven dos usos.
+
+* En investigación, Ahmed Aljohani y Hyunsook Do estudiaron la deuda que los propios desarrolladores señalan en proyectos de código abierto que usan LLM. El diseño y la configuración de los prompts aparecen como la primera fuente de deuda propia de estos sistemas<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani y H. Do, « PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects », arXiv, septiembre de 2025]</ref>.
+* Entre los profesionales, Drew Breunig popularizó la expresión para designar los costes ocultos que acumula un equipo cuando lucha contra los comportamientos aprendidos del modelo en lugar de apoyarse en ellos<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, « The Problem Is Prompt Debt », O’Reilly Radar, julio de 2026]</ref>.
+
+La definición todavía no está asentada.
+
+== Síntomas ==
+
+* Un prompt de sistema que se alarga con cada incidente, con consignas redundantes o contradictorias.
+* Instrucciones que compensaban los defectos de un modelo anterior y empeoran las respuestas del siguiente.
+* Prompts dispersos en el código, las herramientas y los puestos de trabajo, sin control de versiones ni responsable.
+* La ausencia de un conjunto de pruebas: nadie sabe si una modificación mejora o empeora el servicio.
+* Un prompt que ya nadie se atreve a modificar, por desconocer sus efectos.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Huella ambiental ===
+
+Cada consulta vuelve a procesar el prompt de sistema además de la pregunta. Un prompt sobrecargado aumenta, por tanto, el número de tokens procesados en cada inferencia, con volúmenes que pueden alcanzar millones de llamadas. El fenómeno recuerda al software sobrecargado (''bloatware''): capas sucesivas añadidas sin retirar nunca las anteriores.
+
+La relación entre la longitud del prompt y el consumo de energía no es lineal y depende del modelo, de la infraestructura y del almacenamiento en caché de los prefijos repetidos, que ofrecen varios proveedores. Como con la deuda técnica, hay que medir antes de concluir que hay una ganancia: el número de tokens por consulta y la tasa de reformulación dan un primer indicador.
+
+La deuda de prompts tiene también un efecto indirecto. Las respuestas degradadas empujan al usuario a reformular, lo que multiplica las inferencias. Por último, lleva a sobredimensionar: al no poder desenredar las instrucciones, el equipo elige un modelo más grande en lugar de un [[SLM|modelo pequeño]] suficiente para la tarea.
+
+=== Huella material ===
+
+Un prompt sobrecargado, enviado millones de veces, aumenta la carga de cálculo y, a gran escala, la capacidad de servidores necesaria. El sobredimensionamiento del modelo, otro efecto de la deuda, tiene el mismo resultado. Estas inferencias se ejecutan en servidores equipados con procesadores gráficos, en [[Centro de Datos|centros de datos]] cada vez más dedicados a la IA. Ahora bien, la mayor parte de la huella de lo digital procede de la [[Fabricación|fabricación]] de los equipos: extracción de metales, producción de chips, ensamblaje. Los procesadores gráficos se sustituyen a un ritmo rápido, y su refrigeración consume electricidad y agua (véase [[Huella de Agua|huella de agua]]). Cada uso superfluo contribuye a justificar nuevas capacidades y, por tanto, nuevos equipos que fabricar. Véase infraestructura de IA.
+
+=== Dependencia y reversibilidad ===
+
+Un prompt ajustado durante meses para un modelo concreto reproduce sus particularidades. Cambiar de proveedor o de versión obliga a reescribirlo y probarlo todo de nuevo. La deuda de prompts refuerza así la dependencia del proveedor (''vendor lock-in'') y reduce la reversibilidad del servicio.
+
+=== Gobernanza y seguridad ===
+
+Los prompts dispersos y sin documentar escapan al control de la organización, como el [[Shadow AI]]. Un prompt opaco es difícil de revisar: complica la detección de vulnerabilidades de inyección de prompts (''prompt injection''), la explicabilidad de las respuestas y la gobernanza de la IA.
+
+=== Inclusión y accesibilidad ===
+
+Las consignas acumuladas para corregir incidentes se dirigen a menudo a los casos más frecuentes. Pueden empeorar las respuestas a solicitudes menos habituales: formulaciones simples, faltas de ortografía, lengua no materna, uso de una síntesis de voz. Un conjunto de pruebas que incluya estos casos protege la accesibilidad del servicio en cada modificación del prompt.
+
+=== Dimensión humana ===
+
+El conocimiento del comportamiento real del sistema descansa a menudo en una o dos personas. Su marcha deja un servicio que nadie sabe hacer evolucionar ni retirar correctamente al llegar al [[Fin de Vida|fin de vida]].
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+El prompt de sistema de un asistente de atención al cliente tiene 300 palabras en el lanzamiento. Dieciocho meses después, tras unos cuarenta incidentes corregidos cada uno con una consigna más, tiene 4000; varias consignas se contradicen y otras apuntaban a un modelo sustituido desde entonces. El equipo vuelve a empezar desde un prompt mínimo, lo prueba con un conjunto de 200 preguntas reales y solo reintroduce las consignas que mejoran los resultados. El prompt final cabe en 900 palabras, y un modelo más pequeño supera las mismas pruebas.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Tratar los prompts como código: versionados, revisados, asignados a un responsable.
+* Crear un conjunto de pruebas que mida la calidad de las respuestas antes y después de cada modificación.
+* En cada cambio de modelo, partir del prompt mínimo y solo reintroducir las consignas cuya utilidad demuestren las pruebas.
+* Hacer seguimiento del número de tokens por consulta y la tasa de reformulación como indicadores de sobriedad.
+* Preferir el modelo más pequeño que supere las pruebas, y un [[RAG]] a un prompt que incluya toda la documentación.
+* Inventariar los prompts usados en la organización, también fuera de las herramientas oficiales.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+Estas medidas forman parte del [[Ecodiseño|ecodiseño]] de los servicios de IA. Mejoran la mantenibilidad; su efecto sobre la huella queda por medir caso por caso.
+
+== Véase también ==
+
+* [[Deuda técnica]] · [[Intellectual debt]] · [[Prompt]] · [[Prompting contextual]] · [[IA Responsable|IA responsable]] · [[Sobriedad Digital|Sobriedad digital]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Prompt debt]]
+[[en:Prompt debt]]
+[[de:Prompt debt]]
+[[nl:Prompt debt]]

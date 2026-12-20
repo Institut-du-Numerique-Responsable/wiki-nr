@@ -1,13 +1,13 @@
-'''Prompt debt''' (deutsch etwa: '''Prompt-Schulden''') bezeichnet die Anhäufung von [[Prompt|Prompts]] und Anweisungen in einem System auf Basis eines LLM, die nach und nach hinzugefügt werden, ohne Verantwortliche, ohne Tests und ohne Dokumentation. Wie technische Schulden macht sie jede Weiterentwicklung teurer: das Modell wechseln, ein Verhalten korrigieren oder auch nur verstehen, warum das System so antwortet.
+'''Prompt debt''' (deutsch etwa: '''Prompt-Schulden''') bezeichnet die Anhäufung von [[Prompt|Prompts]] und Anweisungen in einem System auf Basis eines LLM, die nach und nach hinzugefügt werden, ohne Verantwortliche, ohne Tests und ohne Dokumentation. Wie technische Schulden machen Prompt-Schulden jede Weiterentwicklung teurer: das Modell wechseln, ein Verhalten korrigieren oder auch nur verstehen, warum das System so antwortet.
 
 == Ursprung und Definitionen ==
 
-Das Konzept knüpft an die Arbeiten von Google über die verborgenen Schulden von Systemen des maschinellen Lernens an<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., „Hidden Technical Debt in Machine Learning Systems“, NeurIPS, 2015]</ref>. Zwei Verwendungen bestehen nebeneinander.
+Das Konzept knüpft an die Arbeiten von Google zu den versteckten technischen Schulden von Systemen des maschinellen Lernens an<ref>[https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html D. Sculley et al., „Hidden Technical Debt in Machine Learning Systems“, NeurIPS, 2015]</ref>. Zwei Verwendungen bestehen nebeneinander.
 
-* In der Forschung haben Ahmed Aljohani und Hyunsook Do die Schulden untersucht, die Entwicklerinnen und Entwickler in Open-Source-Projekten mit LLM selbst kennzeichnen. Gestaltung und Konfiguration der Prompts erweisen sich dort als wichtigste Schuldenquelle, die diesen Systemen eigen ist<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani und H. Do, „PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects“, arXiv, September 2025]</ref>.
-* Unter Praktikern hat Drew Breunig den Ausdruck bekannt gemacht, um die versteckten Kosten zu bezeichnen, die ein Team anhäuft, wenn es gegen die erlernten Verhaltensweisen des Modells ankämpft, statt sie zu nutzen<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, „The Problem Is Prompt Debt“, O’Reilly Radar, Juli 2026]</ref>.
+* In der Forschung haben Ahmed Aljohani und Hyunsook Do die Schulden untersucht, die Entwicklerinnen und Entwickler in Open-Source-Projekten mit LLM selbst kennzeichnen. Unter den für diese Systeme spezifischen Schuldenquellen stehen dort Gestaltung und Konfiguration der Prompts an erster Stelle<ref>[https://arxiv.org/abs/2509.20497 A. Aljohani und H. Do, „PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects“, arXiv, September 2025]</ref>.
+* In der Praxis hat Drew Breunig den Ausdruck bekannt gemacht, um die versteckten Kosten zu bezeichnen, die ein Team anhäuft, wenn es gegen die erlernten Verhaltensweisen des Modells ankämpft, statt sie zu nutzen<ref>[https://www.oreilly.com/radar/the-problem-is-prompt-debt/ D. Breunig, „The Problem Is Prompt Debt“, O’Reilly Radar, Juli 2026]</ref>.
 
-Die Definition hat sich noch nicht gefestigt. Im Französischen wird der Begriff bislang wenig verwendet.
+Die Definition hat sich noch nicht gefestigt.
 
 == Symptome ==
 
@@ -21,15 +21,15 @@ Die Definition hat sich noch nicht gefestigt. Im Französischen wird der Begriff
 
 === Ökologischer Fußabdruck ===
 
-Jede Anfrage verarbeitet zusätzlich zur Frage erneut den System-Prompt. Ein aufgeblähter Prompt erhöht also die Zahl der Tokens, die bei jeder Inferenz verarbeitet werden, bei Volumen, die Millionen von Aufrufen erreichen können. Das Phänomen erinnert an Bloatware: aufeinanderfolgende Schichten, die hinzugefügt werden, ohne je die alten zu entfernen.
+Jede Anfrage verarbeitet zusätzlich zur Frage erneut den System-Prompt. Ein aufgeblähter Prompt erhöht also die Zahl der Tokens, die bei jeder Inferenz verarbeitet werden, und das bei bis zu Millionen von Aufrufen. Das Phänomen erinnert an Bloatware: aufeinanderfolgende Schichten, die hinzugefügt werden, ohne je die alten zu entfernen.
 
-Der Zusammenhang zwischen Prompt-Länge und Energieverbrauch ist nicht linear und hängt vom Modell, von der Infrastruktur und vom Caching wiederholter Präfixe ab, das mehrere Anbieter anbieten. Wie bei technischen Schulden muss man messen, bevor man auf einen Gewinn schließt: Die Zahl der Tokens pro Anfrage und die Quote erneuter Anfragen liefern einen ersten Indikator.
+Der Zusammenhang zwischen Prompt-Länge und Energieverbrauch ist nicht linear und hängt vom Modell, von der Infrastruktur und vom Caching wiederholter Präfixe ab, das mehrere Anbieter bereitstellen. Wie bei technischen Schulden muss man messen, bevor man auf einen Gewinn schließt: Die Zahl der Tokens pro Anfrage und die Quote erneuter Anfragen liefern erste Anhaltspunkte.
 
 Prompt-Schulden haben auch eine indirekte Wirkung. Verschlechterte Antworten bringen Nutzende dazu, umzuformulieren, was die Inferenzen vervielfacht. Sie führen schließlich zur Überdimensionierung: Weil das Team die Anweisungen nicht entwirren kann, wählt es ein größeres Modell statt eines [[SLM|kleinen Modells]], das für die Aufgabe genügen würde.
 
 === Materieller Fußabdruck ===
 
-Ein aufgeblähter Prompt, millionenfach gesendet, erhöht die Rechenlast und im großen Maßstab die benötigten Serverkapazitäten. Die Überdimensionierung des Modells, eine weitere Folge der Schulden, hat dasselbe Ergebnis. Diese Inferenzen laufen auf Servern mit Grafikprozessoren, in [[Rechenzentrum|Rechenzentren]], die zunehmend auf KI ausgerichtet sind. Der größte Teil des digitalen Fußabdrucks stammt jedoch aus der [[Herstellung]] der Geräte: Gewinnung der Metalle, Produktion der Chips, Montage. Grafikprozessoren werden in schnellem Rhythmus ersetzt, und ihre Kühlung beansprucht Strom und Wasser (siehe Wasserfußabdruck). Jede überflüssige Nutzung trägt dazu bei, neue Kapazitäten zu rechtfertigen, also neue Geräte, die hergestellt werden müssen. Siehe KI-Infrastruktur.
+Ein aufgeblähter Prompt, millionenfach gesendet, erhöht die Rechenlast und im großen Maßstab die benötigten Serverkapazitäten. Die Überdimensionierung des Modells, eine weitere Folge der Schulden, hat dasselbe Ergebnis. Diese Inferenzen laufen auf Servern mit Grafikprozessoren, in [[Rechenzentrum|Rechenzentren]], die zunehmend auf KI ausgerichtet sind. Der größte Teil des digitalen Fußabdrucks stammt jedoch aus der [[Herstellung]] der Geräte: Gewinnung der Metalle, Produktion der Chips, Montage. Grafikprozessoren werden in kurzen Abständen ersetzt, und ihre Kühlung beansprucht Strom und Wasser (siehe Wasserfußabdruck). Jede überflüssige Nutzung trägt dazu bei, neue Kapazitäten zu rechtfertigen, also neue Geräte, die hergestellt werden müssen. Siehe KI-Infrastruktur.
 
 === Abhängigkeit und Reversibilität ===
 
@@ -51,14 +51,14 @@ Das Wissen über das tatsächliche Verhalten des Systems liegt oft bei einer ode
 
 ''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
 
-Der System-Prompt eines Kundenservice-Assistenten umfasst beim Start 300 Wörter. Achtzehn Monate später, nach rund vierzig Vorfällen, die jeweils mit einer weiteren Anweisung behoben wurden, sind es 4.000; mehrere Anweisungen widersprechen sich, andere zielten auf ein inzwischen ersetztes Modell. Das Team beginnt neu mit einem minimalen Prompt, prüft ihn an einem Satz von 200 echten Fragen und nimmt nur die Anweisungen wieder auf, die die Ergebnisse verbessern. Der endgültige Prompt umfasst 900 Wörter, und ein kleineres Modell besteht dieselben Tests.
+Der System-Prompt eines Kundenservice-Assistenten umfasst beim Start 300 Wörter. Achtzehn Monate später, nach rund vierzig Vorfällen, die jeweils mit einer weiteren Anweisung behoben wurden, sind es 4.000; mehrere Anweisungen widersprechen sich, andere zielten auf ein inzwischen ersetztes Modell. Das Team beginnt neu mit einem minimalen Prompt, prüft ihn an einem Testsatz aus 200 echten Fragen und nimmt nur die Anweisungen wieder auf, die die Ergebnisse verbessern. Der endgültige Prompt umfasst 900 Wörter, und ein kleineres Modell besteht dieselben Tests.
 
 == Handeln im Sinne der verantwortungsvollen Digitalisierung ==
 
 * Prompts wie Code behandeln: versioniert, geprüft, einer verantwortlichen Person zugeordnet.
 * Einen Testsatz aufbauen, der die Qualität der Antworten vor und nach jeder Änderung misst.
 * Bei jedem Modellwechsel vom minimalen Prompt ausgehen und nur die Anweisungen wieder aufnehmen, deren Nutzen die Tests belegen.
-* Die Zahl der Tokens pro Anfrage und die Umformulierungsquote als Suffizienz-Indikatoren verfolgen.
+* Die Zahl der Tokens pro Anfrage und die Umformulierungsquote als Suffizienzindikatoren verfolgen.
 * Das kleinste Modell vorziehen, das die Tests besteht, und ein [[RAG]] einem Prompt, der die gesamte Dokumentation mitführt.
 * Die in der Organisation genutzten Prompts erfassen, auch außerhalb der offiziellen Werkzeuge.
 * [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.

@@ -1,0 +1,78 @@
+== Definitie ==
+De '''Digital Cleanup Day''' (DCD) is een wereldwijde actiedag die bewustzijn creëert over de milieuvoetafdruk van digitale technologie door concreet te handelen. Hij vindt elk jaar in maart plaats. Iedereen is uitgenodigd om concrete stappen te zetten: particulieren, scholen, lokale overheden, bedrijven, verenigingen. Je ruimt je data op, geeft apparaten die in lades liggen een tweede leven en laat defecte apparaten recyclen.
+
+In Frankrijk wordt het evenement gedragen door het [[Instituut voor Duurzame IT|INR]] en World Cleanup Day France.
+
+Het principe berust op een eenvoudige vaststelling: massale dataopslag maakt apparaten vol en traag en verkort hun gebruiksduur, waardoor ze sneller worden vervangen. Juist de [[Fabricage|fabricage]] van apparatuur veroorzaakt het grootste deel van de milieu-impact van digitale technologie. Wie iets aan zijn data doet, doet dus iets aan de levensduur van de hardware.
+
+== Geschiedenis ==
+Alles begint in 2008 in Estland: 50 000 mensen slaan de handen ineen om straten en landschappen te ontdoen van allerlei afval. Twaalf jaar later verenigt deze burgerbeweging meer dan 50 miljoen vrijwilligers in 180 landen onder de vlag van “World Cleanup Day” en de slogan “One Day to clean up our planet”.
+
+De digitale variant is recenter. World Cleanup Day en het [[Instituut voor Duurzame IT|INR]] hebben hem opgericht en eerst in Frankrijk gelanceerd onder de naam “Cyber World CleanUp Day” (CWCUD). Na het succes van de eerste drie edities, gedragen door Frankrijk, wordt het evenement een wereldwijd programma. In 2023 krijgt het een nieuwe naam en huisstijl: '''Digital Cleanup Day'''.
+
+De editie van 2026, de zevende, bracht 1 476 Digital Cleanup-acties samen. De volgende editie vindt plaats '''van 15 tot 20 maart 2027'''.
+
+== De vier soorten acties ==
+Een Digital Cleanup-actie kan vier vormen aannemen, die onderling te combineren zijn.
+
+=== Digital Cleanup Data ===
+Workshop om apparaten op te ruimen: computers, telefoons, tablets, online opslag en mailboxen. Het gaat erom nutteloze bestanden, duplicaten en ongebruikte applicaties te verwijderen, [[Dark Data|slapende data]] aan te pakken en [[Informatie-overload|informatie-overload]] tegen te gaan, vanuit een logica van [[Digitale soberheid|digitale soberheid]].
+
+=== Digital Cleanup Hergebruik ===
+Workshop voor reparatie en opknappen om apparatuur een tweede leven te geven: diagnose, reparatie, wissen van data, schenking of refurbishment. Zie [[Hergebruik]].
+
+=== Digital Cleanup Recycling ===
+Inzamelpunt voor afgedankte apparatuur, in samenwerking met de eco-organisaties of de lokale milieustraten, om afgedankte elektrische en elektronische apparatuur (AEEA) naar de verwerkingskanalen te leiden. Zie afvalrecycling en [[Einde levensduur]].
+
+=== Digital Cleanup Bewustwording ===
+Momenten van informatie en opleiding: bijeenkomsten, lezingen, spellen, workshops zoals de Fresque du numérique (Digitale Fresco), om gewoonten van [[Duurzame IT|duurzame IT]] blijvend te verankeren.
+
+== Deelnemen ==
+Het evenement staat open voor iedereen: particulieren, organisaties, scholen, lokale overheden.
+
+# Zoek een actie bij jou in de buurt via de kaart of de evenementengids op de officiële website.
+# Sluit je aan bij het organiserende team van die actie.
+# Voer de voorgestelde stappen uit, begeleid door de organisator.
+# Geef je resultaten door; ze voeden de balans van de actie.
+
+== Organiseren ==
+Elke persoon of organisatie kan een eigen actie opzetten. De aanpak verloopt in vijf fasen:
+
+# '''Maak een account aan''' op de officiële website om je evenement te registreren.
+# '''Haal de hulpmiddelen op''' (gidsen, educatieve kits, communicatiemateriaal) en deel ze met je team.
+# '''Maak de deelnemers vooraf bewust''' van de uitdagingen van duurzame IT.
+# '''Kom in actie''': data opruimen, repareren, afgedankte apparatuur inzamelen.
+# '''Rapporteer de balans''' van de actie, die de nationale en wereldwijde resultaten aanvult.
+
+Geregistreerde organisatoren krijgen toegang tot stapsgewijze gidsen, vraag-en-antwoordwebinars, educatieve kits, communicatiemateriaal, sjablonen voor activiteiten en spreadsheets om de resultaten bij te houden.
+
+Een evenement kan '''openbaar''' (open voor iedereen en zichtbaar op de kaart), '''privé''' of '''geheim''' (voorbehouden aan de leden van de organisatie) zijn.
+
+== In het kader van duurzame IT ==
+Iedereen is betrokken bij de Digital Cleanup Day, al was het maar omdat we allemaal met data te maken hebben: we raadplegen, produceren, delen en bewaren ze. Het werk bestaat erin de volumes te verkleinen ([[Digitale soberheid|digitale soberheid]]) en de levenscyclus van data te verkorten door ze te verwijderen wanneer ze niet meer dienen.
+
+Digitale technologie vertegenwoordigt bijna 4 % van de wereldwijde uitstoot van broeikasgassen. De gebruiksduur van apparatuur verlengen door [[Hergebruik|hergebruik]] en onderhoud blijft de doeltreffendste hefboom om deze koolstofvoetafdruk te verkleinen, vanuit een logica van circulaire economie.
+
+== Zie ook ==
+=== Gerelateerde artikelen ===
+* [[Instituut voor Duurzame IT]]
+* [[Digitale soberheid]]
+* [[Informatie-overload]]
+* [[Dark Data]]
+* [[Hergebruik]]
+* Afvalrecycling
+* [[Duurzame IT]]
+
+=== Externe links ===
+* Officiële Franse website: https://digital-cleanup-day.fr/
+* Deelnemen: https://digital-cleanup-day.fr/participer/
+* Organiseren: https://digital-cleanup-day.fr/organiser/
+* Internationale website: https://www.digitalcleanupday.org/
+* World Cleanup Day: https://www.worldcleanupday.org/ en https://www.worldcleanupday.fr/en-france/
+
+[[Categorie:Concepten]]
+
+[[fr:Digital Cleanup Day]]
+[[en:Digital Cleanup Day]]
+[[es:Digital Cleanup Day]]
+[[de:Digital Cleanup Day]]

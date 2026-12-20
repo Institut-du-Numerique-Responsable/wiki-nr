@@ -1,0 +1,74 @@
+Una '''slop grenade''' (literalmente « granada de bazofia ») designa un contenido producido por una [[IA generativa]] y transmitido a otras personas sin haberlo leído ni verificado: correo electrónico, mensaje, acta, documento o propuesta de código. El remitente gana tiempo; los destinatarios heredan el trabajo de lectura, clasificación y corrección.
+
+== Origen ==
+
+El término deriva del [[AI slop]], que designa los contenidos de IA producidos en masa, con poco esfuerzo y poco valor. La slop grenade no designa el contenido en sí, sino el gesto de lanzárselo a otra persona.
+
+La expresión se difundió en 2026 después de que Tobi Lütke, director ejecutivo de Shopify, la empleara en una entrevista con Shane Parrish (Farnam Street)<ref>[https://fs.blog/slop-grenade/ Farnam Street, « Slop Grenade »]</ref>. La prensa especializada la adoptó después para describir los efectos de la IA sin revisar en el trabajo en equipo<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, « What Is a Slop Grenade? New AI Term Explained », septiembre de 2026]</ref>.
+
+== Formas habituales ==
+
+* Un correo o un mensaje largo y genérico, donde bastaban dos frases.
+* Una respuesta de IA pegada tal cual en una conversación, sin filtrar y sin aportar una opinión propia.
+* Un acta o una nota que reproduce errores o alucinaciones del modelo.
+* Una propuesta de código generada y enviada a revisión sin que su autor la haya probado.
+
+El punto común: el coste de verificación pasa del autor, que conoce el contexto, al destinatario, que tiene que reconstruirlo.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Una transferencia de carga, no una ganancia ===
+
+La slop grenade ilustra un [[Efecto Rebote|efecto rebote]] a escala de un equipo. El ahorro de tiempo es real para el remitente, pero se paga en tiempo de lectura, idas y vueltas y correcciones para cada destinatario. Cuanto más circula el mensaje, más supera el coste total al tiempo ahorrado.
+
+=== Huella ambiental ===
+
+El contenido ya costó una inferencia al generarse. A menudo desencadena otras: un destinatario pide a una IA que resuma el texto, otro que reformule la respuesta. Las máquinas acaban produciendo y leyendo textos que nadie lee de verdad.
+
+Estos contenidos se suman después a los buzones de correo, las aplicaciones de mensajería, los espacios compartidos y los repositorios de código, donde se almacenan, se respaldan y se indexan sin valor de uso. Si nadie los clasifica, engrosan los [[Dark Data|dark data]]: mensajes y archivos conservados de los que ya nadie sabe qué contienen ni si siguen sirviendo. El impacto unitario es bajo; lo que cuenta es la repetición a escala de una organización, y esta se mide mal.
+
+=== Infoxicación y calidad de vida en el trabajo ===
+
+La slop grenade agrava la [[Infoxicación|infoxicación]]: más mensajes, más largos, con menos contenido. Fragmenta la atención y añade una carga mental de clasificación. También desgasta la confianza: cuando un destinatario ya no sabe si el autor ha leído lo que envía, lo relee todo con desconfianza. Estos efectos atañen a la calidad de vida en el trabajo.
+
+=== Responsabilidad y fiabilidad ===
+
+Transmitir un contenido es hacerse responsable de él. Un error transmitido sin verificar compromete al remitente y a la organización, en particular en un documento contractual, una respuesta a un usuario o una decisión. La práctica plantea también una cuestión de transparencia: el destinatario debe saber qué parte del contenido procede de una IA. Estas cuestiones enlazan con las de la [[IA Responsable|IA responsable]] y de la ética.
+
+=== Código y deuda técnica ===
+
+Una propuesta de código sin revisar traslada al revisor la tarea de comprender el cambio. Si se acepta por cansancio, introduce código que nadie domina y aumenta la [[Deuda técnica|deuda técnica]].
+
+=== Inclusión ===
+
+Un texto largo, verboso y genérico perjudica primero a las personas para quienes leer exige un esfuerzo: fatiga, trastornos de la atención o de la lectura, lengua no materna. Un mensaje corto y claro sirve mejor a la accesibilidad que un texto abundante.
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+Un jefe de proyecto pide a una IA un acta de reunión a partir de la transcripción y la envía en el acto a quince personas. El texto ocupa dos páginas, atribuye una decisión a la persona equivocada y omite el plazo principal. Tres destinatarios responden para corregir, dos piden a su propia IA que lo resuma, y la reunión siguiente empieza con diez minutos de aclaraciones. Cinco líneas revisadas (decisiones, responsables, plazos) le habrían costado unos minutos al autor y habrían ahorrado el tiempo de quince personas.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Leer y verificar todo contenido generado antes de transmitirlo: el autor firma lo que envía.
+* Acortar: conservar solo lo que el destinatario debe saber o hacer.
+* Indicar cuándo una IA ha producido lo esencial de un contenido y qué se ha verificado.
+* Para el código, probar uno mismo la propuesta y saber explicarla antes de pedir una revisión.
+* Incluir estas reglas en la [[Carta de IA Responsable|carta de IA responsable]] de la organización y tratarlas en las formaciones sobre IA.
+* No usar la IA para responder a un contenido de IA sin haberlo leído.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+== Véase también ==
+
+* [[IA generativa]] · [[Infoxicación]] · [[Efecto Rebote|Efecto rebote]] · [[AI slop]] · [[Verification tax]] · [[Cognitive surrender]] · [[Carta de IA Responsable|Carta de IA responsable]] · [[Sobriedad Digital|Sobriedad digital]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Slop grenade]]
+[[en:Slop grenade]]
+[[de:Slop grenade]]
+[[nl:Slop grenade]]

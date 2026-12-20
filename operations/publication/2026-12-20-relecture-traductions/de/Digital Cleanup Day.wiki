@@ -1,0 +1,78 @@
+== Definition ==
+Der '''Digital Cleanup Day''' (DCD) ist ein weltweiter Aktionstag, der durch konkretes Handeln für den ökologischen Fußabdruck der Digitalisierung sensibilisiert. Er findet jedes Jahr im März statt. Er lädt alle ein (Privatpersonen, Schulen, Kommunen, Unternehmen, Vereine), konkrete Schritte zu unternehmen: die eigenen Daten aufräumen, Geräten, die in Schubladen liegen, ein zweites Leben geben, nicht mehr nutzbare Geräte dem Recycling zuführen.
+
+In Frankreich tragen das [[Institut für nachhaltige IT|INR]] und World Cleanup Day France die Veranstaltung.
+
+Die Idee beruht auf einer einfachen Feststellung: Massenhaft gespeicherte Daten überfrachten die Geräte, verlangsamen sie und verkürzen ihre Nutzungsdauer, was ihren Austausch beschleunigt. Den Großteil der Umweltwirkungen der Digitalisierung verursacht aber die [[Herstellung]] der Geräte. Wer bei den Daten ansetzt, verlängert also die Lebensdauer der Hardware.
+
+== Geschichte ==
+Alles beginnt 2008 in Estland: 50 000 Menschen tun sich zusammen, um Straßen und Landschaften von Abfällen aller Art zu befreien. Zwölf Jahre später vereint diese Bürgerbewegung mehr als 50 Millionen Freiwillige in 180 Ländern unter dem Banner des „World Cleanup Day“ und dem Slogan „One Day to clean up our planet“.
+
+Die digitale Variante ist jünger. Der World Cleanup Day und das [[Institut für nachhaltige IT|INR]] haben sie geschaffen; sie startet zunächst in Frankreich unter dem Namen „Cyber World CleanUp Day“ (CWCUD). Nach dem Erfolg der ersten drei von Frankreich getragenen Ausgaben wird die Veranstaltung zu einem globalen Programm und erhält 2023 einen neuen Namen und ein neues Erscheinungsbild: '''Digital Cleanup Day'''.
+
+Die Ausgabe 2026, die siebte, vereinte 1 476 Digital-Cleanup-Aktionen. Die nächste Ausgabe findet '''vom 15. bis 20. März 2027''' statt.
+
+== Die vier Arten von Aktionen ==
+Eine Digital-Cleanup-Aktion kann vier Formen annehmen, die sich kombinieren lassen.
+
+=== Digital Cleanup Daten ===
+Workshop zum Entrümpeln von Geräten: Computer, Telefone, Tablets, Online-Speicher und E-Mail-Postfächer. Es geht darum, unnötige Dateien, Duplikate und ungenutzte Anwendungen zu löschen, sich um [[Dark Data|ruhende Daten]] zu kümmern und der [[Informationsüberflutung]] entgegenzuwirken, im Sinne der [[Digitale Suffizienz|digitalen Suffizienz]].
+
+=== Digital Cleanup Wiederverwendung ===
+Workshop für Reparatur und Instandsetzung, um Geräten ein zweites Leben zu geben: Diagnose, Reparatur, Datenlöschung, Spende oder Aufbereitung (Refurbishment). Siehe [[Wiederverwendung]].
+
+=== Digital Cleanup Recycling ===
+Sammelstelle für Geräte am Ende ihrer Nutzung, in Zusammenarbeit mit den Öko-Organisationen (éco-organismes) oder den örtlichen Wertstoffhöfen, um Elektro- und Elektronik-Altgeräte (französisch DEEE) den Verwertungswegen zuzuführen. Siehe Abfallrecycling und [[Lebensende]].
+
+=== Digital Cleanup Sensibilisierung ===
+Informations- und Schulungsangebote: Treffen, Vorträge, Spiele, Workshops wie die Fresque du numérique (international: Digital Collage), um Gewohnheiten der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]] dauerhaft zu verankern.
+
+== Mitmachen ==
+Die Veranstaltung steht allen offen: Privatpersonen, Organisationen, Schulen, Kommunen.
+
+# Eine Aktion in der Nähe über die Karte oder das Veranstaltungsverzeichnis auf der offiziellen Website finden.
+# Sich dem Organisationsteam dieser Aktion anschließen.
+# Die vorgeschlagenen Schritte umsetzen, begleitet von den Organisatoren.
+# Die eigenen Ergebnisse melden, die in die Bilanz der Aktion einfließen.
+
+== Organisieren ==
+Jede Person und jede Organisation kann eine eigene Aktion ins Leben rufen. Das Vorgehen umfasst fünf Phasen:
+
+# '''Ein Konto''' auf der offiziellen Website '''anlegen''', um die eigene Veranstaltung einzutragen.
+# '''Die Materialien abrufen''' (Leitfäden, pädagogische Kits, Kommunikationsmaterial) und mit dem eigenen Team teilen.
+# '''Sensibilisieren''': die Teilnehmenden vorab mit den Themen der verantwortungsvollen Digitalisierung vertraut machen.
+# '''Handeln''': Daten aufräumen, reparieren, Geräte am Ende ihrer Nutzung sammeln.
+# '''Die Bilanz melden''': Die Ergebnisse der Aktion fließen in die nationalen und weltweiten Ergebnisse ein.
+
+Angemeldete Organisatoren erhalten Schritt-für-Schritt-Leitfäden, Frage-und-Antwort-Webinare, pädagogische Kits, Kommunikationsmaterial, Moderationsvorlagen und Tabellen zur Erfassung der Ergebnisse.
+
+Eine Veranstaltung kann als '''öffentlich''' (für alle offen und auf der Karte sichtbar), '''privat''' oder '''geheim''' (den Mitgliedern der Organisation vorbehalten) angemeldet werden.
+
+== Im Rahmen der verantwortungsvollen Digitalisierung ==
+Alle sind am Digital Cleanup Day beteiligt, allein deshalb, weil wir alle mit Daten umgehen: Wir rufen sie ab, erzeugen, teilen und speichern sie. Die Aufgabe besteht darin, ihre Mengen zu verringern (die [[Digitale Suffizienz|digitale Suffizienz]]) und ihren Lebenszyklus zu verkürzen, indem man sie löscht, wenn sie nicht mehr gebraucht werden.
+
+Die Digitalisierung verursacht fast 4 % der weltweiten Treibhausgasemissionen. Die Nutzungsdauer der Geräte durch [[Wiederverwendung]] und Wartung zu verlängern, bleibt der wirksamste Hebel, um diesen [[CO₂-Fußabdruck]] zu verringern, im Sinne der [[Kreislaufwirtschaft]].
+
+== Siehe auch ==
+=== Verwandte Artikel ===
+* [[Institut für nachhaltige IT]]
+* [[Digitale Suffizienz]]
+* [[Informationsüberflutung]]
+* [[Dark Data]]
+* [[Wiederverwendung]]
+* Abfallrecycling
+* [[Verantwortungsvolle Digitalisierung]]
+
+=== Weblinks ===
+* Offizielle französische Website: https://digital-cleanup-day.fr/
+* Mitmachen: https://digital-cleanup-day.fr/participer/
+* Organisieren: https://digital-cleanup-day.fr/organiser/
+* Internationale Website: https://www.digitalcleanupday.org/
+* World Cleanup Day: https://www.worldcleanupday.org/ und https://www.worldcleanupday.fr/en-france/
+
+[[Kategorie:Konzepte]]
+
+[[fr:Digital Cleanup Day]]
+[[en:Digital Cleanup Day]]
+[[es:Digital Cleanup Day]]
+[[nl:Digital Cleanup Day]]

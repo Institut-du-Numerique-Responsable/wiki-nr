@@ -1,10 +1,10 @@
 == Definition ==
-Von '''Informationsüberflutung''' spricht man bei jeder Situation einer „informationellen Überlastung“. Der französische Begriff ''infobésité'' ist ein Neologismus aus Québec. Eine Person gilt als informationell überlastet, wenn sie so viele Informationen erhält, dass sie nicht mehr in der Lage ist, alle zu verarbeiten.
+Von '''Informationsüberflutung''' spricht man bei jeder Situation einer „Informationsüberlastung“. Der französische Begriff ''infobésité'' ist ein Neologismus aus Québec. Eine Person gilt als von Informationen überlastet, wenn sie so viele Informationen erhält, dass sie nicht mehr in der Lage ist, alle zu verarbeiten.
 
 == Informationsüberflutung und verantwortungsvolle Digitalisierung ==
-Auf die [[Verantwortungsvolle Digitalisierung|verantwortungsvolle Digitalisierung]] übertragen beschreibt Informationsüberflutung ein überlastetes Informationssystem. Der [[Digital Cleanup Day]] ([https://digital-cleanup-day.fr/ offizielle Website]) setzt ihr einfache Regeln entgegen: Aufbewahrungsdauer der Daten, Kontrolle ihres Volumens, Zahl der Kopien, Zahl der Empfänger.
+Auf die [[Verantwortungsvolle Digitalisierung|verantwortungsvolle Digitalisierung]] übertragen beschreibt Informationsüberflutung ein überlastetes Informationssystem. Der [[Digital Cleanup Day]] ([https://digital-cleanup-day.fr/ offizielle Website]) setzt ihr einfache Regeln entgegen: Aufbewahrungsdauer der Daten, Kontrolle über ihr Volumen, Zahl der Kopien, Zahl der Empfänger.
 
-Muss zum Beispiel ein Unternehmen, das seine Daten in der Cloud speichert, zusätzlich zur täglichen Sicherung, die ihm der Hoster vertraglich garantiert, eine weitere Sicherung auf eigenen Servern anlegen, die ihrerseits repliziert werden? Die Daten liegen in diesem Fall in drei verschiedenen [[Rechenzentrum|Rechenzentren]]. Diese Frage muss sich der Eigentümer der Daten stellen.
+Muss zum Beispiel ein Unternehmen, das seine Daten in der Cloud speichert, zusätzlich zur täglichen Sicherung, die ihm der Hosting-Anbieter vertraglich garantiert, eine weitere Sicherung auf eigenen Servern anlegen, die ihrerseits repliziert werden? Die Daten liegen in diesem Fall in drei verschiedenen [[Rechenzentrum|Rechenzentren]]. Diese Frage muss sich der Eigentümer der Daten stellen.
 
 == Siehe auch ==
 

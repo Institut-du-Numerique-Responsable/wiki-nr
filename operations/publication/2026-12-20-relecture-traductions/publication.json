@@ -1,0 +1,506 @@
+[
+  {
+    "language": "de",
+    "title": "AI slop",
+    "file": "de/AI slop.wiki",
+    "base_revision": 158,
+    "sha256": "56e2cb650e30d67e3ea566548af234af5be563d318192af13dd3aa3fc22449ae"
+  },
+  {
+    "language": "de",
+    "title": "Agent sprawl",
+    "file": "de/Agent sprawl.wiki",
+    "base_revision": 164,
+    "sha256": "3ddd851937e94d80fa751221acea05a1fd9c7eacac691cd490e6a73b46a1a857"
+  },
+  {
+    "language": "de",
+    "title": "Agentische KI",
+    "file": "de/Agentische KI.wiki",
+    "base_revision": 168,
+    "sha256": "d5bacf32c0c1e01af81f45811bd5da0b4273532ffa064a1514f2d685db2ea9c3"
+  },
+  {
+    "language": "de",
+    "title": "Answer Engine Optimization",
+    "file": "de/Answer Engine Optimization.wiki",
+    "base_revision": 157,
+    "sha256": "4aa5943a1a1d4a571a5eda5ef91efd1dcd524188a407ce9dd89373d5ba8dc38a"
+  },
+  {
+    "language": "de",
+    "title": "Cognitive surrender",
+    "file": "de/Cognitive surrender.wiki",
+    "base_revision": 160,
+    "sha256": "68cefba036d4fdadd486084196374e3f30f967e665c20998e905876705f24107"
+  },
+  {
+    "language": "de",
+    "title": "Dark Data",
+    "file": "de/Dark Data.wiki",
+    "base_revision": 169,
+    "sha256": "1fd082d6d8efe222c786c553f1da07c3189b2aeb70ae8a4b4d9fed2beb7aa9af"
+  },
+  {
+    "language": "de",
+    "title": "Digital Cleanup Day",
+    "file": "de/Digital Cleanup Day.wiki",
+    "base_revision": 175,
+    "sha256": "8fcda3ddf8f51cd04402997a8252c61761d325c90c624ba4f557c0cc4a4f3a3b"
+  },
+  {
+    "language": "de",
+    "title": "Digitaler Analphabetismus",
+    "file": "de/Digitaler Analphabetismus.wiki",
+    "base_revision": 173,
+    "sha256": "62103b3a4b18023366d5be2201820eb6d11bdf665b36479637b0bd53b46fe319"
+  },
+  {
+    "language": "de",
+    "title": "Generative Engine Optimization",
+    "file": "de/Generative Engine Optimization.wiki",
+    "base_revision": 156,
+    "sha256": "370763d5c8f2142495e493a85429a3e1070415ff022328d37b0eefe00cf08a6e"
+  },
+  {
+    "language": "de",
+    "title": "Generative KI",
+    "file": "de/Generative KI.wiki",
+    "base_revision": 167,
+    "sha256": "f22c104ebb2d2f9b64d1a976143bcab9f16818584b83f53fa770218e25e62119"
+  },
+  {
+    "language": "de",
+    "title": "Harness engineering",
+    "file": "de/Harness engineering.wiki",
+    "base_revision": 165,
+    "sha256": "7685e7345dc1c3526929a5671b7d5ba3e8f15c48dedf32dfb7ed7021b64c5b74"
+  },
+  {
+    "language": "de",
+    "title": "Informationsüberflutung",
+    "file": "de/Informationsüberflutung.wiki",
+    "base_revision": 171,
+    "sha256": "2567abef6a186dc0e04d8d008beb1ee735d92baba5d30e4304bd5827edb30101"
+  },
+  {
+    "language": "de",
+    "title": "Intellectual debt",
+    "file": "de/Intellectual debt.wiki",
+    "base_revision": 162,
+    "sha256": "f319c795822a0debf08bc918e7f6dedcb93d514eae2b688a82a8af4bdabb16ec"
+  },
+  {
+    "language": "de",
+    "title": "Prompt debt",
+    "file": "de/Prompt debt.wiki",
+    "base_revision": 163,
+    "sha256": "7f0afd7f16a2a4ff470fe536dafd18c9db52cb4135207e33a0418249f6ce1ed2"
+  },
+  {
+    "language": "de",
+    "title": "Prompt",
+    "file": "de/Prompt.wiki",
+    "base_revision": 172,
+    "sha256": "e83fb8b31c3edce1badff276cb438098dcb15cafdb41d84acd88ce12ae72e3aa"
+  },
+  {
+    "language": "de",
+    "title": "ROT-Daten",
+    "file": "de/ROT-Daten.wiki",
+    "base_revision": 170,
+    "sha256": "6d511bd1afffe662b8929eac9c771e06fb71ae4a9666ee46b7c7541713c72a38"
+  },
+  {
+    "language": "de",
+    "title": "Shadow AI",
+    "file": "de/Shadow AI.wiki",
+    "base_revision": 166,
+    "sha256": "3b01d4c8f0f13271dd803f25d3ac5ef179aa0c174b4c59d807e2a9c5fd6f691b"
+  },
+  {
+    "language": "de",
+    "title": "Slop grenade",
+    "file": "de/Slop grenade.wiki",
+    "base_revision": 159,
+    "sha256": "3bca8a59c18ba84ee7ba8bcf1392b5dddd5158f31e37e46cedee26272a59e21c"
+  },
+  {
+    "language": "de",
+    "title": "Verification tax",
+    "file": "de/Verification tax.wiki",
+    "base_revision": 161,
+    "sha256": "b1e3fce6773851d31eb821da0a2404af9071f146594bae6895ba88a92b912659"
+  },
+  {
+    "language": "de",
+    "title": "Wiederverwendung",
+    "file": "de/Wiederverwendung.wiki",
+    "base_revision": 174,
+    "sha256": "31d9c784919ffcd443e34aa3633049817e252de3b83d95185c43493b9f8730d3"
+  },
+  {
+    "language": "en",
+    "title": "Answer Engine Optimization",
+    "file": "en/Answer Engine Optimization.wiki",
+    "base_revision": 248,
+    "sha256": "5dfa91329ee777ed785fb00d251b708948306a4c4fa7673a8b8ba9f1817c1950"
+  },
+  {
+    "language": "en",
+    "title": "Dark Data",
+    "file": "en/Dark Data.wiki",
+    "base_revision": 249,
+    "sha256": "a5e84fafd7ccb07421449afe9c285061e9b12dd8e1b2ac90b17f3d3d2a0132fc"
+  },
+  {
+    "language": "en",
+    "title": "Digital Cleanup Day",
+    "file": "en/Digital Cleanup Day.wiki",
+    "base_revision": 255,
+    "sha256": "fe269d8c8e443146d90897fbc18feaaed9af8d873d92176d3019e1439e9b3532"
+  },
+  {
+    "language": "en",
+    "title": "Digital illiteracy",
+    "file": "en/Digital illiteracy.wiki",
+    "base_revision": 253,
+    "sha256": "ed1b3468cd7d2180c726634efe538a6395724f1cd44cade9d7f76a9e52fc239e"
+  },
+  {
+    "language": "en",
+    "title": "Generative Engine Optimization",
+    "file": "en/Generative Engine Optimization.wiki",
+    "base_revision": 247,
+    "sha256": "b08c2b6ea58324db16430dfe785fcdcb98728d478c72896500d8e69733294722"
+  },
+  {
+    "language": "en",
+    "title": "Information overload",
+    "file": "en/Information overload.wiki",
+    "base_revision": 251,
+    "sha256": "62e1571af8d4b31677e48abf4622f5e9ce6e00f0eb4218cd830b2bc55f941e73"
+  },
+  {
+    "language": "en",
+    "title": "Planned obsolescence",
+    "file": "en/Planned obsolescence.wiki",
+    "base_revision": 256,
+    "sha256": "1b5d20021c469193916ce91e1c062f609235d8577549c55c376f970b4ef41233"
+  },
+  {
+    "language": "en",
+    "title": "Prompt",
+    "file": "en/Prompt.wiki",
+    "base_revision": 252,
+    "sha256": "6f68ed497ec42bc4c4299522d168e9155b4046522f8e2b91c30a54cb0a59c223"
+  },
+  {
+    "language": "en",
+    "title": "ROT data",
+    "file": "en/ROT data.wiki",
+    "base_revision": 250,
+    "sha256": "c2ade0898c4bd92bb0516a5dd25d12c63e8c72ae4a1b12c584ead44363369ffd"
+  },
+  {
+    "language": "en",
+    "title": "Reuse",
+    "file": "en/Reuse.wiki",
+    "base_revision": 254,
+    "sha256": "6f8d2ac7daeef5d5f40151022e51aad88f02f3e4fc87ef0955a222aeb5c4c9f7"
+  },
+  {
+    "language": "es",
+    "title": "AI slop",
+    "file": "es/AI slop.wiki",
+    "base_revision": 155,
+    "sha256": "5bcab9d1d626aded7aa381956e799348fa683b1a589f2c219f5c51cca61f9e7f"
+  },
+  {
+    "language": "es",
+    "title": "Agent sprawl",
+    "file": "es/Agent sprawl.wiki",
+    "base_revision": 161,
+    "sha256": "a01234dafa8a90afbedd48d947acd21ae51ede1f3a50bca231cd341e5475c9af"
+  },
+  {
+    "language": "es",
+    "title": "Analfabetismo digital",
+    "file": "es/Analfabetismo digital.wiki",
+    "base_revision": 168,
+    "sha256": "6de63699f80f2b3e84046aac0ce3cf658500bf7910c8d95dc1d0430beaeffec8"
+  },
+  {
+    "language": "es",
+    "title": "Answer Engine Optimization",
+    "file": "es/Answer Engine Optimization.wiki",
+    "base_revision": 154,
+    "sha256": "b427ccaf70e76ba52f0adfecea1464800df9e6060433fc9ebef8b742342e8b9b"
+  },
+  {
+    "language": "es",
+    "title": "Cognitive surrender",
+    "file": "es/Cognitive surrender.wiki",
+    "base_revision": 157,
+    "sha256": "65553b4ab3757cf3dbeac5c68916ba0d9a5ae60261acd10e0c3a510612814672"
+  },
+  {
+    "language": "es",
+    "title": "Dark Data",
+    "file": "es/Dark Data.wiki",
+    "base_revision": 164,
+    "sha256": "f44e087af8f893324dec01bd7a81e8e991022def811d837f0f38808232b3b80f"
+  },
+  {
+    "language": "es",
+    "title": "Datos ROT",
+    "file": "es/Datos ROT.wiki",
+    "base_revision": 165,
+    "sha256": "6c150c5ab7d6d869989915d47a64cdb9016e061c2267146f5612b1b01e0beda9"
+  },
+  {
+    "language": "es",
+    "title": "Digital Cleanup Day",
+    "file": "es/Digital Cleanup Day.wiki",
+    "base_revision": 169,
+    "sha256": "02fe34b188bf530d1483b437e69387090a38f35d633d53aa7defcb9b6278f849"
+  },
+  {
+    "language": "es",
+    "title": "Generative Engine Optimization",
+    "file": "es/Generative Engine Optimization.wiki",
+    "base_revision": 153,
+    "sha256": "8ebf85820d992a7bbc0fa7133b7c2fff1b747b36b3a0d88a2b45caeca6caaf75"
+  },
+  {
+    "language": "es",
+    "title": "Harness engineering",
+    "file": "es/Harness engineering.wiki",
+    "base_revision": 162,
+    "sha256": "f770f1772214651905d7f6101fb0ed15dfe91203facb27409fe44282db387911"
+  },
+  {
+    "language": "es",
+    "title": "IA generativa",
+    "file": "es/IA generativa.wiki",
+    "base_revision": 163,
+    "sha256": "0f2ef7c7e992ea9011b160e0586a629f01151c302655dfe9cb7a5fc197d6b748"
+  },
+  {
+    "language": "es",
+    "title": "Infoxicación",
+    "file": "es/Infoxicación.wiki",
+    "base_revision": 166,
+    "sha256": "644052c59f2e7686438368ded906882852244d0915e7875c93946eb516d37f26"
+  },
+  {
+    "language": "es",
+    "title": "Intellectual debt",
+    "file": "es/Intellectual debt.wiki",
+    "base_revision": 159,
+    "sha256": "3427940e27d3c5cd0cdca64070b117cf6e83b07bd3d332b571f8b218ca6c2148"
+  },
+  {
+    "language": "es",
+    "title": "Prompt debt",
+    "file": "es/Prompt debt.wiki",
+    "base_revision": 160,
+    "sha256": "7a086319442eb331f39701b3e9a0138877a5aba7968876bae127f0b08d1b5576"
+  },
+  {
+    "language": "es",
+    "title": "Prompt",
+    "file": "es/Prompt.wiki",
+    "base_revision": 167,
+    "sha256": "94175067f919a5a481de4042dd068d93987dec6946832c17835baf38e7934e9e"
+  },
+  {
+    "language": "es",
+    "title": "Slop grenade",
+    "file": "es/Slop grenade.wiki",
+    "base_revision": 156,
+    "sha256": "a57205ad8a246d8ee55c6a5262b90c8120f65e33a8aa6ebd9a153f61d2674d37"
+  },
+  {
+    "language": "es",
+    "title": "Verification tax",
+    "file": "es/Verification tax.wiki",
+    "base_revision": 158,
+    "sha256": "3482160db62241ac8c66c7ed8f2b54afde5e20e60e1ce34b99550608514747ba"
+  },
+  {
+    "language": "fr",
+    "title": "Digital Cleanup Day",
+    "file": "fr/Digital Cleanup Day.wiki",
+    "base_revision": 1106,
+    "sha256": "ff6fe8cdcaeb27c2751f7fe5a206ecb185264a5ceceed5111ea2a09c38b0864e"
+  },
+  {
+    "language": "fr",
+    "title": "Infobésité",
+    "file": "fr/Infobésité.wiki",
+    "base_revision": 1102,
+    "sha256": "9e908c02d74fd486d445e69a84189759b7063dd3e1f0d2d2249ff5d2f4af1af8"
+  },
+  {
+    "language": "fr",
+    "title": "Obsolescence Programmée",
+    "file": "fr/Obsolescence Programmée.wiki",
+    "base_revision": 1107,
+    "sha256": "7aa87445b63deda3c7b481a51c8fa85bfe1bf3f97b54c30ebb173683db9c0937"
+  },
+  {
+    "language": "fr",
+    "title": "Réemploi",
+    "file": "fr/Réemploi.wiki",
+    "base_revision": 1105,
+    "sha256": "e981c809c817328b50f8200dfaa7aa1da8aa04b71aa6133bd8a09c16b89fdb49"
+  },
+  {
+    "language": "nl",
+    "title": "AI slop",
+    "file": "nl/AI slop.wiki",
+    "base_revision": 77,
+    "sha256": "f1deffa509efce9d96437983ba11943688dd45dd11c8990911c4888167e7e700"
+  },
+  {
+    "language": "nl",
+    "title": "Agent sprawl",
+    "file": "nl/Agent sprawl.wiki",
+    "base_revision": 83,
+    "sha256": "c109122b400756b85e0e9f5e04be6c3dea2da0bf2b86e3970c168e8d103214d6"
+  },
+  {
+    "language": "nl",
+    "title": "Agentische AI",
+    "file": "nl/Agentische AI.wiki",
+    "base_revision": 87,
+    "sha256": "4570e9bb04b5a51840d3b8b43cc745cb1610406d1d25df91f14b7c70cd542037"
+  },
+  {
+    "language": "nl",
+    "title": "Answer Engine Optimization",
+    "file": "nl/Answer Engine Optimization.wiki",
+    "base_revision": 76,
+    "sha256": "d174e8737abd0e205f5a0d99090acf5a150779b9cffaac66de43a858885823e1"
+  },
+  {
+    "language": "nl",
+    "title": "Cognitive surrender",
+    "file": "nl/Cognitive surrender.wiki",
+    "base_revision": 79,
+    "sha256": "346ef305fb090ffc4e41437fad5aa2594a78540142a66da06591dfc55c97db9f"
+  },
+  {
+    "language": "nl",
+    "title": "Dark Data",
+    "file": "nl/Dark Data.wiki",
+    "base_revision": 88,
+    "sha256": "400faea2982f1d3adc9a4a94eac14c04d64d2a7045c850e72b8e875c5ca00577"
+  },
+  {
+    "language": "nl",
+    "title": "Digital Cleanup Day",
+    "file": "nl/Digital Cleanup Day.wiki",
+    "base_revision": 94,
+    "sha256": "b1beb51e9ffe4883d984aa63eb407989b9d187c957b08826de45e4f767bf4a6f"
+  },
+  {
+    "language": "nl",
+    "title": "Digitale ongeletterdheid",
+    "file": "nl/Digitale ongeletterdheid.wiki",
+    "base_revision": 92,
+    "sha256": "11c7438211f564bc42dad87b3fcacd60ef91165f404406a45ad79fce92d6ab63"
+  },
+  {
+    "language": "nl",
+    "title": "Generatieve AI",
+    "file": "nl/Generatieve AI.wiki",
+    "base_revision": 86,
+    "sha256": "967381c0b2ec47b3764c02ba857d61332e071df72b7d80d98296e5e0726eb4e8"
+  },
+  {
+    "language": "nl",
+    "title": "Generative Engine Optimization",
+    "file": "nl/Generative Engine Optimization.wiki",
+    "base_revision": 75,
+    "sha256": "2b40150432d1ee93c06a7bd76d4e86cadc6b4d3768a44f1cfaddc64cfe098875"
+  },
+  {
+    "language": "nl",
+    "title": "Geplande veroudering",
+    "file": "nl/Geplande veroudering.wiki",
+    "base_revision": 95,
+    "sha256": "18685ac7f248a382feff21a3e15d8ae2b70c79541b35d22f9ee40b1c20196e18"
+  },
+  {
+    "language": "nl",
+    "title": "Harness engineering",
+    "file": "nl/Harness engineering.wiki",
+    "base_revision": 84,
+    "sha256": "607698e1ace7884267e1d6bd960e9316bc5857c4c61aaec3120ecc3fdbc2aef5"
+  },
+  {
+    "language": "nl",
+    "title": "Hergebruik",
+    "file": "nl/Hergebruik.wiki",
+    "base_revision": 93,
+    "sha256": "41ec56b9205025fdac0ca75dc4a8d4f3f97221b1d1cc7b5eedffc663234ef3ae"
+  },
+  {
+    "language": "nl",
+    "title": "Informatie-overload",
+    "file": "nl/Informatie-overload.wiki",
+    "base_revision": 90,
+    "sha256": "d449b235ed936c815294bb81d3ac7171473a10ccff97f6873eab86cf0e27b459"
+  },
+  {
+    "language": "nl",
+    "title": "Intellectual debt",
+    "file": "nl/Intellectual debt.wiki",
+    "base_revision": 81,
+    "sha256": "c4fc9801ea4c676a6fb0810824af864a6de1a29f111f6346113a4a75970dea62"
+  },
+  {
+    "language": "nl",
+    "title": "Prompt debt",
+    "file": "nl/Prompt debt.wiki",
+    "base_revision": 82,
+    "sha256": "2496c676a749aec9f05536f9481c7cdaf0f3957624dac1d99995caaf0d37c951"
+  },
+  {
+    "language": "nl",
+    "title": "Prompt",
+    "file": "nl/Prompt.wiki",
+    "base_revision": 91,
+    "sha256": "739cfe079e7607ba7c7a03d23e71130f36794714eaebed0663976f851401b186"
+  },
+  {
+    "language": "nl",
+    "title": "ROT-data",
+    "file": "nl/ROT-data.wiki",
+    "base_revision": 89,
+    "sha256": "4367981316bb93c5e82e0ca55d77cc2d266f1afd65c0b18f03d01d21dbc10614"
+  },
+  {
+    "language": "nl",
+    "title": "Shadow AI",
+    "file": "nl/Shadow AI.wiki",
+    "base_revision": 85,
+    "sha256": "8ce7cfee98ea122319058015af09f139bab7db626280b4f67020009d47bec6d2"
+  },
+  {
+    "language": "nl",
+    "title": "Slop grenade",
+    "file": "nl/Slop grenade.wiki",
+    "base_revision": 78,
+    "sha256": "052743843f924d9f17216df7186485016fcc93c500bfd7995b5f953753e5d619"
+  },
+  {
+    "language": "nl",
+    "title": "Verification tax",
+    "file": "nl/Verification tax.wiki",
+    "base_revision": 80,
+    "sha256": "fb55edbb901acdf07f128ef5dc2eb40b2cb71b33ee2c5ce744e3e2c67ada072b"
+  }
+]

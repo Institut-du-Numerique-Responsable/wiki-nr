@@ -1,0 +1,69 @@
+El '''cognitive surrender''' (que puede traducirse como '''rendición cognitiva''') designa el hecho de adoptar la respuesta de una inteligencia artificial en lugar del propio juicio, sin verificarla y a menudo sin darse cuenta de esa transferencia. La persona presenta después esa respuesta como su propia conclusión.
+
+== Origen ==
+
+Steven Shaw y Gideon Nave, investigadores de la Wharton School de la Universidad de Pensilvania, formularon la noción en 2026. Prolongan la distinción clásica entre el « sistema 1 », intuitivo, y el « sistema 2 », deliberativo, añadiendo un « sistema 3 »: la cognición artificial, externa y automatizada, en la que se delega una parte del razonamiento<ref>[https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/ Wharton Executive Education, « Thinking Fast, Slow, Artificially: AI and Your Brain », mayo de 2026]</ref>.
+
+Sus experimentos incluyeron a 1372 participantes y cerca de 9600 problemas de razonamiento. Cuando la IA consultada daba la respuesta correcta, la precisión de los participantes aumentaba 25 puntos con respecto al grupo sin IA. Cuando se equivocaba, caía 15 puntos por debajo de ese nivel de referencia. Una fuerte confianza en la IA y una escasa disposición al esfuerzo de reflexión aumentaban la tendencia a delegar en ella<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, « High trust in AI leaves individuals vulnerable to "cognitive surrender," study finds », abril de 2026]</ref>.
+
+== Delegación o rendición ==
+
+Los autores distinguen el cognitive surrender de la '''delegación cognitiva''' (''cognitive offloading''). Usar una calculadora o una agenda es delegar una tarea sin perder el control del resultado. En la rendición, el juicio de la máquina sustituye al de la persona: las señales que de ordinario incitarían a verificar, como la sensación de que algo no encaja, se desvanecen.
+
+La rendición no siempre es perjudicial. Cuando la IA es fiable en la tarea, confiar en ella mejora la rapidez y el acierto de las respuestas. El problema está en la '''calibración''': saber cuándo confiar en la herramienta y cuándo contradecirla.
+
+La noción enlaza con el '''sesgo de automatización''', estudiado desde hace tiempo en la aviación y la medicina: la tendencia a seguir una recomendación automática incluso cuando es errónea.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Calidad de las decisiones y responsabilidad ===
+
+Una organización cuyos miembros validan las respuestas de la IA sin examinarlas hereda sus alucinaciones y sus sesgos, además con total aplomo. Los errores se trasladan a las decisiones, los documentos y los intercambios: la rendición cognitiva individual alimenta las [[Slop grenade|slop grenades]] colectivas.
+
+El [[AI Act]] se toma este riesgo en serio. Para los sistemas de IA de alto riesgo, exige que las personas encargadas de la supervisión humana sean conscientes de la tendencia a confiar en exceso en los resultados producidos, que denomina « sesgo de automatización » (artículo 14). Una supervisión humana que se limita a validar no supervisa nada.
+
+=== Competencias y autonomía ===
+
+Delegar sistemáticamente el razonamiento hace perder la práctica y, con ella, la capacidad de detectar un error de la herramienta. El riesgo afecta en particular al aprendizaje: una persona que nunca adquirió una competencia no puede verificar lo que la IA produce en su lugar. La vulnerabilidad digital cambia entonces de forma: se sabe usar la herramienta, pero ya no se sabe prescindir de ella.
+
+=== Inclusión ===
+
+El estudio muestra que la tendencia a delegar en la IA varía según las personas. Sin formación, la IA puede ahondar las diferencias entre quienes saben cuestionarla y quienes la siguen. La cuestión prolonga la de la brecha digital: ya no basta con tener acceso a las herramientas, hay que conservar la capacidad de juzgarlas.
+
+=== Resiliencia y dependencia ===
+
+Un equipo que ya no sabe razonar sin IA pasa a depender de la disponibilidad del servicio, de su proveedor y de sus condiciones tarifarias. La rendición cognitiva debilita la resiliencia digital y la autonomía estratégica de la organización.
+
+=== Huella ambiental ===
+
+El efecto es indirecto. El reflejo de someterlo todo a la IA, incluidas preguntas que uno sabría resolver solo, multiplica las inferencias sin ganancia real. Es una forma de [[Efecto Rebote|efecto rebote]]: la herramienta, presentada como un ahorro de tiempo, se convierte en una etapa obligatoria de cada reflexión. La [[Sobriedad Digital|sobriedad digital]] invita a reservar la IA para las tareas en las que aporta un valor que se puede verificar.
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+Una gestora de recursos humanos pregunta a un asistente de IA si un empleado tiene derecho a un permiso concreto. La respuesta es clara, segura y cita un artículo de ley. Ella la transmite tal cual. El artículo citado existe, pero el convenio colectivo de la empresa prevé un régimen más favorable, que la IA desconocía. Formular primero su propia hipótesis (« hay que comprobar el convenio colectivo ») y exigir la fuente aplicable habría bastado para detectar el error.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Formar en calibración: conocer las tareas en las que la herramienta es fiable y aquellas en las que se equivoca a menudo.
+* Formular la propia hipótesis antes de consultar la IA y después comparar.
+* Exigir fuentes verificables para toda respuesta que sirva de base a una decisión, y verificarlas.
+* Organizar una supervisión humana real: tiempo, competencia y legitimidad para contradecir a la máquina.
+* Preservar tiempos de aprendizaje sin IA, en particular en la formación inicial y al incorporarse a un puesto.
+* Incluir estos principios en la [[Carta de IA Responsable|carta de IA responsable]] de la organización.
+* Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.
+
+== Véase también ==
+
+* [[IA Responsable|IA responsable]] · [[Slop grenade]] · [[Verification tax]] · [[Intellectual debt]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Cognitive surrender]]
+[[en:Cognitive surrender]]
+[[de:Cognitive surrender]]
+[[nl:Cognitive surrender]]

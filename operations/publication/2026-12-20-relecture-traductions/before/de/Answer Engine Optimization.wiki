@@ -1,0 +1,60 @@
+Die '''Answer Engine Optimization''' ('''AEO''', Optimierung für Antwortmaschinen) umfasst die Praktiken, mit denen ein Inhalt als '''direkte Antwort''' auf eine Frage ausgewählt werden soll, ohne dass die suchende Person eine Seite öffnen muss. Der Begriff zielt auf die hervorgehobenen Snippets der Suchmaschinen, auf Sprachassistenten und seit 2023 auf Antworten, die eine [[Generative KI|generative KI]] verfasst.
+
+== Definition ==
+
+AEO entstand mit den „Featured Snippets“ von Google: Kästen, die die übliche Darstellung eines Ergebnisses umkehren und die Antwort vor dem Link anzeigen<ref name="snippets">[https://developers.google.com/search/docs/appearance/featured-snippets Google Search Central, „Featured snippets and your website“], abgerufen am 20. Dezember 2026.</ref>. Sprachassistenten haben diese Logik verstärkt: Sie lesen eine einzige Antwort vor, und nur eine Quelle profitiert davon.
+
+Google stellt klar, dass ein Herausgeber seine Seite nicht selbst als Featured Snippet festlegen kann: Die Systeme der Suchmaschine entscheiden, ob sie die Frage gut beantwortet<ref name="snippets" />. Ein Herausgeber betreibt AEO, indem er die Antwort leicht auffindbar macht: eine Frage als Überschrift, die Antwort im ersten Absatz, Listen und Tabellen, wo das Thema es zulässt, strukturierte Daten.
+
+== AEO, GEO und SEO ==
+
+Die klassische Suchmaschinenoptimierung (SEO) zielt auf einen Rang in einer Linkliste. AEO zielt auf die einzige Antwort. [[Generative Engine Optimization|GEO]] zielt auf das Zitat in einer Antwort, die eine KI aus mehreren Quellen verfasst. Fachleute verwenden diese Abkürzungen uneinheitlich, und viele verwechseln sie seit dem Aufkommen generativer Suchmaschinen.
+
+Google sieht seine KI-Funktionen auf seinen üblichen Ranking-Systemen aufbauen und empfiehlt, bewährte SEO-Praktiken statt „AEO/GEO-Tricks“ anzuwenden. Das Unternehmen gibt an, dass für seine generierten Antworten kein besonderes schema.org-Markup nötig ist<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, „Optimizing your website for generative AI features on Google Search“], abgerufen am 20. Dezember 2026.</ref>.
+
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
+
+=== Was mit einem NR-Ansatz übereinstimmt ===
+
+Eine klare Antwort oben auf der Seite dient zuerst der suchenden Person: Sie findet die Information, ohne die Seite durchzugehen. Das entspricht der [[Digitale Suffizienz|digitalen Suffizienz]] und der Lesbarkeit, die die [[Digitale Barrierefreiheit|digitale Barrierefreiheit]] verlangt. Klare Überschriften sowie ausgezeichnete Listen und Tabellen helfen auch Screenreadern.
+
+=== Suchen ohne Klick ===
+
+Zeigt die Suchmaschine die Antwort an, besucht die Person die Quelle nicht mehr. Pew Research hat gemessen, dass Nutzende bei einer KI-Zusammenfassung in den Google-Ergebnissen in 8 % der Besuche auf ein klassisches Ergebnis klickten, gegenüber 15 % ohne Zusammenfassung<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis und Anna Lieb, „Google users are less likely to click on links when an AI summary appears in the results“], Pew Research Center, 22. Juli 2025.</ref>. Die Person lädt weniger Seiten und überträgt weniger Daten. Verfasst eine KI die Antwort, ersetzt ihre Inferenz diesen Seitenabruf; keine öffentliche Studie vergleicht beides, und die Umweltbilanz bleibt unbekannt. Für die Herausgeber gefährdet der Verlust an Besuchen die Finanzierung der Information.
+
+=== Eine einzige Antwort ===
+
+Ein Featured Snippet oder ein Sprachassistent präsentiert eine einzige Antwort als die richtige: Die Person sieht weder die anderen Quellen noch deren Widersprüche. Irrt die ausgewählte Quelle oder verfälscht die KI ihre Umformulierung (siehe Halluzination), erhalten alle Personen, die die Frage stellen, den Fehler. Die Suchmaschine verringert so die Transparenz über die Quellen.
+
+=== Inflation von Inhalten ===
+
+Um direkte Antworten zu besetzen, vervielfachen Websites ihre Frage-Antwort-Seiten, oft per KI generiert, die dieselbe Information in ähnlichen Formulierungen wiederholen. Diese Seiten befeuern [[AI slop]] und [[Informationsüberflutung]], und jede verbraucht Speicher, Crawling durch Bots und Indexierung.
+
+== Beispiel ==
+
+''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
+
+Ein Energieversorger erhält jeden Monat dieselben Fragen zum Lesen der Rechnung. Statt eine Seite pro möglicher Formulierung anzulegen, schreibt das Team eine einzige Seite: Jede Frage wird zur Überschrift, gefolgt von einer Antwort aus zwei Sätzen und dann den Details. Die Suchmaschinen übernehmen diese Antworten in ihre Snippets. Das Team muss nur noch eine Seite aktuell halten.
+
+== Handeln im Sinne der verantwortungsvollen Digitalisierung ==
+
+* Die Antwort an den Anfang stellen: eine Frage, eine kurze Antwort, dann die Details.
+* Ähnliche Fragen auf einer einzigen Seite bündeln, die aktuell, datiert und mit Quellen versehen ist.
+* Überschriften, Listen und Tabellen in semantischem HTML auszeichnen, im Dienst der Barrierefreiheit wie der Suchmaschinen.
+* Keine Frage-Antwort-Seiten in Masse produzieren.
+* Suchen ohne Klick beobachten: Eine Seite, die eine Suchmaschine übernimmt, bleibt nützlich, auch wenn ihre Besuche sinken.
+* [[RGESN]] und [[GR491]] auf redaktionelle Inhalte anwenden.
+
+== Siehe auch ==
+
+* [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[Generative KI]] · [[AI slop]] · [[Informationsüberflutung]] · [[Digitale Barrierefreiheit]] · [[Digitale Suffizienz]] · [[RGESN]] · [[GR491]]
+
+=== Einzelnachweise ===
+<references />
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:Answer Engine Optimization]]
+[[en:Answer Engine Optimization]]
+[[es:Answer Engine Optimization]]
+[[nl:Answer Engine Optimization]]

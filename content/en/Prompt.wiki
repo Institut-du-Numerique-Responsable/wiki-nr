@@ -2,17 +2,17 @@ A '''prompt''' is the instruction given to a [[Generative AI|generative AI]] to 
 
 Its wording largely determines the quality of the result: a vague prompt produces a generic answer, and the user tries again, with each iteration consuming an [[Inference|inference]].
 
-Wording the request well is therefore as much about efficiency as about sobriety: getting the right answer on the first try costs less than five attempts.
+Wording the request well is therefore as much about efficiency as about [[Digital sobriety|digital sobriety]]: getting the right answer first time costs less than five attempts.
 
-The inability to word a request or to judge the answer has a name proposed in 2025: ''ipromptisme''.
+The inability to word a request or to judge the answer has a name, coined in French in 2025: ''ipromptisme''.
 
-== Points of caution ==
+== Pitfalls ==
 
-The content of a prompt leaves the information system. Whatever is entered may be kept or reused by the provider (see [[Shadow AI]]). A prompt can also be hijacked through [[Prompt injection|injection]].
+The content of a prompt leaves the information system. Anything typed into it may be kept or reused by the provider (see [[Shadow AI]]). A prompt can also be hijacked through [[Prompt injection|injection]].
 
 == See also ==
 
-* [[Contextual prompting]] · [[Prompt injection]] · [[Generative AI|Generative AI]] · [[LLM]] · [[Inference]] · [[Shadow AI]] · [[Prompt debt]]
+* [[Contextual prompting]] · [[Prompt injection]] · [[Generative AI]] · [[LLM]] · [[Inference]] · [[Shadow AI]] · [[Prompt debt]]
 
 [[Category:Artificial intelligence]]
 

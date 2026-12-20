@@ -1,4 +1,4 @@
-'''ROT data''' is an organisation’s '''R'''edundant, '''O'''bsolete or '''T'''rivial data. Its content is known, but it no longer has any use: it takes up storage, backups and energy without serving any purpose.
+'''ROT data''' is an organisation’s '''R'''edundant, '''O'''bsolete or '''T'''rivial data. Its content is known, but it no longer has any use: it takes up storage space, backups and energy without serving any purpose.
 
 == Definition ==
 
@@ -11,7 +11,7 @@
 
 == Not to be confused with ==
 
-ROT data differs from [[Dark Data|dark data]]. ROT data is qualified: the organisation knows it is useless and can delete it. Dark data is not qualified: nobody knows what it contains or whether it is still used, and it has to be explored before any decision.
+ROT data differs from [[Dark Data|dark data]]. ROT data has already been assessed: the organisation knows it is useless and can delete it. Dark data has not been assessed: nobody knows what it contains or whether it is still used, and it has to be examined before anyone can decide what to do with it.
 
 == Reducing ROT data ==
 
@@ -20,7 +20,7 @@ ROT data differs from [[Dark Data|dark data]]. ROT data is qualified: the organi
 * run deletion campaigns approved by the data owner;
 * automate expiry, archiving and purging.
 
-The guide of the INR’s Responsible IT Architecture working group details these steps in its sheet on the data life cycle.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, sheet C2 “Maîtriser le cycle de vie des données”, accessed 19 December 2026].</ref>
+The guide by the INR’s Responsible IT Architecture working group details these steps in its factsheet on the data life cycle.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, factsheet C2 “Maîtriser le cycle de vie des données”, accessed 19 December 2026].</ref>
 
 == See also ==
 

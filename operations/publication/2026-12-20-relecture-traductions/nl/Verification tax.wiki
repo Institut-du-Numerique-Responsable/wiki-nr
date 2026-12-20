@@ -1,0 +1,69 @@
+De '''verification tax''' (letterlijk “verificatiebelasting”) is de tijd en moeite die nodig is om inhoud die een [[Generatieve AI|generatieve AI]] heeft geproduceerd na te lezen, te controleren, te corrigeren en soms opnieuw te maken. Hij vermindert de tijdwinst die het hulpmiddel belooft, of maakt die zelfs helemaal ongedaan.
+
+== Oorsprong ==
+
+De uitdrukking verspreidde zich in 2026 in de vakpers. Sage, leverancier van bedrijfssoftware, gebruikte ze om een bevinding uit zijn enquêtes te beschrijven: een deel van de ondervraagde professionals zegt dat de controle meer dan de helft opslokt van de tijd die AI bespaart<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, “Time saved by AI partially canceled out by time spent checking AI”]</ref>. De term geldt vooral voor beroepen waarin een fout aansprakelijkheid meebrengt: recht, boekhouding, gezondheidszorg, engineering.
+
+Er circuleren verwante termen, zoals ''AI rework tax'' of ''oversight tax''. Ze beschrijven hetzelfde verschijnsel. De gepubliceerde cijfers komen vooral van softwareleveranciers en adviesbureaus, en er bestaat geen algemeen aanvaarde meetmethode.
+
+== De werkelijke winst berekenen ==
+
+De winst van een AI-hulpmiddel meet je niet aan de generatietijd, maar aan de volledige rekensom:
+
+: '''werkelijke winst''' = tijd voor de taak zonder AI − (formuleringstijd + generatietijd + controletijd + correctietijd)
+
+AI loont wanneer controleren veel minder kost dan zelf produceren. Dat geldt voor een korte tekst in een domein dat men beheerst, of voor code die door automatische tests gedekt is. AI loont minder wanneer controleren betekent dat het werk opnieuw gedaan moet worden: een juridische verwijzing controleren, een cijfer herberekenen, een lang rapport nalezen in een weinig bekend domein.
+
+De verificatielast hangt dus minder af van het hulpmiddel dan van de taak en de persoon. Een expert ziet fouten snel; een beginner, die het meest van het hulpmiddel verwacht, heeft moeite om ze te zien.
+
+== Analyse vanuit duurzame IT ==
+
+=== Het echte nut meten ===
+
+De verification tax dwingt ertoe AI te beoordelen op haar nettowaarde, niet op haar schijnbare snelheid. Dat is de gedachte achter de aanpak [[Nuttig Bruikbaar Gebruikt|nuttig, bruikbaar, gebruikt]]: een hulpmiddel dat bij het genereren tijd wint maar bij het controleren tijd verliest, is niet nuttig. Indicatoren voor de uitrol van AI zouden de controletijd moeten meenemen, en niet alleen het aantal gebruikers of verzoeken.
+
+=== Milieuvoetafdruk ===
+
+Wanneer de controle de winst tenietdoet, heeft de inferentie energie en apparatuur verbruikt zonder iets op te leveren. De verleiding om de AI opnieuw te laten draaien tot een aanvaardbaar antwoord verschijnt, verslechtert de balans. AI inzetten voor taken waarin de verificatielast hoog is, voegt verbruik toe zonder het menselijke werk te verminderen: het omgekeerde van [[Digitale soberheid|digitale soberheid]].
+
+=== De last omzeilen: een risico ===
+
+Controleren is saai, en de verleiding om het over te slaan is groot. Wie niet controleert, schuift de last door naar de ontvangers: dat is de [[Slop grenade|slop grenade]]. Wie zich zonder kritisch onderzoek op AI verlaat, vervalt in [[Cognitive surrender|cognitive surrender]]. De last verdwijnt niet; hij verschuift naar andere mensen of wordt later betaald in de vorm van fouten.
+
+=== Welzijn op het werk ===
+
+Gegenereerde inhoud nalezen is veeleisend en weinig gewaardeerd werk. De overstap van produceren naar permanent controleren verandert de aard van beroepen en kan het werk verarmen. Deze gevolgen raken aan het welzijn op het werk en moeten onderzocht worden voordat een hulpmiddel algemeen wordt ingevoerd.
+
+=== Vaardigheden ===
+
+Om te controleren moet je het werk zelf kunnen doen. Als AI het leerwerk van beginners overneemt, verliest de organisatie geleidelijk de mensen die haar resultaten kunnen controleren. De verificatielast stijgt dan met de tijd, samen met de [[Intellectual debt|intellectuele schuld]].
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een advocatenkantoor test een AI-hulpmiddel om juridische memo’s op te stellen. Het schrijven gaat van drie uur naar tien minuten. Maar elke memo verwijst gemiddeld naar twaalf rechterlijke uitspraken, waarvan sommige niet bestaan of verkeerd weergegeven zijn: de controle duurt tweeënhalf uur. De werkelijke winst bedraagt ongeveer twintig minuten, geen twee uur en vijftig minuten. Het kantoor gebruikt het hulpmiddel uiteindelijk alleen nog om reeds gecontroleerde passages te herformuleren, waarbij het nalezen snel gaat.
+
+== Handelen vanuit duurzame IT ==
+
+* Voor enkele typische taken de totale tijd met en zonder AI meten, controle inbegrepen.
+* AI voorbehouden aan taken waarin de controle snel en betrouwbaar is: automatische tests, een beheerst domein, makkelijk te controleren bronnen.
+* Antwoorden met bronnen eisen, om de bronnen te controleren in plaats van de redenering over te doen.
+* De controletijd erkennen in de werkorganisatie in plaats van aan te nemen dat hij nul is.
+* AI geen taken toevertrouwen die men zelf niet zou kunnen controleren.
+* Regelmatig opnieuw evalueren: de verificatielast verandert met de modellen, de taken en de vaardigheden van de teams.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te toetsen, van de afbakening tot de buitengebruikstelling.
+
+== Zie ook ==
+
+* [[Slop grenade]] · [[Cognitive surrender]] · [[Intellectual debt]] · [[Nuttig Bruikbaar Gebruikt]] · [[Generatieve AI]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Verification tax]]
+[[en:Verification tax]]
+[[es:Verification tax]]
+[[de:Verification tax]]

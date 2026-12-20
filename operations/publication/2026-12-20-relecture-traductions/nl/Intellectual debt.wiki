@@ -1,0 +1,70 @@
+'''Intellectual debt''' ('''intellectuele schuld''') is de kloof die ontstaat wanneer men een oplossing gebruikt die werkt zonder te begrijpen waarom ze werkt. Het antwoord is er meteen; de verklaring wordt uitgesteld en soms nooit gevonden.
+
+== Oorsprong ==
+
+De jurist Jonathan Zittrain, hoogleraar aan Harvard, formuleerde het begrip in 2019 in ''The New Yorker'' en daarna in een langer essay dat het Berkman Klein Center publiceerde<ref>[https://medium.com/berkman-klein-center/from-technical-debt-to-intellectual-debt-in-ai-e05ac56a502c J. Zittrain, “Intellectual Debt: With Great Power Comes Great Ignorance”, Berkman Klein Center, juli 2019]</ref><ref>[https://cyber.harvard.edu/story/2019-07/hidden-costs-automated-thinking J. Zittrain, “The Hidden Costs of Automated Thinking”, The New Yorker, 23 juli 2019]</ref>.
+
+Hij gaat uit van de technische schuld: met een kortere weg die vandaag genomen wordt, moet bij elke latere keuze rekening worden gehouden. Intellectuele schuld werkt op dezelfde manier, maar gaat over kennis. Zittrain geeft het voorbeeld van doeltreffende geneesmiddelen waarvan het werkingsmechanisme nog onbekend is. Elke schuld afzonderlijk kan redelijk zijn; het gevaar zit in de opeenstapeling.
+
+Machinaal leren versnelt dit verschijnsel. Een model levert nuttige voorspellingen op basis van correlaties die niemand geformuleerd of gecontroleerd heeft. Men gebruikt het omdat de resultaten goed zijn, zonder te kunnen zeggen waarom ze goed zijn, of wanneer ze dat niet meer zullen zijn.
+
+== Waarom de schuld zwaarder wordt ==
+
+* '''Ze stapelt zich op''': ondoorzichtige systemen steunen op andere ondoorzichtige systemen, en hun interacties worden onvoorspelbaar.
+* '''Ze verbergt zwakke plekken''': een model waarvan men de logica niet kent, kan misleid worden door gegevens die ontworpen zijn om het in de val te lokken, zonder dat men de zwakke plek begrijpt.
+* '''Ze komt laat aan het licht''': het model blijft stellig antwoorden wanneer de context verandert, tot de fout zichtbaar wordt.
+* '''Ze lost zich niet vanzelf af''': niets spoort ertoe aan de verklaring te zoeken zolang het resultaat voldoet.
+
+Zittrain stelt voor een soort “boekhouding” van de intellectuele schuld bij te houden: weten waar de organisatie steunt op systemen die ze niet begrijpt, en onderzoekers de kans geven die systemen te bestuderen.
+
+== Analyse vanuit duurzame IT ==
+
+=== Uitlegbaarheid en toezicht ===
+
+Intellectuele schuld is de keerzijde van uitlegbaarheid. Een beslissing op basis van een black box valt niet te verantwoorden tegenover de betrokkenen of voor een rechter. De [[AI Act]] legt transparantie en menselijk toezicht op voor systemen met een hoog risico, en de AVG stelt regels voor volledig geautomatiseerde beslissingen. Deze eisen dwingen ertoe een deel van de schuld af te lossen voordat een systeem in gebruik wordt genomen.
+
+=== Bias ===
+
+Wat men niet begrijpt, corrigeert men niet. Een model kan discriminatie uit zijn trainingsgegevens reproduceren zonder dat iemand weet op welk criterium het steunt. Intellectuele schuld maakt algoritmische bias moeilijker op te sporen.
+
+=== Veerkracht ===
+
+Een systeem waarvan men de werking niet kent, valt onvoorspelbaar uit en laat zich moeilijk herstellen. Wanneer het verdwijnt, samen met zijn leverancier, laat het een dienst achter die niemand opnieuw kan opbouwen. Intellectuele schuld verzwakt de digitale veerkracht en versterkt de afhankelijkheid van modelleveranciers.
+
+=== Soberheid ===
+
+Wat men niet begrijpt, optimaliseert men slecht. Omdat men niet weet welke gegevens of welke capaciteiten van het model er echt toe doen, bewaart men alles: het grootste model, alle gegevens, alle verwerkingen. Intellectuele schuld leidt tot overdimensionering, het tegenovergestelde van [[Digitale soberheid|digitale soberheid]]. Een begrepen oplossing kan vaak vervangen worden door een eenvoudige regel, een klassieke berekening of een klein taalmodel.
+
+=== Vaardigheden ===
+
+Op individueel niveau neemt intellectuele schuld de vorm aan van [[Cognitive surrender|cognitive surrender]]: het antwoord van AI overnemen zonder het te begrijpen. Op het niveau van een organisatie uit ze zich in vakkennis die verdwijnt omdat de machine het werk van de teams overneemt.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een instelling gebruikt al enkele jaren een model dat de dossiers rangschikt die prioritair behandeld moeten worden. De resultaten leken goed; niemand weet op welke variabelen het model steunt. Wanneer het aanvraagformulier verandert, gaat de kwaliteit van de rangschikking zonder waarschuwing achteruit, en urgente dossiers wachten weken. De analyse toont dat het model vooral steunde op de lengte van de vrije antwoorden. Een expliciete regel op basis van drie gedocumenteerde criteria geeft vergelijkbare resultaten en kan gecontroleerd en aan de gebruikers uitgelegd worden.
+
+== Handelen vanuit duurzame IT ==
+
+* De beslissingen en processen in kaart brengen die steunen op modellen die de organisatie niet kan uitleggen.
+* Ondoorzichtige modellen voorbehouden aan toepassingen waarin een fout weinig ernstig en makkelijk te corrigeren is.
+* Bij vergelijkbare prestaties de eenvoudigste en best uitlegbare methode verkiezen.
+* Documenteren wat men van een model weet, wat men niet weet en onder welke omstandigheden het getest is.
+* Een terugvalprocedure opstellen voor het geval het model onbeschikbaar wordt of achteruitgaat.
+* Intern de vaardigheden behouden die nodig zijn om de resultaten te controleren.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te toetsen, van de afbakening tot de buitengebruikstelling.
+
+== Zie ook ==
+
+* [[Prompt debt]] · [[Cognitive surrender]] · [[Verantwoorde AI]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Intellectual debt]]
+[[en:Intellectual debt]]
+[[es:Intellectual debt]]
+[[de:Intellectual debt]]

@@ -1,0 +1,35 @@
+== Definition ==
+'''Reuse''' can be defined as “any operation by which substances, materials or products that are not waste are used again for the same purpose for which they were designed.”
+
+In France, Article L541-1-1 of the Environmental Code (''Code de l’environnement'') also defines this notion.
+
+Reuse therefore also applies to digital equipment, and it is an important part of the circular economy. It is currently estimated that 54 to 113 million smartphones are lying unused in cupboards even though they still work, and could therefore be reused<ref>La face cachée du numérique - Ademe[https://librairie.ademe.fr/cadic/2351/guide-pratique-face-cachee-numerique.pdf?modal=false]</ref>.
+
+== Reuse in the Digital and Environment roadmap ==
+The French Digital and Environment roadmap (''feuille de route Numérique et Environnement'') is a new public policy centred on the need to bring the ecological and digital transitions together. Its goal is to enable all public and private stakeholders, as well as citizens, to take part in supporting more responsible digital technology. This public policy reconciles environmental requirements with the economic goals of business competitiveness and of jobs in France.<ref>Feuille de route Numérique et Environnement - 2020 - Fr[https://www.ecologie.gouv.fr/numerique-et-environnement-feuille-route]</ref>
+
+The roadmap sets out several priorities:
+
+# '''Know in order to act''': develop knowledge of the environmental footprint of digital technology.
+# '''Support more frugal digital technology''': reduce the environmental footprint of digital technology, linked to the manufacturing of equipment and to growing usage.
+# '''Innovate''': make digital technology a lever for the ecological transition.
+
+Each priority then proposes a series of actions.
+
+The second priority, “Support more frugal digital technology: reduce the environmental footprint of digital technology”, thus includes Action 5: support the development of a French reuse and refurbishment sector<ref>[https://librairie.ademe.fr/cadic/6700/impact-environnemental-numerique_rapport1.pdf EVALUATION DE L’IMPACT ENVIRONNEMENTAL DU NUMERIQUE EN FRANCE ET ANALYSE PROSPECTIVE]</ref>.
+
+== Reuse and the AGEC law ==
+The French AGEC law (anti-waste law for a circular economy) reinforced the drive to meet quantified targets for reuse, repair, re-use (''réutilisation'') and above all the ecodesign of products, and changed the penalty system for producer responsibility organisations (''éco-organismes''). Extended producer responsibility (EPR) schemes must finance reuse and repair funds through their producer responsibility organisation or their individual system.
+
+=== Reuse fund ===
+The '''reuse fund''' aims to support social and solidarity economy (SSE) organisations that give products a second life. This measure promotes employment, social integration and the ecological transition. The schemes concerned must pay into this fund at least 5% of their contribution to the EPR scheme. Producer responsibility organisations and producers with individual systems are in charge of implementing and managing these funds. A decree will set the implementing conditions.<ref>Filière à Responsabilité élargie des producteurs (REP) - ADEME [https://expertises.ademe.fr/economie-circulaire/dechets/elements-contexte/filieres-a-responsabilite-elargie-producteurs-rep]</ref>
+
+== References ==
+<references />
+
+[[Category:Equipment life cycle]]
+
+[[fr:Réemploi]]
+[[es:Reutilización]]
+[[de:Wiederverwendung]]
+[[nl:Hergebruik]]

@@ -1,10 +1,10 @@
-Een '''prompt''' is de instructie die je aan een [[Generatieve AI|generatieve AI]] geeft om een antwoord te krijgen.
+Een '''prompt''' is de instructie die je aan een [[Generatieve AI|generatief AI-systeem]] geeft om een antwoord te krijgen.
 
 De formulering bepaalt grotendeels de kwaliteit van het resultaat: een vage prompt levert een algemeen antwoord op, de gebruiker probeert het opnieuw, en elke poging kost een inferentie.
 
 Een vraag goed formuleren gaat dus net zo goed over efficiëntie als over soberheid: in één keer het juiste antwoord krijgen kost minder dan vijf pogingen.
 
-Het onvermogen om een vraag te formuleren en het antwoord te beoordelen kreeg in 2025 een naam: ipromptisme.
+Voor het onvermogen om een vraag te formuleren en het antwoord te beoordelen werd in 2025 een naam voorgesteld: ''ipromptisme''.
 
 == Aandachtspunten ==
 

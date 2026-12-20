@@ -11,17 +11,17 @@ Birgitta Böckeler, de Thoughtworks, propuso una descripción práctica en el si
 
 Cada control puede ser '''computacional''', es decir, determinista, rápido y ejecutado por un programa clásico, o '''inferencial''', es decir, confiado a un modelo de IA, como una revisión de código por una IA.
 
-Distingue también el arnés que el editor integra en su herramienta y el que un equipo construye para su propio proyecto. La definición sigue en debate; los trabajos de investigación sobre el tema son recientes y en su mayoría aún no han pasado una revisión por pares.
+Distingue también el arnés que el proveedor integra en su herramienta y el que un equipo construye para su propio proyecto. La definición sigue en debate; los trabajos de investigación sobre el tema son recientes y en su mayoría aún no han pasado una revisión por pares.
 
 == Análisis desde la perspectiva de las TI responsables ==
 
 === Una palanca de sobriedad ===
 
-El arnés determina directamente el número de inferencias que consume un agente. Un agente mal guiado va a tientas: relee archivos inútiles, prueba varias soluciones, falla las pruebas y vuelve a empezar. Cada intento cuesta llamadas al modelo. Unas guías precisas y unos sensores rápidos reducen estos bucles.
+El arnés determina directamente el número de inferencias que consume un agente. Un agente mal guiado va a tientas: relee archivos inútiles, prueba varias soluciones, no supera las pruebas y vuelve a empezar. Cada intento cuesta llamadas al modelo. Unas guías precisas y unos sensores rápidos reducen estos bucles.
 
 La elección entre controles computacionales e inferenciales también cuenta. Un linter o una prueba unitaria se ejecuta en unos milisegundos en un procesador corriente; una revisión por IA moviliza un modelo en cada pasada. Confiar al cálculo determinista todo lo que sabe verificar, y reservar la inferencia al juicio que solo ella puede aportar, forma parte de la [[Sobriedad Digital|sobriedad digital]].
 
-Por último, un buen arnés permite usar un modelo más pequeño. Cuando el entorno aporta el contexto y verifica el resultado, un [[SLM|modelo pequeño]] suele bastar allí donde un modelo grande mal enmarcado fracasaría.
+Por último, un buen arnés permite usar un modelo más pequeño. Cuando el entorno aporta el contexto y verifica el resultado, un [[SLM|modelo pequeño]] suele bastar allí donde un modelo grande sin un entorno adecuado fracasaría.
 
 === Inclusión y accesibilidad ===
 
@@ -35,7 +35,7 @@ No lo resuelve todo. Las pruebas demuestran que un código supera las verificaci
 
 === Una nueva forma de deuda ===
 
-Archivos de instrucciones, reglas y scripts de control se acumulan con los incidentes. Sin mantenimiento, el propio arnés se convierte en [[Prompt debt|prompt debt]]: consignas redundantes, contradictorias o que dejan de servir con un nuevo modelo. Un arnés se mantiene como el código: versionado, revisado, depurado.
+Archivos de instrucciones, reglas y scripts de control se acumulan a medida que surgen incidentes. Sin mantenimiento, el propio arnés se convierte en [[Prompt debt|prompt debt]]: consignas redundantes, contradictorias o que dejan de servir con un nuevo modelo. Un arnés se mantiene como el código: versionado, revisado, depurado.
 
 === Seguridad ===
 
@@ -55,7 +55,7 @@ Un equipo encarga a un agente la corrección de pequeñas anomalías en su aplic
 
 * Documentar el proyecto para el agente como para una persona recién llegada: arquitectura, convenciones, comandos útiles.
 * Dar prioridad a los controles computacionales (compilación, pruebas, linters) y reservar los controles por IA a los casos en los que aportan un valor real.
-* Dar al agente respuestas rápidas y precisas para evitar los bucles de ensayo.
+* Dar al agente una retroalimentación rápida y precisa para evitar los bucles de prueba y error.
 * Elegir el modelo más sobrio que supere las pruebas del proyecto.
 * Restringir los derechos del agente a lo estrictamente necesario.
 * Revisar con regularidad las instrucciones y retirar las que ya no sirven.

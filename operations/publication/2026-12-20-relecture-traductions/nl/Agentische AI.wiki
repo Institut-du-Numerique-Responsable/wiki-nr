@@ -1,0 +1,64 @@
+'''Agentische AI''', ook '''intelligente agent''' genoemd, is een systeem van kunstmatige intelligentie dat niet alleen kan analyseren of genereren, maar ook kan '''handelen''': taken plannen, tools aanroepen, berichten versturen, stappen aaneenrijgen zonder tussentijdse goedkeuring.
+
+== Waarom dit thema in duurzame IT thuishoort ==
+
+Met agentische AI geeft AI niet langer alleen antwoord: ze handelt in de plaats van een mens, binnen de informatiesystemen van een organisatie. Die verschuiving van antwoorden naar handelen raakt de drie pijlers van [[Duurzame IT|duurzame IT]].
+
+; Milieu
+: Een taak die je aan een agent toevertrouwt, vraagt veel meer rekenwerk dan een vraag aan een assistent. Elke redeneerstap, elke aangeroepen tool en elke nieuwe poging start een inferentie. Anthropic geeft aan dat zijn agents ongeveer 4 keer zoveel ''tokens'' verbruiken als een gesprek, en zijn multi-agentsystemen ongeveer 15 keer zoveel<ref name="anthropic">[https://www.anthropic.com/engineering/multi-agent-research-system “How we built our multi-agent research system”], Anthropic, juni 2025.</ref>. Doordat hele taken makkelijk te automatiseren zijn, ontstaat ook een risico op een reboundeffect: men zet agents in voor taken die dat niet rechtvaardigen.
+; Mens en samenleving
+: Een agent neemt beslissingen en heeft echte gevolgen: een verstuurde e-mail, een geplaatste bestelling, een gewijzigd dossier. Een fout wordt een foutieve handeling, soms onomkeerbaar, die gebruikers kan treffen. De organisatie moet verantwoordelijk blijven voor wat de agent doet, het kunnen uitleggen (uitlegbaarheid) en de zingeving van het werk bewaken voor de mensen van wie de agent de taken verandert (welzijn op het werk).
+; Economie en governance
+: De gebruikskosten van een agent hangen af van het aantal stappen dat hij aaneenrijgt, waardoor ze moeilijk te voorspellen zijn. Agents brengen ook nieuwe beveiligingsrisico’s mee: een agent die externe inhoud leest, kan worden gekaapt via het injecteren van instructies (prompt injection). Het Québecse ministerie van Cyberbeveiliging en Digitale Zaken vat de kwestie samen: hoe meer een AI-systeem autonoom kan handelen en stappen kan aaneenrijgen, hoe hoger de eisen aan governance, beveiliging, menselijk toezicht, traceerbaarheid en kostenbeheersing moeten zijn<ref name="qc">[https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Intelligence_artificielle/GU_IA_Agentique.pdf Guide sur l’utilisation responsable de l’intelligence artificielle agentique], ministère de la Cybersécurité et du Numérique du Québec, 2026.</ref>.
+
+== Wat er verandert ten opzichte van een generatief model ==
+
+Een [[Generatieve AI|generatief AI-systeem]] produceert inhoud die een mens naleest voordat hij er iets mee doet. Een agent voert uit. Daardoor verandert de aard van het risico: een foutief antwoord wordt een foutieve handeling.
+
+Dat vraagt een ander ontwerp:
+
+* het '''menselijk toezicht''' moet vóór de handeling plaatsvinden, niet erna;
+* de '''rechten''' die de agent krijgt, bepalen hoe groot de mogelijke schade is: een agent met schrijftoegang kan vernietigen wat hij moest ordenen. OWASP verheft dat tot principe, dat van “minimale autonomie” (''least agency''): elke mogelijkheid die de agent niet nodig heeft, vergroot het aanvalsoppervlak<ref name="owasp">[https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ OWASP Top 10 for Agentic Applications for 2026], OWASP GenAI Security Project, december 2025.</ref>;
+* de '''traceerbaarheid''' van elke handeling wordt onmisbaar om achteraf een opeenvolging te reconstrueren;
+* de '''mogelijkheid om terug te vallen op handmatig werk''' moet vooraf geregeld zijn, zodat de dienstverlening doorloopt als de agent wordt stopgezet<ref name="qc" />.
+
+== Goede praktijken ==
+
+* '''Toets het nut''' voordat je een agent inzet: een eenvoudige, repetitieve taak verwerk je beter met een script of een klassieke automatisering, die veel minder verbruiken ([[Nuttig Bruikbaar Gebruikt]]).
+* '''Kies het kleinste model''' dat volstaat voor de taak (SLM) en beperk het aantal stappen en pogingen.
+* '''Beperk de toegang''' tot de tools en data die echt nodig zijn, en eis menselijke goedkeuring vóór elke onomkeerbare handeling.
+* '''Log''' de handelingen en '''monitor de kosten''' en het verbruik per taak.
+* '''Scherm''' externe inhoud af: die mag nooit de status van een instructie krijgen (zie prompt injection).
+
+De Québecse gids stelt een goedkeuring in drie stappen voor, en minimumeisen vóór elke pilot: duidelijk doel, aantoonbare waarde, toegewezen verantwoordelijkheden, beperkte toegang, menselijk toezicht, logging, beveiliging, bescherming van persoonsgegevens, kostenbeheersing en terugvalmogelijkheid naar handmatig werk<ref name="qc" />.
+
+== Regelgevend kader ==
+
+De [[AI Act]] richt zich niet op agents als zodanig: hij deelt elk systeem in naar het gebruik ervan. Een agent die wordt ingezet in een domein dat als hoog risico is aangemerkt (werving, toegang tot krediet, toegang tot essentiële openbare diensten…) moet aan de bijbehorende verplichtingen voldoen, waaronder menselijk toezicht en robuustheid<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], artikelen 6, 14 en 15 en bijlage III.</ref>.
+
+== Zie ook ==
+
+=== Referenties ===
+<references />
+
+=== Gerelateerde artikelen ===
+* [[Generatieve AI]]
+* Inferentie
+* Prompt injection
+* Reboundeffect
+* AI-governance
+* [[Verantwoorde AI]]
+* [[AI Act]]
+* [[Shadow AI]]
+* [[Agent sprawl]]
+
+=== Externe links ===
+* [https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Intelligence_artificielle/GU_IA_Agentique.pdf Québec: gids voor verantwoord gebruik van agentische AI]
+* [https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ OWASP Top 10 for Agentic Applications]
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:IA agentique]]
+[[en:Agentic AI]]
+[[es:IA agéntica]]
+[[de:Agentische KI]]

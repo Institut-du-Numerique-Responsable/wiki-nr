@@ -1,0 +1,75 @@
+Eine '''generative KI''' ist ein System der künstlichen Intelligenz, das neue Inhalte erzeugen kann: Texte, Bilder, Töne, Videos, Code. Es stützt sich dabei auf Regelmäßigkeiten, die es aus einer großen Menge von Beispielen gelernt hat. Große Sprachmodelle (LLM) sind die verbreitetste Form.
+
+== Warum das Thema die verantwortungsvolle Digitalisierung betrifft ==
+
+Generative KI ist in wenigen Jahren in den Alltag eingezogen: In Frankreich nutzen sie 2025 48 % der Bevölkerung, 15 Prozentpunkte mehr als ein Jahr zuvor<ref>[https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/equipements-et-usages-du-numerique-090226.html Baromètre du numérique 2026], Arcep, CGE, ANCT, Crédoc, Februar 2026.</ref>. Diese massenhafte Verbreitung berührt alle drei Säulen der [[Verantwortungsvolle Digitalisierung|verantwortungsvollen Digitalisierung]].
+
+; Umwelt
+: Generative KI ist alles andere als immateriell. Das Training eines großen Modells beansprucht Tausende Prozessoren über Monate, und jede Antwort löst eine Inferenz in einem [[Rechenzentrum]] aus. Pro Anfrage wirkt die Wirkung gering; mit Milliarden von Anfragen multipliziert wird sie erheblich. Die französische Regulierungsbehörde Arcep betont, dass Rechenzentren die Umweltwirkungen der generativen KI prägen, und zitiert die Internationale Energieagentur, nach der sich ihr weltweiter Stromverbrauch zwischen 2024 und 2030 verdoppeln könnte<ref name="arcep">[https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html „Intelligence artificielle générative : quels défis environnementaux ?“], Arcep, Mai 2026.</ref>. Die einfache Bedienung begünstigt den [[Rebound-Effekt]]: Man generiert für Aufgaben, die eine einfache Suche oder ein klassisches Werkzeug mit geringerem Aufwand erledigen würden.
+; Mensch und Gesellschaft
+: Ein generatives Modell erzeugt plausible, aber manchmal falsche Inhalte (Halluzination), reproduziert die Verzerrungen seiner Daten und ermöglicht die Herstellung irreführender Inhalte (Deepfakes). Es wirft zudem Fragen zum Urheberrecht, zum Schutz personenbezogener Daten und zum Wandel der Arbeit auf.
+; Wirtschaft und Governance
+: Beschäftigte übernehmen diese Werkzeuge schneller, als Organisationen sie regeln ([[Shadow AI]]). Der Markt konzentriert sich auf wenige, überwiegend außereuropäische Anbieter. Das wirft Fragen der [[Digitale Souveränität|Souveränität]] und der Abhängigkeit auf (Vendor Lock-in).
+
+== Funktionsweise und Grenzen ==
+
+Das Modell schlägt nicht in einer Wissensdatenbank nach: Es erzeugt die Fortsetzung, die nach dem Gelernten am wahrscheinlichsten ist. Aus diesem Mechanismus folgen direkt zwei Konsequenzen.
+
+'''Plausibel heißt nicht richtig.''' Ein falsches Ergebnis kann tadellos formuliert sein. Die Prüfung bleibt Aufgabe der Nutzerin oder des Nutzers.
+
+'''Es gibt keine Quelle.''' Das Modell kann von seiner Bauart her nicht angeben, woher eine Aussage stammt, außer mit einer ergänzenden Dokumentensuche ([[RAG]]).
+
+== Umweltbezogene Größenordnungen ==
+
+Die Anbieter veröffentlichen wenige Daten, und die Arcep stellt fest, dass dieser Mangel an Transparenz die Bewertung des Fußabdrucks von Training und Inferenz einschränkt<ref name="arcep" />. Einige Veröffentlichungen liefern dennoch Anhaltspunkte:
+
+* '''Mistral AI''' veröffentlichte im Juli 2025 die Ökobilanz seines Modells Mistral Large 2, erstellt mit Carbone 4 und der französischen Umweltagentur ADEME. Das Training hätte demnach rund 20 400 Tonnen CO₂-Äquivalent verursacht und 281 000 m³ Wasser verbraucht; eine Antwort mit 400 ''Tokens'' entspräche etwa 1,14 g CO₂-Äquivalent und 45 ml Wasser<ref>[https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai „Our contribution to a global environmental standard for AI“], Mistral AI, Juli 2025.</ref>.
+* '''Google''' gab im August 2025 für eine mittlere Textanfrage an Gemini 0,24 Wh, 0,03 g CO₂-Äquivalent und 0,26 ml Wasser an. Dieser Rahmen schließt das Training, das Netz und das Endgerät aus, und keine unabhängige Stelle hat die Werte geprüft<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference „Measuring the environmental impact of AI inference“], Google Cloud, August 2025; [https://arxiv.org/abs/2508.15734 methodischer Artikel] (arXiv 2508.15734).</ref>.
+* Die Tests der Arcep und des PEReN (französischer Expertenpool für digitale Regulierung) zeigen, dass die größten Modelle am meisten Energie verbrauchen, während manche kleineren Modelle vergleichbare Antworten liefern<ref name="arcep" /><ref>[https://www.arcep.fr/fileadmin/user_upload/grands_dossiers/intelligence-artificielle/etude-IA-environnement-PEReN.pdf Étude IA et environnement], PEReN für die Arcep, 2026.</ref>.
+
+Diese Zahlen lassen sich nicht direkt vergleichen: Die Systemgrenzen (Herstellung der Server, indirektes Wasser, Training) unterscheiden sich von Studie zu Studie. Sie zeigen vor allem, dass die Größe des Modells und die Zahl der Anfragen am stärksten ins Gewicht fallen.
+
+== Herausforderungen ==
+
+* '''Vertraulichkeit''': Was eingegeben wird, kann der Anbieter speichern oder wiederverwenden (siehe [[Shadow AI]]). Die DSGVO gilt für übermittelte personenbezogene Daten;
+* '''Rechte''': an den [[Trainingsdaten]] wie an den erzeugten Inhalten. Der [[AI Act]] verpflichtet Anbieter von KI-Modellen mit allgemeinem Verwendungszweck, eine Zusammenfassung der für das Training genutzten Inhalte zu veröffentlichen;
+* '''Transparenz''': Der AI Act verlangt, erzeugte Inhalte zu kennzeichnen und die Öffentlichkeit über Deepfakes zu informieren<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], Artikel 50 und 53.</ref>;
+* '''Sicherheit''': Ein Modell, das externe Inhalte liest, kann missbraucht werden (Prompt Injection);
+* '''Ressourcen''': Jede Generierung ist eine Inferenz, deren Kosten von der Größe des genutzten Modells und der Länge der Antwort abhängen.
+
+== Gute Praxis ==
+
+* '''Prüfen, ob generative KI nützlich ist''' für die Aufgabe: Eine Suchmaschine, eine Dokumentvorlage oder ein Skript können genügen ([[3U]]).
+* '''Das kleinste passende Modell wählen''' ([[SLM]]) statt standardmäßig das leistungsstärkste.
+* '''Präzise Anfragen formulieren''' ([[Prompt]]), um Rückfragen und unnötig lange Antworten zu vermeiden.
+* '''Prüfen''' der erzeugten Inhalte und Angabe der Quellen.
+* '''Vergleichen''' der Modelle und ihrer Wirkung: Das öffentliche Vergleichsportal [https://comparia.beta.gouv.fr compar:IA] (französisches Kulturministerium, DINUM) zeigt eine Schätzung des Energieverbrauchs, berechnet mit der Methode [https://ecologits.ai EcoLogits].
+* '''Nutzung regeln''' in der Organisation durch eine klare Richtlinie und freigegebene Werkzeuge, gestützt auf die Grundsätze der [[Verantwortungsvolle KI|verantwortungsvollen KI]].
+
+== Siehe auch ==
+
+=== Einzelnachweise ===
+<references />
+
+=== Verwandte Artikel ===
+* [[Agentische KI]]
+* LLM
+* [[SLM]]
+* Inferenz
+* Halluzination
+* [[Trainingsdaten]]
+* Algorithmische Verzerrung
+* Interner Deepfake
+* Prompt Injection
+* [[Verantwortungsvolle KI]]
+
+=== Weblinks ===
+* [https://www.arcep.fr/la-regulation/grands-dossiers-thematiques-transverses/lempreinte-environnementale-du-numerique/le-rapport-intelligence-artificielle-generative-quels-defis-environnementaux.html Arcep: Generative KI, welche ökologischen Herausforderungen?]
+* [https://comparia.beta.gouv.fr compar:IA]
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:IA générative]]
+[[en:Generative AI]]
+[[es:IA generativa]]
+[[nl:Generatieve AI]]

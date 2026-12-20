@@ -1,10 +1,10 @@
-La '''verification tax''' (en español: '''impuesto de verificación''') designa el tiempo y el esfuerzo necesarios para releer, controlar, corregir y a veces rehacer un contenido producido por una [[IA generativa]]. Reduce, o incluso anula, el ahorro de tiempo que promete la herramienta.
+El '''verification tax''' (en español: '''impuesto de verificación''') designa el tiempo y el esfuerzo necesarios para releer, controlar, corregir y a veces rehacer un contenido producido por una [[IA generativa]]. Reduce, o incluso anula, el ahorro de tiempo que promete la herramienta.
 
 == Origen ==
 
-La expresión se difundió en 2026 en la prensa profesional. El editor de software de gestión Sage la empleó para describir una constatación de sus encuestas: una parte de los profesionales encuestados declara que la verificación absorbe más de la mitad del tiempo ganado gracias a la IA<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, « Time saved by AI partially canceled out by time spent checking AI »]</ref>. El término se aplica en particular a los oficios en los que el error compromete la responsabilidad: derecho, contabilidad, salud, ingeniería.
+La expresión se difundió en 2026 en la prensa profesional. La empresa de software de gestión Sage la empleó para describir una conclusión de sus encuestas: una parte de los profesionales encuestados declara que la verificación absorbe más de la mitad del tiempo ganado gracias a la IA<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, « Time saved by AI partially canceled out by time spent checking AI »]</ref>. El término se aplica en particular a los oficios en los que un error compromete la responsabilidad profesional: derecho, contabilidad, salud, ingeniería.
 
-Circulan otros términos cercanos, como ''AI rework tax'' u ''oversight tax''. Describen el mismo fenómeno. Las cifras publicadas proceden sobre todo de editores de software y consultoras, y ningún método de medición sirve de referencia.
+Circulan otros términos cercanos, como ''AI rework tax'' u ''oversight tax''. Describen el mismo fenómeno. Las cifras publicadas proceden sobre todo de proveedores de software y consultoras, y no existe ningún método de medición de referencia.
 
 == El cálculo real de la ganancia ==
 
@@ -20,15 +20,15 @@ El impuesto depende, por tanto, menos de la herramienta que de la tarea y de la 
 
 === Medir la utilidad real ===
 
-La verification tax obliga a evaluar la IA por su valor neto, no por su rapidez aparente. Es el sentido del enfoque [[Útil Utilizable Utilizado|útil, utilizable, utilizado]]: una herramienta que hace ganar tiempo en la generación pero lo hace perder en la verificación no es útil. Los indicadores de despliegue de la IA deberían incluir el tiempo de control, y no solo el número de usuarios o de consultas.
+El verification tax obliga a evaluar la IA por su valor neto, no por su rapidez aparente. Es el sentido del enfoque [[Útil Utilizable Utilizado|útil, utilizable, utilizado]]: una herramienta que hace ganar tiempo en la generación pero lo hace perder en la verificación no es útil. Los indicadores de despliegue de la IA deberían incluir el tiempo de control, y no solo el número de usuarios o de consultas.
 
 === Huella ambiental ===
 
-Cuando la verificación anula la ganancia, la inferencia ha consumido energía y equipos sin contrapartida. La tentación de relanzar la IA hasta obtener una respuesta aceptable empeora el balance. Desplegar la IA en tareas donde el impuesto es alto equivale a añadir un consumo sin reducir el trabajo humano: lo contrario de la [[Sobriedad Digital|sobriedad digital]].
+Cuando la verificación anula la ganancia, la inferencia ha consumido energía y equipos sin contrapartida. La tentación de volver a consultar a la IA hasta obtener una respuesta aceptable empeora el balance. Desplegar la IA en tareas donde el impuesto es alto equivale a añadir un consumo sin reducir el trabajo humano: lo contrario de la [[Sobriedad Digital|sobriedad digital]].
 
 === Esquivar el impuesto: un riesgo ===
 
-La verificación es tediosa, y la tentación de evitarla es grande. Quien no verifica traslada el impuesto a sus destinatarios: es la [[Slop grenade|slop grenade]]. Quien confía en la IA sin examinarla cae en el [[Cognitive surrender|cognitive surrender]]. El impuesto no desaparece; se traslada a otras personas o se paga más tarde en forma de errores.
+La verificación es tediosa, y la tentación de evitarla es grande. Quien no verifica traslada el impuesto a sus destinatarios: es la [[Slop grenade|slop grenade]]. Quien confía en la IA sin examinar sus respuestas cae en el [[Cognitive surrender|cognitive surrender]]. El impuesto no desaparece; se traslada a otras personas o se paga más tarde en forma de errores.
 
 === Calidad de vida en el trabajo ===
 
@@ -36,7 +36,7 @@ Releer contenidos generados es un trabajo exigente y poco valorado. Pasar de la 
 
 === Competencias ===
 
-Para verificar hay que saber hacer. Si la IA se encarga del aprendizaje de los principiantes, la organización pierde poco a poco a las personas capaces de controlar sus resultados. El impuesto aumenta entonces con el tiempo, al mismo ritmo que la [[Intellectual debt|deuda intelectual]].
+Para verificar, hay que saber hacer el trabajo uno mismo. Si la IA se encarga del aprendizaje de los principiantes, la organización pierde poco a poco a las personas capaces de controlar sus resultados. El impuesto aumenta entonces con el tiempo, al mismo ritmo que la [[Intellectual debt|deuda intelectual]].
 
 == Ejemplo ==
 
@@ -49,7 +49,7 @@ Un despacho prueba una herramienta de IA para redactar notas de síntesis juríd
 * Medir, en algunas tareas tipo, el tiempo total con y sin IA, incluida la verificación.
 * Reservar la IA para las tareas en las que el control es rápido y fiable: pruebas automáticas, ámbito dominado, fuentes fáciles de verificar.
 * Exigir respuestas con fuentes, para verificar las fuentes en lugar de rehacer el razonamiento.
-* Reconocer el tiempo de verificación en la organización del trabajo en lugar de suponerlo nulo.
+* Tener en cuenta el tiempo de verificación en la organización del trabajo en lugar de suponerlo nulo.
 * No confiar a la IA las tareas que uno no sería capaz de verificar.
 * Reevaluar con regularidad: el impuesto evoluciona con los modelos, las tareas y las competencias de los equipos.
 * Apoyarse en el [[RGESN]] y el [[GR491]] para integrar estas reglas en el diseño del servicio, y en el ciclo de vida de la IA para examinarlas en cada etapa, desde el planteamiento hasta la retirada.

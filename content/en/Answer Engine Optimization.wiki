@@ -1,4 +1,4 @@
-'''Answer Engine Optimization''' ('''AEO''') covers the practices that aim to get content chosen as the '''direct answer''' to a question, without the user having to open a page. The term covers search engines’ featured snippets, voice assistants and, since 2023, answers written by [[Generative AI|generative AI]].
+'''Answer Engine Optimization''' ('''AEO''') covers the practices that aim to get content chosen as the '''direct answer''' to a question, without the user having to open a page. The term applies to search engines’ featured snippets, voice assistants and, since 2023, answers written by [[Generative AI|generative AI]].
 
 == Definition ==
 
@@ -8,19 +8,19 @@ Google states that a publisher cannot designate its own page as a featured snipp
 
 == AEO, GEO and SEO ==
 
-Search engine optimisation (SEO) targets a rank in a list of links. AEO targets the single answer. [[Generative Engine Optimization|GEO]] targets citation in an answer that an AI writes from several sources. Practitioners use these acronyms in different ways, and many have confused them since generative engines arrived.
+Search engine optimisation (SEO) targets a rank in a list of links. AEO targets the single answer. [[Generative Engine Optimization|GEO]] targets citation in an answer that an AI writes from several sources. Practitioners use these acronyms in different ways, and many have mixed them up since generative engines appeared.
 
-Google considers that its AI features rely on its usual ranking systems and recommends focusing on good SEO practices rather than “AEO/GEO tricks”. The company states that no particular schema.org markup is needed for its generated answers<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], accessed 20 December 2026.</ref>.
+Google states that its AI features rely on its usual ranking systems and recommends focusing on good SEO practices rather than “AEO/GEO tricks”. The company states that no particular schema.org markup is needed for its generated answers<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], accessed 20 December 2026.</ref>.
 
 == Analysis from a sustainable IT perspective ==
 
 === What converges with a sustainable IT approach ===
 
-A clear answer at the top of the page serves the person searching first: they find the information without scrolling through the page, which matches [[Digital sobriety|digital sobriety]] and the readability that [[Digital accessibility|digital accessibility]] requires. Explicit headings and properly marked-up lists and tables also help screen readers.
+A clear answer at the top of the page serves, first and foremost, the person searching: they find the information without scrolling through the page, which is in line with [[Digital sobriety|digital sobriety]] and the readability that [[Digital accessibility|digital accessibility]] requires. Explicit headings and properly marked-up lists and tables also help screen readers.
 
 === Zero-click searches ===
 
-When the engine displays the answer, the user no longer visits the source. Pew Research measured that with an AI summary in Google results, users clicked on a traditional result in 8% of visits, against 15% without a summary<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis and Anna Lieb, “Google users are less likely to click on links when an AI summary appears in the results”], Pew Research Center, 22 July 2025.</ref>. The reader loads fewer pages and transfers less data. When an AI writes the answer, its [[Inference|inference]] replaces that page load; no public study compares the two, and the environmental balance remains unknown. For publishers, the loss of visits weakens the funding of information.
+When the engine displays the answer, the user no longer visits the source. Pew Research measured that with an AI summary in Google results, users clicked on a traditional result in 8% of visits, compared with 15% without a summary<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis and Anna Lieb, “Google users are less likely to click on links when an AI summary appears in the results”], Pew Research Center, 22 July 2025.</ref>. The reader loads fewer pages and transfers less data. When an AI writes the answer, its [[Inference|inference]] replaces that page load; no public study compares the two, and the net environmental impact remains unknown. For publishers, the loss of visits undermines the funding of information.
 
 === A single answer ===
 
@@ -47,7 +47,7 @@ An energy supplier receives the same questions about reading the bill every mont
 
 == See also ==
 
-* [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[Generative AI|Generative AI]] · [[Inference]] · [[AI slop]] · [[Information overload]] · [[Hallucination]] · [[Digital accessibility]] · [[Digital sobriety]] · [[RGESN]] · [[GR491]]
+* [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[Generative AI]] · [[Inference]] · [[AI slop]] · [[Information overload]] · [[Hallucination]] · [[Digital accessibility]] · [[Digital sobriety]] · [[RGESN]] · [[GR491]]
 
 === References ===
 <references />

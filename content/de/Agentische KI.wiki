@@ -7,18 +7,18 @@ Mit agentischer KI antwortet die KI nicht mehr nur: Sie handelt anstelle eines M
 ; Umwelt
 : Eine Aufgabe, die einem Agenten übertragen wird, beansprucht weit mehr Rechenleistung als eine Frage an einen Assistenten. Jeder Denkschritt, jedes aufgerufene Werkzeug und jeder neue Versuch löst eine Inferenz aus. Anthropic gibt an, dass seine Agenten etwa 4-mal so viele ''Tokens'' verbrauchen wie ein Gespräch und seine Multi-Agenten-Systeme etwa 15-mal so viele<ref name="anthropic">[https://www.anthropic.com/engineering/multi-agent-research-system „How we built our multi-agent research system“], Anthropic, Juni 2025.</ref>. Die einfache Automatisierung ganzer Aufgaben birgt zudem die Gefahr eines [[Rebound-Effekt|Rebound-Effekts]]: Man startet Agenten für Aufgaben, die das nicht rechtfertigen.
 ; Mensch und Gesellschaft
-: Ein Agent trifft Entscheidungen und bewirkt reale Folgen: eine gesendete E-Mail, eine aufgegebene Bestellung, eine geänderte Akte. Ein Fehler wird zu einer fehlerhaften Handlung, manchmal unumkehrbar, die Nutzerinnen und Nutzer treffen kann. Die Organisation muss die Verantwortung für das Handeln des Agenten behalten, es erklären können (Erklärbarkeit) und die Sinnhaftigkeit der Arbeit der Menschen wahren, deren Aufgaben er verändert (Lebensqualität am Arbeitsplatz).
+: Ein Agent trifft Entscheidungen und bewirkt reale Folgen: eine gesendete E-Mail, eine aufgegebene Bestellung, eine geänderte Akte. Aus einem Fehler wird eine fehlerhafte, manchmal unumkehrbare Handlung, die Nutzerinnen und Nutzer treffen kann. Die Organisation muss die Verantwortung für das Handeln des Agenten behalten, es erklären können (Erklärbarkeit) und die Sinnhaftigkeit der Arbeit der Menschen wahren, deren Aufgaben er verändert (Lebensqualität am Arbeitsplatz).
 ; Wirtschaft und Governance
-: Die Nutzungskosten eines Agenten hängen von der Zahl der Schritte ab, die er aneinanderreiht, und sind deshalb schwer vorherzusagen. Agenten eröffnen auch neue Sicherheitsrisiken: Ein Agent, der externe Inhalte liest, kann durch eingeschleuste Anweisungen (Prompt Injection) missbraucht werden. Das Ministerium für Cybersicherheit und Digitales von Québec fasst die Herausforderung zusammen: Je mehr ein KI-System selbstständig handeln und Schritte aneinanderreihen kann, desto höher müssen die Anforderungen an Governance, Sicherheit, menschliche Aufsicht, Nachvollziehbarkeit und Kostenkontrolle sein<ref name="qc">[https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Intelligence_artificielle/GU_IA_Agentique.pdf Guide sur l’utilisation responsable de l’intelligence artificielle agentique], ministère de la Cybersécurité et du Numérique du Québec, 2026.</ref>.
+: Die Nutzungskosten eines Agenten hängen von der Zahl der Schritte ab, die er aneinanderreiht, und sind deshalb schwer vorherzusagen. Agenten eröffnen auch neue Sicherheitsrisiken: Ein Agent, der externe Inhalte liest, kann durch eingeschleuste Anweisungen (Prompt Injection) manipuliert werden. Das Ministerium für Cybersicherheit und Digitales von Québec fasst die Herausforderung zusammen: Je mehr ein KI-System selbstständig handeln und Schritte aneinanderreihen kann, desto höher müssen die Anforderungen an Governance, Sicherheit, menschliche Aufsicht, Nachvollziehbarkeit und Kostenkontrolle sein<ref name="qc">[https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Intelligence_artificielle/GU_IA_Agentique.pdf Guide sur l’utilisation responsable de l’intelligence artificielle agentique], ministère de la Cybersécurité et du Numérique du Québec, 2026.</ref>.
 
 == Was sich gegenüber einem generativen Modell ändert ==
 
-Eine [[Generative KI|generative KI]] erzeugt einen Inhalt, den ein Mensch liest, bevor er damit etwas tut. Ein Agent führt aus. Das verändert die Art des Risikos: Eine falsche Antwort wird zu einer falschen Handlung.
+Eine [[Generative KI|generative KI]] erzeugt einen Inhalt, den ein Mensch durchsieht, bevor er ihn verwendet. Ein Agent führt aus. Das verändert die Art des Risikos: Eine falsche Antwort wird zu einer falschen Handlung.
 
 Die Gestaltung muss sich daher ändern:
 
-* Die '''menschliche Aufsicht''' gehört vor die Handlung, nicht danach;
-* die dem Agenten '''gewährten Rechte''' bestimmen das Ausmaß möglicher Schäden: Ein Agent mit Schreibzugriff kann zerstören, was er ordnen sollte. Die OWASP macht daraus einen Grundsatz, die „geringste Autonomie“ (''least agency''): Jede Fähigkeit, die der Agent nicht braucht, vergrößert die Angriffsfläche<ref name="owasp">[https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ OWASP Top 10 for Agentic Applications for 2026], OWASP GenAI Security Project, Dezember 2025.</ref>;
+* die '''menschliche Aufsicht''' gehört vor die Handlung, nicht danach;
+* die dem Agenten '''gewährten Rechte''' bestimmen das Ausmaß möglicher Schäden: Ein Agent mit Schreibzugriff kann zerstören, was er ordnen sollte. OWASP macht daraus einen Grundsatz, die „geringste Autonomie“ (''least agency''): Jede Fähigkeit, die der Agent nicht braucht, vergrößert die Angriffsfläche<ref name="owasp">[https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ OWASP Top 10 for Agentic Applications for 2026], OWASP GenAI Security Project, Dezember 2025.</ref>;
 * die '''Nachvollziehbarkeit''' jeder Handlung wird unverzichtbar, um einen Ablauf im Nachhinein zu rekonstruieren;
 * die '''Rückkehr zum manuellen Betrieb''' muss vorgesehen sein, damit der Dienst weiterläuft, wenn der Agent gestoppt wird<ref name="qc" />.
 
@@ -26,15 +26,15 @@ Die Gestaltung muss sich daher ändern:
 
 * '''Nutzen prüfen''', bevor ein Agent eingesetzt wird: Eine einfache, wiederkehrende Aufgabe lässt sich besser mit einem Skript oder einer klassischen Automatisierung erledigen, die viel weniger verbrauchen ([[3U]]).
 * '''Das kleinste Modell wählen''', das für die Aufgabe genügt ([[SLM]]), und die Zahl der Schritte und Versuche begrenzen.
-* '''Zugriffe begrenzen''' auf die nötigen Werkzeuge und Daten, und vor jeder unumkehrbaren Handlung eine menschliche Freigabe verlangen.
-* '''Protokollieren''' der Handlungen und '''Kosten verfolgen''' sowie den Verbrauch pro Aufgabe.
-* '''Abschotten''' externer Inhalte, die nie den Status einer Anweisung haben dürfen (siehe Prompt Injection).
+* '''Zugriffe auf die nötigen Werkzeuge und Daten beschränken''' und vor jeder unumkehrbaren Handlung eine menschliche Freigabe verlangen.
+* '''Handlungen protokollieren''' und '''Kosten''' sowie Verbrauch pro Aufgabe '''verfolgen'''.
+* '''Externe Inhalte abschotten''': Sie dürfen nie den Status einer Anweisung erhalten (siehe Prompt Injection).
 
 Der Leitfaden aus Québec schlägt eine Genehmigung in drei Stufen und Mindestanforderungen vor jedem Pilotprojekt vor: klarer Zweck, nachweisbarer Wert, zugewiesene Verantwortlichkeiten, begrenzte Zugriffe, menschliche Aufsicht, Protokollierung, Sicherheit, Schutz personenbezogener Daten, Kostenkontrolle und Rückkehr zum manuellen Betrieb<ref name="qc" />.
 
 == Rechtsrahmen ==
 
-Der [[AI Act]] erfasst Agenten nicht als solche: Er stuft jedes System nach seiner Verwendung ein. Ein Agent, der in einem als Hochrisiko gelisteten Bereich eingesetzt wird (Personalauswahl, Zugang zu Krediten, Zugang zu grundlegenden öffentlichen Diensten …), muss die entsprechenden Pflichten erfüllen, darunter menschliche Aufsicht und Robustheit<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], Artikel 6, 14 und 15 sowie Anhang III.</ref>.
+Der [[AI Act]] erfasst Agenten nicht als solche: Er stuft jedes System nach seiner Verwendung ein. Ein Agent, der in einem als hochriskant aufgeführten Bereich eingesetzt wird (Personalauswahl, Zugang zu Krediten, Zugang zu grundlegenden öffentlichen Diensten …), muss die entsprechenden Pflichten erfüllen, darunter menschliche Aufsicht und Robustheit<ref>[https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689 Règlement (UE) 2024/1689 sur l’intelligence artificielle], Artikel 6, 14 und 15 sowie Anhang III.</ref>.
 
 == Siehe auch ==
 

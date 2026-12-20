@@ -1,5 +1,5 @@
 == Definition ==
-'''Digital Cleanup Day''' (DCD) is a worldwide day for raising awareness of the environmental footprint of digital technology through action, held every year in March. It invites everyone (individuals, schools, local authorities, companies, associations) to take concrete steps: clean up their data, give a second life to devices lying unused in drawers, and send those that no longer work for recycling.
+'''Digital Cleanup Day''' (DCD) is a worldwide day for raising awareness of the environmental footprint of digital technology through action, held every year in March. It invites everyone (individuals, schools, local authorities, companies, non-profits) to take concrete steps: clean up their data, give a second life to devices lying unused in drawers, and send those that no longer work for recycling.
 
 In France, the [[Institute for Sustainable IT|INR]] and World Cleanup Day France run the event.
 
@@ -12,7 +12,7 @@ The digital version is more recent. Created by World Cleanup Day and the [[Insti
 
 The 2026 edition, the seventh, brought together 1,476 Digital Cleanup operations. The next edition takes place '''from 15 to 20 March 2027'''.
 
-== The four types of operations ==
+== The four types of operation ==
 A Digital Cleanup operation can take four forms, which can be combined.
 
 === Digital Cleanup Data ===
@@ -22,7 +22,7 @@ A workshop to declutter devices: computers, phones, tablets, online storage spac
 A repair and refurbishment workshop to give equipment a second life: diagnosis, repair, data erasure, donation or refurbishment. See [[Reuse]].
 
 === Digital Cleanup Recycling ===
-A collection point for end-of-use equipment, in partnership with producer responsibility organisations or local waste collection centres, to direct waste electrical and electronic equipment (WEEE) to treatment channels. See waste recycling and [[End of life]].
+A collection point for end-of-use equipment, in partnership with producer responsibility organisations or local household waste recycling centres, to send waste electrical and electronic equipment (WEEE) to the appropriate treatment schemes. See waste recycling and [[End of life]].
 
 === Digital Cleanup Awareness ===
 Information and training sessions: meetings, talks, games, workshops such as the Fresque du numérique (Digital Collage), to establish lasting [[Sustainable IT|sustainable IT]] practices.
@@ -42,16 +42,16 @@ Any person or organisation can create their own operation. The process runs in f
 # '''Get the resources''' (guides, teaching kits, communication materials) and share them with your team.
 # '''Raise awareness''' among participants beforehand about sustainable IT issues.
 # '''Act''': data cleanup, repair, collection of end-of-use equipment.
-# '''Report the results''' of the operation, which are added to the national and global results.
+# '''Report the results''' of the operation, which feed into the national and global totals.
 
 Registered organisers have access to step-by-step guides, Q&A webinars, teaching kits, communication materials, facilitation templates and spreadsheets for tracking results.
 
 An event can be declared '''public''' (open to all and visible on the map), '''private''' or '''secret''' (restricted to members of the organisation).
 
 == In the context of sustainable IT ==
-Everyone has a stake in Digital Cleanup Day, simply because we all deal with data: we consult it, produce it, share it and store it. The task is to reduce its volume, which is [[Digital sobriety|digital sobriety]], and to shorten its life cycle by deleting it when it is no longer used.
+Everyone has a stake in Digital Cleanup Day, simply because we all deal with data: we consult it, produce it, share it and store it. The aim is to reduce data volumes ([[Digital sobriety|digital sobriety]]) and to shorten its life cycle by deleting it when it is no longer used.
 
-Digital technology accounts for nearly 4% of global greenhouse gas emissions. Extending the useful life of equipment through [[Reuse|reuse]] and maintenance remains the most effective lever to reduce this [[Carbon footprint|carbon footprint]], in line with the [[Circular economy|circular economy]].
+Digital technology accounts for nearly 4% of global greenhouse gas emissions. Extending the useful life of equipment through [[Reuse|reuse]] and maintenance remains the most effective lever for reducing this [[Carbon footprint|carbon footprint]], in keeping with [[Circular economy|circular economy]] principles.
 
 == See also ==
 === Related articles ===
