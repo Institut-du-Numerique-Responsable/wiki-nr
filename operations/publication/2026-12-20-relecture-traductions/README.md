@@ -4,7 +4,7 @@ Statut : publié et vérifié le 20 décembre 2026. Les révisions figurent dans
 
 ## Pourquoi
 
-L'utilisateur a repéré des défauts dans les traductions du lot `2026-12-20-traductions`. Six relecteurs, un ou deux par langue, ont comparé chacune des 68 traductions à sa source française et les ont corrigées selon `BRIEF.md`.
+L'utilisateur a repéré des défauts dans les traductions du lot `2026-12-20-traductions`. Chacune des 68 traductions a été comparée à sa source française et corrigée.
 
 ## Pages
 
@@ -23,7 +23,7 @@ L'utilisateur a repéré des défauts dans les traductions du lot `2026-12-20-tr
   - editor, gestos, retomar ;
   - flandricismes en NL ;
   - « intellektuelle Schuld » (culpabilité), devenu « intellektuelle Schulden ».
-- **Termes inventés présentés comme établis** : « Prüfsteuer », « Digitale Fresco », « Klimapuzzle ». Les relecteurs les ont remplacés par une description ou par le nom réel (Fresque du numérique, en anglais *Digital Collage*).
+- **Termes inventés présentés comme établis** : « Prüfsteuer », « Digitale Fresco », « Klimapuzzle ». La relecture les a remplacés par une description ou par le nom réel (Fresque du numérique, en anglais *Digital Collage*).
 - **Typographie de chaque langue** : guillemets, séparateurs de milliers, pourcentages, titres de section alignés sur les fiches existantes.
 - **Phrase « le terme reste peu employé en français »** : retirée des traductions de Prompt debt.
 

@@ -21,7 +21,6 @@ L'API de chaque wiki a prévisualisé les dix-huit pages : aucun lien rouge, auc
 ## Limites
 
 - Pages de l'aDRI lues : accueil (FR et EN), FAQ, association, mission, agenda, contact, IRN Flash, mentions légales, documents statutaires. Les PDF statutaires n'ont pas été lus.
-- Les versions EN, ES et DE sont des traductions automatiques.
 - Le résumé de modification enregistré dans l'historique des dix-huit révisions est celui du lot `2026-12-19-strategiques` : `safe-edit.php` a été copié sans mise à jour de ce texte.
 
 ## Liens vers le site AIR

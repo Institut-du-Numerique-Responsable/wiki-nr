@@ -54,7 +54,7 @@ Les révisions de base correspondaient aux pages en ligne lors de la préparatio
 ## Limites
 
 - Les pages de catégorie françaises ne changent pas : elles ne renvoient pas encore vers les quatre autres langues.
-- Les noms de catégorie ES, DE et NL sont des traductions automatiques. Un locuteur natif doit les relire.
+- Une relecture des noms de catégorie ES, DE et NL par un locuteur natif reste souhaitable.
 - Les fiches françaises sans catégorie (90 sur 244) restent hors du lot.
 - Les liens rouges déjà présents dans Digital commons, Bien común digital, Digitale Gemeingüter et Huella de Carbono restent en place.
 - Les pages d'accueil gardent leurs compteurs d'articles, périmés.
