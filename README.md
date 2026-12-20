@@ -1,14 +1,14 @@
 # Wiki du numérique responsable
 
 [![Wiki en ligne](https://img.shields.io/badge/wiki-en%20ligne-0b6e4f?logo=wikipedia&logoColor=white)](https://fr.wiki.isit-europe.org/nr/Accueil)
-[![449 articles](https://img.shields.io/badge/articles-449-0b6e4f)](#contenus)
+[![449 articles](https://img.shields.io/badge/articles-520-0b6e4f)](#contenus)
 [![Cinq langues : français, anglais, espagnol, allemand, néerlandais](https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20DE%20%C2%B7%20NL-0b6e4f)](#contenus)
 [![Date du dernier instantané](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/wiki-nr?path=content&label=instantan%C3%A9&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/commits/main/content)
 [![Dernière version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/wiki-nr?sort=semver&label=version&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/releases/latest)
 [![Licence CC0 1.0](https://img.shields.io/badge/licence-CC0%201.0-475569?logo=creativecommons&logoColor=white)](LICENSE)
 [![Guide de contribution](https://img.shields.io/badge/contribuer-guide-8b5cf6)](#contribuer)
 
-Ce dépôt publie les sources du [Wiki du numérique responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l’[Institut du Numérique Responsable](https://institutnr.org/) : 449 articles en français, anglais, espagnol, allemand et néerlandais, sous licence CC0 1.0.
+Ce dépôt publie les sources du [Wiki du numérique responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l’[Institut du Numérique Responsable](https://institutnr.org/) : 520 articles en français, anglais, espagnol, allemand et néerlandais, sous licence CC0 1.0.
 
 Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un instantané, avec les outils d’export et les lots de publication archivés. Un push GitHub ne modifie pas le wiki : un mainteneur relit chaque contribution acceptée, puis la publie.
 
@@ -16,14 +16,14 @@ Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un ins
 
 | Langue | Articles | Redirections | Catégories | Pages | Parcourir |
 |---|---:|---:|---:|---:|---|
-| Français | 244 | 123 | 10 | 377 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
-| English | 83 | 3 | 9 | 95 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
-| Español | 59 | 2 | 8 | 69 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
-| Deutsch | 43 | 6 | 9 | 58 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
-| Nederlands | 20 | 2 | 8 | 30 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
-| **Total** | **449** | **136** | **44** | **629** | |
+| Français | 247 | 127 | 10 | 384 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
+| English | 93 | 5 | 9 | 107 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
+| Español | 76 | 4 | 8 | 88 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
+| Deutsch | 63 | 8 | 9 | 80 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
+| Nederlands | 41 | 4 | 8 | 53 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
+| **Total** | **520** | **148** | **44** | **712** | |
 
-Instantané synchronisé avec le wiki en ligne le 19 décembre 2026 : un export public de 629 pages est identique à la copie suivie dans Git.
+Instantané synchronisé avec le wiki en ligne le 21 décembre 2026 : un export public de 712 pages est identique à la copie suivie dans Git.
 
 Chaque fiche est un fichier `content/<langue>/<titre>.wiki` qui contient le wikitexte original. Le nom du fichier reprend le titre de la page. Le script d’export remplace les caractères incompatibles avec les chemins et ajoute un identifiant en cas de collision.
 

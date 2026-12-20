@@ -101,7 +101,7 @@ Définitions, référentiels et méthodes de l’[[Ecoconception|écoconception]
 </div>
 
 == Contribuer ==
-<div class="nr-maj">Dernière mise à jour du wiki : '''19 décembre 2026''', 244 articles.</div>
+<div class="nr-maj">Dernière mise à jour du wiki : '''21 décembre 2026''', 247 articles.</div>
 
 
 Ce wiki est alimenté par la communauté de l’[[Institut_du_Numérique_Responsable|Institut du Numérique Responsable]]. Pour proposer un article ou signaler une erreur : [mailto:wiki@institutnr.org wiki@institutnr.org].
