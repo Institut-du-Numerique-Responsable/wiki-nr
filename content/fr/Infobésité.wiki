@@ -13,3 +13,8 @@ Est-il par exemple nécessaire qu'une entreprise, qui stocke ses données sur le
 === Liens externes ===
 
 * Bonnes feuilles : « Apocalypse cognitive » : https://theconversation.com/bonnes-feuilles-apocalypse-cognitive-155247?utm_term=Autofeed&utm_medium=Social&utm_source=LinkedIn#Echobox=1613973985
+
+[[en:Information overload]]
+[[es:Infoxicación]]
+[[de:Informationsüberflutung]]
+[[nl:Informatie-overload]]

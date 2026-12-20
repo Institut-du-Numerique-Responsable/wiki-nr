@@ -1,0 +1,74 @@
+Eine '''Slop grenade''' (wörtlich „Breigranate“) bezeichnet einen Inhalt, den eine [[Generative KI|generative KI]] erzeugt hat und der an andere Personen weitergegeben wird, ohne gelesen oder geprüft worden zu sein: E-Mail, Nachricht, Protokoll, Dokument oder Code-Vorschlag. Der Absender spart Zeit; die Empfänger erben die Arbeit des Lesens, Sortierens und Korrigierens.
+
+== Ursprung ==
+
+Der Begriff leitet sich von [[AI slop]] ab, womit massenhaft, mit wenig Aufwand und geringem Wert erzeugte KI-Inhalte gemeint sind. Die Slop grenade bezeichnet nicht den Inhalt selbst, sondern die Geste, ihn jemand anderem zuzuwerfen.
+
+Der Ausdruck verbreitete sich 2026, nachdem Tobi Lütke, Chef von Shopify, ihn in einem Interview mit Shane Parrish (Farnam Street) verwendet hatte<ref>[https://fs.blog/slop-grenade/ Farnam Street, „Slop Grenade“]</ref>. Die Fachpresse griff ihn anschließend auf, um die Folgen ungeprüfter KI-Inhalte für die Teamarbeit zu beschreiben<ref>[https://tech.co/news/what-is-slop-grenade Tech.co, „What Is a Slop Grenade? New AI Term Explained“, September 2026]</ref>.
+
+== Häufige Formen ==
+
+* Eine lange, allgemeine E-Mail oder Nachricht, wo zwei Sätze genügt hätten.
+* Eine KI-Antwort, unverändert in eine Diskussion kopiert, ohne Auswahl und ohne eigene Einschätzung.
+* Ein Protokoll oder eine Notiz, die Fehler oder Halluzinationen des Modells übernimmt.
+* Ein generierter Code-Vorschlag, der zur Prüfung eingereicht wird, ohne dass sein Autor ihn getestet hat.
+
+Gemeinsam ist allen: Die Kosten der Prüfung wandern vom Autor, der den Kontext kennt, zum Empfänger, der ihn rekonstruieren muss.
+
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
+
+=== Eine Lastverschiebung, kein Gewinn ===
+
+Die Slop grenade veranschaulicht einen [[Rebound-Effekt]] im Maßstab eines Teams. Der Zeitgewinn ist für den Absender real, wird aber bei jedem Empfänger mit Lesezeit, Rückfragen und Korrekturen bezahlt. Je weiter die Nachricht zirkuliert, desto mehr übersteigen die Gesamtkosten die eingesparte Zeit.
+
+=== Ökologischer Fußabdruck ===
+
+Der Inhalt hat bei seiner Generierung bereits eine Inferenz gekostet. Oft löst er weitere aus: Ein Empfänger lässt den Text von einer KI zusammenfassen, ein anderer die Antwort umformulieren. Am Ende erzeugen und lesen Maschinen Texte, die niemand wirklich liest.
+
+Diese Inhalte landen dann in Messaging-Diensten, gemeinsamen Ablagen und Code-Repositorys, wo sie ohne Nutzwert gespeichert, gesichert und indexiert werden. Ohne Bereinigung vergrößern sie die [[Dark Data]]: aufbewahrte Nachrichten und Dateien, von denen niemand mehr weiß, was sie enthalten und ob sie noch gebraucht werden. Die Wirkung im Einzelfall bleibt gering; entscheidend ist die Wiederholung im Maßstab einer Organisation, und die lässt sich schlecht messen.
+
+=== Informationsüberflutung und Arbeitsqualität ===
+
+Die Slop grenade verschärft die [[Informationsüberflutung]]: mehr Nachrichten, längere Nachrichten, weniger Inhalt. Sie zersplittert die Aufmerksamkeit und fügt eine mentale Last des Sortierens hinzu. Sie zehrt auch am Vertrauen: Weiß ein Empfänger nicht mehr, ob der Autor gelesen hat, was er verschickt, liest er alles misstrauisch nach. Diese Effekte betreffen die Qualität des Arbeitslebens.
+
+=== Verantwortung und Zuverlässigkeit ===
+
+Wer einen Inhalt weitergibt, steht für ihn ein. Ein ungeprüft weitergeleiteter Fehler verpflichtet den Absender und die Organisation, besonders in einem Vertragsdokument, einer Antwort an Bürgerinnen und Bürger oder einer Entscheidung. Die Praxis wirft auch eine Frage der Transparenz auf: Der Empfänger muss wissen, welcher Teil des Inhalts von einer KI stammt. Diese Fragen gehören zur [[Verantwortungsvolle KI|verantwortungsvollen KI]] und zur Ethik.
+
+=== Code und technische Schulden ===
+
+Ein ungeprüfter Code-Vorschlag schiebt das Verständnis der Änderung auf den Prüfenden ab. Aus Ermüdung angenommen, bringt er Code ein, den niemand beherrscht, und vergrößert die technischen Schulden.
+
+=== Inklusion ===
+
+Ein langer, wortreicher und allgemeiner Text benachteiligt zuerst Menschen, für die Lesen Anstrengung bedeutet: Ermüdung, Aufmerksamkeits- oder Lesestörungen, eine Sprache, die nicht ihre Muttersprache ist. Eine kurze, klare Nachricht dient der [[Digitale Barrierefreiheit|Barrierefreiheit]] besser als ein ausufernder Text.
+
+== Beispiel ==
+
+''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
+
+Ein Projektleiter lässt eine KI aus dem Transkript ein Besprechungsprotokoll erstellen und schickt es sofort an fünfzehn Personen. Der Text umfasst zwei Seiten, schreibt eine Entscheidung der falschen Person zu und lässt die wichtigste Frist weg. Drei Empfänger antworten mit Korrekturen, zwei lassen ihre eigene KI den Text zusammenfassen, und die nächste Besprechung beginnt mit zehn Minuten Klarstellung. Fünf geprüfte Zeilen (Entscheidungen, Verantwortliche, Fristen) hätten den Autor einige Minuten gekostet und fünfzehn Personen Zeit erspart.
+
+== Handeln im Sinne der verantwortungsvollen Digitalisierung ==
+
+* Jeden generierten Inhalt lesen und prüfen, bevor man ihn weitergibt: Der Autor unterschreibt, was er verschickt.
+* Kürzen: nur behalten, was der Empfänger wissen oder tun muss.
+* Angeben, wenn eine KI den Großteil eines Inhalts erzeugt hat, und was geprüft wurde.
+* Bei Code den Vorschlag selbst testen und erklären können, bevor man um eine Prüfung bittet.
+* Diese Regeln in die [[KI-Charta|Charta für verantwortungsvolle KI]] der Organisation aufnehmen und in KI-Schulungen behandeln.
+* KI nicht nutzen, um auf einen KI-Inhalt zu antworten, den man nicht gelesen hat.
+* [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.
+
+== Siehe auch ==
+
+* [[Generative KI]] · [[Informationsüberflutung]] · [[Rebound-Effekt]] · [[AI slop]] · [[Verification tax]] · [[Cognitive surrender]] · [[KI-Charta|Charta für verantwortungsvolle KI]] · [[Digitale Suffizienz]] · [[RGESN]] · [[GR491]]
+
+=== Einzelnachweise ===
+<references />
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:Slop grenade]]
+[[en:Slop grenade]]
+[[es:Slop grenade]]
+[[nl:Slop grenade]]

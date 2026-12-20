@@ -1,0 +1,55 @@
+== Definition ==
+'''Digital illiteracy''' (in French, ''illectronisme'') refers to the lack of the skills needed to use digital tools. The French word blends ''illettrisme'' (illiteracy) and ''électronique'' (electronics). The neologism transposes illiteracy to the field of electronic information.
+
+Elisabeth Noël, of the [https://www.enssib.fr École Nationale Supérieure des Sciences de l’Information et des Bibliothèques], defined it as “a lack of knowledge of the keys needed to use digital resources”. “It means not mastering digital tools”, according to Hervé Fernandez, director of the [http://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] (French national agency against illiteracy): “people may be able to read and write, but get stuck in front of a computer”<ref>[https://www.senat.fr/presse/cp20200519a.html Communiqué de presse], Sénat, 19 May 2020.</ref>.
+
+=== Statistical definition ===
+Insee, the French national statistics institute, considers a person to be digitally illiterate when they have not used the Internet in the last three months, or when they use it without basic digital skills<ref name="insee2023">[https://insee.fr/fr/statistiques/7633654 “15 % de la population est en situation d’illectronisme en 2021”], ''Insee Première'' no. 1953, June 2023.</ref>. Insee derives this measure from its household survey on information and communication technologies (ICT), harmonised at European level.
+
+== Extent in France ==
+* In 2021, '''15.4%''' of people aged 15 or over living in France were digitally illiterate: 13.9% had not used the Internet in the last three months and 1.5% used it without basic skills<ref name="insee2023" />.
+* In 2023, the share reached '''15.7%''' of people aged 15 or over<ref name="insee2025">[https://www.insee.fr/fr/statistiques/8616801 “Compétences numériques de la population”], ''Insee Références'', October 2025.</ref>.
+* Age is the main factor: in 2021, 62% of people aged 75 or over were affected, against 2% of 15 to 24 year olds<ref name="insee2023" />. Qualifications and income come next.
+
+Each year, the research centre Crédoc produces the [https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique] (digital barometer) for Arcep (the French telecoms regulator), the Conseil général de l’économie and the Agence nationale de la cohésion des territoires (ANCT). The 2025 edition ranks lack of skills as the top barrier to digital use<ref>[https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/barometre-du-numerique/le-barometre-du-numerique-edition-2025.html Baromètre du numérique, édition 2025], Arcep, CGE, ANCT, Crédoc, March 2025. Open data on [https://www.data.gouv.fr/fr/datasets/barometre-du-numerique/ data.gouv.fr].</ref>.
+
+== Consequences ==
+Digital illiteracy is a major cause of the [[Digital divide|digital divide]]. When the administration moves its procedures online, a digitally illiterate person may give up on their rights. In its 2022 report, the Défenseur des droits (the French rights ombudsman) found that the move online still blocks access to public services, first of all for older people, people with few qualifications, people with disabilities or people who struggle with reading and writing<ref>[https://www.vie-publique.fr/files/rapport/pdf/283832.pdf “Dématérialisation des services publics : trois ans après, où en est-on ?”], Défenseur des droits, February 2022.</ref>.
+
+== Public policy ==
+In 2020, the French Senate’s fact-finding mission on fighting digital illiteracy and promoting digital inclusion made 45 proposals. It called for digital inclusion to become a national priority, with a fund of one billion euros<ref>[https://www.senat.fr/presse/cp20200918b.html Rapport d’information n° 711 (2019-2020)], fact-finding mission “Lutte contre l’illectronisme et pour l’inclusion numérique”, Sénat, September 2020.</ref>.
+
+In France, the State acts through the ANCT, the France Services centres, digital advisers (''conseillers numériques'') and the [https://www.anlci.gouv.fr Agence nationale de lutte contre l’illettrisme] (ANLCI). Digital mediation associations complement this system.
+
+== In the context of sustainable IT ==
+[[Sustainable IT]] addresses digital illiteracy through its social dimension ([[IT for Human]]):
+* design simple, [[Digital accessibility|accessible]] services ([[RGAA]]) that require few skills;
+* keep non-digital alternatives to online procedures;
+* fund training and digital mediation to support inclusion.
+
+French local authorities identify the areas most exposed to digital illiteracy using the digital fragility index (''indice de fragilité numérique'').
+
+With generative AI, another difficulty appears among people who are comfortable with digital tools: wording a request to an AI and judging its answer. Romain Bailleul named it ''ipromptisme'' in 2025, by analogy with ''illettrisme'' and ''illectronisme''.
+
+== See also ==
+
+=== References ===
+<references />
+
+=== Related articles ===
+* [[Digital divide]]
+* Digital fragility
+* Inclusion
+* [[Digital accessibility]]
+
+=== External links ===
+* [https://insee.fr/fr/statistiques/7633654 Insee Première no. 1953: digital illiteracy in 2021 (in French)]
+* [https://www.insee.fr/fr/statistiques/8616801 Insee Références: digital skills of the population (2025, in French)]
+* [https://www.senat.fr/presse/cp20200918b.html French Senate: fact-finding mission on digital illiteracy (2020, in French)]
+
+[[Category:Concepts]]
+
+[[fr:Illectronisme]]
+[[es:Analfabetismo digital]]
+[[de:Digitaler Analphabetismus]]
+[[nl:Digitale ongeletterdheid]]

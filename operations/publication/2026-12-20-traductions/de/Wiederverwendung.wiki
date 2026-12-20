@@ -1,0 +1,35 @@
+== Definition ==
+'''Wiederverwendung''' (französisch ''réemploi'') lässt sich definieren als „jedes Verfahren, bei dem Stoffe, Materialien oder Produkte, die keine Abfälle sind, erneut für denselben Zweck verwendet werden, für den sie entworfen wurden“.
+
+Dieser Begriff ist in Frankreich zudem in Artikel L541-1-1 des Umweltgesetzbuchs (Code de l’environnement) definiert.
+
+Die Wiederverwendung gilt also auch für digitale Geräte und ist ein wichtiger Baustein der Kreislaufwirtschaft. Schätzungen zufolge liegen in Frankreich derzeit 54 bis 113 Millionen Smartphones ungenutzt in Schubladen, obwohl sie noch funktionieren und damit wiederverwendet werden könnten<ref>La face cachée du numérique - Ademe[https://librairie.ademe.fr/cadic/2351/guide-pratique-face-cachee-numerique.pdf?modal=false]</ref>
+
+== Die Wiederverwendung im Fahrplan „Digitales und Umwelt“ ==
+Der französische Fahrplan „Digitales und Umwelt“ (feuille de route Numérique et Environnement) ist eine neue öffentliche Politik, die ökologischen und digitalen Wandel zusammenführen will. Sie soll allen Akteuren aus öffentlichem und privatem Sektor sowie den Bürgerinnen und Bürgern ermöglichen, eine verantwortungsvollere Digitalisierung zu unterstützen. Diese öffentliche Politik verbindet Umweltanforderungen mit wirtschaftlichen Zielen: Wettbewerbsfähigkeit der Unternehmen und Beschäftigung in Frankreich.<ref>Feuille de route Numérique et Environnement - 2020 - Fr[https://www.ecologie.gouv.fr/numerique-et-environnement-feuille-route]</ref>
+
+Der Fahrplan beschreibt mehrere Handlungsachsen:
+
+# '''Wissen, um zu handeln''': das Wissen über den ökologischen Fußabdruck der Digitalisierung ausbauen.
+# '''Eine suffizientere Digitalisierung fördern''': den ökologischen Fußabdruck der Digitalisierung verringern, der aus der Herstellung der Geräte und der Zunahme der Nutzung entsteht.
+# '''Innovieren''': die Digitalisierung zu einem Hebel des ökologischen Wandels machen.
+
+Jede Achse umfasst eine Reihe von Maßnahmen.
+
+Die zweite Achse, „Eine suffizientere Digitalisierung fördern: den ökologischen Fußabdruck der Digitalisierung verringern“, sieht so die Maßnahme 5 vor: den Aufbau einer französischen Branche für Wiederverwendung und Wiederaufbereitung unterstützen<ref>[https://librairie.ademe.fr/cadic/6700/impact-environnemental-numerique_rapport1.pdf EVALUATION DE L’IMPACT ENVIRONNEMENTAL DU NUMERIQUE EN FRANCE ET ANALYSE PROSPECTIVE]</ref>
+
+== Die Wiederverwendung und das AGEC-Gesetz ==
+Das französische AGEC-Gesetz (Gesetz gegen Verschwendung und für eine Kreislaufwirtschaft) hat die Erreichung der quantitativen Ziele für Wiederverwendung, Reparatur, Weiterverwendung und vor allem Ökodesign von Produkten gestärkt und die Sanktionsregeln für die Öko-Organisationen (éco-organismes) geändert. Die Branchen mit erweiterter Herstellerverantwortung, REP genannt, müssen über ihre Öko-Organisation oder ihr individuelles System Fonds für Wiederverwendung und Reparatur finanzieren.
+
+=== Fonds für Wiederverwendung ===
+Der '''Fonds für Wiederverwendung''' (fonds réemploi) soll die Akteure der Sozial- und Solidarwirtschaft (ESS) unterstützen, die Produkten ein zweites Leben geben. Die Maßnahme fördert Beschäftigung, berufliche Eingliederung und den ökologischen Wandel. Die betroffenen Branchen müssen mindestens 5 % ihres Beitrags zur REP-Branche in diesen Fonds einzahlen. Die Öko-Organisationen und die Hersteller mit individuellem System sind für Umsetzung und Steuerung dieser Fonds zuständig. Die Durchführungsbedingungen werden per Verordnung festgelegt.<ref>Filière à Responsabilité élargie des producteurs (REP) - ADEME [https://expertises.ademe.fr/economie-circulaire/dechets/elements-contexte/filieres-a-responsabilite-elargie-producteurs-rep]</ref>
+
+
+== Weblinks ==
+
+[[Kategorie:Lebenszyklus der Geräte]]
+
+[[fr:Réemploi]]
+[[en:Reuse]]
+[[es:Reutilización]]
+[[nl:Hergebruik]]

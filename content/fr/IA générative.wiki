@@ -70,3 +70,6 @@ Ces chiffres ne se comparent pas directement : les périmètres (fabrication des
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Generative AI]]
+[[es:IA generativa]]
+[[de:Generative KI]]
+[[nl:Generatieve AI]]

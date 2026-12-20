@@ -1,0 +1,76 @@
+'''Generative Engine Optimization''' ('''GEO''', optimalisatie voor generatieve zoekmachines) omvat de praktijken die ervoor moeten zorgen dat zoekmachines op basis van [[Generatieve AI|generatieve AI]] een inhoud overnemen en citeren in hun antwoorden: ChatGPT Search, Perplexity, de AI Overviews van Google of Copilot. GEO bouwt voort op zoekmachineoptimalisatie (''Search Engine Optimization'', SEO), die een pagina bovenaan een lijst met links wil plaatsen.
+
+== Oorsprong ==
+
+Pranjal Aggarwal en vijf coauteurs introduceerden de term in een artikel dat zij in augustus 2024 presenteerden op de KDD-conferentie<ref name="aggarwal">[https://arxiv.org/abs/2311.09735 Pranjal Aggarwal ''et al.'', “GEO: Generative Engine Optimization”], ''Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining'', Barcelona, augustus 2024 (eerste versie op arXiv geplaatst op 16 november 2023).</ref>. Zij beschrijven generatieve zoekmachines als hulpmiddelen die een zoekvraag beantwoorden door met een LLM meerdere bronnen samen te vatten.
+
+In hun testopstelling verhoogden drie methoden de zichtbaarheid van een inhoud in de gegenereerde antwoorden met 30 tot 40 %: bronnen vermelden, citaten toevoegen en statistieken toevoegen. Het volproppen met trefwoorden, een klassieke SEO-techniek, scoorde slechter dan helemaal niet optimaliseren<ref name="aggarwal" />.
+
+== GEO, AEO en SEO ==
+
+De drie afkortingen overlappen en vakmensen gebruiken ze op uiteenlopende manieren:
+* '''SEO''' richt zich op de rangschikking van een pagina in de resultaten van een zoekmachine;
+* '''[[Answer Engine Optimization|AEO]]''' richt zich op de selectie van een inhoud als direct antwoord: uitgelicht fragment, spraakassistent en later AI-antwoord;
+* '''GEO''' richt zich op het overnemen en citeren van een inhoud in een antwoord dat een generatieve AI opstelt.
+
+Google stelt dat zijn AI-functies steunen op zijn gebruikelijke rangschikkingssystemen. Optimaliseren voor generatief zoeken “blijft SEO”, aldus het bedrijf. Google raadt aan de goede praktijken van zoekmachineoptimalisatie te volgen in plaats van “AEO/GEO-trucs”, en verduidelijkt dat geen apart bestand voor AI en geen bijzondere opmaak nodig is om in zijn antwoorden te verschijnen<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, “Optimizing your website for generative AI features on Google Search”], geraadpleegd op 20 december 2026.</ref>. Andere partijen stellen eigen formaten voor, zoals het bestand <code>/llms.txt</code>, dat Jeremy Howard in september 2024 voorstelde om AI-agenten een Markdown-versie van de site te bieden<ref>[https://llmstxt.org/ Jeremy Howard, “The /llms.txt file”], 3 september 2024.</ref>.
+
+== Analyse vanuit duurzame IT ==
+
+=== Wat aansluit bij een aanpak van duurzame IT ===
+
+De methoden die de studie van Aggarwal en zijn coauteurs doeltreffend acht, sluiten aan bij de regels van kwaliteitsvolle informatie: beweringen onderbouwen met bronnen, gedateerde cijfers geven, de oorspronkelijke teksten citeren. Duidelijke titels en semantische HTML helpen zoekmachines, AI en schermlezers, wat de digitale toegankelijkheid (RGAA) ten goede komt. Informatie bundelen op één volledige en actuele pagina, in plaats van tien gelijkaardige pagina’s, past de principes van ecodesign uit het [[RGESN]] toe.
+
+=== Inflatie van inhoud ===
+
+GEO zet sommige organisaties ertoe aan steeds meer pagina’s te maken om elke mogelijke vraag af te dekken, vaak met AI gegenereerd. Die pagina’s voeden [[AI slop]] en [[Informatie-overload|informatie-overload]]. De uitgever slaat elke pagina op, maakt er back-ups van en serveert ze, en robots crawlen ze, ook als niemand ze leest. Bestanden toevoegen die alleen voor AI bedoeld zijn, terwijl de beoogde zoekmachine ze niet gebruikt, heeft hetzelfde effect.
+
+=== Belasting door crawlers ===
+
+De crawlers van AI-bedrijven bezoeken veel meer pagina’s dan ze bezoekers terugsturen. Volgens Cloudflare crawlde Anthropic in juli 2025 ongeveer 38.000 pagina’s voor elk bezoek dat het naar een site terugstuurde, OpenAI ongeveer 1.100 en Perplexity ongeveer 200<ref name="cloudflare">[https://blog.cloudflare.com/crawlers-click-ai-bots-training/ João Tomé, “The crawl-to-click gap: Cloudflare data on AI bots, training, and referrals”], Cloudflare, 29 augustus 2025.</ref>. De Wikimedia Foundation meldt dat minstens 65 % van haar duurste verkeer voor haar datacenters van robots komt, die maar ongeveer 35 % van de paginaweergaven uitmaken<ref name="wikimedia">[https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/ Birgit Mueller, Chris Danis en Giuseppe Lavagetto, “How crawlers impact the operations of the Wikimedia projects”], Wikimedia Foundation, 1 april 2025.</ref>. Uitgevers betalen dat verkeer in servers, bandbreedte en energie, zonder er bezoeken voor terug te krijgen.
+
+=== Energiekosten van antwoorden ===
+
+Een gegenereerd antwoord voegt een inferentie toe aan de zoekopdracht. De schattingen per tekstvraag lopen tot een factor tien uiteen: ongeveer 0,24 Wh voor een mediane vraag in de Gemini-app volgens Google (mei 2025, cijfer niet door een derde partij gecontroleerd)<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference Amin Vahdat en Jeff Dean, “How much energy does Google’s AI use? We did the math”], Google Cloud, 21 augustus 2025.</ref>, ongeveer 0,3 Wh voor ChatGPT volgens Epoch AI, tegenover 3 Wh in een eerdere schatting van Alex de Vries (2023). Dezelfde analyse schat een vraag met een zeer lange context op ongeveer 40 Wh<ref name="epoch">[https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use Josh You, “How much energy does ChatGPT use?”], Epoch AI, 7 februari 2025.</ref>. Deze cijfers gaan niet over de AI Overviews, waarvan de voetafdruk niet gepubliceerd is.
+
+=== Verkeer, verdienmodel en gemeengoed ===
+
+Wanneer een AI-antwoord verschijnt, klikken internetgebruikers minder op links. Pew Research stelde in maart 2025 bij de Google-zoekopdrachten van 900 Amerikaanse volwassenen vast dat er bij 8 % van de bezoeken met een AI-samenvatting op een klassiek resultaat werd geklikt, tegenover 15 % zonder. De links die in de samenvatting geciteerd werden, kregen 1 % van de bezoeken<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis en Anna Lieb, “Google users are less likely to click on links when an AI summary appears in the results”], Pew Research Center, 22 juli 2025.</ref>. De sites die de informatie produceren, ook digitale gemeengoederen zoals Wikipedia, dragen de kosten van het crawlen en verliezen de bezoeken die hen financieren.
+
+=== Betrouwbaarheid en manipulatie ===
+
+De grondleggende studie toont aan dat een eenvoudige herschrijving de plaats van een bron in het antwoord verandert<ref name="aggarwal" />. Hetzelfde mechanisme kan dienen om misleidende of commerciële inhoud in antwoorden te duwen die als neutraal worden voorgesteld. De hallucinaties en vooroordelen van de modellen komen bij dat risico. Wie een AI-antwoord leest, weet niet welke bronnen het hulpmiddel heeft weggelaten.
+
+=== Afhankelijkheid ===
+
+GEO stemt de productie van inhoud af op een klein aantal generatieve zoekmachines, waarvan de regels zonder aankondiging veranderen. Dat raakt aan de [[Digitale soevereiniteit|digitale soevereiniteit]] van organisaties en aan de diversiteit van informatie.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een lokale overheid wil dat AI-assistenten haar online procedures citeren. Een dienstverlener stelt voor 300 vraag-en-antwoordpagina’s en een bestand <code>llms.txt</code> te genereren. Het team kiest een andere weg: het herschrijft zijn twintig meest bezochte procedurepagina’s, met duidelijke titels, het antwoord bovenaan, de datum van de laatste bijwerking en de geciteerde referentietekst. In het <code>robots.txt</code>-bestand beperkt het de robots die geen bezoekers terugsturen. Gebruikers vinden het antwoord bovenaan de pagina, en zoekmachines, generatief of niet, nemen deze pagina’s over.
+
+== Handelen vanuit duurzame IT ==
+
+* Schrijven voor mensen: antwoord bovenaan, korte zinnen, vermelde bronnen, gedateerde cijfers.
+* Eén volledige en actuele pagina verkiezen boven meerdere gelijkaardige pagina’s; pagina’s zonder lezers verwijderen.
+* Structureren in semantische HTML, wat tegelijk de toegankelijkheid, de vindbaarheid en AI ten goede komt.
+* Geen inhoud in massa genereren om generatieve zoekmachines aan te trekken.
+* Het verkeer van robots meten en in <code>robots.txt</code> of op serverniveau beslissen welke toegelaten worden.
+* Een bestand of opmaak voor AI alleen toevoegen als een beoogde zoekmachine ze gebruikt.
+* Het [[RGESN]] en het [[GR491]] toepassen op inhoud zoals op code.
+
+== Zie ook ==
+
+* [[Answer Engine Optimization|Answer Engine Optimization (AEO)]] · [[Generatieve AI|Generatieve AI]] · [[AI slop]] · [[Informatie-overload]] · [[Digitale soevereiniteit]] · [[Digitale soberheid]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Generative Engine Optimization]]
+[[en:Generative Engine Optimization]]
+[[es:Generative Engine Optimization]]
+[[de:Generative Engine Optimization]]

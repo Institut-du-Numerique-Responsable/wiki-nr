@@ -1,0 +1,52 @@
+'''Harness engineering''' is the design of the software environment around an AI model so that an agent works reliably: instructions, tools, rules, tests and checks. The formula that sums it up: '''agent = model + harness'''. The harness is everything in an agent that is not the model.
+
+== Origin ==
+
+The term took hold in early 2026 with coding agents able to read a repository, modify it and run commands. It shifts attention: an agent's quality depends as much on its environment as on its model. Developer Mitchell Hashimoto helped popularise it.
+
+Birgitta Böckeler of Thoughtworks described it on Martin Fowler's site<ref>[https://martinfowler.com/articles/harness-engineering.html B. Böckeler, "Harness engineering for coding agent users", martinfowler.com, 2 April 2026]</ref>. She distinguishes two families of controls:
+
+* '''guides''' act before the agent acts, to steer it: instruction files, code conventions, project documentation;
+* '''sensors''' act afterwards, so it can correct itself: compiler, linters, automated tests, review.
+
+Each control can be '''computational''' (deterministic, fast, run by an ordinary program) or '''inferential''' (handed to an AI model, such as an AI code review). The definition is still debated, and research on the subject is recent and mostly not yet peer-reviewed.
+
+== Sustainable IT analysis ==
+
+=== A sobriety lever ===
+
+The harness directly sets how many [[Inference|inferences]] an agent consumes. A poorly guided agent gropes: it rereads useless files, tries several solutions, fails tests and starts again. Precise guides and fast sensors cut these loops. A linter or unit test runs in milliseconds on an ordinary processor, whereas an AI review calls a model each time: hand to deterministic computation everything it can check, and keep inference for judgement only a model can make. A good harness also lets a [[SLM|smaller model]] succeed where a large, poorly framed one would fail.
+
+=== Inclusion and accessibility ===
+
+A coding agent reproduces the practices it is given. If the harness contains no [[Digital accessibility|accessibility]] rules, the agent produces interfaces that ignore them, at speed. Writing [[RGAA]] or [[WCAG]] requirements into the guides, and automated accessibility tests into the sensors, enforces them on every change. The same holds for the ecodesign criteria of the [[RGESN]].
+
+=== Quality, debt and security ===
+
+The harness reduces the [[Verification tax|verification tax]] and stops untested changes reaching reviewers as [[Slop grenade|slop grenades]]. Tests prove that code passes the planned checks, not that the agent understood the task; human review remains necessary. Instruction files pile up over incidents and, without upkeep, become [[Prompt debt|prompt debt]]. The harness also defines what the agent may do (files, commands, network, sandbox), which protects against [[Prompt injection|prompt injection]]. A harness built on open practices stays useful when changing tools, whereas one built around a vendor's quirks strengthens [[Vendor lock-in|lock-in]].
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+A team asks an agent to fix small bugs. Without instructions, the agent explores the whole repository for each task, proposes changes that break tests and retries up to five times. The team adds an instruction file (architecture, test commands, conventions), a linter and an accessibility test run automatically after each change. Tasks now usually succeed first time, with far fewer model calls, and a mid-sized model is enough where the team used the largest available.
+
+== Acting responsibly ==
+
+* Document the project for the agent as for a newcomer: architecture, conventions, useful commands.
+* Prefer computational controls and keep AI-based controls for cases where they add real value.
+* Give the agent fast, precise feedback to avoid trial loops.
+* Choose the most frugal model that passes the project's tests.
+* Restrict the agent's rights to what is strictly needed.
+* Review instructions regularly and remove those no longer useful; use the [[RGESN]] and [[GR491]].
+
+== See also ==
+
+* [[Agentic AI]] · [[Agent sprawl]] · [[Prompt debt]] · [[Verification tax]] · [[Contextual prompting]] · [[Ecodesign]] · [[Digital sobriety]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Harness engineering]]

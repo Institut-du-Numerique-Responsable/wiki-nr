@@ -1,0 +1,60 @@
+La '''Answer Engine Optimization''' ('''AEO''', u optimización para motores de respuesta) reúne las prácticas que buscan que un contenido se elija como '''respuesta directa''' a una pregunta, sin que el internauta tenga que abrir una página. El término abarca los fragmentos destacados de los buscadores, los asistentes de voz y, desde 2023, las respuestas redactadas por una [[IA generativa]].
+
+== Definición ==
+
+La AEO se desarrolló con los « fragmentos destacados » (''featured snippets'') de Google: recuadros que invierten la presentación habitual de un resultado y muestran la respuesta antes del enlace<ref name="snippets">[https://developers.google.com/search/docs/appearance/featured-snippets Google Search Central, « Featured snippets and your website »], consultado el 20 de diciembre de 2026.</ref>. Los asistentes de voz reforzaron esta lógica: leen una sola respuesta, y solo una fuente se beneficia.
+
+Google precisa que un editor no puede designar él mismo su página como fragmento destacado: los sistemas del buscador deciden si responde bien a la pregunta<ref name="snippets" />. Un editor practica la AEO haciendo que la respuesta sea fácil de localizar: una pregunta como título, la respuesta en el primer párrafo, listas y tablas cuando el tema lo permite, datos estructurados.
+
+== AEO, GEO y SEO ==
+
+El posicionamiento orgánico (SEO) busca un puesto en una lista de enlaces. La AEO busca la respuesta única. La [[Generative Engine Optimization|GEO]] busca la cita en una respuesta que una IA redacta a partir de varias fuentes. Los profesionales usan estas siglas de forma variable, y muchos las confunden desde la llegada de los motores generativos.
+
+Google considera que sus funciones de IA se apoyan en sus sistemas de clasificación habituales y recomienda dar prioridad a las buenas prácticas de SEO antes que a los « trucos AEO/GEO ». La empresa indica que no hace falta ningún marcado schema.org especial para sus respuestas generadas<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, « Optimizing your website for generative AI features on Google Search »], consultado el 20 de diciembre de 2026.</ref>.
+
+== Análisis desde la perspectiva de las TI responsables ==
+
+=== Lo que converge con un enfoque de TI responsable ===
+
+Una respuesta clara al principio de la página sirve primero a quien busca: encuentra la información sin recorrer la página, lo que coincide con la [[Sobriedad Digital|sobriedad digital]] y con la legibilidad que exige la accesibilidad digital. Los títulos explícitos, las listas y las tablas bien marcadas también ayudan a los lectores de pantalla.
+
+=== Búsquedas sin clic ===
+
+Cuando el buscador muestra la respuesta, el internauta ya no visita la fuente. Pew Research midió que, con un resumen de IA en los resultados de Google, los internautas hacían clic en un resultado clásico en el 8 % de las visitas, frente al 15 % sin resumen<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis y Anna Lieb, « Google users are less likely to click on links when an AI summary appears in the results »], Pew Research Center, 22 de julio de 2025.</ref>. El lector carga menos páginas y transfiere menos datos. Cuando una IA redacta la respuesta, su inferencia sustituye esa carga; ningún estudio público compara ambas, y el balance ambiental sigue siendo desconocido. Para los editores, la pérdida de visitas debilita la financiación de la información.
+
+=== Una sola respuesta ===
+
+Un fragmento destacado o un asistente de voz presenta una sola respuesta como la correcta: la persona no ve ni las demás fuentes ni sus desacuerdos. Si la fuente elegida se equivoca, o si la IA deforma su reformulación (véase alucinación), todas las personas que hacen la pregunta reciben el error. El buscador reduce así la transparencia sobre las fuentes.
+
+=== Inflación de contenidos ===
+
+Para captar las respuestas directas, algunos sitios multiplican las páginas de preguntas y respuestas, a menudo generadas con IA, que repiten la misma información con formulaciones parecidas. Estas páginas alimentan el [[AI slop]] y la [[Infoxicación|infoxicación]], y cada una consume almacenamiento, rastreo por los robots e indexación.
+
+== Ejemplo ==
+
+''Caso ilustrativo, construido para la ficha: no describe una situación real.''
+
+Un proveedor de energía recibe cada mes las mismas preguntas sobre cómo leer la factura. En lugar de crear una página por cada formulación posible, el equipo redacta una sola página: cada pregunta se convierte en un título, seguido de una respuesta de dos frases y luego del detalle. Los buscadores retoman estas respuestas en sus fragmentos. El equipo solo tiene que mantener actualizada una página.
+
+== Actuar con un enfoque de TI responsable ==
+
+* Poner la respuesta al principio: una pregunta, una respuesta corta y luego el detalle.
+* Reunir las preguntas parecidas en una sola página actualizada, fechada y con fuentes.
+* Marcar títulos, listas y tablas en HTML semántico, al servicio tanto de la accesibilidad como de los buscadores.
+* No producir páginas de preguntas y respuestas en masa.
+* Seguir las búsquedas sin clic: una página que un buscador retoma sigue siendo útil, aunque bajen sus visitas.
+* Aplicar el [[RGESN]] y el [[GR491]] a los contenidos editoriales.
+
+== Véase también ==
+
+* [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[IA generativa]] · [[AI slop]] · [[Infoxicación]] · [[Sobriedad Digital|Sobriedad digital]] · [[RGESN]] · [[GR491]]
+
+=== Referencias ===
+<references />
+
+[[Categoría:Inteligencia artificial]]
+
+[[fr:Answer Engine Optimization]]
+[[en:Answer Engine Optimization]]
+[[de:Answer Engine Optimization]]
+[[nl:Answer Engine Optimization]]

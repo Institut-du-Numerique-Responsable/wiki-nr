@@ -1,0 +1,37 @@
+Los '''datos ROT''' (del inglés ''Redundant, Obsolete, Trivial'') son los datos '''R'''edundantes, '''O'''bsoletos o '''T'''riviales de una organización. Su contenido se conoce, pero ya no tienen utilidad: ocupan almacenamiento, copias de seguridad y energía sin servir a ningún uso.
+
+== Definición ==
+
+; Redundantes
+: copias de un dato que ya existe en otro lugar: duplicados, exportaciones, archivos adjuntos guardados varias veces.
+; Obsoletos
+: datos caducados, sustituidos por una versión más reciente o cuyo plazo de conservación ha vencido.
+; Triviales
+: datos sin valor para la actividad: archivos temporales, borradores abandonados, contenidos personales.
+
+== No confundir ==
+
+Los datos ROT se distinguen de los [[Dark Data|dark data]]. Un dato ROT está clasificado: la organización sabe que es inútil y puede eliminarlo. Un dark data no está clasificado: nadie sabe qué contiene ni si sigue sirviendo, y hay que explorarlo antes de decidir.
+
+== Reducir los datos ROT ==
+
+* llevar un catálogo de los datos, con un responsable por ámbito;
+* fijar un plazo de conservación desde la creación del dato, en relación con el RGPD para los datos personales;
+* llevar a cabo campañas de eliminación validadas por el responsable del dato;
+* automatizar la caducidad, el archivo y la purga.
+
+La guía del grupo de trabajo Arquitectura Informática Responsable del INR detalla estas etapas en su ficha sobre el ciclo de vida de los datos.<ref>[https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/ Groupe de Travail AIR de l’INR, fiche C2 « Maîtriser le cycle de vie des données », consultada el 19 de diciembre de 2026].</ref>
+
+== Véase también ==
+
+* [[Dark Data|Dark data]] · [[Sobriedad Digital|Sobriedad digital]] · [[Infoxicación]]
+
+== Referencias ==
+<references />
+
+[[Categoría:Conceptos]]
+
+[[fr:Données ROT]]
+[[en:ROT data]]
+[[de:ROT-Daten]]
+[[nl:ROT-data]]

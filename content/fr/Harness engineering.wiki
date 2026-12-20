@@ -71,3 +71,6 @@ Une équipe confie à un agent la correction de petites anomalies sur son applic
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Harness engineering]]
+[[es:Harness engineering]]
+[[de:Harness engineering]]
+[[nl:Harness engineering]]

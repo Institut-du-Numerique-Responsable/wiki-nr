@@ -1,0 +1,70 @@
+'''Intellectual debt''' (deutsch: '''intellektuelle Schuld''') bezeichnet die Lücke, die entsteht, wenn man eine Lösung nutzt, die funktioniert, ohne zu verstehen, warum sie funktioniert. Die Antwort erhält man sofort; die Erklärung wird auf später verschoben und manchmal nie erworben.
+
+== Ursprung ==
+
+Der Jurist Jonathan Zittrain, Professor in Harvard, formulierte das Konzept 2019 im ''New Yorker'' und anschließend in einem längeren Essay, den das Berkman Klein Center veröffentlichte<ref>[https://medium.com/berkman-klein-center/from-technical-debt-to-intellectual-debt-in-ai-e05ac56a502c J. Zittrain, „Intellectual Debt: With Great Power Comes Great Ignorance“, Berkman Klein Center, Juli 2019]</ref><ref>[https://cyber.harvard.edu/story/2019-07/hidden-costs-automated-thinking J. Zittrain, „The Hidden Costs of Automated Thinking“, The New Yorker, 23. Juli 2019]</ref>.
+
+Er geht von den technischen Schulden aus: Eine Abkürzung, die man heute nimmt, muss jede spätere Entscheidung berücksichtigen. Die intellektuelle Schuld funktioniert ebenso, betrifft aber das Wissen. Zittrain nennt als Beispiel wirksame Medikamente, deren Wirkmechanismus noch unbekannt ist. Jede einzelne Schuld kann vertretbar sein; die Gefahr entsteht durch ihre Anhäufung.
+
+Das [[Maschinelles Lernen|maschinelle Lernen]] beschleunigt dieses Phänomen. Ein Modell liefert nützliche Vorhersagen auf Grundlage von Korrelationen, die niemand formuliert oder geprüft hat. Man nutzt es, weil die Ergebnisse gut sind, ohne sagen zu können, warum sie es sind und wann sie es nicht mehr sein werden.
+
+== Warum die Schuld wächst ==
+
+* '''Sie summiert sich''': Undurchsichtige Systeme stützen sich auf andere undurchsichtige Systeme, und ihre Wechselwirkungen werden unvorhersehbar.
+* '''Sie verbirgt Schwachstellen''': Ein Modell, dessen Logik man nicht kennt, lässt sich mit gezielt präparierten Daten täuschen, ohne dass man die Schwachstelle versteht.
+* '''Sie zeigt sich spät''': Das Modell antwortet weiter selbstsicher, wenn sich der Kontext ändert, bis der Fehler sichtbar wird.
+* '''Sie tilgt sich nicht von selbst''': Solange das Ergebnis zufriedenstellt, gibt es keinen Anreiz, nach der Erklärung zu suchen.
+
+Zittrain schlägt vor, eine Art „Bilanz“ der intellektuellen Schuld zu führen: wissen, wo sich die Organisation auf Systeme stützt, die sie nicht versteht, und es Forschenden ermöglichen, diese zu untersuchen.
+
+== Analyse aus Sicht der verantwortungsvollen Digitalisierung ==
+
+=== Erklärbarkeit und Kontrolle ===
+
+Die intellektuelle Schuld ist die Kehrseite der Erklärbarkeit. Eine Entscheidung, die auf einer [[Blackbox]] beruht, lässt sich weder gegenüber den Betroffenen noch vor Gericht begründen. Der [[AI Act]] verlangt Transparenz und menschliche Aufsicht für Hochrisikosysteme, und die DSGVO regelt vollständig automatisierte Entscheidungen. Diese Anforderungen zwingen dazu, einen Teil der Schuld vor dem Einsatz zu tilgen.
+
+=== Verzerrungen ===
+
+Was man nicht versteht, korrigiert man nicht. Ein Modell kann Diskriminierungen aus seinen [[Trainingsdaten]] reproduzieren, ohne dass jemand weiß, auf welches Kriterium es sich stützt. Die intellektuelle Schuld macht algorithmische Verzerrungen schwerer erkennbar.
+
+=== Resilienz ===
+
+Ein System, dessen Funktionsweise man nicht kennt, fällt unvorhersehbar aus und lässt sich schlecht reparieren. Verschwindet es, und mit ihm sein Anbieter, bleibt ein Dienst zurück, den niemand wieder aufbauen kann. Die intellektuelle Schuld schwächt die digitale Resilienz und verstärkt die Abhängigkeit von den Modellanbietern.
+
+=== Suffizienz ===
+
+Was man nicht versteht, optimiert man schlecht. Weil man nicht weiß, welche Daten oder welche Fähigkeiten des Modells wirklich zählen, behält man alles: das größte Modell, alle Daten, alle Verarbeitungen. Die intellektuelle Schuld treibt zur Überdimensionierung, das Gegenteil der [[Digitale Suffizienz|digitalen Suffizienz]]. Eine verstandene Lösung lässt sich oft durch eine einfache Regel, eine klassische Berechnung oder ein [[SLM|kleines Modell]] ersetzen.
+
+=== Kompetenzen ===
+
+Auf individueller Ebene nimmt die intellektuelle Schuld die Form des [[Cognitive surrender]] an: die Antwort der KI übernehmen, ohne sie zu verstehen. Auf der Ebene einer Organisation zeigt sie sich in Fertigkeiten, die verschwinden, weil die Maschine sie an Stelle der Teams ausübt.
+
+== Beispiel ==
+
+''Illustratives Fallbeispiel, für diesen Artikel konstruiert: Es beschreibt keine reale Situation.''
+
+Eine Einrichtung nutzt seit mehreren Jahren ein Modell, das die vorrangig zu bearbeitenden Anträge einstuft. Die Ergebnisse schienen gut; niemand weiß, auf welche Variablen es sich stützt. Als sich das Antragsformular ändert, verschlechtert sich die Qualität der Einstufung ohne Warnung, und dringende Anträge warten wochenlang. Die Analyse zeigt, dass sich das Modell vor allem auf die Länge der Freitextantworten stützte. Eine explizite Regel auf Grundlage dreier dokumentierter Kriterien liefert vergleichbare Ergebnisse und lässt sich kontrollieren und den Antragstellenden erklären.
+
+== Handeln im Sinne der verantwortungsvollen Digitalisierung ==
+
+* Die Entscheidungen und Prozesse erfassen, die auf Modellen beruhen, die die Organisation nicht erklären kann.
+* Undurchsichtige Modelle den Anwendungen vorbehalten, bei denen ein Fehler folgenlos und leicht zu korrigieren bleibt.
+* Bei vergleichbarer Leistung die einfachste und am besten erklärbare Methode vorziehen.
+* Dokumentieren, was man über ein Modell weiß, was man nicht weiß und unter welchen Bedingungen es getestet wurde.
+* Ein Ausweichverfahren vorsehen, falls das Modell nicht mehr verfügbar ist oder sich verschlechtert.
+* Die zur Prüfung der Ergebnisse nötigen Kompetenzen intern erhalten.
+* [[RGESN]] und [[GR491]] nutzen, um diese Regeln in die Gestaltung des Dienstes einzubeziehen, und den KI-Lebenszyklus, um sie in jeder Phase zu prüfen, von der Konzeption bis zur Außerbetriebnahme.
+
+== Siehe auch ==
+
+* [[Prompt debt]] · [[Cognitive surrender]] · [[Blackbox]] · [[Verantwortungsvolle KI]] · [[RGESN]] · [[GR491]]
+
+=== Einzelnachweise ===
+<references />
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:Intellectual debt]]
+[[en:Intellectual debt]]
+[[es:Intellectual debt]]
+[[nl:Intellectual debt]]

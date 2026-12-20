@@ -1,0 +1,50 @@
+'''Intellectual debt''' is the gap that grows when we use a solution that works without understanding why it works. The answer comes now; the explanation is deferred, sometimes forever.
+
+== Origin ==
+
+Harvard law professor Jonathan Zittrain formulated the notion in 2019 in ''The New Yorker'' and in a longer essay published by the Berkman Klein Center<ref>[https://medium.com/berkman-klein-center/from-technical-debt-to-intellectual-debt-in-ai-e05ac56a502c J. Zittrain, "Intellectual Debt: With Great Power Comes Great Ignorance", Berkman Klein Center, July 2019]</ref><ref>[https://cyber.harvard.edu/story/2019-07/hidden-costs-automated-thinking J. Zittrain, "The Hidden Costs of Automated Thinking", The New Yorker, 23 July 2019]</ref>.
+
+He starts from [[Technical debt|technical debt]]: a shortcut taken today constrains every later choice. Intellectual debt works the same way, but on knowledge. Zittrain cites drugs that work although their mechanism is unknown. Each debt may be reasonable on its own; the danger lies in accumulation. [[Machine learning]] accelerates it: a model makes useful predictions from correlations nobody has stated or verified.
+
+== Why the debt grows ==
+
+* '''It compounds''': opaque systems rely on other opaque systems, and their interactions become unpredictable.
+* '''It hides flaws''': a model whose logic is unknown can be fooled by crafted inputs.
+* '''It surfaces late''': the model keeps answering confidently when the context changes, until a visible error.
+* '''It does not repay itself''': nothing prompts the search for an explanation while results satisfy.
+
+Zittrain proposes a kind of balance sheet of intellectual debt: knowing where the organisation relies on systems it does not understand.
+
+== Sustainable IT analysis ==
+
+* '''Explainability.''' A decision based on a [[Black box|black box]] cannot be justified to the people concerned or to a judge. The [[AI Act]] requires transparency and human oversight for high-risk systems, and the GDPR frames fully automated decisions.
+* '''Bias.''' What we do not understand we cannot correct; intellectual debt makes [[Algorithmic bias|algorithmic bias]] in [[Training data|training data]] harder to detect.
+* '''Resilience.''' A system whose workings are unknown fails unpredictably and is hard to repair. When it disappears, it leaves a service nobody can rebuild. See [[Digital resilience]].
+* '''Sobriety.''' We optimise poorly what we do not understand, so we keep everything: the largest model, all the data, every process. A solution we understand can often be replaced by a simple rule, a classical computation or a [[SLM|small model]]. See [[Digital sobriety]].
+* '''Skills.''' At individual level, intellectual debt takes the form of [[Cognitive surrender|cognitive surrender]]; at organisational level, know-how disappears because the machine exercises it instead of the teams.
+
+== Example ==
+
+''Illustrative case written for this page; it does not describe a real situation.''
+
+A public body has used a model for years to rank files for priority handling; results seemed good, and nobody knows which variables it relies on. When the application form changes, sorting quality degrades without warning and urgent files wait for weeks. Analysis shows the model relied mostly on the length of free-text answers. An explicit rule based on three documented criteria gives comparable results and can be checked and explained to users.
+
+== Acting responsibly ==
+
+* List the decisions and processes that rely on models the organisation cannot explain.
+* Reserve opaque models for uses where an error is minor and easy to correct.
+* At comparable performance, prefer the simplest, most explainable method.
+* Document what is known about a model, what is not, and how it was tested.
+* Plan a fallback if the model becomes unavailable or degrades.
+* Use the [[RGESN]] and [[GR491]] in design, and review models at each stage of their life cycle.
+
+== See also ==
+
+* [[Technical debt]] · [[Prompt debt]] · [[Cognitive surrender]] · [[Black box]] · [[Algorithmic bias]] · [[Responsible AI]] · [[AI governance]]
+
+=== References ===
+<references />
+
+[[Category:Artificial intelligence]]
+
+[[fr:Intellectual debt]]

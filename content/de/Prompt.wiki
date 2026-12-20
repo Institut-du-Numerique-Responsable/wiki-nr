@@ -1,0 +1,22 @@
+Ein '''Prompt''' ist die Anweisung, die einer [[Generative KI|generativen KI]] übermittelt wird, um eine Antwort zu erhalten.
+
+Seine Formulierung bestimmt weitgehend die Qualität des Ergebnisses: Ein vager Prompt liefert eine allgemeine Antwort, die Nutzerin oder der Nutzer fragt erneut nach, und jede Wiederholung verbraucht eine Inferenz.
+
+Eine gut formulierte Anfrage ist daher eine Frage der Effizienz ebenso wie der Suffizienz: Die richtige Antwort beim ersten Versuch kostet weniger als fünf Anläufe.
+
+Wer eine Anfrage nicht formulieren und die Antwort nicht beurteilen kann, für den gibt es seit 2025 einen eigenen Begriff: ''Ipromptisme''.
+
+== Worauf zu achten ist ==
+
+Der Inhalt eines Prompts verlässt das Informationssystem. Was eingegeben wird, kann der Anbieter speichern oder wiederverwenden (siehe [[Shadow AI]]). Ein Prompt kann zudem durch Injection missbraucht werden.
+
+== Siehe auch ==
+
+* [[Kontextuelles Prompting]] · [[Generative KI]] · [[Shadow AI]] · [[Prompt debt]]
+
+[[Kategorie:Künstliche Intelligenz]]
+
+[[fr:Prompt]]
+[[en:Prompt]]
+[[es:Prompt]]
+[[nl:Prompt]]

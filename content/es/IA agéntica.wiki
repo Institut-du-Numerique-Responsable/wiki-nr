@@ -21,5 +21,8 @@ Un agente multiplica las llamadas al modelo: cada etapa de razonamiento, cada he
 * [[IA Responsable]] · [[AI Act]] · [[Shadow AI]] · [[Modelo de inteligencia artificial]] · [[Sobriedad Digital]]
 
 [[Categoría:Inteligencia artificial]]
+
 [[fr:IA agentique]]
 [[en:Agentic AI]]
+[[de:Agentische KI]]
+[[nl:Agentische AI]]

@@ -1,0 +1,73 @@
+'''AI slop''' (van het Engelse ''slop'', “brij”, “prut”) verwijst naar digitale inhoud van lage kwaliteit die een [[Generatieve AI|generatieve AI]] in massa produceert: teksten, beelden, video’s of muziek die met weinig moeite gemaakt worden, vaak zonder echte vraag, en die verspreid worden om ruimte in te nemen eerder dan om te informeren.
+
+== Oorsprong ==
+
+Het woord circuleert sinds 2022 op fora en sociale netwerken en verspreidt zich in 2024 om de stroom gegenereerde inhoud te benoemen die zoekmachines en nieuwsfeeds overspoelt. Het Amerikaanse woordenboek Merriam-Webster riep “slop” uit tot woord van het jaar 2025, met de volgende definitie: digitale inhoud van lage kwaliteit, doorgaans in grote hoeveelheden geproduceerd met behulp van kunstmatige intelligentie. Het Australische woordenboek Macquarie koos datzelfde jaar de uitdrukking “AI slop”<ref>[https://techcrunch.com/2025/12/15/merriam-webster-names-slop-the-word-of-the-year/ TechCrunch, “Merriam-Webster names "slop" the word of the year”, 15 december 2025]</ref>.
+
+De term klinkt eerder spottend dan bezorgd. Hij verschilt van de [[Slop grenade|slop grenade]], die verwijst naar het doorsturen van niet-nagelezen AI-inhoud naar een collega.
+
+== Veelvoorkomende vormen ==
+
+* Sites met aan de lopende band gegenereerde inhoud om zoekmachineverkeer en advertentie-inkomsten binnen te halen.
+* Virale beelden en video’s die gemaakt zijn voor betrokkenheid op sociale netwerken.
+* Automatisch gegenereerde boeken, gidsen en consumentenrecensies op verkoopplatforms.
+* Reacties en professionele berichten die in serie geproduceerd worden om een online aanwezigheid te onderhouden.
+* Gegenereerde muziek die in massa op streamingplatforms verschijnt.
+
+== Analyse vanuit duurzame IT ==
+
+=== Milieuvoetafdruk ===
+
+Elke gegenereerde inhoud heeft een inferentie gekost. Niet alle inferenties wegen even zwaar: een studie van Hugging Face en Carnegie Mellon University mat dat het genereren van beelden gemiddeld meer dan 60 keer zoveel energie verbruikt als het genereren van tekst, namelijk 2,9 kWh tegenover 0,047 kWh per 1.000 generaties, met grote verschillen naargelang het model en de beeldgrootte<ref name="luccioni">[https://arxiv.org/abs/2311.16863 A. S. Luccioni, Y. Jernite en E. Strubell (Hugging Face, Carnegie Mellon University), “Power Hungry Processing: Watts Driving the Cost of AI Deployment?”, ACM FAccT, 2024]</ref>. Video, die in deze studie niet gemeten werd, schakelt tientallen beelden per seconde aan elkaar. AI slop voegt daarna kosten toe gedurende zijn hele levensduur: opslag, replicatie in datacenters, indexering door zoekmachines, verspreiding via netwerken, weergave op eindapparaten. Dat alles voor inhoud met weinig of geen gebruikswaarde.
+
+Het verschijnsel illustreert het reboundeffect: wanneer inhoud produceren bijna niets meer kost, produceert men er veel meer van. De lagere kosten per eenheid leiden tot een explosie van de volumes. In een organisatie wordt deze inhoud vaak ongesorteerd bewaard. Zodra ze als nutteloos herkend is, valt ze onder ROT-data (redundant, verouderd, triviaal) en kan ze verwijderd worden; zonder onderzoek of eigenaar vergroot ze de [[Dark Data|dark data]], waarvan niemand de inhoud of de waarde nog kent.
+
+=== Materiële voetafdruk ===
+
+AI slop wordt in massa geproduceerd: miljoenen beelden, video’s en teksten worden elke dag gegenereerd. Die inferenties draaien op servers met grafische processors, in datacenters die steeds vaker voor AI bestemd zijn. Het grootste deel van de voetafdruk van digitale technologie komt echter van de [[Fabricage|fabricage]] van de apparatuur: winning van metalen, productie van chips, assemblage. Grafische processors worden snel vervangen, en hun koeling vraagt elektriciteit en water (zie watervoetafdruk). Elk overbodig gebruik helpt nieuwe capaciteit te rechtvaardigen, en dus nieuwe apparatuur die gefabriceerd moet worden. Zie AI-infrastructuur.
+
+=== Informatievervuiling ===
+
+AI slop verergert [[Informatie-overload|informatie-overload]] en gedijt in de aandachtseconomie, die volume en betrokkenheid beloont eerder dan kwaliteit. Het verdrinkt betrouwbare bronnen, maakt het zoeken naar informatie langer en vervaagt de grens tussen gecontroleerde informatie en verzinsel. De fouten en hallucinaties van de modellen verspreiden zich er zonder controle.
+
+=== Achteruitgang van de modellen zelf ===
+
+AI-modellen trainen op gegevens die op het web verzameld worden. Hoe meer gegenereerde inhoud het web bevat, hoe meer de volgende modellen leren van AI-producties. Onderzoekers hebben aangetoond dat herhaalde training op gegenereerde gegevens de modellen doet achteruitgaan, waarbij ze de diversiteit van de oorspronkelijke gegevens verliezen<ref>[https://www.nature.com/articles/s41586-024-07566-y I. Shumailov et al., “AI models collapse when trained on recursively generated data”, Nature, juli 2024]</ref>. De kwaliteit van trainingsgegevens wordt een gemeenschappelijk goed dat bewaard moet worden.
+
+=== Sociale dimensie ===
+
+AI slop concurreert met makers, schrijvers en kunstenaars, vaak met modellen die op hun eigen werk getraind zijn. Het tast het vertrouwen in online inhoud aan, tot op het punt dat echte inhoud ervan verdacht wordt gegenereerd te zijn. De mensen die het minst vertrouwd zijn met digitale technologie, en dus digitaal kwetsbaar zijn, staan het meest bloot aan misleidende inhoud.
+
+=== Verantwoordelijkheid van organisaties ===
+
+Een organisatie kan onbedoeld AI slop produceren: blogartikelen die gegenereerd worden voor zoekmachineoptimalisatie of om door generatieve zoekmachines geciteerd te worden (zie [[Generative Engine Optimization|GEO]]), geautomatiseerde berichten, opgeblazen documentatie. Deze praktijken verbruiken middelen, schaden het imago van de organisatie en staan haaks op een aanpak van [[Digitale soberheid|digitale soberheid]]. Minder maar beter publiceren hoort ook bij maatschappelijk verantwoord ondernemen.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een bedrijf besluit zijn blog elke dag te vullen met een gegenereerd artikel, geïllustreerd met een gegenereerd beeld, om zijn vindbaarheid te verbeteren. In een jaar publiceert het 365 artikelen die weinig mensen lezen, waarvan sommige fouten over zijn eigen producten bevatten. Elk artikel wordt opgeslagen, geback-upt, geïndexeerd en aan de robots van zoekmachines geserveerd. Een aanpak van duurzame IT keert die logica om: enkele artikelen per maand, geschreven of nagelezen door iemand die het onderwerp kent, geïllustreerd met bestaande beelden, en een jaarlijkse opruiming van de inhoud die niet meer geraadpleegd wordt.
+
+== Handelen vanuit duurzame IT ==
+
+* Gegenereerde inhoud alleen publiceren als ze aan een vastgestelde behoefte beantwoordt en na menselijke nalezing.
+* Eén korte en gecontroleerde inhoud verkiezen boven meerdere gegenereerde inhouden.
+* Het aandeel van AI in gepubliceerde inhoud vermelden.
+* Geen beelden en video’s genereren wanneer een bestaande bron of een tekst volstaat.
+* Gepubliceerde inhoud regelmatig sorteren en verwijderen wat niet meer dient.
+* Deze principes opnemen in het [[Verantwoorde AI Charter|charter voor verantwoorde AI]] en in het redactiebeleid van de organisatie.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te onderzoeken, van de afbakening tot de buitengebruikstelling.
+
+== Zie ook ==
+
+* [[Slop grenade]] · [[Informatie-overload]] · [[Generatieve AI]] · [[Verification tax]] · [[Digitale soberheid]] · [[Generative Engine Optimization|Generative Engine Optimization (GEO)]] · [[Answer Engine Optimization|Answer Engine Optimization (AEO)]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:AI slop]]
+[[en:AI slop]]
+[[es:AI slop]]
+[[de:AI slop]]

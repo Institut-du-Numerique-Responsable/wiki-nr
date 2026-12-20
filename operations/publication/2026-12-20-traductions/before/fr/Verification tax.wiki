@@ -1,0 +1,66 @@
+La '''verification tax''' (en français : '''taxe de vérification''') désigne le temps et l’effort nécessaires pour relire, contrôler, corriger et parfois refaire un contenu produit par une [[IA_générative|IA générative]]. Elle réduit, voire annule, le gain de temps que l’outil promet.
+
+== Origine ==
+
+L’expression s’est diffusée en 2026 dans la presse professionnelle. L’éditeur de logiciels de gestion Sage l’a employée pour décrire un constat de ses enquêtes : une partie des professionnels interrogés déclarent que la vérification absorbe plus de la moitié du temps gagné grâce à l’IA<ref>[https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai Accounting Today, « Time saved by AI partially canceled out by time spent checking AI »]</ref>. Le terme s’applique particulièrement aux métiers où l’erreur engage la responsabilité : droit, comptabilité, santé, ingénierie.
+
+D’autres termes voisins circulent, comme ''AI rework tax'' ou ''oversight tax''. Ils décrivent le même phénomène. Les chiffres publiés viennent surtout d’éditeurs et de cabinets de conseil, et aucune méthode de mesure ne fait référence.
+
+== Le calcul réel du gain ==
+
+Le gain d’un outil d’IA ne se mesure pas au temps de génération, mais au bilan complet :
+
+: '''gain réel''' = temps de la tâche sans IA − (temps de formulation + temps de génération + temps de vérification + temps de correction)
+
+L’IA est rentable quand vérifier coûte bien moins cher que produire soi-même. C’est le cas d’un texte court dans un domaine que l’on maîtrise, ou d’un code couvert par des tests automatiques. Elle l’est moins quand la vérification exige de refaire le travail : vérifier une citation juridique, recalculer un chiffre, relire un long rapport dans un domaine mal connu.
+
+La taxe dépend donc moins de l’outil que de la tâche et de la personne. Une personne experte repère vite les erreurs ; une personne débutante, qui attend le plus de l’outil, peine à les voir.
+
+== Analyse au regard du numérique responsable ==
+
+=== Mesurer l’utilité réelle ===
+
+La verification tax oblige à évaluer l’IA sur sa valeur nette, pas sur sa vitesse apparente. C’est le sens de la démarche [[Utile_Utilisable_Utilisé|utile, utilisable, utilisé]] : un outil qui fait gagner du temps à la génération mais en fait perdre à la vérification n’est pas utile. Les indicateurs de déploiement de l’IA devraient intégrer le temps de contrôle, et pas seulement le nombre d’utilisateurs ou de requêtes.
+
+=== Empreinte environnementale ===
+
+Quand la vérification annule le gain, l’[[Inférence|inférence]] a consommé de l’énergie et du matériel sans contrepartie. La tentation de relancer l’IA jusqu’à obtenir une réponse acceptable aggrave le bilan. Déployer l’IA sur des tâches où la taxe est élevée revient à ajouter une consommation sans réduire le travail humain : l’inverse de la [[Sobriété_Numérique|sobriété numérique]].
+
+=== Contourner la taxe : un risque ===
+
+La vérification est fastidieuse, et la tentation est grande de l’éviter. Celui qui ne vérifie pas transfère la taxe à ses destinataires : c’est la [[Slop_grenade|slop grenade]]. Celui qui se fie à l’IA sans examen tombe dans le [[Cognitive_surrender|cognitive surrender]]. La taxe ne disparaît pas ; elle se reporte sur d’autres personnes ou se paie plus tard sous forme d’erreurs.
+
+=== Qualité de vie au travail ===
+
+Relire des contenus générés est un travail exigeant et peu valorisé. Passer de la production à la vérification permanente change la nature des métiers et peut appauvrir le travail. Ces effets relèvent de la [[Qualité_de_Vie_au_Travail|qualité de vie au travail]] et doivent être examinés avant de généraliser un outil.
+
+=== Compétences ===
+
+Pour vérifier, il faut savoir faire. Si l’IA prend en charge l’apprentissage des débutants, l’organisation perd peu à peu les personnes capables de contrôler ses résultats. La taxe augmente alors avec le temps, en même temps que la [[Intellectual_debt|dette intellectuelle]].
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Un cabinet teste un outil d’IA pour rédiger des notes de synthèse juridiques. La rédaction passe de trois heures à dix minutes. Mais chaque note cite en moyenne douze décisions de justice, dont certaines inexistantes ou mal rapportées : la vérification prend deux heures et demie. Le gain réel est d’environ vingt minutes, pas de deux heures cinquante. Le cabinet réserve finalement l’outil à la reformulation de passages déjà vérifiés, où la relecture est rapide.
+
+== Agir dans une démarche NR ==
+
+* Mesurer, sur quelques tâches types, le temps total avec et sans IA, vérification comprise.
+* Réserver l’IA aux tâches où le contrôle est rapide et fiable : tests automatiques, domaine maîtrisé, sources faciles à vérifier.
+* Exiger des réponses sourcées, pour vérifier les sources plutôt que de refaire le raisonnement.
+* Reconnaître le temps de vérification dans l’organisation du travail plutôt que de le supposer nul.
+* Ne pas confier à l’IA les tâches que l’on ne serait pas capable de vérifier.
+* Réévaluer régulièrement : la taxe évolue avec les modèles, les tâches et les compétences des équipes.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[Slop_grenade|Slop grenade]] · [[Cognitive_surrender|Cognitive surrender]] · [[Intellectual_debt|Intellectual debt]] · [[Hallucination]] · [[Effet_Rebond|Effet rebond]] · [[Utile_Utilisable_Utilisé|Utile Utilisable Utilisé]] · [[IA_générative|IA générative]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:Verification tax]]

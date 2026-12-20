@@ -69,3 +69,6 @@ Un chef de projet demande à une IA un compte rendu de réunion à partir de la 
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Slop grenade]]
+[[es:Slop grenade]]
+[[de:Slop grenade]]
+[[nl:Slop grenade]]

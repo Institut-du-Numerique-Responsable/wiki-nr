@@ -22,3 +22,6 @@ The model does not consult a knowledge base. It produces the most probable conti
 [[Category:Artificial intelligence]]
 
 [[fr:IA générative]]
+[[es:IA generativa]]
+[[de:Generative KI]]
+[[nl:Generatieve AI]]

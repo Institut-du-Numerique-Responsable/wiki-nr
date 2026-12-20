@@ -64,3 +64,6 @@ Une gestionnaire de ressources humaines demande à un assistant d’IA si un sal
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Cognitive surrender]]
+[[es:Cognitive surrender]]
+[[de:Cognitive surrender]]
+[[nl:Cognitive surrender]]

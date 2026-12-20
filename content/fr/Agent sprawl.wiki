@@ -74,3 +74,6 @@ Dans une collectivité, trois services créent chacun un agent qui résume la pr
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Agent sprawl]]
+[[es:Agent sprawl]]
+[[de:Agent sprawl]]
+[[nl:Agent sprawl]]

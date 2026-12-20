@@ -43,3 +43,6 @@ A law firm tests an AI tool for drafting legal memos. Drafting drops from three 
 [[Category:Artificial intelligence]]
 
 [[fr:Verification tax]]
+[[es:Verification tax]]
+[[de:Verification tax]]
+[[nl:Verification tax]]

@@ -1,0 +1,680 @@
+[
+  {
+    "language": "en",
+    "title": "Generative Engine Optimization",
+    "revision": 247,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Generative Engine Optimization",
+    "revision": 153,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Generative Engine Optimization",
+    "revision": 156,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Generative Engine Optimization",
+    "revision": 75,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Answer Engine Optimization",
+    "revision": 248,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Answer Engine Optimization",
+    "revision": 154,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Answer Engine Optimization",
+    "revision": 157,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Answer Engine Optimization",
+    "revision": 76,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "AI slop",
+    "revision": 155,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "AI slop",
+    "revision": 158,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "AI slop",
+    "revision": 77,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Slop grenade",
+    "revision": 156,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Slop grenade",
+    "revision": 159,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Slop grenade",
+    "revision": 78,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Cognitive surrender",
+    "revision": 157,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Cognitive surrender",
+    "revision": 160,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Cognitive surrender",
+    "revision": 79,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Verification tax",
+    "revision": 158,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Verification tax",
+    "revision": 161,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Verification tax",
+    "revision": 80,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Intellectual debt",
+    "revision": 159,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Intellectual debt",
+    "revision": 162,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Intellectual debt",
+    "revision": 81,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Prompt debt",
+    "revision": 160,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Prompt debt",
+    "revision": 163,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Prompt debt",
+    "revision": 82,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Agent sprawl",
+    "revision": 161,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Agent sprawl",
+    "revision": 164,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Agent sprawl",
+    "revision": 83,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Harness engineering",
+    "revision": 162,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Harness engineering",
+    "revision": 165,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Harness engineering",
+    "revision": 84,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Shadow AI",
+    "revision": 166,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Shadow AI",
+    "revision": 85,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "IA generativa",
+    "revision": 163,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Generative KI",
+    "revision": 167,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Generatieve AI",
+    "revision": 86,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Agentische KI",
+    "revision": 168,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Agentische AI",
+    "revision": 87,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Dark Data",
+    "revision": 249,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Dark Data",
+    "revision": 164,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Dark Data",
+    "revision": 169,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Dark Data",
+    "revision": 88,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "ROT data",
+    "revision": 250,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Datos ROT",
+    "revision": 165,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "ROT-Daten",
+    "revision": 170,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "ROT-data",
+    "revision": 89,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Information overload",
+    "revision": 251,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Infoxicación",
+    "revision": 166,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Informationsüberflutung",
+    "revision": 171,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Informatie-overload",
+    "revision": 90,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Prompt",
+    "revision": 252,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Prompt",
+    "revision": 167,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Prompt",
+    "revision": 172,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Prompt",
+    "revision": 91,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Digital illiteracy",
+    "revision": 253,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Analfabetismo digital",
+    "revision": 168,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Digitaler Analphabetismus",
+    "revision": 173,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Digitale ongeletterdheid",
+    "revision": 92,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Reuse",
+    "revision": 254,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Wiederverwendung",
+    "revision": 174,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Hergebruik",
+    "revision": 93,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Digital Cleanup Day",
+    "revision": 255,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "Digital Cleanup Day",
+    "revision": 169,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "Digital Cleanup Day",
+    "revision": 175,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Digital Cleanup Day",
+    "revision": 94,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "Planned obsolescence",
+    "revision": 256,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "Geplande veroudering",
+    "revision": 95,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "GEO",
+    "revision": 257,
+    "base_revision": 0
+  },
+  {
+    "language": "en",
+    "title": "AEO",
+    "revision": 258,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "GEO",
+    "revision": 170,
+    "base_revision": 0
+  },
+  {
+    "language": "es",
+    "title": "AEO",
+    "revision": 171,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "GEO",
+    "revision": 176,
+    "base_revision": 0
+  },
+  {
+    "language": "de",
+    "title": "AEO",
+    "revision": 177,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "GEO",
+    "revision": 96,
+    "base_revision": 0
+  },
+  {
+    "language": "nl",
+    "title": "AEO",
+    "revision": 97,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "Generative Engine Optimization",
+    "revision": 1087,
+    "base_revision": 1085
+  },
+  {
+    "language": "fr",
+    "title": "Answer Engine Optimization",
+    "revision": 1088,
+    "base_revision": 1086
+  },
+  {
+    "language": "fr",
+    "title": "AI slop",
+    "revision": 1089,
+    "base_revision": 1082
+  },
+  {
+    "language": "en",
+    "title": "AI slop",
+    "revision": 259,
+    "base_revision": 202
+  },
+  {
+    "language": "fr",
+    "title": "Slop grenade",
+    "revision": 1090,
+    "base_revision": 1025
+  },
+  {
+    "language": "en",
+    "title": "Slop grenade",
+    "revision": 260,
+    "base_revision": 208
+  },
+  {
+    "language": "fr",
+    "title": "Cognitive surrender",
+    "revision": 1091,
+    "base_revision": 1075
+  },
+  {
+    "language": "en",
+    "title": "Cognitive surrender",
+    "revision": 261,
+    "base_revision": 204
+  },
+  {
+    "language": "fr",
+    "title": "Verification tax",
+    "revision": 1092,
+    "base_revision": 1026
+  },
+  {
+    "language": "en",
+    "title": "Verification tax",
+    "revision": 262,
+    "base_revision": 210
+  },
+  {
+    "language": "fr",
+    "title": "Intellectual debt",
+    "revision": 1093,
+    "base_revision": 1023
+  },
+  {
+    "language": "en",
+    "title": "Intellectual debt",
+    "revision": 263,
+    "base_revision": 206
+  },
+  {
+    "language": "fr",
+    "title": "Prompt debt",
+    "revision": 1094,
+    "base_revision": 1024
+  },
+  {
+    "language": "en",
+    "title": "Prompt debt",
+    "revision": 264,
+    "base_revision": 207
+  },
+  {
+    "language": "fr",
+    "title": "Agent sprawl",
+    "revision": 1095,
+    "base_revision": 1019
+  },
+  {
+    "language": "en",
+    "title": "Agent sprawl",
+    "revision": 265,
+    "base_revision": 203
+  },
+  {
+    "language": "fr",
+    "title": "Harness engineering",
+    "revision": 1096,
+    "base_revision": 1022
+  },
+  {
+    "language": "en",
+    "title": "Harness engineering",
+    "revision": 266,
+    "base_revision": 205
+  },
+  {
+    "language": "fr",
+    "title": "Shadow AI",
+    "revision": 1097,
+    "base_revision": 1014
+  },
+  {
+    "language": "en",
+    "title": "Shadow AI",
+    "revision": 267,
+    "base_revision": 175
+  },
+  {
+    "language": "es",
+    "title": "Shadow AI",
+    "revision": 172,
+    "base_revision": 95
+  },
+  {
+    "language": "fr",
+    "title": "IA générative",
+    "revision": 1098,
+    "base_revision": 950
+  },
+  {
+    "language": "en",
+    "title": "Generative AI",
+    "revision": 268,
+    "base_revision": 185
+  },
+  {
+    "language": "fr",
+    "title": "IA agentique",
+    "revision": 1099,
+    "base_revision": 1003
+  },
+  {
+    "language": "en",
+    "title": "Agentic AI",
+    "revision": 269,
+    "base_revision": 173
+  },
+  {
+    "language": "es",
+    "title": "IA agéntica",
+    "revision": 173,
+    "base_revision": 93
+  },
+  {
+    "language": "fr",
+    "title": "Dark Data",
+    "revision": 1100,
+    "base_revision": 956
+  },
+  {
+    "language": "fr",
+    "title": "Données ROT",
+    "revision": 1101,
+    "base_revision": 1058
+  },
+  {
+    "language": "fr",
+    "title": "Infobésité",
+    "revision": 1102,
+    "base_revision": 1004
+  },
+  {
+    "language": "fr",
+    "title": "Prompt",
+    "revision": 1103,
+    "base_revision": 1073
+  },
+  {
+    "language": "fr",
+    "title": "Illectronisme",
+    "revision": 1104,
+    "base_revision": 1074
+  },
+  {
+    "language": "fr",
+    "title": "Réemploi",
+    "revision": 1105,
+    "base_revision": 847
+  },
+  {
+    "language": "es",
+    "title": "Reutilización",
+    "revision": 174,
+    "base_revision": 136
+  },
+  {
+    "language": "fr",
+    "title": "Digital Cleanup Day",
+    "revision": 1106,
+    "base_revision": 861
+  },
+  {
+    "language": "fr",
+    "title": "Obsolescence Programmée",
+    "revision": 1107,
+    "base_revision": 843
+  },
+  {
+    "language": "es",
+    "title": "Obsolescencia Programada",
+    "revision": 175,
+    "base_revision": 132
+  },
+  {
+    "language": "de",
+    "title": "Geplante Obsoleszenz",
+    "revision": 178,
+    "base_revision": 125
+  }
+]

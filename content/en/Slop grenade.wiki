@@ -46,3 +46,6 @@ A project manager asks an AI for meeting notes from the transcript and sends the
 [[Category:Artificial intelligence]]
 
 [[fr:Slop grenade]]
+[[es:Slop grenade]]
+[[de:Slop grenade]]
+[[nl:Slop grenade]]

@@ -75,3 +75,6 @@ Ces mesures relèvent de l’[[Ecoconception|écoconception]] des services d’I
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Prompt debt]]
+[[es:Prompt debt]]
+[[de:Prompt debt]]
+[[nl:Prompt debt]]

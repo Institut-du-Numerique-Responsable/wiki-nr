@@ -64,3 +64,6 @@ Un cabinet teste un outil d’IA pour rédiger des notes de synthèse juridiques
 [[Catégorie:Intelligence artificielle]]
 
 [[en:Verification tax]]
+[[es:Verification tax]]
+[[de:Verification tax]]
+[[nl:Verification tax]]

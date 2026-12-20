@@ -1,0 +1,69 @@
+'''Cognitive surrender''' (vrij vertaald '''cognitieve overgave''') is het overnemen van het antwoord van een kunstmatige intelligentie in plaats van het eigen oordeel, zonder het te controleren en vaak zonder die overdracht op te merken. De persoon stelt dat antwoord daarna voor als de eigen conclusie.
+
+== Oorsprong ==
+
+Steven Shaw en Gideon Nave, onderzoekers aan de Wharton School van de University of Pennsylvania, formuleerden het begrip in 2026. Zij bouwen voort op het klassieke onderscheid tussen het intuïtieve “systeem 1” en het beredeneerde “systeem 2”, en voegen er een “systeem 3” aan toe: de kunstmatige, externe en geautomatiseerde cognitie waaraan men een deel van het redeneren overlaat<ref>[https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/ Wharton Executive Education, “Thinking Fast, Slow, Artificially: AI and Your Brain”, mei 2026]</ref>.
+
+Hun experimenten omvatten 1.372 deelnemers en bijna 9.600 redeneerproblemen. Wanneer de geraadpleegde AI het juiste antwoord gaf, steeg de nauwkeurigheid van de deelnemers met 25 punten ten opzichte van de groep zonder AI. Wanneer de AI zich vergiste, daalde ze 15 punten onder dat referentieniveau. Een groot vertrouwen in AI en weinig zin in denkinspanning versterkten de neiging om op AI te vertrouwen<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, “High trust in AI leaves individuals vulnerable to "cognitive surrender," study finds”, april 2026]</ref>.
+
+== Uitbesteden of overgeven ==
+
+De auteurs onderscheiden cognitive surrender van '''cognitieve uitbesteding''' (''cognitive offloading''). Wie een rekenmachine of agenda gebruikt, besteedt een taak uit maar houdt het resultaat in de hand. Bij overgave vervangt het oordeel van de machine dat van de persoon: de signalen die normaal tot controle aanzetten, zoals het gevoel dat er iets niet klopt, verdwijnen.
+
+Overgave is niet altijd schadelijk. Wanneer de AI betrouwbaar is voor de taak, verbetert vertrouwen erop de snelheid en juistheid van de antwoorden. Het probleem ligt in de '''kalibratie''': weten wanneer je het hulpmiddel kunt vertrouwen en wanneer je het moet tegenspreken.
+
+Het begrip sluit aan bij de '''automatiseringsbias''' (''automation bias''), die al lang bestudeerd wordt in de luchtvaart en de geneeskunde: de neiging om een automatische aanbeveling te volgen, ook wanneer ze fout is.
+
+== Analyse vanuit duurzame IT ==
+
+=== Kwaliteit van beslissingen en verantwoordelijkheid ===
+
+Een organisatie waarvan de leden de antwoorden van AI goedkeuren zonder ze te onderzoeken, erft de hallucinaties en vooroordelen ervan, met de bijbehorende stelligheid. De fouten sijpelen door in beslissingen, documenten en uitwisselingen: individuele cognitieve overgave voedt collectieve [[Slop grenade|slop grenades]].
+
+De [[AI Act]] neemt dit risico ernstig. Voor AI-systemen met een hoog risico eist hij dat de personen die met het menselijk toezicht belast zijn, zich bewust blijven van de neiging om te veel te vertrouwen op de geproduceerde output, wat hij “automation bias” noemt (artikel 14). Menselijk toezicht dat alleen goedkeurt, houdt geen toezicht.
+
+=== Vaardigheden en autonomie ===
+
+Wie het redeneren systematisch uitbesteedt, verliest de oefening, en daarmee het vermogen om een fout van het hulpmiddel op te merken. Het risico geldt vooral voor het leren: wie een vaardigheid nooit verworven heeft, kan niet controleren wat de AI in zijn plaats produceert. Digitale kwetsbaarheid verandert dan van vorm: men kan het hulpmiddel gebruiken, maar niet meer zonder.
+
+=== Inclusie ===
+
+De studie toont dat de neiging om op AI te vertrouwen van persoon tot persoon verschilt. Zonder opleiding kan AI de kloof vergroten tussen wie haar weet te bevragen en wie haar volgt. Dat verlengt de kwestie van de digitale kloof: toegang tot de hulpmiddelen volstaat niet meer, men moet ook het vermogen behouden om ze te beoordelen.
+
+=== Veerkracht en afhankelijkheid ===
+
+Een team dat zonder AI niet meer kan redeneren, wordt afhankelijk van de beschikbaarheid van de dienst, van de leverancier en van diens prijsvoorwaarden. Cognitieve overgave verzwakt de digitale veerkracht en de strategische autonomie van de organisatie.
+
+=== Milieuvoetafdruk ===
+
+Het effect is indirect. De reflex om alles aan AI voor te leggen, ook vragen die men zelf zou kunnen beslechten, vermenigvuldigt de inferenties zonder echte winst. Dat is een vorm van reboundeffect: het hulpmiddel, voorgesteld als tijdwinst, wordt een verplichte stap in elke denkoefening. [[Digitale soberheid]] nodigt uit om AI voor te behouden aan taken waarin ze een waarde levert die men kan controleren.
+
+== Voorbeeld ==
+
+''Illustratief geval, opgesteld voor dit artikel: het beschrijft geen echte situatie.''
+
+Een hr-medewerker vraagt een AI-assistent of een werknemer recht heeft op een bijzonder verlof. Het antwoord is duidelijk, stellig en citeert een wetsartikel. Ze stuurt het ongewijzigd door. Het geciteerde artikel bestaat, maar de collectieve arbeidsovereenkomst van het bedrijf voorziet in een gunstigere regeling, die de AI niet kende. Eerst een eigen hypothese formuleren (“de cao moet gecontroleerd worden”) en de toepasselijke bron eisen, had volstaan om de fout op te merken.
+
+== Handelen vanuit duurzame IT ==
+
+* Opleiden tot kalibratie: de taken kennen waarin het hulpmiddel betrouwbaar is en die waarin het zich vaak vergist.
+* Een eigen hypothese formuleren voordat je de AI raadpleegt, en daarna vergelijken.
+* Controleerbare bronnen eisen voor elk antwoord dat een beslissing onderbouwt, en ze controleren.
+* Echt menselijk toezicht organiseren: tijd, bekwaamheid en legitimiteit om de machine tegen te spreken.
+* Leermomenten zonder AI bewaren, vooral in de initiële opleiding en bij het begin van een nieuwe functie.
+* Deze principes opnemen in het [[Verantwoorde AI Charter|charter voor verantwoorde AI]] van de organisatie.
+* Steunen op het [[RGESN]] en het [[GR491]] om deze regels in het ontwerp van de dienst op te nemen, en op de levenscyclus van AI om ze in elke fase te onderzoeken, van de afbakening tot de buitengebruikstelling.
+
+== Zie ook ==
+
+* [[Verantwoorde AI]] · [[Slop grenade]] · [[Verification tax]] · [[Intellectual debt]] · [[RGESN]] · [[GR491]]
+
+=== Referenties ===
+<references />
+
+[[Categorie:Kunstmatige intelligentie]]
+
+[[fr:Cognitive surrender]]
+[[en:Cognitive surrender]]
+[[es:Cognitive surrender]]
+[[de:Cognitive surrender]]

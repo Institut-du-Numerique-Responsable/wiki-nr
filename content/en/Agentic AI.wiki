@@ -21,5 +21,8 @@ An agent multiplies calls to the model: every reasoning step, every tool invoked
 * [[Generative AI]] · [[Inference]] · [[AI governance]] · [[Responsible AI]] · [[AI Act]] · [[Shadow AI]]
 
 [[Category:Artificial intelligence]]
+
 [[fr:IA agentique]]
 [[es:IA agéntica]]
+[[de:Agentische KI]]
+[[nl:Agentische AI]]

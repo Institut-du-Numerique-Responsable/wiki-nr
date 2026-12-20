@@ -26,4 +26,8 @@ Le '''fonds réemploi''' a pour objectif de soutenir les acteurs de l’économi
 
 
 == Liens externes ==
+
+[[en:Reuse]]
 [[es:Reutilización]]
+[[de:Wiederverwendung]]
+[[nl:Hergebruik]]

@@ -49,3 +49,8 @@ Avec l’IA générative, une autre difficulté apparaît chez des personnes à 
 * [https://www.senat.fr/presse/cp20200918b.html Sénat : mission d’information sur l’illectronisme (2020)]
 
 [[Catégorie:Concepts]]
+
+[[en:Digital illiteracy]]
+[[es:Analfabetismo digital]]
+[[de:Digitaler Analphabetismus]]
+[[nl:Digitale ongeletterdheid]]
