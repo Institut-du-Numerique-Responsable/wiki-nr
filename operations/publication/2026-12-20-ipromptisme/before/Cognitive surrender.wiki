@@ -1,0 +1,66 @@
+Le '''cognitive surrender''' (que l’on peut traduire par '''reddition cognitive''') désigne le fait d’adopter la réponse d’une [[Intelligence_Artificielle|intelligence artificielle]] à la place de son propre jugement, sans la vérifier et souvent sans se rendre compte de ce transfert. La personne présente ensuite cette réponse comme sa propre conclusion.
+
+== Origine ==
+
+La notion a été formulée en 2026 par Steven Shaw et Gideon Nave, chercheurs à la Wharton School de l’université de Pennsylvanie. Ils prolongent la distinction classique entre le « système 1 », intuitif, et le « système 2 », délibératif, en ajoutant un « système 3 » : la cognition artificielle, externe et automatisée, à laquelle on délègue une partie du raisonnement<ref>[https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/ Wharton Executive Education, « Thinking Fast, Slow, Artificially: AI and Your Brain », mai 2026]</ref>.
+
+Leurs expériences ont porté sur 1 372 participants et près de 9 600 problèmes de raisonnement. Lorsque l’IA consultée donnait la bonne réponse, la précision des participants augmentait de 25 points par rapport au groupe sans IA. Lorsqu’elle se trompait, elle chutait de 15 points sous ce niveau de référence. Une forte confiance dans l’IA et un faible goût pour l’effort de réflexion augmentaient la tendance à s’en remettre à elle<ref>[https://www.psypost.org/high-trust-in-ai-leaves-individuals-vulnerable-to-cognitive-surrender-study-finds/ PsyPost, « High trust in AI leaves individuals vulnerable to "cognitive surrender," study finds », avril 2026]</ref>.
+
+== Délégation ou reddition ==
+
+Les auteurs distinguent le cognitive surrender de la '''délégation cognitive''' (''cognitive offloading''). Utiliser une calculatrice ou un agenda, c’est déléguer une tâche en gardant la maîtrise du résultat. Dans la reddition, le jugement de la machine remplace celui de la personne : les signaux qui inciteraient d’ordinaire à vérifier, comme le sentiment que quelque chose cloche, s’effacent.
+
+La reddition n’est pas toujours néfaste. Quand l’IA est fiable sur la tâche, s’y fier améliore la vitesse et la justesse des réponses. Le problème tient à la '''calibration''' : savoir quand faire confiance à l’outil et quand le contredire.
+
+La notion rejoint le '''biais d’automatisation''', étudié de longue date dans l’aviation et la médecine : la tendance à suivre une recommandation automatique même lorsqu’elle est fausse.
+
+== Analyse au regard du numérique responsable ==
+
+=== Qualité des décisions et responsabilité ===
+
+Une organisation dont les membres valident les réponses de l’IA sans les examiner hérite de ses [[Hallucination|hallucinations]] et de ses [[Biais_algorithmique|biais]], avec l’assurance en plus. Les erreurs remontent dans les décisions, les documents et les échanges : la reddition cognitive individuelle alimente les [[Slop_grenade|slop grenades]] collectives.
+
+L’[[AI_Act|AI Act]] prend ce risque au sérieux. Pour les systèmes d’IA à haut risque, il exige que les personnes chargées du contrôle humain restent conscientes de la tendance à se fier excessivement aux résultats produits, qu’il nomme « biais d’automatisation » (article 14). Un contrôle humain qui se contente de valider ne contrôle rien.
+
+=== Compétences et autonomie ===
+
+Déléguer systématiquement le raisonnement fait perdre la pratique, et avec elle la capacité à repérer une erreur de l’outil. Le risque concerne particulièrement les apprentissages : une personne qui n’a jamais acquis une compétence ne peut pas vérifier ce que l’IA produit à sa place. La [[Fragilité_Numérique|fragilité numérique]] change alors de forme : on sait utiliser l’outil, mais plus s’en passer.
+
+=== Inclusion ===
+
+L’étude montre que la tendance à s’en remettre à l’IA varie selon les personnes. Sans formation, l’IA peut creuser les écarts entre ceux qui savent la questionner et ceux qui la suivent. L’enjeu prolonge celui de la [[Fracture_Numérique|fracture numérique]] : il ne suffit plus d’avoir accès aux outils, il faut garder la capacité de les juger.
+
+=== Résilience et dépendance ===
+
+Une équipe qui ne sait plus raisonner sans IA devient dépendante de la disponibilité du service, de son fournisseur et de ses conditions tarifaires. La reddition cognitive fragilise la [[Résilience_numérique|résilience numérique]] et l’[[Autonomie_stratégique|autonomie stratégique]] de l’organisation.
+
+=== Empreinte environnementale ===
+
+L’effet est indirect. Le réflexe de tout soumettre à l’IA, y compris des questions qu’on saurait trancher seul, multiplie les [[Inférence|inférences]] sans gain réel. C’est une forme d’[[Effet_Rebond|effet rebond]] : l’outil, présenté comme un gain de temps, devient une étape obligatoire de chaque réflexion. La [[Sobriété_Numérique|sobriété numérique]] invite à réserver l’IA aux tâches où elle apporte une valeur que l’on peut vérifier.
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Une gestionnaire de ressources humaines demande à un assistant d’IA si un salarié a droit à un congé particulier. La réponse est claire, assurée et cite un article de loi. Elle la transmet telle quelle. L’article cité existe, mais la convention collective de l’entreprise prévoit un régime plus favorable, que l’IA ignorait. Formuler d’abord sa propre hypothèse (« il faut vérifier la convention collective ») et exiger la source applicable aurait suffi à repérer l’erreur.
+
+== Agir dans une démarche NR ==
+
+* Former à la calibration : connaître les tâches où l’outil est fiable et celles où il se trompe souvent.
+* Formuler sa propre hypothèse avant de consulter l’IA, puis comparer.
+* Exiger des sources vérifiables pour toute réponse qui fonde une décision, et les vérifier.
+* Organiser un contrôle humain réel : temps, compétence et légitimité pour contredire la machine.
+* Préserver des temps d’apprentissage sans IA, en particulier en formation initiale et à la prise de poste.
+* Inscrire ces principes dans la [[Charte_IA_Responsable|charte IA responsable]] de l’organisation.
+* S’appuyer sur le [[RGESN]] et le [[GR491]] pour intégrer ces règles à la conception du service, et sur le [[Cycle_de_vie_de_l'IA|cycle de vie de l’IA]] pour les examiner à chaque étape, du cadrage au retrait.
+
+== Voir aussi ==
+
+* [[IA_Responsable|IA responsable]] · [[Explicabilité]] · [[Hallucination]] · [[Biais_algorithmique|Biais algorithmique]] · [[Slop_grenade|Slop grenade]] · [[Verification_tax|Verification tax]] · [[Intellectual_debt|Intellectual debt]] · [[Fragilité_Numérique|Fragilité numérique]] · [[Gouvernance_de_l'IA|Gouvernance de l’IA]] · [[Éthique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]
+
+[[en:Cognitive surrender]]

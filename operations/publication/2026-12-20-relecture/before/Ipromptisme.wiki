@@ -1,0 +1,86 @@
+''Notion en cours de construction : le wiki s’appuie ici sur un concept proposé en 2025, encore en cours de définition par son auteur, peu repris à ce jour et non évalué par des études indépendantes. La fiche évoluera avec les travaux publiés.''
+
+L’'''ipromptisme''' désigne l’incapacité à dialoguer avec une [[IA_générative|IA générative]] : formuler une demande pertinente, guider l’outil et juger ce qu’il répond. Romain Bailleul, formateur et consultant en IA, a forgé ce néologisme en 2025. Il y voit une nouvelle forme d’illettrisme, qui sépare « ceux qui savent prompter et ceux qui ne le savent pas »<ref name="bailleul-site">[https://www.romainbailleul.fr/ipromptisme Romain Bailleul, « Ipromptisme : définition et enjeux du nouvel illettrisme à l’ère de l’IA »], romainbailleul.fr, consulté le 20 décembre 2026.</ref>.
+
+== Origine du terme ==
+
+Le mot part de ''[[Prompt|prompt]]'', l’instruction transmise à l’IA, et lui ajoute le suffixe « -isme ». Le préfixe « i- » renvoie à l’illettrisme et à l’[[Illectronisme|illectronisme]]<ref name="bailleul-site" />.
+
+L’auteur expose la notion dans un document de travail déposé sur Zenodo le 19 novembre 2025<ref name="zenodo">[https://doi.org/10.5281/zenodo.23212581 Romain Bailleul, « L’Ipromptisme : vers un nouvel illettrisme à l’ère de l’intelligence artificielle générative ? »], document de travail, Zenodo, 19 novembre 2025, licence CC BY 4.0.</ref>. Il le présente comme un ''position paper'' : le texte formule une hypothèse sans apporter de données empiriques originales, et l’auteur appelle à des études longitudinales pour l’éprouver<ref name="bailleul-site" />.
+
+== De l’illettrisme à l’ipromptisme ==
+
+L’auteur place la notion au bout d’une filiation :
+* l’illettrisme : la personne maîtrise mal la lecture et l’écriture ;
+* l’[[Illectronisme|illectronisme]] : elle ne sait pas se servir des outils numériques ;
+* l’ipromptisme : elle sait ouvrir l’outil, mais ne maîtrise pas le dialogue avec lui.
+
+Une personne à l’aise avec un ordinateur peut ainsi relever de l’ipromptisme. La compétence en jeu tient à la façon de poser une question, de la reformuler et d’examiner la réponse.
+
+== Mécanismes décrits ==
+
+=== Délégation de la pensée ===
+
+L’auteur oppose deux profils. L’utilisateur qu’il appelle « iprompt » écrit des demandes vagues, attend une réponse rapide, délègue tout son raisonnement et accepte le résultat sans le critiquer. L’utilisateur expert rédige des demandes précises, les reprend par itérations, ne délègue qu’une partie du travail et évalue ce qu’il obtient<ref name="bailleul-site" />.
+
+=== Métacognition ===
+
+Selon l’auteur, la métacognition, c’est-à-dire la capacité à piloter et évaluer son propre raisonnement, est la compétence la plus menacée. Quand l’IA rédige le plan d’un rapport, la personne saute l’étape où elle organise sa pensée<ref name="bailleul-site" />. Une étude expérimentale menée auprès de 117 étudiants va dans ce sens. Le groupe aidé par ChatGPT a davantage amélioré ses textes que les autres groupes, sans gagner plus en connaissances ni en capacité de transfert ; les auteurs parlent de « paresse métacognitive »<ref>[https://doi.org/10.1111/bjet.13544 Yizhou Fan ''et al.'', « Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance »], ''British Journal of Educational Technology'', vol. 56, n° 2, 2025.</ref>.
+
+=== Effet « boîte noire » ===
+
+La personne qui reçoit une réponse sans savoir comment l’outil l’a construite ne peut ni la décomposer ni la justifier. L’IA devient un oracle, ce qui pose un problème de traçabilité dans les travaux universitaires et professionnels<ref name="bailleul-site" />. La question rejoint celle de l’[[Explicabilité|explicabilité]].
+
+== Notions voisines ==
+
+* La fiche [[Cognitive_surrender|Cognitive surrender]] décrit un comportement : adopter la réponse de l’IA à la place de son propre jugement. L’ipromptisme désigne plutôt un manque de compétence, qui rend ce comportement plus probable.
+* La [[Verification_tax|verification tax]] mesure le temps passé à contrôler ce que l’IA produit. Sans savoir-faire pour juger une réponse, une personne ne peut pas payer ce coût.
+* La [[Fracture_Numérique|fracture numérique]] porte d’abord sur l’accès et les usages de base. L’ipromptisme en décrit une forme qui touche des personnes déjà équipées et formées au numérique.
+
+== Analyse au regard du numérique responsable ==
+
+=== Inclusion et compétences ===
+
+Si l’hypothèse se vérifie, l’accès aux outils ne suffit plus : l’écart se creuse entre les personnes formées à questionner l’IA et celles qui la suivent. Une organisation qui déploie un assistant d’IA sans former ses équipes reproduit cette inégalité en interne. L’[[Inclusion|inclusion]] numérique doit alors couvrir le jugement critique, en plus de la prise en main.
+
+=== Sobriété ===
+
+Un prompt vague produit une réponse générique, et l’utilisateur relance ; chaque relance consomme une [[Inférence|inférence]]. Former à formuler une demande claire réduit le nombre d’itérations. Savoir quand ne pas solliciter l’IA relève de la même compétence et sert la [[Sobriété_Numérique|sobriété numérique]].
+
+=== Autonomie et résilience ===
+
+Une équipe qui délègue son raisonnement perd la pratique et, avec elle, la capacité à repérer les [[Hallucination|hallucinations]] de l’outil. Elle dépend de la disponibilité du service et de son fournisseur. La [[Fragilité_Numérique|fragilité numérique]] change de forme : la personne sait utiliser l’outil, mais ne sait plus s’en passer.
+
+=== Limites de la notion ===
+
+* La notion est récente et repose sur un document de position, sans étude empirique propre. Les effets avancés, comme l’atrophie des fonctions exécutives, restent à démontrer.
+* L’auteur exerce comme formateur en IA. La notion n’a pas fait, à ce jour, l’objet d’une évaluation indépendante.
+* Le remède proposé, le ''prompt engineering'', dépend des outils du moment : les modèles et leurs interfaces évoluent vite. Le jugement critique sur les réponses reste plus durable que les techniques de rédaction.
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Un chargé de communication demande à un assistant d’IA : « Fais-moi un plan pour le rapport RSE. » Il obtient un plan générique, le juge correct et le reprend. Il ne sait pas dire pourquoi la partie sur le numérique figure en dernier, ni quelles données l’appuient. Une collègue formée procède autrement : elle rédige d’abord son propre plan, précise le périmètre, le public et les données disponibles, puis demande à l’IA de critiquer ce plan. Elle obtient moins de propositions, mais elle peut défendre chacune.
+
+== Agir dans une démarche NR ==
+
+Les pistes suivantes reprennent celles de l’auteur<ref name="bailleul-site" /> et les rattachent au numérique responsable :
+* Enseigner l’art du questionnement : décomposer un problème, préciser le contexte, itérer, évaluer la réponse.
+* Former à la critique des réponses autant qu’à la rédaction des demandes.
+* Préserver des temps de travail sans IA, en formation initiale et à la prise de poste.
+* Préférer des outils qui invitent à vérifier et à argumenter plutôt qu’à valider.
+* Inscrire ces principes dans la [[Charte_IA_Responsable|charte IA responsable]] de l’organisation et dans son plan de formation.
+
+== Voir aussi ==
+
+* [[Prompt]] · [[Prompting_contextuel|Prompting contextuel]] · [[Illectronisme]] · [[Fracture_Numérique|Fracture numérique]] · [[Cognitive_surrender|Cognitive surrender]] · [[Verification_tax|Verification tax]] · [[Intellectual_debt|Intellectual debt]] · [[IA_Responsable|IA responsable]] · [[Explicabilité]]
+
+=== Références ===
+<references />
+
+=== Liens externes ===
+* [https://www.romainbailleul.fr/ipromptisme Romain Bailleul : page de présentation de l’ipromptisme]
+* [https://doi.org/10.5281/zenodo.23212581 Document de travail sur Zenodo (2025)]
+
+[[Catégorie:Intelligence artificielle]]

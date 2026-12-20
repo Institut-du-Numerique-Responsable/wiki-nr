@@ -1,0 +1,23 @@
+[
+  {
+    "language": "fr",
+    "title": "Ipromptisme",
+    "file": "fr/Ipromptisme.wiki",
+    "base_revision": 1083,
+    "sha256": "c946c2410a2bb23849a035054b58861771efdf8d5ed75ad0e31442b73034da64"
+  },
+  {
+    "language": "fr",
+    "title": "Generative Engine Optimization",
+    "file": "fr/Generative Engine Optimization.wiki",
+    "base_revision": 1076,
+    "sha256": "1722404481c2fb033174ad5c27826d222eede2dcbc3d5cf11c90f3f8c5f2204b"
+  },
+  {
+    "language": "fr",
+    "title": "Answer Engine Optimization",
+    "file": "fr/Answer Engine Optimization.wiki",
+    "base_revision": 1077,
+    "sha256": "94aa9fd9978016a76728c69b5294f6f3b136fdcabc7d6b1f0680d060ca8cbd47"
+  }
+]

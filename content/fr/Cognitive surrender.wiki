@@ -56,7 +56,7 @@ Une gestionnaire de ressources humaines demande à un assistant d’IA si un sal
 
 == Voir aussi ==
 
-* [[IA_Responsable|IA responsable]] · [[Explicabilité]] · [[Hallucination]] · [[Biais_algorithmique|Biais algorithmique]] · [[Slop_grenade|Slop grenade]] · [[Verification_tax|Verification tax]] · [[Intellectual_debt|Intellectual debt]] · [[Fragilité_Numérique|Fragilité numérique]] · [[Gouvernance_de_l'IA|Gouvernance de l’IA]] · [[Éthique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+* [[IA_Responsable|IA responsable]] · [[Explicabilité]] · [[Hallucination]] · [[Biais_algorithmique|Biais algorithmique]] · [[Slop_grenade|Slop grenade]] · [[Verification_tax|Verification tax]] · [[Intellectual_debt|Intellectual debt]] · [[Ipromptisme]] · [[Fragilité_Numérique|Fragilité numérique]] · [[Gouvernance_de_l'IA|Gouvernance de l’IA]] · [[Éthique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
 
 === Références ===
 <references />
