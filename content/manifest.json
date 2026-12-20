@@ -122,6 +122,17 @@
   },
   {
     "language": "fr",
+    "title": "AEO",
+    "pageid": 394,
+    "namespace": 0,
+    "revision": 1079,
+    "timestamp": "2026-12-20T18:30:29Z",
+    "file": "fr/AEO.wiki",
+    "sha256": "b8986cc75c2f19a8daadd44334cf93997d027f036eb016ef8fbf585aaf2e40b1",
+    "url": "https://fr.wiki.isit-europe.org/nr/AEO"
+  },
+  {
+    "language": "fr",
     "title": "AFNOR",
     "pageid": 120,
     "namespace": 0,
@@ -202,10 +213,10 @@
     "title": "AI slop",
     "pageid": 356,
     "namespace": 0,
-    "revision": 1018,
-    "timestamp": "2026-12-04T23:31:33Z",
+    "revision": 1082,
+    "timestamp": "2026-12-20T18:30:30Z",
     "file": "fr/AI slop.wiki",
-    "sha256": "6f9005aa873a85c136adaf2fada0ea7d04d9ff45d1998debe2ce45010c8db469",
+    "sha256": "aafaf3e5a3086fd856322282a519b4959c53ea85eac987213a7265d9ba2de751",
     "url": "https://fr.wiki.isit-europe.org/nr/AI_slop"
   },
   {
@@ -438,6 +449,17 @@
     "file": "fr/Analyse prédictive.wiki",
     "sha256": "bd5dea366caddfa4bdb9b40b56755b59fd417d0fddd5a01a4aa7b43e68881203",
     "url": "https://fr.wiki.isit-europe.org/nr/Analyse_pr%C3%A9dictive"
+  },
+  {
+    "language": "fr",
+    "title": "Answer Engine Optimization",
+    "pageid": 392,
+    "namespace": 0,
+    "revision": 1086,
+    "timestamp": "2026-12-20T18:32:07Z",
+    "file": "fr/Answer Engine Optimization.wiki",
+    "sha256": "94aa9fd9978016a76728c69b5294f6f3b136fdcabc7d6b1f0680d060ca8cbd47",
+    "url": "https://fr.wiki.isit-europe.org/nr/Answer_Engine_Optimization"
   },
   {
     "language": "fr",
@@ -983,10 +1005,10 @@
     "title": "Cognitive surrender",
     "pageid": 358,
     "namespace": 0,
-    "revision": 1020,
-    "timestamp": "2026-12-04T23:31:33Z",
+    "revision": 1075,
+    "timestamp": "2026-12-20T18:26:08Z",
     "file": "fr/Cognitive surrender.wiki",
-    "sha256": "2abe40fe1a4ad43ac35a88aadc1c785154e588ac9b51b86f63d5e64da671f1be",
+    "sha256": "57c50029088bf5da8f8f9ff789b52ad0e9c3051774746c5e03132f2b8ffd3964",
     "url": "https://fr.wiki.isit-europe.org/nr/Cognitive_surrender"
   },
   {
@@ -2036,6 +2058,17 @@
   },
   {
     "language": "fr",
+    "title": "GEO",
+    "pageid": 393,
+    "namespace": 0,
+    "revision": 1078,
+    "timestamp": "2026-12-20T18:30:29Z",
+    "file": "fr/GEO.wiki",
+    "sha256": "287d667792b5785b190b31f044b7bb744e297cc4af4dd52f3129cf6dc46a0131",
+    "url": "https://fr.wiki.isit-europe.org/nr/GEO"
+  },
+  {
+    "language": "fr",
     "title": "GES",
     "pageid": 147,
     "namespace": 0,
@@ -2099,6 +2132,17 @@
     "file": "fr/Gaz à Effets de Serre.wiki",
     "sha256": "86fab1ca5ab4363a2d5e8619cff069aea85467b3995ab90747877f69082b460c",
     "url": "https://fr.wiki.isit-europe.org/nr/Gaz_%C3%A0_Effets_de_Serre"
+  },
+  {
+    "language": "fr",
+    "title": "Generative Engine Optimization",
+    "pageid": 391,
+    "namespace": 0,
+    "revision": 1085,
+    "timestamp": "2026-12-20T18:32:06Z",
+    "file": "fr/Generative Engine Optimization.wiki",
+    "sha256": "1722404481c2fb033174ad5c27826d222eede2dcbc3d5cf11c90f3f8c5f2204b",
+    "url": "https://fr.wiki.isit-europe.org/nr/Generative_Engine_Optimization"
   },
   {
     "language": "fr",
@@ -2369,10 +2413,10 @@
     "title": "Illectronisme",
     "pageid": 69,
     "namespace": 0,
-    "revision": 943,
-    "timestamp": "2026-11-12T21:51:35Z",
+    "revision": 1074,
+    "timestamp": "2026-12-20T18:26:08Z",
     "file": "fr/Illectronisme.wiki",
-    "sha256": "9716df26912af08de8a04b303e66a5f98a66bb684d6276ef3fdba1d5187be9c5",
+    "sha256": "1671cfc7946577acd8d2a54569ec51043e56bdd7d79ecfc432112b423d7bae09",
     "url": "https://fr.wiki.isit-europe.org/nr/Illectronisme"
   },
   {
@@ -2528,6 +2572,17 @@
     "file": "fr/IoTs (Internet of Things).wiki",
     "sha256": "669601138d61a102b6f4bf13522064070c7d9b655d24c3828b63dc1947de2d87",
     "url": "https://fr.wiki.isit-europe.org/nr/IoTs_%28Internet_of_Things%29"
+  },
+  {
+    "language": "fr",
+    "title": "Ipromptisme",
+    "pageid": 390,
+    "namespace": 0,
+    "revision": 1084,
+    "timestamp": "2026-12-20T18:32:06Z",
+    "file": "fr/Ipromptisme.wiki",
+    "sha256": "c946c2410a2bb23849a035054b58861771efdf8d5ed75ad0e31442b73034da64",
+    "url": "https://fr.wiki.isit-europe.org/nr/Ipromptisme"
   },
   {
     "language": "fr",
@@ -2839,6 +2894,28 @@
   },
   {
     "language": "fr",
+    "title": "Optimisation pour les moteurs de réponse",
+    "pageid": 396,
+    "namespace": 0,
+    "revision": 1081,
+    "timestamp": "2026-12-20T18:30:30Z",
+    "file": "fr/Optimisation pour les moteurs de réponse.wiki",
+    "sha256": "b8986cc75c2f19a8daadd44334cf93997d027f036eb016ef8fbf585aaf2e40b1",
+    "url": "https://fr.wiki.isit-europe.org/nr/Optimisation_pour_les_moteurs_de_r%C3%A9ponse"
+  },
+  {
+    "language": "fr",
+    "title": "Optimisation pour les moteurs génératifs",
+    "pageid": 395,
+    "namespace": 0,
+    "revision": 1080,
+    "timestamp": "2026-12-20T18:30:30Z",
+    "file": "fr/Optimisation pour les moteurs génératifs.wiki",
+    "sha256": "287d667792b5785b190b31f044b7bb744e297cc4af4dd52f3129cf6dc46a0131",
+    "url": "https://fr.wiki.isit-europe.org/nr/Optimisation_pour_les_moteurs_g%C3%A9n%C3%A9ratifs"
+  },
+  {
+    "language": "fr",
     "title": "PEFC",
     "pageid": 155,
     "namespace": 0,
@@ -2919,10 +2996,10 @@
     "title": "Prompt",
     "pageid": 251,
     "namespace": 0,
-    "revision": 1008,
-    "timestamp": "2026-12-04T22:14:15Z",
+    "revision": 1073,
+    "timestamp": "2026-12-20T18:26:08Z",
     "file": "fr/Prompt.wiki",
-    "sha256": "73a8e3ca4443453701a1dfc91c71ed673a2ebd8fec4f1f0652104d760f0c1242",
+    "sha256": "ea3259a653fb82eaa5faa0ec47408902d0c802c4896db3c27745aa94c9eaab4c",
     "url": "https://fr.wiki.isit-europe.org/nr/Prompt"
   },
   {

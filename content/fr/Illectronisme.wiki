@@ -29,6 +29,8 @@ Le [[Numérique Responsable|numérique responsable]] agit sur l’illectronisme 
 
 Les collectivités repèrent les territoires les plus exposés à l’illectronisme grâce à l’[[Fragilité Numérique|indice de fragilité numérique]].
 
+Avec l’IA générative, une autre difficulté apparaît chez des personnes à l’aise avec le numérique : formuler une demande à l’IA et juger sa réponse. Romain Bailleul l’a nommée [[Ipromptisme|ipromptisme]] en 2025, par analogie avec l’illettrisme et l’illectronisme.
+
 == Voir aussi ==
 
 === Références ===
@@ -39,6 +41,7 @@ Les collectivités repèrent les territoires les plus exposés à l’illectroni
 * [[Fragilité Numérique|Fragilité numérique]]
 * [[Inclusion]]
 * [[Accessibilité Numérique|Accessibilité numérique]]
+* [[Ipromptisme]]
 
 === Liens externes ===
 * [https://insee.fr/fr/statistiques/7633654 Insee Première n° 1953 : l’illectronisme en 2021]

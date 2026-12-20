@@ -1,0 +1,71 @@
+La '''Generative Engine Optimization''' ('''GEO''', ou optimisation pour les moteurs génératifs) regroupe les pratiques qui visent à faire reprendre et citer un contenu dans les réponses des moteurs de recherche fondés sur l’[[IA_générative|IA générative]] : ChatGPT Search, Perplexity, les AI Overviews de Google ou Copilot. Elle prolonge le référencement naturel (''Search Engine Optimization'', SEO), qui cherche à placer une page en tête d’une liste de liens.
+
+== Origine ==
+
+Pranjal Aggarwal et cinq coauteurs ont introduit le terme dans un article présenté à la conférence KDD en août 2024<ref name="aggarwal">[https://arxiv.org/abs/2311.09735 Pranjal Aggarwal ''et al.'', « GEO: Generative Engine Optimization »], ''Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining'', Barcelone, août 2024 (première version déposée sur arXiv le 16 novembre 2023).</ref>. Ils décrivent les moteurs génératifs comme des outils qui répondent à une requête en synthétisant plusieurs sources à l’aide d’un [[LLM]].
+
+Sur leur banc d’essai, trois méthodes augmentaient la visibilité d’un contenu dans les réponses générées de 30 à 40 % : citer ses sources, ajouter des citations et ajouter des statistiques. Le bourrage de mots-clés, technique classique du SEO, faisait moins bien que l’absence d’optimisation<ref name="aggarwal" />.
+
+== GEO, AEO et SEO ==
+
+Les trois sigles se recouvrent et les professionnels les emploient de façon variable :
+* le '''SEO''' vise le classement d’une page dans les résultats d’un moteur de recherche ;
+* l’'''[[Answer_Engine_Optimization|AEO]]''' vise la sélection d’un contenu comme réponse directe : extrait optimisé, assistant vocal, puis réponse d’IA ;
+* la '''GEO''' vise la reprise et la citation d’un contenu dans une réponse rédigée par une IA générative.
+
+Google estime que ses fonctions d’IA reposent sur ses systèmes de classement habituels. Optimiser pour la recherche générative, selon l’entreprise, « reste du SEO ». Elle recommande de privilégier les bonnes pratiques de référencement plutôt que les « astuces AEO/GEO », et précise qu’aucun fichier dédié aux IA ni balisage particulier n’est nécessaire pour apparaître dans ses réponses<ref name="google-ai">[https://developers.google.com/search/docs/appearance/ai-features Google Search Central, « Optimizing your website for generative AI features on Google Search »], consulté le 20 décembre 2026.</ref>. D’autres acteurs proposent des formats spécifiques, comme le fichier <code>/llms.txt</code>, proposé par Jeremy Howard en septembre 2024 pour fournir aux agents d’IA une version du site en Markdown<ref>[https://llmstxt.org/ Jeremy Howard, « The /llms.txt file »], 3 septembre 2024.</ref>.
+
+== Analyse au regard du numérique responsable ==
+
+=== Ce qui converge avec une démarche NR ===
+
+Les méthodes que l’étude d’Aggarwal et ses coauteurs juge efficaces rejoignent les règles d’une information de qualité : sourcer ses affirmations, donner des chiffres datés, citer les textes originaux. Des titres explicites et un HTML sémantique aident les moteurs, les IA et les lecteurs d’écran, ce qui sert l’[[Accessibilité_Numérique|accessibilité numérique]] ([[RGAA]]). Regrouper l’information sur une page complète et à jour, au lieu de dix pages proches, applique les principes d’[[Ecoconception|écoconception]] du [[RGESN]].
+
+=== Inflation de contenus ===
+
+La GEO pousse certaines organisations à multiplier les pages pour couvrir chaque question possible, souvent en les générant par IA. Ces pages alimentent l’[[AI_slop|AI slop]] et l’[[Infobésité|infobésité]]. L’éditeur stocke, sauvegarde et sert chacune d’elles, et les robots les explorent, même quand personne ne les lit. Ajouter des fichiers destinés aux seules IA, quand le moteur visé ne s’en sert pas, produit le même effet.
+
+=== Charge des robots d’exploration ===
+
+Les robots des entreprises d’IA explorent beaucoup plus de pages qu’ils n’en renvoient de visiteurs. D’après Cloudflare, en juillet 2025, Anthropic explorait environ 38 000 pages pour chaque visite qu’il renvoyait vers un site, OpenAI environ 1 100 et Perplexity environ 200<ref name="cloudflare">[https://blog.cloudflare.com/crawlers-click-ai-bots-training/ João Tomé, « The crawl-to-click gap: Cloudflare data on AI bots, training, and referrals »], Cloudflare, 29 août 2025.</ref>. La Wikimedia Foundation indique qu’au moins 65 % de son trafic le plus coûteux pour ses centres de données provient de robots, qui ne représentent qu’environ 35 % des pages vues<ref name="wikimedia">[https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/ Birgit Mueller, Chris Danis et Giuseppe Lavagetto, « How crawlers impact the operations of the Wikimedia projects »], Wikimedia Foundation, 1er avril 2025.</ref>. Les éditeurs paient ce trafic en serveurs, en bande passante et en énergie, sans en tirer de visites.
+
+=== Coût énergétique des réponses ===
+
+Une réponse générée ajoute une [[Inférence|inférence]] à la recherche. Les estimations par requête textuelle varient d’un facteur dix : environ 0,24 Wh pour une requête médiane dans l’application Gemini selon Google (mai 2025, chiffre non vérifié par un tiers)<ref>[https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference Amin Vahdat et Jeff Dean, « How much energy does Google’s AI use? We did the math »], Google Cloud, 21 août 2025.</ref>, environ 0,3 Wh pour ChatGPT selon Epoch AI, contre 3 Wh dans une estimation antérieure d’Alex de Vries (2023). La même analyse évalue à environ 40 Wh une requête accompagnée d’un contexte très long<ref name="epoch">[https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use Josh You, « How much energy does ChatGPT use? »], Epoch AI, 7 février 2025.</ref>. Ces chiffres ne portent pas sur les AI Overviews, dont l’empreinte n’est pas publiée.
+
+=== Trafic, modèle économique et communs ===
+
+Quand une réponse d’IA apparaît, les internautes cliquent moins sur les liens. Pew Research a observé, sur les recherches Google de 900 adultes américains en mars 2025, un clic vers un résultat classique dans 8 % des visites avec résumé d’IA, contre 15 % sans. Les liens cités dans le résumé recueillaient 1 % des visites<ref name="pew">[https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ Athena Chapekis et Anna Lieb, « Google users are less likely to click on links when an AI summary appears in the results »], Pew Research Center, 22 juillet 2025.</ref>. Les sites qui produisent l’information, y compris les [[Commun_numérique|communs numériques]] comme Wikipédia, supportent le coût de l’exploration et perdent les visites qui les financent.
+
+=== Fiabilité et manipulation ===
+
+L’étude fondatrice montre qu’une simple réécriture modifie la place d’une source dans la réponse<ref name="aggarwal" />. La même mécanique peut servir à pousser des contenus trompeurs ou commerciaux dans des réponses présentées comme neutres. Les [[Hallucination|hallucinations]] et les [[Biais_algorithmique|biais]] des modèles s’ajoutent à ce risque. Une personne qui lit une réponse d’IA ignore quelles sources l’outil a écartées.
+
+=== Dépendance ===
+
+La GEO aligne la production de contenus sur un petit nombre de moteurs génératifs, dont les règles changent sans préavis. L’enjeu touche la [[Souveraineté_numérique|souveraineté numérique]] des organisations et la diversité de l’information.
+
+== Exemple ==
+
+''Cas illustratif, construit pour la fiche : il ne décrit pas une situation réelle.''
+
+Une collectivité veut que les assistants d’IA citent ses démarches en ligne. Un prestataire propose de générer 300 pages de questions-réponses et un fichier <code>llms.txt</code>. L’équipe retient une autre voie : elle réécrit ses vingt pages de démarches les plus consultées, avec des titres clairs, la réponse en tête, la date de mise à jour et le texte de référence cité. Elle limite dans le <code>robots.txt</code> les robots qui ne renvoient pas de visites. Les usagers trouvent la réponse en tête de page, et les moteurs, génératifs ou non, reprennent ces pages.
+
+== Agir dans une démarche NR ==
+
+* Écrire pour les personnes : réponse en tête, phrases courtes, sources citées, chiffres datés.
+* Préférer une page complète et à jour à plusieurs pages proches ; supprimer les pages sans lecteurs.
+* Structurer en HTML sémantique, ce qui sert à la fois l’accessibilité, le référencement et les IA.
+* Ne pas générer de contenus en masse pour capter les moteurs génératifs.
+* Mesurer le trafic des robots et décider, dans le <code>robots.txt</code> ou au niveau du serveur, lesquels autoriser.
+* N’ajouter un fichier ou un balisage dédié aux IA que si un moteur visé s’en sert.
+* Appliquer le [[RGESN]] et le [[GR491]] aux contenus comme au code.
+
+== Voir aussi ==
+
+* [[Answer_Engine_Optimization|Answer Engine Optimization (AEO)]] · [[IA_générative|IA générative]] · [[LLM]] · [[Inférence]] · [[AI_slop|AI slop]] · [[Infobésité]] · [[Hallucination]] · [[Commun_numérique|Commun numérique]] · [[Souveraineté_numérique|Souveraineté numérique]] · [[Ecoconception|Écoconception]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]

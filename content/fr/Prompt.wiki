@@ -4,12 +4,14 @@ Sa formulation détermine largement la qualité du résultat : un prompt vague p
 
 Bien formuler la demande relève donc autant de l’efficacité que de la sobriété : obtenir la bonne réponse du premier coup coûte moins que cinq tentatives.
 
+Ne pas savoir formuler une demande ni juger la réponse porte un nom proposé en 2025 : l’[[Ipromptisme|ipromptisme]].
+
 == Points de vigilance ==
 
 Le contenu d’un prompt sort du système d’information. Ce qui y est saisi peut être conservé ou réutilisé par le fournisseur (voir [[Shadow_AI|Shadow AI]]). Un prompt peut par ailleurs être détourné par [[Prompt_injection|injection]].
 
 == Voir aussi ==
 
-* [[Prompting_contextuel|Prompting contextuel]] · [[Prompt_injection|Prompt injection]] · [[IA_générative|IA générative]] · [[LLM]] · [[Inférence]] · [[Shadow_AI|Shadow AI]] · [[Prompt_debt|Prompt debt]]
+* [[Prompting_contextuel|Prompting contextuel]] · [[Prompt_injection|Prompt injection]] · [[IA_générative|IA générative]] · [[LLM]] · [[Inférence]] · [[Shadow_AI|Shadow AI]] · [[Prompt_debt|Prompt debt]] · [[Ipromptisme]]
 
 [[Catégorie:Intelligence artificielle]]

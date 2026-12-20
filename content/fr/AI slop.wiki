@@ -40,7 +40,7 @@ L’AI slop concurrence les créateurs, rédacteurs et artistes, souvent avec de
 
 === Responsabilité des organisations ===
 
-Une organisation peut produire de l’AI slop sans le vouloir : articles de blog générés pour le référencement, publications automatisées, documentation gonflée. Ces pratiques consomment des ressources, dégradent l’image de l’organisation et contredisent une démarche de [[Sobriété_Numérique|sobriété numérique]]. Publier moins mais mieux relève aussi de la [[Responsabilité_Sociétale_des_Entreprises|responsabilité sociétale]].
+Une organisation peut produire de l’AI slop sans le vouloir : articles de blog générés pour le référencement ou pour être cités par les moteurs génératifs (voir [[Generative_Engine_Optimization|GEO]]), publications automatisées, documentation gonflée. Ces pratiques consomment des ressources, dégradent l’image de l’organisation et contredisent une démarche de [[Sobriété_Numérique|sobriété numérique]]. Publier moins mais mieux relève aussi de la [[Responsabilité_Sociétale_des_Entreprises|responsabilité sociétale]].
 
 == Exemple ==
 
@@ -60,7 +60,7 @@ Une entreprise décide d’alimenter son blog par un article généré chaque jo
 
 == Voir aussi ==
 
-* [[Slop_grenade|Slop grenade]] · [[Infobésité]] · [[Economie_de_l'attention|Économie de l’attention]] · [[Effet_Rebond|Effet rebond]] · [[IA_générative|IA générative]] · [[Hallucination]] · [[Verification_tax|Verification tax]] · [[Sobriété_Numérique|Sobriété numérique]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
+* [[Slop_grenade|Slop grenade]] · [[Infobésité]] · [[Economie_de_l'attention|Économie de l’attention]] · [[Effet_Rebond|Effet rebond]] · [[IA_générative|IA générative]] · [[Hallucination]] · [[Verification_tax|Verification tax]] · [[Sobriété_Numérique|Sobriété numérique]] · [[Generative_Engine_Optimization|Generative Engine Optimization (GEO)]] · [[Answer_Engine_Optimization|Answer Engine Optimization (AEO)]] · [[RGESN]] · [[GR491]] · [[Infrastructure_d'IA|Infrastructure d’IA]] · [[Cycle_de_vie_de_l'IA|Cycle de vie de l’IA]]
 
 === Références ===
 <references />

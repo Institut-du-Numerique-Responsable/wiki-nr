@@ -1,0 +1,50 @@
+[
+  {
+    "language": "fr",
+    "title": "Generative Engine Optimization",
+    "revision": 1076,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "Answer Engine Optimization",
+    "revision": 1077,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "GEO",
+    "revision": 1078,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "AEO",
+    "revision": 1079,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "Optimisation pour les moteurs génératifs",
+    "revision": 1080,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "Optimisation pour les moteurs de réponse",
+    "revision": 1081,
+    "base_revision": 0
+  },
+  {
+    "language": "fr",
+    "title": "AI slop",
+    "revision": 1082,
+    "base_revision": 1018
+  },
+  {
+    "language": "fr",
+    "title": "Ipromptisme",
+    "revision": 1083,
+    "base_revision": 1072
+  }
+]

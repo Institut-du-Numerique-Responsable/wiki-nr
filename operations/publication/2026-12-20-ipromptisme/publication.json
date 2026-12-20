@@ -1,0 +1,30 @@
+[
+  {
+    "language": "fr",
+    "title": "Ipromptisme",
+    "file": "fr/Ipromptisme.wiki",
+    "base_revision": 0,
+    "sha256": "688a04f994b245b8ee56d6a857e7bb447af291cb9421effeee18f24b41d2ad3c"
+  },
+  {
+    "language": "fr",
+    "title": "Prompt",
+    "file": "fr/Prompt.wiki",
+    "base_revision": 1008,
+    "sha256": "ea3259a653fb82eaa5faa0ec47408902d0c802c4896db3c27745aa94c9eaab4c"
+  },
+  {
+    "language": "fr",
+    "title": "Illectronisme",
+    "file": "fr/Illectronisme.wiki",
+    "base_revision": 943,
+    "sha256": "1671cfc7946577acd8d2a54569ec51043e56bdd7d79ecfc432112b423d7bae09"
+  },
+  {
+    "language": "fr",
+    "title": "Cognitive surrender",
+    "file": "fr/Cognitive surrender.wiki",
+    "base_revision": 1020,
+    "sha256": "57c50029088bf5da8f8f9ff789b52ad0e9c3051774746c5e03132f2b8ffd3964"
+  }
+]

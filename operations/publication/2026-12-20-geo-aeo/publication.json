@@ -1,0 +1,58 @@
+[
+  {
+    "language": "fr",
+    "title": "Generative Engine Optimization",
+    "file": "fr/Generative Engine Optimization.wiki",
+    "base_revision": 0,
+    "sha256": "64db2e75e111f8bab0daaee7316b6e1b1abee3b90448f13565c57e5d388401af"
+  },
+  {
+    "language": "fr",
+    "title": "Answer Engine Optimization",
+    "file": "fr/Answer Engine Optimization.wiki",
+    "base_revision": 0,
+    "sha256": "38a2fdeee50a0986f750ce797d842727b47b0960923c6a5eeed25541c78e0045"
+  },
+  {
+    "language": "fr",
+    "title": "GEO",
+    "file": "fr/GEO.wiki",
+    "base_revision": 0,
+    "sha256": "66e8b5782aea6f31dbd43cda54cabc6643421ac23a94939fb24f9b2c8e06d762"
+  },
+  {
+    "language": "fr",
+    "title": "AEO",
+    "file": "fr/AEO.wiki",
+    "base_revision": 0,
+    "sha256": "6aab9dd3a3f3b507811a1a71cad1934b71d2d1ff2a44f1aeb0d2514dd28d4510"
+  },
+  {
+    "language": "fr",
+    "title": "Optimisation pour les moteurs génératifs",
+    "file": "fr/Optimisation pour les moteurs génératifs.wiki",
+    "base_revision": 0,
+    "sha256": "66e8b5782aea6f31dbd43cda54cabc6643421ac23a94939fb24f9b2c8e06d762"
+  },
+  {
+    "language": "fr",
+    "title": "Optimisation pour les moteurs de réponse",
+    "file": "fr/Optimisation pour les moteurs de réponse.wiki",
+    "base_revision": 0,
+    "sha256": "6aab9dd3a3f3b507811a1a71cad1934b71d2d1ff2a44f1aeb0d2514dd28d4510"
+  },
+  {
+    "language": "fr",
+    "title": "AI slop",
+    "file": "fr/AI slop.wiki",
+    "base_revision": 1018,
+    "sha256": "aafaf3e5a3086fd856322282a519b4959c53ea85eac987213a7265d9ba2de751"
+  },
+  {
+    "language": "fr",
+    "title": "Ipromptisme",
+    "file": "fr/Ipromptisme.wiki",
+    "base_revision": 1072,
+    "sha256": "ab525c268d795124a62a0019eb0a7368b358501c148057868a8f26b32ca81154"
+  }
+]
