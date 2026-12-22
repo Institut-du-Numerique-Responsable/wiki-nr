@@ -1,0 +1,33 @@
+Le '''RTO''' et le '''RPO''' sont deux objectifs qui guident la reprise d’un service après une panne ou une cyberattaque.
+
+* '''RTO''' (''Recovery Time Objective'') : durée pendant laquelle un système peut rester en reprise avant de nuire à la mission de l’organisation<ref>[https://csrc.nist.gov/glossary/term/recovery_time_objective Recovery Time Objective], glossaire du NIST, d’après la publication SP 800-34 Rev. 1 (en anglais).</ref>.
+* '''RPO''' (''Recovery Point Objective'') : moment auquel les données doivent être ramenées après une panne<ref>[https://csrc.nist.gov/glossary/term/recovery_point_objective Recovery Point Objective], glossaire du NIST, d’après la publication SP 800-34 Rev. 1 (en anglais).</ref>. Il fixe donc la quantité de données que l’on accepte de perdre.
+
+== Exemple ==
+
+Un service a un RTO de quatre heures et un RPO d’une heure. L’équipe doit le remettre en marche en quatre heures au plus, avec des données qui datent d’une heure au plus avant la panne. Cet exemple est fictif.
+
+== Lien avec le numérique responsable ==
+
+Des objectifs très courts demandent des serveurs en double, des copies fréquentes et parfois un second site actif en permanence. Ces moyens consomment des équipements et de l’énergie. Fixer le RTO et le RPO par service, selon le tort réel d’une interruption, évite de tout protéger au niveau le plus élevé.
+
+La démarche tient en quatre étapes :
+
+# classer les services avec les métiers ;
+# fixer un RTO et un RPO pour chaque classe ;
+# choisir la sauvegarde la plus simple qui les respecte ;
+# tester la restauration et mesurer l’écart.
+
+Pour un service essentiel aux usagers, un RTO court peut se justifier malgré son coût environnemental.
+
+== Voir aussi ==
+
+* [[Résilience numérique]]
+* [[Cybersécurité]]
+* [[Sobriété Numérique]]
+* [[Dark Data]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Sécurité]]

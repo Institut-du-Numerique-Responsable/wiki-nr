@@ -33,6 +33,7 @@ Le [[RGESN]] sert de grille d’évaluation réglementaire ; le GR491 fournit le
 
 == Voir aussi ==
 
+* [[RIA31]]
 * [[RGESN]]
 * [[Ecoconception]]
 * [[ISO/IEC TS 20125]]

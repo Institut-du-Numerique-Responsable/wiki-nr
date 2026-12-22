@@ -1,0 +1,32 @@
+Le '''code de conduite européen pour les centres de données''' (''EU Code of Conduct for Data Centres'', parfois abrégé CCDC) est une démarche volontaire du Centre commun de recherche de la Commission européenne (JRC). Il incite les exploitants et les propriétaires de [[Centre de données|centres de données]] à réduire leur consommation d’énergie en appliquant des bonnes pratiques<ref name="jrc">[https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/eu-code-conduct-data-centres-towards-more-innovative-sustainable-and-secure-data-centre-facilities-2023-09-05_en EU Code of Conduct for Data Centres], Joint Research Centre, Commission européenne, 5 septembre 2023 (en anglais).</ref>.
+
+== Contenu ==
+
+Le JRC publie un guide de bonnes pratiques et le révise. Les mesures citées par les participants donnent une idée du champ couvert :
+
+* confinement des allées froides et gestion des flux d’air ;
+* refroidissement par l’air extérieur (voir [[Free Cooling]]) ;
+* remplacement des onduleurs anciens ;
+* récupération de chaleur pour chauffer des locaux (voir [[Énergie fatale]]).
+
+Les participants qui réduisent nettement leur consommation peuvent recevoir un prix annuel. En 2023, les centres primés affichaient des [[Power Usage Effectiveness|PUE]] d’environ 1,1 à 1,5<ref name="jrc" />. Ces valeurs décrivent des lauréats, pas la moyenne du secteur.
+
+== Usage dans un achat ==
+
+Une DSI peut demander à son hébergeur s’il participe au code, quelles pratiques il applique et sur quel site. Demander aussi les mesures annuelles : [[Power Usage Effectiveness|PUE]], [[Water Usage Effectiveness|WUE]] et [[Carbon Usage Effectiveness|CUE]], avec leur périmètre.
+
+== Limites ==
+
+La participation est volontaire et vise d’abord l’énergie. Elle ne dit rien, à elle seule, de la fabrication des équipements, de l’origine de l’électricité ni de la charge réelle des serveurs. Une baisse du PUE peut coexister avec une hausse de la consommation totale (voir [[Effet Rebond]]).
+
+== Voir aussi ==
+
+* [[Centre de données]]
+* [[Power Usage Effectiveness]]
+* [[Efficacité énergétique]]
+* [[RIA31]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Référentiels et méthodes]]

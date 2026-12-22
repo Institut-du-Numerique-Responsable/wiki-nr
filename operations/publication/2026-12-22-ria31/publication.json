@@ -1,0 +1,121 @@
+[
+  {
+    "language": "fr",
+    "title": "RIA31",
+    "file": "fr/RIA31.wiki",
+    "base_revision": 0,
+    "sha256": "1bdf4b70008c7deb5daa4f009d78c000a432a36dd15c6724609c5d967d4563df"
+  },
+  {
+    "language": "fr",
+    "title": "Code de conduite européen pour les centres de données",
+    "file": "fr/Code de conduite européen pour les centres de données.wiki",
+    "base_revision": 0,
+    "sha256": "f73b3e2e6f02cc36eed1853441a4854ecd144f5688bd811565e371680010138a"
+  },
+  {
+    "language": "fr",
+    "title": "Allégation environnementale",
+    "file": "fr/Allégation environnementale.wiki",
+    "base_revision": 0,
+    "sha256": "7fe768be806e8ff6cd270c8d5d0a7c7bac6b84d7f848340e906af468574fd6e2"
+  },
+  {
+    "language": "fr",
+    "title": "Open source",
+    "file": "fr/Open source.wiki",
+    "base_revision": 0,
+    "sha256": "e95cb921ef17a06d8e56ff50ef4cb21039d66fafc79c705cb16e884c99a4b208"
+  },
+  {
+    "language": "fr",
+    "title": "Vibe coding",
+    "file": "fr/Vibe coding.wiki",
+    "base_revision": 0,
+    "sha256": "8d35e77a9020fc4e2186d25469b35d74b4f764b964725196511131bc522b6ff6"
+  },
+  {
+    "language": "fr",
+    "title": "RTO et RPO",
+    "file": "fr/RTO et RPO.wiki",
+    "base_revision": 0,
+    "sha256": "5b1b505b782fcf71c3ed536e1eefc90b8ae15f707a7afb97904a952556163e00"
+  },
+  {
+    "language": "fr",
+    "title": "Risques psychosociaux",
+    "file": "fr/Risques psychosociaux.wiki",
+    "base_revision": 0,
+    "sha256": "fd657e0d41d9fb67b714a8327268809deda22d40d1720e862acc7c1763dd17d5"
+  },
+  {
+    "language": "fr",
+    "title": "CCDC",
+    "file": "fr/CCDC.wiki",
+    "base_revision": 0,
+    "sha256": "813e3f5e957997c9b472fc38552dff52c3fc8d37dea570d23325c3905a1ca819"
+  },
+  {
+    "language": "fr",
+    "title": "Green Claim",
+    "file": "fr/Green Claim.wiki",
+    "base_revision": 0,
+    "sha256": "f4db387d1338c5299193144c80a6e6cf7068afe65545470b5cbc26bb3ded9d97"
+  },
+  {
+    "language": "fr",
+    "title": "Logiciel libre",
+    "file": "fr/Logiciel libre.wiki",
+    "base_revision": 0,
+    "sha256": "90848ae7d7a315da4563f9bb557efbd0009e4c26d8185ba09c67adcc1a90e07e"
+  },
+  {
+    "language": "fr",
+    "title": "RPO",
+    "file": "fr/RPO.wiki",
+    "base_revision": 0,
+    "sha256": "2688eafde93c6bf5c09795919cba8806a76944e59bbf622937d804bf491984b4"
+  },
+  {
+    "language": "fr",
+    "title": "RTO",
+    "file": "fr/RTO.wiki",
+    "base_revision": 0,
+    "sha256": "2688eafde93c6bf5c09795919cba8806a76944e59bbf622937d804bf491984b4"
+  },
+  {
+    "language": "fr",
+    "title": "RPS",
+    "file": "fr/RPS.wiki",
+    "base_revision": 0,
+    "sha256": "395f2231af2a8434ab6fec30b8422f56cd46d46fe9ba46c47e78339579c9774d"
+  },
+  {
+    "language": "fr",
+    "title": "IA Responsable",
+    "file": "fr/IA Responsable.wiki",
+    "base_revision": 948,
+    "sha256": "364201cbd4f503075e5971adbe3ff0aa20b14065617f6f066c4452d35221c5b3"
+  },
+  {
+    "language": "fr",
+    "title": "GR491",
+    "file": "fr/GR491.wiki",
+    "base_revision": 1049,
+    "sha256": "f87dac8020920ede5cc96839dec49db991141f5521619b0707ca7716fff2c605"
+  },
+  {
+    "language": "fr",
+    "title": "Green Washing",
+    "file": "fr/Green Washing.wiki",
+    "base_revision": 924,
+    "sha256": "adb1127455a988f7b33df20f783b2da227f68dbc918a7a3b0a523cd7c29df60f"
+  },
+  {
+    "language": "fr",
+    "title": "Accueil",
+    "file": "fr/Accueil.wiki",
+    "base_revision": 1112,
+    "sha256": "af51352e7d8549229330e803c391d4248afd2ace077bc364605a73349f86e7b1"
+  }
+]

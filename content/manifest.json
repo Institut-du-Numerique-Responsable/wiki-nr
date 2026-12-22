@@ -312,10 +312,10 @@
     "title": "Accueil",
     "pageid": 1,
     "namespace": 0,
-    "revision": 1112,
-    "timestamp": "2026-12-20T23:09:03Z",
+    "revision": 1129,
+    "timestamp": "2026-12-22T19:09:08Z",
     "file": "fr/Accueil.wiki",
-    "sha256": "dbf7610e4d3d3f9f29d4b3b2df34f5ae4175be5c705188925f4aa8768936800d",
+    "sha256": "be2f85b2d4e910b1556c67c2f9b643b070a980e59c018316af6fac7c323abd87",
     "url": "https://fr.wiki.isit-europe.org/nr/Accueil"
   },
   {
@@ -383,6 +383,17 @@
     "file": "fr/Algorithme.wiki",
     "sha256": "4155f38ac9e5e68f6bd553b873ae121d5fc8877aa92c3365fd4d0d43f307c59c",
     "url": "https://fr.wiki.isit-europe.org/nr/Algorithme"
+  },
+  {
+    "language": "fr",
+    "title": "Allégation environnementale",
+    "pageid": 399,
+    "namespace": 0,
+    "revision": 1115,
+    "timestamp": "2026-12-22T19:09:03Z",
+    "file": "fr/Allégation environnementale.wiki",
+    "sha256": "24ab1e575367cd54074ff42e28fe8757d82dc2b7d9b53e2ca13aab0a1370d72a",
+    "url": "https://fr.wiki.isit-europe.org/nr/All%C3%A9gation_environnementale"
   },
   {
     "language": "fr",
@@ -738,6 +749,17 @@
   },
   {
     "language": "fr",
+    "title": "CCDC",
+    "pageid": 404,
+    "namespace": 0,
+    "revision": 1120,
+    "timestamp": "2026-12-22T19:09:05Z",
+    "file": "fr/CCDC.wiki",
+    "sha256": "8bd510b497f424ce57a4f994dff4559ad203f3879aff5ce6be5ebba51bb3f3b6",
+    "url": "https://fr.wiki.isit-europe.org/nr/CCDC"
+  },
+  {
+    "language": "fr",
     "title": "CMDB",
     "pageid": 129,
     "namespace": 0,
@@ -988,6 +1010,17 @@
     "file": "fr/Clustering.wiki",
     "sha256": "f1a1061271fac90294c802ec22681d71dcbb1b7d0ddb47e028b609dafbf66d18",
     "url": "https://fr.wiki.isit-europe.org/nr/Clustering"
+  },
+  {
+    "language": "fr",
+    "title": "Code de conduite européen pour les centres de données",
+    "pageid": 398,
+    "namespace": 0,
+    "revision": 1114,
+    "timestamp": "2026-12-22T19:09:03Z",
+    "file": "fr/Code de conduite européen pour les centres de données.wiki",
+    "sha256": "da61f4919268e2a5b8bb477d90c8b8c69ba2422b694bfded54bb376c22490910",
+    "url": "https://fr.wiki.isit-europe.org/nr/Code_de_conduite_europ%C3%A9en_pour_les_centres_de_donn%C3%A9es"
   },
   {
     "language": "fr",
@@ -2094,10 +2127,10 @@
     "title": "GR491",
     "pageid": 181,
     "namespace": 0,
-    "revision": 1049,
-    "timestamp": "2026-12-19T15:48:43Z",
+    "revision": 1127,
+    "timestamp": "2026-12-22T19:09:07Z",
     "file": "fr/GR491.wiki",
-    "sha256": "27eb4a02ff77fb3525196865e1d8c0edf412977f595ad72148de4540a7b0be1b",
+    "sha256": "615b25bbfacd0249fe82900b90ba996aeb3a800f1825247a3703230a2a22497b",
     "url": "https://fr.wiki.isit-europe.org/nr/GR491"
   },
   {
@@ -2168,6 +2201,17 @@
   },
   {
     "language": "fr",
+    "title": "Green Claim",
+    "pageid": 405,
+    "namespace": 0,
+    "revision": 1121,
+    "timestamp": "2026-12-22T19:09:05Z",
+    "file": "fr/Green Claim.wiki",
+    "sha256": "7ce5e264969bad0696babd040845759dc439938c2808fbae9ea671dbec1e6067",
+    "url": "https://fr.wiki.isit-europe.org/nr/Green_Claim"
+  },
+  {
+    "language": "fr",
     "title": "Green IT",
     "pageid": 288,
     "namespace": 0,
@@ -2193,10 +2237,10 @@
     "title": "Green Washing",
     "pageid": 66,
     "namespace": 0,
-    "revision": 924,
-    "timestamp": "2026-10-17T20:52:47Z",
+    "revision": 1128,
+    "timestamp": "2026-12-22T19:09:07Z",
     "file": "fr/Green Washing.wiki",
-    "sha256": "95e1ad0b16f4fc79581d94616dad371c225935a1f1a893d0a31448b24c0c46f1",
+    "sha256": "945983d04725cc03ed0cf5eb1adc7bec696d0fc855b21d00e2283214e279918d",
     "url": "https://fr.wiki.isit-europe.org/nr/Green_Washing"
   },
   {
@@ -2281,10 +2325,10 @@
     "title": "IA Responsable",
     "pageid": 185,
     "namespace": 0,
-    "revision": 948,
-    "timestamp": "2026-11-12T22:13:00Z",
+    "revision": 1126,
+    "timestamp": "2026-12-22T19:09:07Z",
     "file": "fr/IA Responsable.wiki",
-    "sha256": "de5c1e1676166966561707a9b7435321545b0aad4bf84f842e1a861c5c9d13fd",
+    "sha256": "f2b195878201c7f310f580ff1b990475b6222b6cfb341c84a993ee38f2799594",
     "url": "https://fr.wiki.isit-europe.org/nr/IA_Responsable"
   },
   {
@@ -2652,6 +2696,17 @@
   },
   {
     "language": "fr",
+    "title": "Logiciel libre",
+    "pageid": 406,
+    "namespace": 0,
+    "revision": 1122,
+    "timestamp": "2026-12-22T19:09:05Z",
+    "file": "fr/Logiciel libre.wiki",
+    "sha256": "935a1941ed2f2ffa4d19422204261efad53ec64c5eeb99ae135f7c36898b3f78",
+    "url": "https://fr.wiki.isit-europe.org/nr/Logiciel_libre"
+  },
+  {
+    "language": "fr",
     "title": "Loi REEN",
     "pageid": 381,
     "namespace": 0,
@@ -2891,6 +2946,17 @@
     "file": "fr/Open Data.wiki",
     "sha256": "3f3e26ad694c4eeb14e82a1b31fee2343de127f0d49edad14f4ce45c959d1165",
     "url": "https://fr.wiki.isit-europe.org/nr/Open_Data"
+  },
+  {
+    "language": "fr",
+    "title": "Open source",
+    "pageid": 400,
+    "namespace": 0,
+    "revision": 1116,
+    "timestamp": "2026-12-22T19:09:04Z",
+    "file": "fr/Open source.wiki",
+    "sha256": "1a17e03acbd40c76917f48a72a07a3ad788a8fc2bc91fd6dc7c6682457aad4a7",
+    "url": "https://fr.wiki.isit-europe.org/nr/Open_source"
   },
   {
     "language": "fr",
@@ -3279,6 +3345,17 @@
   },
   {
     "language": "fr",
+    "title": "RIA31",
+    "pageid": 397,
+    "namespace": 0,
+    "revision": 1113,
+    "timestamp": "2026-12-22T19:09:03Z",
+    "file": "fr/RIA31.wiki",
+    "sha256": "2c84ff7116b3f2893b8451b600805e7ff1f03194d9c35eafd7ba7760ad6a3d08",
+    "url": "https://fr.wiki.isit-europe.org/nr/RIA31"
+  },
+  {
+    "language": "fr",
     "title": "ROT",
     "pageid": 384,
     "namespace": 0,
@@ -3287,6 +3364,28 @@
     "file": "fr/ROT.wiki",
     "sha256": "fe119186da009d303eee5583bdcf19e7c6d55b3343982c2bda8a49e2f7aa6918",
     "url": "https://fr.wiki.isit-europe.org/nr/ROT"
+  },
+  {
+    "language": "fr",
+    "title": "RPO",
+    "pageid": 407,
+    "namespace": 0,
+    "revision": 1123,
+    "timestamp": "2026-12-22T19:09:06Z",
+    "file": "fr/RPO.wiki",
+    "sha256": "3317111e5cb95447a8d1bfad4c4b60ec33028ce9be7c3ed4ea7afb6ed2f18598",
+    "url": "https://fr.wiki.isit-europe.org/nr/RPO"
+  },
+  {
+    "language": "fr",
+    "title": "RPS",
+    "pageid": 409,
+    "namespace": 0,
+    "revision": 1125,
+    "timestamp": "2026-12-22T19:09:06Z",
+    "file": "fr/RPS.wiki",
+    "sha256": "c25d387338b86e04dcaf2a4bd4521480ce67b54c9e4345d24f38eaf410df2a8f",
+    "url": "https://fr.wiki.isit-europe.org/nr/RPS"
   },
   {
     "language": "fr",
@@ -3309,6 +3408,28 @@
     "file": "fr/RSSI.wiki",
     "sha256": "151e0590cf2a2a845d08a479d7b75a4bbf20a4c1e9a0f5c59602603eb927395a",
     "url": "https://fr.wiki.isit-europe.org/nr/RSSI"
+  },
+  {
+    "language": "fr",
+    "title": "RTO",
+    "pageid": 408,
+    "namespace": 0,
+    "revision": 1124,
+    "timestamp": "2026-12-22T19:09:06Z",
+    "file": "fr/RTO.wiki",
+    "sha256": "3317111e5cb95447a8d1bfad4c4b60ec33028ce9be7c3ed4ea7afb6ed2f18598",
+    "url": "https://fr.wiki.isit-europe.org/nr/RTO"
+  },
+  {
+    "language": "fr",
+    "title": "RTO et RPO",
+    "pageid": 402,
+    "namespace": 0,
+    "revision": 1118,
+    "timestamp": "2026-12-22T19:09:04Z",
+    "file": "fr/RTO et RPO.wiki",
+    "sha256": "2838399547524a1e67ede4318d613ed0722ab1dbbee19346579f77a8a32241bf",
+    "url": "https://fr.wiki.isit-europe.org/nr/RTO_et_RPO"
   },
   {
     "language": "fr",
@@ -3419,6 +3540,17 @@
     "file": "fr/Retrieval-Augmented Generation.wiki",
     "sha256": "11c16a62b9ad5084cf20c92fe396c9e85a88590089949b46b26542d4da618e72",
     "url": "https://fr.wiki.isit-europe.org/nr/Retrieval-Augmented_Generation"
+  },
+  {
+    "language": "fr",
+    "title": "Risques psychosociaux",
+    "pageid": 403,
+    "namespace": 0,
+    "revision": 1119,
+    "timestamp": "2026-12-22T19:09:05Z",
+    "file": "fr/Risques psychosociaux.wiki",
+    "sha256": "4a9add3b7a495a783b54292c126d0cf8b420dd8ba7186646c0298a7142ea989e",
+    "url": "https://fr.wiki.isit-europe.org/nr/Risques_psychosociaux"
   },
   {
     "language": "fr",
@@ -3991,6 +4123,17 @@
     "file": "fr/Verification tax.wiki",
     "sha256": "8e84e8a910922282415c5e87b35bf5f66712a1ecb4d3a322246b5d9bde0ff9d1",
     "url": "https://fr.wiki.isit-europe.org/nr/Verification_tax"
+  },
+  {
+    "language": "fr",
+    "title": "Vibe coding",
+    "pageid": 401,
+    "namespace": 0,
+    "revision": 1117,
+    "timestamp": "2026-12-22T19:09:04Z",
+    "file": "fr/Vibe coding.wiki",
+    "sha256": "99d06c23a4a9386d72b22cc7c17d51db8f756c4fda56c29c19bf2c0651077716",
+    "url": "https://fr.wiki.isit-europe.org/nr/Vibe_coding"
   },
   {
     "language": "fr",
