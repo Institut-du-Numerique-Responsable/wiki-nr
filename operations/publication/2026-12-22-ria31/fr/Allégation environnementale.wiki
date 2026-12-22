@@ -1,0 +1,39 @@
+Une '''allégation environnementale''' (''green claim'') est un message volontaire qui présente un produit, un service ou une entreprise comme bénéfique ou moins nocif pour l’environnement. Elle peut prendre la forme d’un texte, d’une image, d’un symbole ou d’une marque<ref name="mte">[https://www.ecologie.gouv.fr/politiques-publiques/allegations-environnementales Les allégations environnementales], ministère de la Transition écologique, mis à jour le 24 janvier 2025.</ref>. Trompeuse, elle relève du [[Green Washing|greenwashing]].
+
+== Dans le numérique ==
+
+« Cloud neutre en carbone », « IA verte », « site écoresponsable » : ces formules sont courantes. Avant de les reprendre, une équipe vérifie :
+
+* '''l’objet''' : le service entier, un [[Centre de données|centre de données]] ou une seule fonction ;
+* '''le périmètre''' : la fabrication des équipements est-elle comptée (voir [[Analyse du Cycle de Vie]]) ;
+* '''la méthode''' : référentiel, date, hypothèses ;
+* '''la part de [[Compensation|compensation]]''' : une émission compensée reste une émission.
+
+== Règles européennes ==
+
+La directive (UE) 2024/825 complète la liste des pratiques commerciales interdites. Elle vise notamment<ref name="dir">[https://eur-lex.europa.eu/eli/dir/2024/825/oj/fra Directive (UE) 2024/825 du 28 février 2024], article 4 et annexe.</ref> :
+
+* les allégations génériques sans performance environnementale excellente reconnue et démontrée ;
+* les allégations sur tout un produit ou toute une entreprise quand elles ne concernent qu’un aspect ou une activité ;
+* l’affirmation qu’un produit a un impact neutre, réduit ou positif en gaz à effet de serre sur la base de la compensation ;
+* les labels de développement durable sans système de certification ni autorité publique.
+
+Les États membres devaient la transposer avant le 27 mars 2026 et l’appliquer à partir du 27 septembre 2026<ref name="dir" />. Vérifier l’état de la transposition dans le pays concerné.
+
+Une autre proposition, dite ''Green Claims'' (COM(2023) 166), devait encadrer la preuve des allégations. La Commission a annoncé son intention de la retirer<ref>[https://www.loyensloeff.com/insights/news--events/news/esg-update-green-claims-directive-set-to-be-withdrawn-but-anti-greenwashing-rules-remain/ Green Claims Directive set to be withdrawn, but anti-greenwashing rules remain], Loyens & Loeff (en anglais).</ref>. État documentaire : 22 décembre 2026.
+
+== Formuler une allégation vérifiable ==
+
+Écrire « ce service consomme 20 % d’électricité de moins que sa version précédente, mesure de mars à mai, même nombre d’utilisateurs » plutôt que « service vert ». Les chiffres de cet exemple sont fictifs.
+
+== Voir aussi ==
+
+* [[Green Washing]]
+* [[Compensation]]
+* [[Empreinte Carbone]]
+* [[Ecolabel]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Réglementation]]

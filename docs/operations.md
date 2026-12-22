@@ -1,16 +1,16 @@
 # État et exploitation
 
-État du 21 décembre 2026.
+État du 22 décembre 2026.
 
 ## État des contenus
 
-L’instantané `content/` correspond au wiki en ligne au 21 décembre 2026, après le lot `2026-12-21-accueil-compteur` : un nouvel export public de 712 pages est identique, fichier par fichier, à la copie suivie dans Git.
+L’instantané `content/` correspond au wiki en ligne au 22 décembre 2026, après le lot `2026-12-22-ria31` : un nouvel export public de 725 pages est identique, fichier par fichier, à la copie suivie dans Git.
 
 Les 4 et 5 décembre 2026, treize lots ont été publiés, du lot `2026-12-04-tic` au lot `2026-12-05-ganr-clausier`. L’instantané contient les 63 pages qu’ils ont créées ou modifiées, dans leur version publiée. Le 5 décembre, le lot `2026-12-05-suivi` a ajouté neuf pages anglaises et mis à jour dix pages françaises. Le même jour, l’instantané a intégré dix pages françaises enrichies en ligne le 12 novembre 2026 par le compte de l’administrateur, après relecture des différences : Biais algorithmique, Bring Your Own Device, Fragilité Numérique, IA Responsable, IA générative, ISO 14064, Illectronisme, Modèle d’intelligence artificielle, Prompt injection et WeNR.
 
 | Langue | Articles | Redirections et catégories | Total exporté |
 |---|---:|---:|---:|
-| Français | 247 | 137 | 384 |
+| Français | 254 | 143 | 397 |
 | English | 93 | 14 | 107 |
 | Español | 76 | 12 | 88 |
 | Deutsch | 63 | 17 | 80 |
@@ -60,8 +60,9 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-21-nl-automation-bias` | Terme officiel de l’AI Act « automation bias » dans la fiche NL Cognitive surrender | publié |
 | `2026-12-21-es-digital-collage` | Nom international Digital Collage de la Fresque du numérique (ES) | publié |
 | `2026-12-21-accueil-compteur` | Compteur d’articles de la page d’accueil française (247) | publié |
+| `2026-12-22-ria31` | Fiche RIA31, six fiches pour les termes de son glossaire, six redirections, liens depuis IA Responsable, GR491 et Green Washing (FR) | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 21 décembre 2026.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 22 décembre 2026.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 

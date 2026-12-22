@@ -1,0 +1,35 @@
+Les '''risques psychosociaux''' (RPS) correspondent à des situations de travail où sont présents, combinés ou non, du stress, des violences internes (harcèlement, conflits) et des violences externes (insultes, menaces, agressions)<ref name="inrs">[https://www.inrs.fr/risques/psychosociaux/ce-qu-il-faut-retenir.html Prévenir les risques psychosociaux : ce qu’il faut retenir], INRS, consulté le 22 décembre 2026.</ref>.
+
+== Obligation de l’employeur en France ==
+
+L’employeur évalue ces risques au même titre que les autres risques professionnels, planifie des mesures de prévention et donne la priorité aux mesures collectives<ref name="inrs" />.
+
+== Quand le numérique y contribue ==
+
+* '''[[Infobésité]]''' : messages, notifications et réunions en continu.
+* '''Outils imposés''' ou changés sans formation ni consultation.
+* '''Logiciels mal conçus''' ou inaccessibles, qui ajoutent des tâches (voir [[Accessibilité Numérique]]).
+* '''Surveillance''' de l’activité par les outils.
+* '''Automatisation''' : perte d’autonomie, crainte pour son emploi, vérification répétée de contenus produits par une IA (voir [[Taxe de vérification]]).
+
+== Agir dans un projet numérique ==
+
+# Associer les personnes concernées dès le choix du besoin.
+# Décrire les effets attendus sur la charge et le contenu du travail.
+# Consulter les représentants du personnel et la médecine du travail quand le projet change le travail.
+# Prévoir la formation et le temps d’apprentissage.
+# Interroger les équipes après la mise en service, puis corriger.
+
+Cette liste organise la démarche. Elle ne remplace pas l’évaluation des risques propre à chaque organisation.
+
+== Voir aussi ==
+
+* [[Qualité de Vie au Travail]]
+* [[Infobésité]]
+* [[Charte IA Responsable]]
+* [[Éthique]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]

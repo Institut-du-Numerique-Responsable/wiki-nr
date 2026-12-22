@@ -144,6 +144,7 @@ L’Arcep prévoit aussi d’étendre aux fournisseurs de services d’IA géné
 * [[Codes de conduite et de bonnes pratiques IA]]
 * [[Gouvernance de l'IA]]
 * [[Biais algorithmique]]
+* [[RIA31]]
 * [[Explicabilité]]
 * [[AI for Green]]
 * [[AI for Good]]

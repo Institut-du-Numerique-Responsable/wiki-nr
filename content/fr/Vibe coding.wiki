@@ -1,0 +1,38 @@
+Le '''vibe coding''' consiste à produire un logiciel en décrivant le résultat voulu à une [[IA générative]], sans relire le code obtenu. Andrej Karpathy a proposé l’expression en février 2025 : on se laisse porter par l’outil au point d’oublier que le code existe<ref name="sw">[https://simonwillison.net/2025/Mar/19/vibe-coding/ Not all AI-assisted programming is vibe coding], Simon Willison, 19 mars 2025, qui cite le message d’origine d’Andrej Karpathy (en anglais).</ref>.
+
+== Ce qui n’en est pas ==
+
+L’expression sert souvent pour toute programmation assistée par IA. Simon Willison défend une limite plus stricte : si la personne relit le code, le teste et peut l’expliquer, elle fait du développement logiciel, quel que soit l’outil<ref name="sw" />.
+
+== Usages adaptés ==
+
+La méthode convient à un prototype jetable, à un outil personnel ou à une démonstration sans données réelles. Elle convient mal à un service public, à un traitement de [[Donnée personnelle|données personnelles]] ou à un code que d’autres devront maintenir.
+
+== Risques ==
+
+* '''Sécurité''' : dans une étude menée avec un assistant fondé sur un modèle de 2022, les participants aidés par l’IA ont écrit un code nettement moins sûr et étaient plus nombreux à le croire sûr<ref>[https://arxiv.org/abs/2211.03622 Do Users Write More Insecure Code with AI Assistants?], N. Perry, M. Srivastava, D. Kumar et D. Boneh, ACM CCS 2023 (en anglais).</ref>. Les modèles ont changé depuis.
+* '''Maintenance''' : un code que personne n’a compris crée une [[Dette technique|dette technique]] et une [[Dette intellectuelle|dette intellectuelle]].
+* '''Sobriété''' : générer plusieurs versions complètes consomme des ressources, et un code trop long en consomme à chaque exécution (voir [[Ecoconception]] et [[Obésiciel]]).
+* '''[[Accessibilité Numérique|Accessibilité]]''' : un résultat correct à l’écran peut rester inutilisable au clavier ou avec un lecteur d’écran.
+
+Le gain de temps n’est pas garanti. Dans un essai contrôlé de 2025, des développeurs expérimentés ont mis 19 % de temps en plus avec l’IA sur des projets qu’ils connaissaient<ref>[https://arxiv.org/abs/2507.09089 Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity], J. Becker et al., 2025 (en anglais).</ref>. L’étude porte sur la programmation assistée, pas sur le vibe coding seul.
+
+== Avant une mise en service ==
+
+# Faire relire le code par une personne capable de l’expliquer.
+# Tester la sécurité, l’accessibilité et les cas d’erreur.
+# Supprimer le code et les dépendances inutiles.
+# Désigner une personne responsable de la maintenance.
+
+== Voir aussi ==
+
+* [[Taxe de vérification]]
+* [[Reddition cognitive]]
+* [[Dette de prompt]]
+* [[Shadow AI]]
+* [[No code]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Intelligence artificielle]]

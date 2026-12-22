@@ -1,0 +1,47 @@
+Le '''RIA31''' est le référentiel d’[[Intelligence Artificielle|intelligence artificielle]] éthique et responsable de l’[[Institut du Numérique Responsable]] (INR). Il aide une organisation à vérifier un service d’IA, du choix du projet jusqu’au code.
+
+== À quoi il sert ==
+
+Le RIA31 traduit les principes de l’[[IA Responsable|IA responsable]] en questions vérifiables. Une équipe peut s’en servir pour décider si l’IA est utile au besoin, rédiger un cahier des charges, comparer des fournisseurs ou évaluer un service déjà en ligne.
+
+Il complète le [[GR491]], qui couvre tous les services numériques, avec les sujets propres à l’IA. Le [[RGESN]] porte sur l’écoconception, alors que le RIA31 couvre aussi l’[[Éthique|éthique]], la [[Gouvernance de l'IA|gouvernance]] et la [[Transparence|transparence]].
+
+== Structure ==
+
+La version publiée compte 41 critères et 13 recommandations, répartis en cinq familles<ref name="ria">[https://ref-ia.isit-europe.org/ RIA31], Institut du Numérique Responsable, consulté le 22 décembre 2026.</ref> :
+
+# stratégie ;
+# cadrage projet ;
+# expérience utilisateur ;
+# interface utilisateur ;
+# socle technologique.
+
+Chaque critère indique les métiers concernés, les [[Objectif du Développement Durable|objectifs de développement durable]] liés et une manière de le tester. Le site permet de filtrer les critères par métier.
+
+Le nom vient des 31 critères annoncés par la méthode de juin 2024. Le référentiel en a gagné depuis, sans changer de nom<ref name="faq">[https://ref-ia.isit-europe.org/faq/ Questions fréquentes du RIA31], consultées le 22 décembre 2026.</ref>.
+
+== Version 2 ==
+
+Une deuxième version de 82 critères est en ligne. Elle ajoute notamment la gouvernance, l’hébergement, l’[[Accessibilité Numérique|accessibilité]] et les effets de l’IA sur le travail. Au 22 décembre 2026, le groupe de travail IA de l’INR ne l’a pas encore validée : ses critères peuvent changer<ref name="faq" />. Pour une évaluation qui exige un texte figé, utiliser la version 1.
+
+== Limites ==
+
+Le RIA31 est volontaire. Il ne prouve pas la conformité à l’[[AI Act]] et ne remplace pas un avis juridique<ref name="faq" />.
+
+== Licence et contribution ==
+
+Les textes sont sous licence CC BY-SA 4.0 et le code du site sous licence EUPL 1.2. Chacun peut proposer une correction en suivant le [https://ref-ia.isit-europe.org/contribuer/ guide de contribution].
+
+== Voir aussi ==
+
+* [[IA Responsable]]
+* [[Charte IA Responsable]]
+* [[Gouvernance de l'IA]]
+* [[AI Act]]
+* [[GR491]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Référentiels et méthodes]]
+[[Catégorie:Intelligence artificielle]]

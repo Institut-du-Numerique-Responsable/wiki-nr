@@ -16,14 +16,14 @@ Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un ins
 
 | Langue | Articles | Redirections | Catégories | Pages | Parcourir |
 |---|---:|---:|---:|---:|---|
-| Français | 247 | 127 | 10 | 384 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
+| Français | 254 | 133 | 10 | 397 | [index](content/fr/README.md) · [wiki](https://fr.wiki.isit-europe.org/nr/Accueil) |
 | English | 93 | 5 | 9 | 107 | [index](content/en/README.md) · [wiki](https://en.wiki.isit-europe.org/nr/Sustainable_IT) |
 | Español | 76 | 4 | 8 | 88 | [index](content/es/README.md) · [wiki](https://es.wiki.isit-europe.org/nr/TI_Responsable) |
 | Deutsch | 63 | 8 | 9 | 80 | [index](content/de/README.md) · [wiki](https://de.wiki.isit-europe.org/nr/Green_IT) |
 | Nederlands | 41 | 4 | 8 | 53 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
-| **Total** | **520** | **148** | **44** | **712** | |
+| **Total** | **527** | **154** | **44** | **725** | |
 
-Instantané synchronisé avec le wiki en ligne le 21 décembre 2026 : un export public de 712 pages est identique à la copie suivie dans Git.
+Instantané synchronisé avec le wiki en ligne le 22 décembre 2026 : un export public de 725 pages est identique à la copie suivie dans Git.
 
 Chaque fiche est un fichier `content/<langue>/<titre>.wiki` qui contient le wikitexte original. Le nom du fichier reprend le titre de la page. Le script d’export remplace les caractères incompatibles avec les chemins et ajoute un identifiant en cas de collision.
 

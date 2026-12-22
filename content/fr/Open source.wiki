@@ -1,0 +1,32 @@
+L’'''open source''' désigne des logiciels dont la licence permet à chacun d’utiliser, d’étudier, de modifier et de redistribuer le code. L’accès au code source ne suffit pas : l’Open Source Initiative (OSI) fixe dix critères, dont la libre redistribution, l’autorisation des œuvres dérivées et l’absence de discrimination entre les personnes ou les domaines d’usage<ref>[https://opensource.org/osd The Open Source Definition], Open Source Initiative, version modifiée le 16 février 2024 (en anglais).</ref>.
+
+== Logiciel libre et open source ==
+
+Les deux expressions recouvrent en pratique presque les mêmes licences. « Logiciel libre » met l’accent sur les libertés des utilisateurs, « open source » sur le mode de développement et de diffusion.
+
+== Intérêt pour le numérique responsable ==
+
+* '''Durée de vie''' : une communauté peut maintenir un logiciel que son éditeur abandonne, et donc des équipements plus anciens (voir [[Obsolescence Programmée]]).
+* '''[[Réversibilité]]''' : le code et les formats sont connus, ce qui limite le [[Vendor lock-in|verrouillage]].
+* '''[[Transparence]]''' : un tiers peut auditer la sécurité, l’accessibilité ou le traitement des données.
+* '''Mutualisation''' : plusieurs organisations financent un même développement (voir [[Commun numérique]]).
+
+== Limites ==
+
+Un logiciel open source n’est ni sobre, ni sûr, ni accessible par nature. Il faut vérifier son activité, son financement, la correction des failles et ses dépendances. Gratuit à l’acquisition, il a un [[Coût total de possession|coût total de possession]] : intégration, formation, maintenance.
+
+== Le cas de l’IA ==
+
+Des modèles sont présentés comme ouverts alors que seuls leurs poids sont téléchargeables. La définition de l’OSI pour l’IA demande aussi le code et des informations assez détaillées sur les [[Données d'entraînement|données d’entraînement]] pour construire un système équivalent<ref>[https://opensource.org/ai/open-source-ai-definition The Open Source AI Definition], Open Source Initiative (en anglais).</ref>.
+
+== Voir aussi ==
+
+* [[Commun numérique]]
+* [[Souveraineté numérique]]
+* [[Open Data]]
+* [[Modèle d'intelligence artificielle]]
+
+=== Références ===
+<references />
+
+[[Catégorie:Concepts]]
