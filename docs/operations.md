@@ -176,3 +176,13 @@ Fichiers avant et après et script de déploiement : `operations/seo/2026-12-18-
 ### Contrôle du 21 décembre 2026
 
 Après les lots du 20 et du 21 décembre, les sitemaps (cron horaire) et `llms.txt` (cron quotidien à 4 h 23) ont été régénérés à la main sur rise avec `/usr/local/bin/wiki-refresh-sitemaps` et `/usr/local/bin/wiki-generate-llms`. Les deux listent les nouvelles pages des cinq langues. `operations/seo/verify.py` passe.
+
+## MediaWiki 1.43.14, le 22 décembre 2026
+
+Les cinq wikis sont passés de 1.43.11 à 1.43.14, qui corrige des failles de sécurité. L'archive officielle a été installée dans un dossier voisin, avec les fichiers `LocalSettings*.php`, les icônes, les sitemaps et les extensions Description2, Lockdown, Matomo et OpenGraphMeta. Les deux dossiers ont ensuite été échangés avec `mv --exchange`.
+
+Le schéma de la base ne change pas entre ces deux versions : `update.php` n'a pas été lancé.
+
+La traduction allemande a changé l'adresse de la page « À propos » : `Project:Über` remplace `Project:Über_{{SITENAME}}`. Le wiki allemand garde l'ancienne adresse grâce à la page `MediaWiki:Aboutpage`.
+
+Contrôle : 810 adresses comparées entre les deux versions avant la bascule, articles, catégories, pages spéciales et API. Seuls différaient les textes allemands et le nouveau droit `userrights-limited`.
