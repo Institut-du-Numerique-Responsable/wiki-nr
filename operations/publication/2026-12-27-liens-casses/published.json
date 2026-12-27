@@ -1,0 +1,68 @@
+[
+  {
+    "language": "fr",
+    "title": "Commun numérique",
+    "revision": 1130,
+    "base_revision": 919
+  },
+  {
+    "language": "fr",
+    "title": "Indice de réparabilité",
+    "revision": 1131,
+    "base_revision": 841
+  },
+  {
+    "language": "fr",
+    "title": "Effet Rebond",
+    "revision": 1132,
+    "base_revision": 835
+  },
+  {
+    "language": "fr",
+    "title": "Commission Nationale de l'Informatique et des Libertés",
+    "revision": 1133,
+    "base_revision": 693
+  },
+  {
+    "language": "en",
+    "title": "Digital commons",
+    "revision": 280,
+    "base_revision": 225
+  },
+  {
+    "language": "de",
+    "title": "Digitale Gemeingüter",
+    "revision": 200,
+    "base_revision": 121
+  },
+  {
+    "language": "es",
+    "title": "Bien común digital",
+    "revision": 194,
+    "base_revision": 112
+  },
+  {
+    "language": "es",
+    "title": "Ecodiseño",
+    "revision": 195,
+    "base_revision": 57
+  },
+  {
+    "language": "es",
+    "title": "Huella de Carbono",
+    "revision": 196,
+    "base_revision": 129
+  },
+  {
+    "language": "es",
+    "title": "Sobriedad Digital",
+    "revision": 197,
+    "base_revision": 47
+  },
+  {
+    "language": "es",
+    "title": "Efecto Rebote",
+    "revision": 198,
+    "base_revision": 39
+  }
+]

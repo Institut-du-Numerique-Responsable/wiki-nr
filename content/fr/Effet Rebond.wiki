@@ -20,7 +20,7 @@ Il existe trois types d'effets rebonds<ref name=":0">https://ecoinfo.cnrs.fr/the
 
 === Liens externes ===
 
-* Frédéric Bordage, ''Sobriété numérique - Les clés pour agir'', Editions Buchet Chastel, 2019 - ISBN 9782283032152
+* Frédéric Bordage, ''Sobriété numérique - Les clés pour agir'', Editions Buchet Chastel, 2019 - <nowiki>ISBN</nowiki> 9782283032152
 [[de:Rebound-Effekt]]
 [[en:Rebound effect]]
 [[es:Efecto Rebote]]

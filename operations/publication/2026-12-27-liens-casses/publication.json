@@ -1,0 +1,79 @@
+[
+  {
+    "language": "fr",
+    "title": "Commun numérique",
+    "file": "fr/Commun numérique.wiki",
+    "base_revision": 919,
+    "sha256": "107a7ff3adbe446ceac627d7b48e1340fedd05bbf2573dc1d14cd566d008f0f4"
+  },
+  {
+    "language": "fr",
+    "title": "Indice de réparabilité",
+    "file": "fr/Indice de réparabilité.wiki",
+    "base_revision": 841,
+    "sha256": "77d6dce36ac68b2a75e677d433cb8da629edc3d534e0a4ee982b16a31e412773"
+  },
+  {
+    "language": "fr",
+    "title": "Effet Rebond",
+    "file": "fr/Effet Rebond.wiki",
+    "base_revision": 835,
+    "sha256": "7c689db3bfd23bbb193be7804c174566e53c4e7be3f268d5a92a08ade68f6836"
+  },
+  {
+    "language": "fr",
+    "title": "Commission Nationale de l'Informatique et des Libertés",
+    "file": "fr/Commission Nationale de l'Informatique et des Libertés.wiki",
+    "base_revision": 693,
+    "sha256": "700479cab120c404a4aad4d5cb2d960a076c2a63c5b9c0383d1195a3c682e92f"
+  },
+  {
+    "language": "en",
+    "title": "Digital commons",
+    "file": "en/Digital commons.wiki",
+    "base_revision": 225,
+    "sha256": "2db6870e0c040f3c6f222d31b53716a15ab9b7ae519641c6d35fa745b3e07d45"
+  },
+  {
+    "language": "de",
+    "title": "Digitale Gemeingüter",
+    "file": "de/Digitale Gemeingüter.wiki",
+    "base_revision": 121,
+    "sha256": "088e22176cf365c3057fbba58a9d3430a65fb950ff274f7393ec44e1875de6bf"
+  },
+  {
+    "language": "es",
+    "title": "Bien común digital",
+    "file": "es/Bien común digital.wiki",
+    "base_revision": 112,
+    "sha256": "923c295c721617e7fee83306d3222875e719b0dbac2eac7ce78e6fa96e0fb7d4"
+  },
+  {
+    "language": "es",
+    "title": "Ecodiseño",
+    "file": "es/Ecodiseño.wiki",
+    "base_revision": 57,
+    "sha256": "6251b1931e54b3db9054aeebd79109ddb5c3e09405004b54c8b8fbaeac039728"
+  },
+  {
+    "language": "es",
+    "title": "Huella de Carbono",
+    "file": "es/Huella de Carbono.wiki",
+    "base_revision": 129,
+    "sha256": "819e3afb16a4e6d52ffd36912d90ae33647af17e6ba0251a46ebaecb80d8f108"
+  },
+  {
+    "language": "es",
+    "title": "Sobriedad Digital",
+    "file": "es/Sobriedad Digital.wiki",
+    "base_revision": 47,
+    "sha256": "9036aa2c2f65002e62af7268953cad327457d7c242cbfddf357c009f9924914d"
+  },
+  {
+    "language": "es",
+    "title": "Efecto Rebote",
+    "file": "es/Efecto Rebote.wiki",
+    "base_revision": 39,
+    "sha256": "68c222713fd40e6747a7bfd84c9bf2a4e7a154047ac1e199d48448b9f6f6924c"
+  }
+]
