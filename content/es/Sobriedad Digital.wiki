@@ -7,7 +7,7 @@ La distinción importa porque el [[Efecto Rebote|efecto rebote]] anula con regul
 ; Sobre los equipos
 : alargar la duración de uso, comprar [[Reacondicionamiento|reacondicionado]], reducir el número de terminales por persona. Como la [[Fabricación|fabricación]] concentra la mayor parte del impacto, es aquí donde se juega lo esencial.
 ; Sobre los datos
-: definir duraciones de conservación, limitar las copias, suprimir lo que ya no sirve. El principio de minimización del [[RGPD]] converge con esta lógica.
+: definir duraciones de conservación, limitar las copias, suprimir lo que ya no sirve. El principio de minimización del RGPD converge con esta lógica.
 ; Sobre los servicios
 : cuestionar la utilidad de una funcionalidad antes de optimizarla, aceptar una degradación en horas punta en lugar de dimensionar para el pico.
 
@@ -19,7 +19,7 @@ Queda un debate real sobre el reparto del esfuerzo, entre lo que corresponde a l
 
 == Véase también ==
 
-* [[Efecto Rebote]] · [[Low Tech]] · [[Ecodiseño]] · [[TI Responsable]] · [[Dark Data]]
+* [[Efecto Rebote]] · [[Low tech]] · [[Ecodiseño]] · [[TI Responsable]] · [[Dark Data]]
 
 [[Categoría:Conceptos]]
 [[de:Digitale Suffizienz]]

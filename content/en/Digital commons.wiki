@@ -7,7 +7,7 @@ A digital commons rests on three elements:
 * a '''community''' that produces, maintains and evolves it;
 * '''governance rules''' defining rights of access, use and contribution.
 
-This definition transposes to the digital world the notion of "commons" theorised for shared natural resources, notably by economist [[Elinor Ostrom]], winner of the 2009 "Nobel" Prize in Economics, who showed that shared resources can be managed sustainably without falling under either exclusive private property or sole state control.
+This definition transposes to the digital world the notion of "commons" theorised for shared natural resources, notably by economist Elinor Ostrom, winner of the 2009 "Nobel" Prize in Economics, who showed that shared resources can be managed sustainably without falling under either exclusive private property or sole state control.
 
 == Origins ==
 
@@ -34,7 +34,7 @@ A digital commons is generally characterised by:
 
 == Stakes and responsible digital practices ==
 
-Digital commons play a central role in thinking about [[responsible digital|responsible digital practices]]:
+Digital commons play a central role in thinking about [[Sustainable IT|responsible digital practices]]:
 * they foster '''sobriety''' by avoiding duplication of resources (pooling rather than multiplying equivalent proprietary tools);
 * they strengthen the '''digital autonomy''' of organisations and territories (less dependency on a single vendor);
 * they raise the question of '''economic sustainability''': who funds the maintenance of a resource freely accessible to all? (pooled funding models, foundations, public subsidies, corporate contributions);
@@ -42,10 +42,7 @@ Digital commons play a central role in thinking about [[responsible digital|resp
 
 == See also ==
 
-* [[Free and open-source software]]
-* [[Responsible digital]]
-* [[Open source]]
-* [[Open data]]
+* [[Sustainable IT]]
 
 == References ==
 

@@ -27,7 +27,7 @@ Una nota de ecodiseño mide la conformidad con una lista de buenas prácticas, n
 
 == Véase también ==
 
-* [[ISO/IEC TS 20125]] · [[RGESN]] · [[GR491]] · [[Sobriedad Digital]] · [[Análisis del Ciclo de Vida]] · [[Accesibilidad Digital]]
+* [[ISO/IEC TS 20125]] · [[RGESN]] · [[GR491]] · [[Sobriedad Digital]] · [[Análisis del Ciclo de Vida]]
 
 [[Categoría:Conceptos]]
 [[de:Ökodesign]]

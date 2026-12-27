@@ -1,4 +1,3 @@
-{{DISPLAYTITLE:CNIL (Commission Nationale de l'Informatique et des Libertés)}}
 
 == Définition ==
 La CNIL est une autorité administrative indépendante créée en 1978 par la loi Informatique et Libertés.  Elle est composée d’un Collège de 18 membres provenant de diverses institutions gouvernementales et juridiques et d’une équipe d’agents contractuels de l’État (225 en 2021).

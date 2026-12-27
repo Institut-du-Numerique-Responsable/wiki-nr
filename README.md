@@ -23,7 +23,7 @@ Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un ins
 | Nederlands | 41 | 4 | 8 | 53 | [index](content/nl/README.md) · [wiki](https://nl.wiki.isit-europe.org/nr/Duurzame_IT) |
 | **Total** | **527** | **154** | **44** | **725** | |
 
-Instantané synchronisé avec le wiki en ligne le 22 décembre 2026 : un export public de 725 pages est identique à la copie suivie dans Git.
+Instantané synchronisé avec le wiki en ligne le 27 décembre 2026 : un export public de 725 pages est identique à la copie suivie dans Git.
 
 Chaque fiche est un fichier `content/<langue>/<titre>.wiki` qui contient le wikitexte original. Le nom du fichier reprend le titre de la page. Le script d’export remplace les caractères incompatibles avec les chemins et ajoute un identifiant en cas de collision.
 

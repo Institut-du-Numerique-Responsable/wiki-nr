@@ -1,4 +1,4 @@
-La '''huella de carbono''' es un indicador que estima la cantidad de [[Gases de Efecto Invernadero|gases de efecto invernadero]] emitida para satisfacer el consumo de un individuo, una población, un territorio o una actividad: bienes, servicios y uso de infraestructuras. El cálculo integra las emisiones vinculadas a las importaciones y exportaciones, sea cual sea el lugar de producción.
+La '''huella de carbono''' es un indicador que estima la cantidad de gases de efecto invernadero emitida para satisfacer el consumo de un individuo, una población, un territorio o una actividad: bienes, servicios y uso de infraestructuras. El cálculo integra las emisiones vinculadas a las importaciones y exportaciones, sea cual sea el lugar de producción.
 
 Se expresa en '''toneladas equivalentes de CO₂''' (tCO₂e), unidad que agrega los distintos gases según su poder de calentamiento.
 
@@ -15,7 +15,7 @@ En una organización, el alcance 3 representa lo esencial del total. Para el sis
 
 == Marcos de cálculo ==
 
-El [[GHG Protocol]] establece el método de referencia internacional. La norma '''ISO 14064''' lo hace verificable. En Francia, el [[Balance de Carbono]] lo instrumenta y el BEGES lo convierte en obligación legal para ciertas organizaciones. Estos marcos no se oponen: se superponen.
+El [[GHG Protocol]] establece el método de referencia internacional. La norma '''ISO 14064''' lo hace verificable. En Francia, el Balance de Carbono lo instrumenta y el BEGES lo convierte en obligación legal para ciertas organizaciones. Estos marcos no se oponen: se superponen.
 
 == Lo que la huella de carbono no dice ==
 
@@ -23,7 +23,7 @@ Reducir el análisis ambiental al carbono deja fuera el agotamiento de recursos,
 
 == Véase también ==
 
-* [[Análisis del Ciclo de Vida]] · [[Balance de Carbono]] · [[GHG Protocol]] · [[Huella de Agua]] · [[Gases de Efecto Invernadero]]
+* [[Análisis del Ciclo de Vida]] · [[GHG Protocol]] · [[Huella de Agua]]
 
 [[Categoría:Marcos de referencia y métodos]]
 [[de:CO₂-Fußabdruck]]
