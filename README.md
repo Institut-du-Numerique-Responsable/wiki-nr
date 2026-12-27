@@ -65,7 +65,7 @@ wiki-nr/
 ├── content/            ← instantané des fiches `.wiki` par langue + manifest.json (empreintes SHA-256)
 ├── docs/               ← guides : contribution via GitHub, opérations, licence
 ├── drafts/             ← lots en attente de publication
-├── operations/         ← lots de publication archivés (publication/) et contrôles SEO (seo/)
+├── operations/         ← outils de publication (outils/), lots archivés (publication/) et contrôles SEO (seo/)
 ├── scripts/            ← export public et vérification de l'instantané (Python 3, sans dépendance)
 ├── CONTRIBUTING.md     ← règles de contribution
 ├── LICENSE             ← texte de la licence CC0 1.0

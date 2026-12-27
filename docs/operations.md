@@ -61,8 +61,23 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-21-es-digital-collage` | Nom international Digital Collage de la Fresque du numérique (ES) | publié |
 | `2026-12-21-accueil-compteur` | Compteur d’articles de la page d’accueil française (247) | publié |
 | `2026-12-22-ria31` | Fiche RIA31, six fiches pour les termes de son glossaire, six redirections, liens depuis IA Responsable, GR491 et Green Washing (FR) | publié |
+| `2026-12-27-liens-casses` | 30 liens vers des pages inexistantes (FR, EN, DE, ES) | publié |
 
-Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 22 décembre 2026.
+Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 27 décembre 2026.
+
+### Publier un lot
+
+Dans un Terminal, avec le code TOTP et le mot de passe sudo de rise :
+
+```bash
+python3 operations/outils/publier.py drafts/<lot> "Résumé de modification"
+```
+
+Le lot contient `publication.json` (langue, titre, fichier, révision de départ, SHA-256) et les textes. `publier.py` envoie ces textes à rise. Le serveur les publie avec `/usr/local/lib/wiki-publish/publish.py`, sous le compte `www-data2`. Une page modifiée entre-temps arrête la publication avant toute écriture.
+
+Seul root peut modifier `/usr/local/lib/wiki-publish`. Ne lancez plus avec sudo un script placé dans un dossier personnel, comme le faisaient les lots jusqu’au 27 décembre 2026 : un compte compromis obtiendrait les droits root.
+
+Après un changement dans `operations/outils/publish.py` ou `safe-edit.php`, lancez `python3 operations/outils/test_outils.py`, puis `bash operations/outils/installer.sh`.
 
 Les archives `2026-09-11-eu-*` proposent `verify` (prévisualisation) et `verify-live` (comparaison aux pages publiées). Les autres lots contiennent `check.py`, `prepare.py`, `publication.json` et `published.json`. Toute nouvelle modification doit partir d’une lecture récente du wiki ; un lot archivé ne sert pas à restaurer une ancienne version.
 
