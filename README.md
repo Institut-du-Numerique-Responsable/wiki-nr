@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇬🇧 [English version](README.en.md)
+
 # Wiki du numérique responsable
 
 [![Wiki en ligne](https://img.shields.io/badge/wiki-en%20ligne-0b6e4f?logo=wikipedia&logoColor=white)](https://fr.wiki.isit-europe.org/nr/Accueil)
