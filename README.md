@@ -10,14 +10,14 @@
 # Wiki du numérique responsable
 
 [![Wiki en ligne](https://img.shields.io/badge/wiki-en%20ligne-0b6e4f?logo=wikipedia&logoColor=white)](https://fr.wiki.isit-europe.org/nr/Accueil)
-[![449 articles](https://img.shields.io/badge/articles-520-0b6e4f)](#contenus)
+[![527 articles](https://img.shields.io/badge/articles-527-0b6e4f)](#contenus)
 [![Cinq langues : français, anglais, espagnol, allemand, néerlandais](https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20DE%20%C2%B7%20NL-0b6e4f)](#contenus)
 [![Date du dernier instantané](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/wiki-nr?path=content&label=instantan%C3%A9&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/commits/main/content)
 [![Dernière version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/wiki-nr?sort=semver&label=version&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/releases/latest)
 [![Licence CC0 1.0](https://img.shields.io/badge/licence-CC0%201.0-475569?logo=creativecommons&logoColor=white)](LICENSE)
 [![Guide de contribution](https://img.shields.io/badge/contribuer-guide-8b5cf6)](#contribuer)
 
-Ce dépôt publie les sources du [Wiki du numérique responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l’[Institut du Numérique Responsable](https://institutnr.org/) : 520 articles en français, anglais, espagnol, allemand et néerlandais, sous licence CC0 1.0.
+Ce dépôt publie les sources du [Wiki du numérique responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l’[Institut du Numérique Responsable](https://institutnr.org/) : 527 articles en français, anglais, espagnol, allemand et néerlandais, sous licence CC0 1.0.
 
 Le wiki en ligne reste la référence éditoriale. Le dépôt en conserve un instantané, avec les outils d’export et les lots de publication archivés. Un push GitHub ne modifie pas le wiki : un mainteneur relit chaque contribution acceptée, puis la publie.
 

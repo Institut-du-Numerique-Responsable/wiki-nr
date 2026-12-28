@@ -10,14 +10,14 @@
 # Sustainable IT Wiki
 
 [![Wiki online](https://img.shields.io/badge/wiki-online-0b6e4f?logo=wikipedia&logoColor=white)](https://fr.wiki.isit-europe.org/nr/Accueil)
-[![449 articles](https://img.shields.io/badge/articles-520-0b6e4f)](#contents)
+[![527 articles](https://img.shields.io/badge/articles-527-0b6e4f)](#contents)
 [![Five languages: French, English, Spanish, German, Dutch](https://img.shields.io/badge/languages-FR%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20DE%20%C2%B7%20NL-0b6e4f)](#contents)
 [![Date of the latest snapshot](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/wiki-nr?path=content&label=snapshot&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/commits/main/content)
 [![Latest published version](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/wiki-nr?sort=semver&label=version&color=1d4ed8)](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/releases/latest)
 [![CC0 1.0 licence](https://img.shields.io/badge/licence-CC0%201.0-475569?logo=creativecommons&logoColor=white)](LICENSE)
 [![Contribution guide](https://img.shields.io/badge/contribute-guide-8b5cf6)](#contribute)
 
-This repository publishes the sources of the [Sustainable IT Wiki](https://fr.wiki.isit-europe.org/nr/Accueil) of the [Institut du Numérique Responsable](https://institutnr.org/) (INR): 520 articles in French, English, Spanish, German and Dutch, under the CC0 1.0 licence.
+This repository publishes the sources of the [Sustainable IT Wiki](https://fr.wiki.isit-europe.org/nr/Accueil) of the [Institut du Numérique Responsable](https://institutnr.org/) (INR): 527 articles in French, English, Spanish, German and Dutch, under the CC0 1.0 licence.
 
 The online wiki remains the editorial reference. The repository keeps a snapshot of it, with the export tools and the archived publication batches. A GitHub push does not change the wiki: a maintainer reviews each accepted contribution, then publishes it.
 
