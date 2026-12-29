@@ -257,7 +257,7 @@ Plus aucun lien n'ouvre un nouvel onglet : `$wgExternalLinkTarget` vaut `false` 
 
 Le serveur Matomo (`/etc/nginx/sites-available/matomo.default`) reçoit les mêmes lignes `gzip` : son script de mesure passe de 88 à 17 Ko. Retour arrière : `sudo bash /root/matomo-gzip-20261229/installer.sh retour`.
 
-nr-analysis-cli 2.2.0 note le wiki B, 88 sur 100, sur six pages (80 avant ces corrections). Les articles obtiennent A, 91. Un article transfère 267 Ko. Restent à faire : livrer le logo des pages d'accueil à sa taille d'affichage, alléger les scripts de la page de recherche. Le wiki n'a pas de thème sombre.
+nr-analysis-cli 2.2.0 note le wiki B, 88 sur 100, sur six pages (80 avant ces corrections). La version 2.3.0 ne compte plus le mode sombre et reconnaît les règles d'impression du wiki : elle note A, 92, et 95 pour les articles. Un article transfère 267 Ko. Restent à faire : livrer le logo des pages d'accueil à sa taille d'affichage, alléger les scripts de la page de recherche. Le wiki n'a pas de thème sombre.
 
 Défauts RGAA restants : l'ordre des titres de Timeless (critère 9.1) et le lien d'évitement qui demande JavaScript (12.7).
 

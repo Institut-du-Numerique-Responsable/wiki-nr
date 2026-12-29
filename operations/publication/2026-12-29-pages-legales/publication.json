@@ -17,8 +17,8 @@
     "language": "fr",
     "title": "Custom:Écoconception",
     "file": "fr/Custom:Écoconception.wiki",
-    "base_revision": 1145,
-    "sha256": "0f24ee327d321bb1f5c17af683a8a1bc2f271a63cbf61d43e2f851c0747d4478"
+    "base_revision": 1146,
+    "sha256": "95d4bd24fe58a90fab58d9b7b53cdd4562110f37b2e06508884841836b81e3ea"
   },
   {
     "language": "fr",
@@ -52,8 +52,8 @@
     "language": "en",
     "title": "Custom:Ecodesign",
     "file": "en/Custom:Ecodesign.wiki",
-    "base_revision": 285,
-    "sha256": "cd02167474d33546a3f037d30b75d324c8217635f97da0c60c679e2d608a9bb3"
+    "base_revision": 286,
+    "sha256": "a3e42c70cdaf38034f50895f22f86f0988e36eb5b682d6bcfb1e0af9a46e92f7"
   },
   {
     "language": "en",
@@ -73,15 +73,15 @@
     "language": "de",
     "title": "Custom:Ökodesign",
     "file": "de/Custom:Ökodesign.wiki",
-    "base_revision": 204,
-    "sha256": "88b829315592e57a675f7d0a52fee06f76b1f7c4b505b43f6e033c533f5d3187"
+    "base_revision": 205,
+    "sha256": "85bf16b78e69b320c07ee18b73adcb9bcb7e122a17a5acf164e9980e4d434168"
   },
   {
     "language": "nl",
     "title": "Custom:Ecodesign",
     "file": "nl/Custom:Ecodesign.wiki",
-    "base_revision": 123,
-    "sha256": "a389b7e4596b937bcb9445f822e96f78ec2c35855fee5a11b9a0ba955f88e233"
+    "base_revision": 125,
+    "sha256": "0da7a0973144f5970be1a317e3e9802dc5a16967aeef34ef17c51554277ce209"
   },
   {
     "language": "nl",
@@ -115,7 +115,7 @@
     "language": "es",
     "title": "Custom:Ecodiseño",
     "file": "es/Custom:Ecodiseño.wiki",
-    "base_revision": 203,
-    "sha256": "0979ba624a726fd1443732c9414bf4ca52148650b8d2cca394a3e4503e499cdc"
+    "base_revision": 204,
+    "sha256": "193478dedd3c4cb315cd22b07e7aafdcc2c11f9246450a4c66676f4429aca32d"
   }
 ]
