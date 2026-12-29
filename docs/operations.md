@@ -255,7 +255,9 @@ La police ne garde que les caractères latins des cinq langues et les graisses 4
 
 Plus aucun lien n'ouvre un nouvel onglet : `$wgExternalLinkTarget` vaut `false` et un hook retire l'attribut `target` des liens du menu. Les onglets de la page mesurent 24 pixels de haut.
 
-nr-analysis-cli 2.2.0 note le wiki B, 84 sur 100, sur six pages (80 avant ces corrections). Restent à faire : compresser le script Matomo (88 Ko, servi par `analytic.institutnr.org`), livrer le logo des pages d'accueil à sa taille d'affichage, alléger les scripts de la page de recherche. Le wiki n'a pas de thème sombre.
+Le serveur Matomo (`/etc/nginx/sites-available/matomo.default`) reçoit les mêmes lignes `gzip` : son script de mesure passe de 88 à 17 Ko. Retour arrière : `sudo bash /root/matomo-gzip-20261229/installer.sh retour`.
+
+nr-analysis-cli 2.2.0 note le wiki B, 88 sur 100, sur six pages (80 avant ces corrections). Les articles obtiennent A, 91. Un article transfère 267 Ko. Restent à faire : livrer le logo des pages d'accueil à sa taille d'affichage, alléger les scripts de la page de recherche. Le wiki n'a pas de thème sombre.
 
 Défauts RGAA restants : l'ordre des titres de Timeless (critère 9.1) et le lien d'évitement qui demande JavaScript (12.7).
 

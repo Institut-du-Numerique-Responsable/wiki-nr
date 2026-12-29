@@ -3,28 +3,29 @@ El Institut du Numérique Responsable (INR) mide la huella de este wiki con su p
 == Resultado de la auditoría del 29 de diciembre de 2026 ==
 El INR auditó seis páginas con [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], la versión publicada en GitHub, en un ordenador de sobremesa, con conexión por cable y la caché desactivada. La herramienta evalúa 37 reglas de ecodiseño procedentes del RGESN francés, del GR491 y de las Web Sustainability Guidelines.
 
-'''Nota global: B, 84 sobre 100.''' Una primera medición, el mismo día, daba 80: las correcciones descritas más abajo explican la diferencia.
+'''Nota global: B, 88 sobre 100.''' Una primera medición, el mismo día, daba 80: las correcciones descritas más abajo explican la diferencia.
 
 {| class="wikitable"
 ! Página !! Nota !! Puntuación !! Peso transferido (KB) !! Peticiones !! Elementos del DOM !! CO₂ por visita (g)
 |-
-| Página de inicio (francés) || B || 81 || 405 || 23 || 512 || 1,52
+| Página de inicio (francés) || B || 85 || 292 || 24 || 512 || 1,52
 |-
-| Artículo «Numérique Responsable» || B || 87 || 380 || 22 || 421 || 1,52
+| Artículo «Numérique Responsable» || A || 91 || 267 || 23 || 421 || 1,52
 |-
-| Categoría «Concepts» || B || 87 || 380 || 22 || 469 || 1,52
+| Categoría «Concepts» || A || 91 || 267 || 23 || 469 || 1,52
 |-
-| Resultados de búsqueda || B || 85 || 518 || 17 || 425 || 1,53
+| Resultados de búsqueda || B || 89 || 405 || 18 || 425 || 1,52
 |-
-| Política de privacidad (francés) || B || 85 || 380 || 23 || 376 || 1,52
+| Política de privacidad (francés) || B || 89 || 267 || 24 || 376 || 1,52
 |-
-| Página de inicio (inglés) || B || 79 || 406 || 26 || 471 || 1,52
+| Página de inicio (inglés) || B || 83 || 293 || 26 || 471 || 1,52
 |}
 
 La herramienta calcula el CO₂ por visita con el modelo Sustainable Web Design, versión 4. Esta cifra es una estimación: sirve para comparar páginas entre sí.
 
 == Correcciones del 29 de diciembre de 2026 ==
-* El servidor comprime ahora las hojas de estilo, los scripts y las imágenes SVG. El peso transferido de un artículo baja de 719 a 380 KB, el de la página de búsqueda de 1431 a 518 KB.
+* El servidor comprime ahora las hojas de estilo, los scripts y las imágenes SVG. El peso transferido de un artículo baja de 719 a 267 KB, el de la página de búsqueda de 1431 a 405 KB.
+* El servidor Matomo del INR comprime también el script de medición de audiencia: 17 KB en lugar de 88.
 * La fuente Source Sans 3 conserva solo los caracteres latinos de los cinco idiomas y los grosores 400 a 700: 22 KB en lugar de 29.
 * Los dos logotipos de licencia del pie de página llegan a su tamaño de visualización, en formato WebP.
 * El navegador conserva 30 días los archivos de la apariencia.
@@ -41,8 +42,6 @@ La herramienta calcula el CO₂ por visita con el modelo Sustainable Web Design,
 == Puntos débiles detectados por la auditoría ==
 {| class="wikitable"
 ! Regla !! Constatación
-|-
-| Compresión HTTP || El script de medición de audiencia (88 KB) sale todavía sin compresión del servidor Matomo del INR. Todo lo demás está comprimido.
 |-
 | Tipografía || El wiki carga la fuente Source Sans 3 (22 KB) en lugar de una fuente ya presente en el dispositivo.
 |-
@@ -64,7 +63,6 @@ La herramienta calcula el CO₂ por visita con el modelo Sustainable Web Design,
 La página de resultados de búsqueda sigue siendo la más pesada: carga 1442 KB de estilos y scripts antes de la compresión, el doble que un artículo.
 
 == Próximos pasos ==
-* comprimir el script de medición de audiencia;
 * entregar el logotipo de las páginas de inicio a su tamaño de visualización, en un formato reciente;
 * aligerar los scripts que carga la página de búsqueda.
 

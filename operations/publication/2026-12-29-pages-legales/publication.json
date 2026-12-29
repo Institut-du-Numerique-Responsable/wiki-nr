@@ -10,15 +10,15 @@
     "language": "fr",
     "title": "Custom:Déclaration d'accessibilité",
     "file": "fr/Custom:Déclaration d'accessibilité.wiki",
-    "base_revision": 1138,
+    "base_revision": 1144,
     "sha256": "633c6ee4e39f0acc47a675f2aa9d7f5fa980da042b300ae3ba81c1d6e7d816ed"
   },
   {
     "language": "fr",
     "title": "Custom:Écoconception",
     "file": "fr/Custom:Écoconception.wiki",
-    "base_revision": 1143,
-    "sha256": "be43cc9ab2942b76f0e5b6c0d15e41c35311216def3be72d91da7759029db006"
+    "base_revision": 1145,
+    "sha256": "0f24ee327d321bb1f5c17af683a8a1bc2f271a63cbf61d43e2f851c0747d4478"
   },
   {
     "language": "fr",
@@ -45,15 +45,15 @@
     "language": "en",
     "title": "Custom:Accessibility statement",
     "file": "en/Custom:Accessibility statement.wiki",
-    "base_revision": 281,
+    "base_revision": 284,
     "sha256": "67f0f658a708a6b0dddc1b627746b35cfb9fd84b55608c116a021801eaa0797e"
   },
   {
     "language": "en",
     "title": "Custom:Ecodesign",
     "file": "en/Custom:Ecodesign.wiki",
-    "base_revision": 282,
-    "sha256": "36a97a27faddc26c22a963bcef8aafa9eef7b20fddcbb1c27fdc63901def6cc1"
+    "base_revision": 285,
+    "sha256": "cd02167474d33546a3f037d30b75d324c8217635f97da0c60c679e2d608a9bb3"
   },
   {
     "language": "en",
@@ -66,22 +66,22 @@
     "language": "de",
     "title": "Custom:Erklärung zur Barrierefreiheit",
     "file": "de/Custom:Erklärung zur Barrierefreiheit.wiki",
-    "base_revision": 201,
+    "base_revision": 203,
     "sha256": "d9e29895e72a29e7e44af33f9bcbc917a68d185a936fac47afa0f6c0c554a998"
   },
   {
     "language": "de",
     "title": "Custom:Ökodesign",
     "file": "de/Custom:Ökodesign.wiki",
-    "base_revision": 202,
-    "sha256": "0cc2d4c0a6cd3cf11b7f783fcff4beb18f685fbe296ab28b6c3aa87869486616"
+    "base_revision": 204,
+    "sha256": "88b829315592e57a675f7d0a52fee06f76b1f7c4b505b43f6e033c533f5d3187"
   },
   {
     "language": "nl",
     "title": "Custom:Ecodesign",
     "file": "nl/Custom:Ecodesign.wiki",
-    "base_revision": 120,
-    "sha256": "915cbb779874dbab122857bd1801f4adef7caa4a8442cbc6f8eb2d83c1ce216b"
+    "base_revision": 123,
+    "sha256": "a389b7e4596b937bcb9445f822e96f78ec2c35855fee5a11b9a0ba955f88e233"
   },
   {
     "language": "nl",
@@ -94,7 +94,7 @@
     "language": "nl",
     "title": "Custom:Toegankelijkheidsverklaring",
     "file": "nl/Custom:Toegankelijkheidsverklaring.wiki",
-    "base_revision": 122,
+    "base_revision": 124,
     "sha256": "c78a97736c2970a0db6ae932f8d85e7f932e6e784e74bd1002d737b291c5f4f8"
   },
   {
@@ -108,14 +108,14 @@
     "language": "es",
     "title": "Custom:Declaración de accesibilidad",
     "file": "es/Custom:Declaración de accesibilidad.wiki",
-    "base_revision": 200,
+    "base_revision": 202,
     "sha256": "28d18e86d8500c516cfa137b864991dffeb8c6d6b2e19a3e71f1099e2470d54a"
   },
   {
     "language": "es",
     "title": "Custom:Ecodiseño",
     "file": "es/Custom:Ecodiseño.wiki",
-    "base_revision": 201,
-    "sha256": "3974471ff0d1ed47c1a6c66f5c59cb2f9e22944386c024d5bff69cac1ad68aaf"
+    "base_revision": 203,
+    "sha256": "0979ba624a726fd1443732c9414bf4ca52148650b8d2cca394a3e4503e499cdc"
   }
 ]
