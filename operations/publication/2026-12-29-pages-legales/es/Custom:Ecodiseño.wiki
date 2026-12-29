@@ -1,0 +1,79 @@
+El Institut du Numérique Responsable (INR) mide la huella de este wiki con su propia herramienta, [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], y publica aquí los resultados, incluidos los puntos débiles.
+
+== Resultado de la auditoría del 29 de diciembre de 2026 ==
+El INR auditó seis páginas con [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], la versión publicada en GitHub, en un ordenador de sobremesa, con conexión por cable y la caché desactivada. La herramienta evalúa 37 reglas de ecodiseño procedentes del RGESN francés, del GR491 y de las Web Sustainability Guidelines.
+
+'''Nota global: B, 80 sobre 100.'''
+
+{| class="wikitable"
+! Página !! Nota !! Puntuación !! Peso (KB) !! Peticiones !! Elementos del DOM !! CO₂ por visita (g)
+|-
+| Página de inicio (francés) || B || 79 || 807 || 24 || 512 || 1,55
+|-
+| Artículo «Numérique Responsable» || B || 82 || 719 || 23 || 421 || 1,54
+|-
+| Categoría «Concepts» || B || 82 || 722 || 23 || 469 || 1,54
+|-
+| Resultados de búsqueda || B || 80 || 1431 || 18 || 425 || 1,58
+|-
+| Política de privacidad (francés) || B || 80 || 719 || 23 || 377 || 1,54
+|-
+| Página de inicio (inglés) || B || 76 || 820 || 26 || 465 || 1,55
+|}
+
+La herramienta calcula el CO₂ por visita con el modelo Sustainable Web Design, versión 4. Esta cifra es una estimación: sirve para comparar páginas entre sí.
+
+== Lo que funciona ==
+* Usted consulta el wiki sin cuenta, sin cookies y sin publicidad.
+* Ningún vídeo, ningún botón de red social, ningún marco externo.
+* Las páginas llaman a pocos dominios y hacen menos de 30 peticiones.
+* Las hojas de estilo y los scripts están minificados.
+* El wiki respeta el ajuste «reducir movimiento».
+* El proveedor OVH supera el control de alojamiento de la herramienta.
+* La medición de audiencia Matomo funciona en los servidores del INR.
+
+== Puntos débiles detectados por la auditoría ==
+{| class="wikitable"
+! Regla !! Constatación
+|-
+| Compresión HTTP || El servidor envía sin compresión la hoja de estilo de la apariencia y los logotipos SVG del pie de página.
+|-
+| Tipografía || El wiki carga la fuente Source Sans 3 (29 KB) en lugar de una fuente ya presente en el dispositivo. El archivo contiene más caracteres de los que usa el wiki.
+|-
+| Imágenes redimensionadas || El navegador reduce el logotipo del wiki y el logotipo de MediaWiki del pie de página, entregados a un tamaño mayor que el de visualización.
+|-
+| Imágenes adaptables || Las imágenes existen en un solo tamaño, sea cual sea la pantalla.
+|-
+| Formatos de imagen || En las dos páginas de inicio quedan imágenes en PNG.
+|-
+| Scripts y estilos en la página || MediaWiki escribe scripts y estilos en el código de cada página.
+|-
+| Modo oscuro || El wiki no ofrece un tema oscuro.
+|-
+| Hoja de estilo de impresión || La herramienta da una C. Sin embargo, el wiki tiene reglas de impresión: la versión 2.2.0 no las reconoce cuando figuran en una hoja de estilo compartida. Este punto cuesta un punto por página.
+|}
+
+La página de resultados de búsqueda pesa 1431 KB, el doble que las demás. El INR aún no ha buscado la causa.
+
+== Próximos pasos ==
+* comprimir la hoja de estilo y los logotipos SVG;
+* entregar los dos logotipos a su tamaño de visualización;
+* reducir la fuente a los caracteres latinos utilizados;
+* encontrar la causa del peso de la página de búsqueda.
+
+== Límites de esta auditoría ==
+* La auditoría abarca seis páginas, cinco de ellas del wiki francés.
+* La herramienta mide la carga de una página. No mide los servidores ni la fabricación de los equipos.
+* Las pantallas de edición, reservadas a los colaboradores, quedan fuera del alcance.
+
+== Herramienta utilizada ==
+Institut du Numérique Responsable y colaboradores, ''nr-analysis-cli'', versión 2.2.0, 28 de diciembre de 2026. Software libre bajo la licencia AGPL-3.0. Código fuente: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
+
+La herramienta deriva de la extensión [https://github.com/cnumr/GreenIT-Analysis GreenIT-Analysis].
+
+== Repetir la medición ==
+Instale [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli] y ejecute:
+
+<pre>nr analyse --url https://es.wiki.isit-europe.org/nr/Portada</pre>
+
+Para señalar una diferencia o proponer una mejora, escriba a [mailto:contact@institutnr.org contact@institutnr.org].

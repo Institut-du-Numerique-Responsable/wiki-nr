@@ -1,0 +1,44 @@
+Esta página identifica al editor y al proveedor de alojamiento del Wiki de TI Responsable, en aplicación del artículo 6 de la ley francesa n.º 2004-575, de 21 de junio de 2004, de confianza en la economía digital.
+
+== Editor ==
+'''Institut du Numérique Responsable (INR)''', el Instituto francés de TI Responsable<br>
+Asociación sin ánimo de lucro regida por la ley francesa de 1901<br>
+RNA: W173009044<br>
+SIREN: 848096111<br>
+Université de La Rochelle, 23 avenue Albert Einstein, BP 33060, 17031 La Rochelle, Francia<br>
+Sitio web: [https://institutnr.org institutnr.org]
+
+== Director de la publicación ==
+Vincent Courboulay, director científico del Institut du Numérique Responsable.
+
+== Proveedor de alojamiento ==
+OVH SAS<br>
+2 rue Kellermann, 59100 Roubaix, Francia<br>
+[https://www.ovhcloud.com www.ovhcloud.com]
+
+Los servidores del wiki se encuentran en Francia.
+
+== Contacto ==
+Para proponer un artículo o señalar un error, escriba a [mailto:contact@institutnr.org contact@institutnr.org].
+
+== Contenidos y licencia ==
+El INR publica los contenidos del wiki bajo la licencia [https://creativecommons.org/publicdomain/zero/1.0/deed.es Creative Commons Zero 1.0]. Puede copiarlos, modificarlos y difundirlos sin pedir autorización, también con fines comerciales.
+
+Los logotipos del INR y de la red ISIT siguen siendo propiedad de sus titulares. La licencia Creative Commons Zero no los cubre.
+
+== Software ==
+El wiki funciona con [https://www.mediawiki.org/ MediaWiki], software libre bajo la licencia GNU GPL versión 2 o posterior. Utiliza la tipografía Source Sans 3, bajo la licencia SIL Open Font 1.1.
+
+== Responsabilidad ==
+Los colaboradores de la comunidad del INR redactan los artículos con fines informativos. El INR no garantiza que estén completos ni actualizados, y le invita a comprobar los textos de referencia antes de utilizarlos. El [[Custom:Descargo general|descargo general]] detalla estos límites.
+
+El wiki enlaza con sitios que el INR no gestiona. El INR no responde de su contenido.
+
+== Datos personales ==
+La [[Custom:Política de privacidad|política de privacidad]] describe los datos tratados, la medición de audiencia y sus derechos. Para ejercer estos derechos, escriba al delegado de protección de datos: [mailto:dpo@institutnr.org dpo@institutnr.org].
+
+== Accesibilidad ==
+La [[Custom:Declaración de accesibilidad|declaración de accesibilidad]] indica el estado de conformidad del wiki y los medios para señalar una dificultad.
+
+== Ecodiseño ==
+La página [[Custom:Ecodiseño|Ecodiseño]] publica los resultados de la auditoría de ecodiseño del wiki y sus puntos débiles.

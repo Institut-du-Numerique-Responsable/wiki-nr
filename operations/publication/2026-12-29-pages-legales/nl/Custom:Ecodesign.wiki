@@ -1,0 +1,79 @@
+Het Institut du Numérique Responsable (INR) meet de voetafdruk van deze wiki met zijn eigen tool, [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], en publiceert hier de resultaten, ook de zwakke punten.
+
+== Resultaat van de audit van 29 december 2026 ==
+Het INR heeft zes pagina's geauditeerd met [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], de versie die op GitHub is gepubliceerd, op een desktopcomputer, via een bekabelde verbinding, met de cache uitgeschakeld. De tool beoordeelt 37 ecodesignregels uit de Franse RGESN, de GR491 en de Web Sustainability Guidelines.
+
+'''Totaalscore: B, 80 op 100.'''
+
+{| class="wikitable"
+! Pagina !! Cijfer !! Score !! Gewicht (kB) !! Verzoeken !! DOM-elementen !! CO₂ per bezoek (g)
+|-
+| Startpagina (Frans) || B || 79 || 807 || 24 || 512 || 1,55
+|-
+| Artikel 'Numérique Responsable' || B || 82 || 719 || 23 || 421 || 1,54
+|-
+| Categorie 'Concepts' || B || 82 || 722 || 23 || 469 || 1,54
+|-
+| Zoekresultaten || B || 80 || 1.431 || 18 || 425 || 1,58
+|-
+| Privacybeleid (Frans) || B || 80 || 719 || 23 || 377 || 1,54
+|-
+| Startpagina (Engels) || B || 76 || 820 || 26 || 465 || 1,55
+|}
+
+De tool berekent de CO₂ per bezoek met het model Sustainable Web Design, versie 4. Dit cijfer is een schatting: het dient om pagina's onderling te vergelijken.
+
+== Wat werkt ==
+* U leest de wiki zonder account, zonder cookies en zonder reclame.
+* Geen video, geen knop van een sociaal netwerk, geen extern frame.
+* De pagina's roepen weinig domeinen aan en doen minder dan 30 verzoeken.
+* De stylesheets en scripts zijn geminificeerd.
+* De wiki respecteert de instelling 'beweging verminderen'.
+* De hostingprovider OVH slaagt voor de hostingcontrole van de tool.
+* De bezoekersmeting met Matomo draait op de servers van het INR.
+
+== Zwakke punten uit de audit ==
+{| class="wikitable"
+! Regel !! Vaststelling
+|-
+| HTTP-compressie || De server verstuurt de stylesheet van de skin en de SVG-logo's van de voettekst zonder compressie.
+|-
+| Lettertype || De wiki laadt het lettertype Source Sans 3 (29 kB) in plaats van een lettertype dat al op het apparaat staat. Het bestand bevat meer tekens dan de wiki gebruikt.
+|-
+| Verkleinde afbeeldingen || De browser verkleint het logo van de wiki en het MediaWiki-logo in de voettekst, die allebei groter worden geleverd dan hun weergavegrootte.
+|-
+| Responsieve afbeeldingen || De afbeeldingen bestaan in één formaat, ongeacht het scherm.
+|-
+| Afbeeldingsformaten || Op de twee startpagina's staan nog afbeeldingen in PNG.
+|-
+| Scripts en stijlen in de pagina || MediaWiki schrijft scripts en stijlen in de code van elke pagina.
+|-
+| Donkere modus || De wiki biedt geen donker thema.
+|-
+| Stylesheet voor afdrukken || De tool geeft een C. De wiki heeft wel afdrukregels: versie 2.2.0 herkent ze niet wanneer ze in een gedeelde stylesheet staan. Dit punt kost één punt per pagina.
+|}
+
+De pagina met zoekresultaten weegt 1.431 kB, het dubbele van de andere pagina's. Het INR heeft de oorzaak nog niet gezocht.
+
+== Volgende stappen ==
+* de stylesheet en de SVG-logo's comprimeren;
+* de twee logo's op hun weergavegrootte leveren;
+* het lettertype beperken tot de gebruikte Latijnse tekens;
+* de oorzaak van het gewicht van de zoekpagina vinden.
+
+== Grenzen van deze audit ==
+* De audit omvat zes pagina's, waarvan vijf van de Franse wiki.
+* De tool meet het laden van een pagina. Hij meet de servers en de productie van de apparaten niet.
+* De bewerkingsschermen, voorbehouden aan bijdragers, vallen buiten het bereik.
+
+== Gebruikte tool ==
+Institut du Numérique Responsable en bijdragers, ''nr-analysis-cli'', versie 2.2.0, 28 december 2026. Vrije software onder de licentie AGPL-3.0. Broncode: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
+
+De tool is afgeleid van de extensie [https://github.com/cnumr/GreenIT-Analysis GreenIT-Analysis].
+
+== De meting zelf uitvoeren ==
+Installeer [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli] en voer daarna uit:
+
+<pre>nr analyse --url https://nl.wiki.isit-europe.org/nr/Hoofdpagina</pre>
+
+Om een afwijking te melden of een verbetering voor te stellen, schrijft u naar [mailto:contact@institutnr.org contact@institutnr.org].

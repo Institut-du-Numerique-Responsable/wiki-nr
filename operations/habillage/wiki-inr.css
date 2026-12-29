@@ -1,0 +1,74 @@
+/* Habillage INR du wiki (Timeless) : police, couleurs, en-tête, drapeaux, pied de page. */
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:300 700;font-display:swap;src:url(/images/inr/source-sans-3.woff2) format('woff2')}
+/* Couleurs de la page d'accueil (MediaWiki:Common.css) alignées sur celles de l'INR */
+html:root{--nr-bleu-profond:#00566b;--nr-bleu:#007c98;--nr-bleu-pale:#e4eef1;--nr-filet:#b9ccd3;--nr-texte:#1a1718;--nr-texte-doux:#33424f}
+:root{--inr:#007c98;--inr-fonce:#00566b;--inr-encre:#1a1718;--inr-doux:#33424f;--inr-pale:#e4eef1;--inr-filet:#6b8a95}
+body,input,button,select,textarea,.mw-body h1,.mw-body h2,.mw-body h3,.mw-body h4,.mw-body h5,.mw-body h6,.mw-wiki-title,#personal h2,.sidebar-chunk h2,.sidebar-chunk h3,.toctitle h2,.mw-body-content,.mw-footer{font-family:'Source Sans 3','Segoe UI',Roboto,Arial,sans-serif}
+html,body{background:#fff}
+body{color:var(--inr-encre)}
+.mw-body-content{font-size:1.06em;line-height:1.62}
+.mw-body h1,.mw-body h2,.mw-body h3,.mw-body h4{font-weight:650;letter-spacing:-.012em;color:var(--inr-encre)}
+.mw-body h1.firstHeading{border-bottom-color:var(--inr-fonce)}
+a,.mw-body-content a.external{color:var(--inr-fonce)}
+a:visited{color:#4a3878}
+/* Liens du texte soulignés : la couleur seule ne suffit pas à les repérer */
+.mw-parser-output a:not(.image):not(.mw-file-description){text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.16em}
+.mw-parser-output a:hover{text-decoration-thickness:.12em}
+.mw-parser-output .toc a{text-decoration:none}
+/* Clavier : focus toujours visible */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--inr-encre);outline-offset:2px}
+/* Clavier : lien d'évitement, visible quand il reçoit le focus */
+.nr-evitement{position:absolute;left:-999em;top:.5em;z-index:999;padding:.6em 1em;background:#fff;color:var(--inr-encre);font-weight:650}
+.nr-evitement:focus{left:.5em}
+#mw-content{scroll-margin-top:4.5em}
+/* Clavier : Timeless masque ses menus en display:none, donc hors de portée de la touche Tab.
+   Ils restent ici dans l'ordre de tabulation, masqués à l'œil, et s'ouvrent dès qu'un de leurs liens a le focus. */
+@media screen and (min-width:851px){#mw-wrapper #personal:not(.dropdown-active):not(:focus-within):not(:hover) .dropdown,#mw-wrapper #p-variants-desktop:not(.dropdown-active):not(:focus-within):not(:hover) .dropdown{display:block!important;position:absolute!important;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}}
+@media screen and (min-width:851px) and (max-width:1099px){#mw-wrapper .sidebar-chunk:not(.dropdown-active):not(:focus-within):not(:hover) .sidebar-inner{display:block!important;position:absolute!important;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}}
+@media screen and (max-width:850px){#mw-wrapper .sidebar-chunk:not(.dropdown-active):not(:focus-within):not(:hover) .sidebar-inner,#mw-wrapper #personal:not(.dropdown-active):not(:focus-within):not(:hover) .dropdown,#mw-wrapper #user-tools:not(.dropdown-active):not(:focus-within):not(:hover) .dropdown{display:block!important;position:absolute!important;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}}
+#mw-wrapper #personal:focus-within .dropdown,#mw-wrapper #personal:focus-within .pokey,#mw-wrapper #user-tools:focus-within .dropdown,#mw-wrapper #p-variants-desktop:focus-within .dropdown,#mw-wrapper .sidebar-chunk:focus-within .sidebar-inner{display:block!important}
+/* Barres tricolores et chat de Timeless remplacés par la couleur INR */
+.color-left,.color-middle,.color-right{background:var(--inr-fonce)}
+#mw-content-container{background:var(--inr-pale);background-image:none;border-bottom-color:var(--inr-fonce)}
+/* Contours et textes secondaires renforcés */
+.mw-body h2,.sidebar-chunk h2,.toctitle,#mw-content,.sidebar-chunk,.toc{border-color:var(--inr-filet)}
+#mw-content,.sidebar-chunk{box-shadow:none;border:1px solid #b9ccd3}
+#simpleSearch,#searchInput-container{border-color:var(--inr-filet)}
+#searchInput::placeholder{color:var(--inr-doux);opacity:1}
+.mw-redirectedfrom,.tocnumber,#siteSub,#contentSub,.sidebar-chunk h2,#footer-info{color:var(--inr-doux)}
+/* En-tête : logo INR suivi de « Wiki » ; le nom complet reste lu par les lecteurs d'écran */
+#p-logo-text a.mw-wiki-title{display:flex;align-items:center;gap:.55rem;font-size:0;font-variant:normal;text-decoration:none;white-space:nowrap}
+#p-logo-text a.mw-wiki-title::before{content:"";width:6.9rem;height:2.15rem;background:url(/images/inr/inr.svg) left center/contain no-repeat}
+#p-logo-text a.mw-wiki-title::after{content:"Wiki";font-family:'Source Sans 3','Segoe UI',Roboto,Arial,sans-serif;font-size:1.15rem;font-weight:650;color:var(--inr-fonce);padding-left:.55rem;border-left:1px solid var(--inr-filet)}
+/* Drapeaux devant les langues (SVG intégrés : aucun fichier ni appel externe) */
+.interlanguage-link a::before{content:"";display:inline-block;width:1.3em;height:.9em;margin-right:.5em;vertical-align:-.06em;background:center/cover no-repeat;box-shadow:0 0 0 1px rgba(35,31,32,.18)}
+.interwiki-fr a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Cpath fill='%23fff' d='M0 0h3v2H0z'/%3E%3Cpath fill='%23002654' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23ce1126' d='M2 0h1v2H2z'/%3E%3C/svg%3E")}
+.interwiki-de a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Cpath d='M0 0h3v2H0z'/%3E%3Cpath fill='%23d00' d='M0 .667h3V2H0z'/%3E%3Cpath fill='%23ffce00' d='M0 1.333h3V2H0z'/%3E%3C/svg%3E")}
+.interwiki-nl a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Cpath fill='%23fff' d='M0 0h3v2H0z'/%3E%3Cpath fill='%23ae1c28' d='M0 0h3v.667H0z'/%3E%3Cpath fill='%2321468b' d='M0 1.333h3V2H0z'/%3E%3C/svg%3E")}
+.interwiki-es a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Cpath fill='%23aa151b' d='M0 0h3v2H0z'/%3E%3Cpath fill='%23f1bf00' d='M0 .5h3v1H0z'/%3E%3C/svg%3E")}
+.interwiki-en a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cpath fill='%23012169' d='M0 0h60v40H0z'/%3E%3Cpath stroke='%23fff' stroke-width='8' d='M0 0l60 40M60 0L0 40'/%3E%3Cpath stroke='%23c8102e' stroke-width='3' d='M0 0l60 40M60 0L0 40'/%3E%3Cpath stroke='%23fff' stroke-width='13' d='M30 0v40M0 20h60'/%3E%3Cpath stroke='%23c8102e' stroke-width='7' d='M30 0v40M0 20h60'/%3E%3C/svg%3E")}
+/* Pied de page : logos du réseau, liens, licences, date */
+.mw-footer-container{background:#fff;color:var(--inr-doux);border-top:0;box-shadow:none;padding:1.8em 0 2.2em}
+.mw-footer-container a,.mw-footer-container a:hover{color:var(--inr-fonce)}
+#mw-footer{display:flex;flex-direction:column;gap:1.5em}
+#footer-list{display:contents}
+#footer-places,#footer-icons,#footer-info{float:none;margin:0;padding:0;list-style:none}
+#footer-places{order:1;display:flex;flex-wrap:wrap;align-items:center;gap:.6em 1.6em}
+#footer-places li{margin:0;padding:0}
+#footer-places::before{content:"";flex-basis:100%;order:0;border-top:1px solid #b9ccd3;margin:.7em 0 .3em}
+#footer-places li[id^="footer-places-inr-"]{order:-1;margin-right:1.2em}
+#footer-places li[id^="footer-places-inr-"] a{display:block;width:10.5rem;height:3.4rem;overflow:hidden;white-space:nowrap;text-indent:-999em;background-position:left center;background-size:contain;background-repeat:no-repeat}
+#footer-places-inr-0 a{background-image:url(/images/inr/inr.svg)}
+#footer-places-inr-1 a{background-image:url(/images/inr/isit.svg)}
+#footer-places-inr-2 a{background-image:url(/images/inr/isit-be.webp)}
+#footer-places-inr-3 a{background-image:url(/images/inr/isit-ch.webp)}
+#footer-places li:not([id^="footer-places-inr-"]) a{font-weight:600;text-decoration:underline;text-underline-offset:.16em}
+#footer-icons{order:2;display:flex;flex-wrap:wrap;gap:.9em 0;padding-top:1.4em;border-top:1px solid #b9ccd3}
+#footer-icons li+li .nr-licence{padding-left:1.6em;border-left:1px solid #b9ccd3}
+#footer-icons li{margin:0;padding:0;float:none}
+.nr-licence{display:flex;align-items:center;gap:.8em;min-height:3.6rem;padding:0 1.6em 0 0;color:var(--inr-encre)!important;text-decoration:none;line-height:1.35}
+.nr-licence:hover b,.nr-licence:focus-visible b{text-decoration:underline}
+.nr-licence img{width:auto;height:2.4rem}
+.nr-licence b{display:block;color:var(--inr-fonce)}
+#footer-info{order:3;font-size:.92em}
+#footer-info li{margin:0 0 .2em}

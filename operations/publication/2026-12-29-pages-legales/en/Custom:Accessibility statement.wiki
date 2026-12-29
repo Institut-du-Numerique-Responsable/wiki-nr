@@ -1,0 +1,59 @@
+The Institut du Numérique Responsable (INR) undertakes to make the Wiki for Sustainable IT accessible, in line with article 47 of French law no. 2005-102 of 11 February 2005.
+
+This statement applies to the sites fr.wiki.isit-europe.org, en.wiki.isit-europe.org, de.wiki.isit-europe.org, nl.wiki.isit-europe.org and es.wiki.isit-europe.org.
+
+== Compliance status ==
+The Wiki for Sustainable IT is '''non-compliant''' with the French accessibility standard RGAA (''référentiel général d'amélioration de l'accessibilité'') version 4.1. The INR has not yet commissioned a full compliance audit.
+
+== Test results ==
+The INR carried out an internal review on 29 December 2026 on eight pages, by checking the code and measuring contrast in a browser. This review does not cover the 106 RGAA criteria and gives no compliance rate.
+
+It led to the following fixes:
+* contrast of text and links raised above 4.5:1;
+* visible focus indicator on links, buttons and fields;
+* header and sidebar menus open with the Tab key;
+* a "Skip to content" link at the top of the page;
+* footer links open in the current tab.
+
+== Content that is not accessible ==
+=== Known failures ===
+* Menu headings come before the page title, and the page jumps from a level 1 heading to a level 3 heading (criterion 9.1).
+* Several links open a new tab without saying so (criterion 13.2).
+* The "Skip to content" link needs JavaScript (criterion 12.7).
+* A few clickable areas are small, including the search icon.
+
+=== Points not checked ===
+* reading with a screen reader;
+* text enlarged to 200% and display at 320 pixels wide;
+* the relevance of the text alternatives of images;
+* data tables in articles;
+* the advanced login and page editing screens.
+
+=== Content written by contributors ===
+Contributors write the articles. The INR does not review each article for accessibility: images without a relevant text alternative or tables without headers may remain.
+
+== Preparation of this statement ==
+The INR prepared this statement on 29 December 2026, from its internal review.
+
+Technologies used: HTML, CSS, JavaScript, with MediaWiki 1.43 and the Timeless skin.
+
+Test environment: Google Chrome on macOS, scripts checking the code and the contrast.
+
+Pages checked on the French wiki, unless stated otherwise:
+* the home page;
+* an article;
+* a category page;
+* the search results;
+* the login page;
+* the list of all pages;
+* the privacy policy;
+* the home page of the English wiki.
+
+== Feedback and contact ==
+You cannot reach a piece of content? Write to [mailto:contact@institutnr.org contact@institutnr.org]. The INR will point you to an accessible alternative or send you the content in another form.
+
+== Enforcement procedure ==
+The INR is a French association, so the French procedure applies. You reported an accessibility problem and did not get a satisfactory answer? You can:
+* send a message to the [https://formulaire.defenseurdesdroits.fr/ Défenseur des droits], the French rights ombudsman;
+* contact the [https://www.defenseurdesdroits.fr/saisir/delegues ombudsman's delegate] in your region of France;
+* send a letter to: Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07, France.

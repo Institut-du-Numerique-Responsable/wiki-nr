@@ -1,0 +1,121 @@
+[
+  {
+    "language": "fr",
+    "title": "Custom:Mentions légales",
+    "file": "fr/Custom:Mentions légales.wiki",
+    "base_revision": 1137,
+    "sha256": "5b833ff56720a503fb1170b5061f0d5412ffa9280675b1c6809b74642415da1b"
+  },
+  {
+    "language": "fr",
+    "title": "Custom:Déclaration d'accessibilité",
+    "file": "fr/Custom:Déclaration d'accessibilité.wiki",
+    "base_revision": 1138,
+    "sha256": "48cfa3886d0f196653b44f16c441fb9729ad9b75064bedaf736138c1bb6313a7"
+  },
+  {
+    "language": "fr",
+    "title": "Custom:Écoconception",
+    "file": "fr/Custom:Écoconception.wiki",
+    "base_revision": 1139,
+    "sha256": "d02850d74602d0eaf6625bb60a6840e9e15622b2b3d330563a3165bcc4e7b120"
+  },
+  {
+    "language": "fr",
+    "title": "Mentions légales",
+    "file": "fr/Mentions légales.wiki",
+    "base_revision": 1140,
+    "sha256": "0977800beb0f01f8d1f840793756947499bfc3924b8acedbac8aa76e5cd53e04"
+  },
+  {
+    "language": "fr",
+    "title": "Déclaration d'accessibilité",
+    "file": "fr/Déclaration d'accessibilité.wiki",
+    "base_revision": 1141,
+    "sha256": "2ee47fb2b9829d90cd9e715f3c517dbad3df766ab1f8636c66094093738bffd4"
+  },
+  {
+    "language": "fr",
+    "title": "Écoconception du wiki",
+    "file": "fr/Écoconception du wiki.wiki",
+    "base_revision": 1142,
+    "sha256": "f126da6706056f7528cda2d72832498a9f2a77695b8ecf02970108ece66d37d7"
+  },
+  {
+    "language": "en",
+    "title": "Custom:Accessibility statement",
+    "file": "en/Custom:Accessibility statement.wiki",
+    "base_revision": 0,
+    "sha256": "e401fbdc264885f370529b7d42a5e72fdde261c4015c6ccc9f12a424b500b91a"
+  },
+  {
+    "language": "en",
+    "title": "Custom:Ecodesign",
+    "file": "en/Custom:Ecodesign.wiki",
+    "base_revision": 0,
+    "sha256": "038503fb80b76a83bb17943ae429d56c8dc8401dac502c7419a6591d51773297"
+  },
+  {
+    "language": "en",
+    "title": "Custom:Legal notice",
+    "file": "en/Custom:Legal notice.wiki",
+    "base_revision": 0,
+    "sha256": "672e8b4542bba2daab9c8fa9156956b3b65072387446f78758c6674e0a2c20ee"
+  },
+  {
+    "language": "de",
+    "title": "Custom:Erklärung zur Barrierefreiheit",
+    "file": "de/Custom:Erklärung zur Barrierefreiheit.wiki",
+    "base_revision": 0,
+    "sha256": "d5be83370d4e044703365d2722ecf8850796edc9c0d0b26e90dc82d662fcb758"
+  },
+  {
+    "language": "de",
+    "title": "Custom:Ökodesign",
+    "file": "de/Custom:Ökodesign.wiki",
+    "base_revision": 0,
+    "sha256": "12f3e7e02158bf1fbaf6eac6286b071065c4d2523796e0fd26bd9d527bedd043"
+  },
+  {
+    "language": "nl",
+    "title": "Custom:Ecodesign",
+    "file": "nl/Custom:Ecodesign.wiki",
+    "base_revision": 0,
+    "sha256": "8f6ff214054bfda8f5c06019d3852fd0a307cb84b368a5bef4725ede9ac37d20"
+  },
+  {
+    "language": "nl",
+    "title": "Custom:Juridische kennisgeving",
+    "file": "nl/Custom:Juridische kennisgeving.wiki",
+    "base_revision": 0,
+    "sha256": "b843ea8dc86010dea03a5c23739224412ab0c59edb1a5ffc7f863965d8e5dde5"
+  },
+  {
+    "language": "nl",
+    "title": "Custom:Toegankelijkheidsverklaring",
+    "file": "nl/Custom:Toegankelijkheidsverklaring.wiki",
+    "base_revision": 0,
+    "sha256": "a7921459ecee1f36c6692235b5cb93d06d742280ceeef9eb3fd7466c93d7c412"
+  },
+  {
+    "language": "es",
+    "title": "Custom:Aviso legal",
+    "file": "es/Custom:Aviso legal.wiki",
+    "base_revision": 0,
+    "sha256": "8d52594792a984e738ba035bb8992a80f1f344e4985dc3efd46e7724334845d4"
+  },
+  {
+    "language": "es",
+    "title": "Custom:Declaración de accesibilidad",
+    "file": "es/Custom:Declaración de accesibilidad.wiki",
+    "base_revision": 0,
+    "sha256": "642b9b3d8d79b57aee31911ec4f3dde99ea0350f98bae50973168f07d29534d0"
+  },
+  {
+    "language": "es",
+    "title": "Custom:Ecodiseño",
+    "file": "es/Custom:Ecodiseño.wiki",
+    "base_revision": 0,
+    "sha256": "621899fdd98341c53ff14138f563a1a79d65ce75115111052d6ca44125637ccc"
+  }
+]

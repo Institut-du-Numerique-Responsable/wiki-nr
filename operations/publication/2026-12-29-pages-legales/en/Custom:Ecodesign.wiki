@@ -1,0 +1,79 @@
+The Institut du Numérique Responsable (INR) measures the footprint of this wiki with its own tool, [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], and publishes the results here, weak points included.
+
+== Result of the audit of 29 December 2026 ==
+The INR audited six pages with [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], the version published on GitHub, on a desktop computer, on a wired connection, with the cache disabled. The tool checks 37 ecodesign rules drawn from the French RGESN, the GR491 and the Web Sustainability Guidelines.
+
+'''Overall grade: B, 80 out of 100.'''
+
+{| class="wikitable"
+! Page !! Grade !! Score !! Weight (KB) !! Requests !! DOM elements !! CO₂ per visit (g)
+|-
+| Home page (French) || B || 79 || 807 || 24 || 512 || 1.55
+|-
+| Article "Numérique Responsable" || B || 82 || 719 || 23 || 421 || 1.54
+|-
+| Category "Concepts" || B || 82 || 722 || 23 || 469 || 1.54
+|-
+| Search results || B || 80 || 1,431 || 18 || 425 || 1.58
+|-
+| Privacy policy (French) || B || 80 || 719 || 23 || 377 || 1.54
+|-
+| Home page (English) || B || 76 || 820 || 26 || 465 || 1.55
+|}
+
+The tool computes CO₂ per visit with the Sustainable Web Design model, version 4. This figure is an estimate: use it to compare pages with each other.
+
+== What works ==
+* You can read the wiki without an account, without cookies and without advertising.
+* No video, no social network button, no external frame.
+* Pages call few domains and fewer than 30 requests.
+* Style sheets and scripts are minified.
+* The wiki respects the "reduce motion" setting.
+* The host OVH passes the tool's hosting check.
+* The Matomo audience measurement runs on the INR's own servers.
+
+== Weak points found by the audit ==
+{| class="wikitable"
+! Rule !! Finding
+|-
+| HTTP compression || The server sends the skin's style sheet and the SVG logos of the footer without compression.
+|-
+| Typeface || The wiki loads the Source Sans 3 font (29 KB) in place of a font already on the device. The file holds more characters than the wiki uses.
+|-
+| Resized images || The browser shrinks the wiki logo and the MediaWiki logo of the footer, both delivered larger than their display size.
+|-
+| Responsive images || Images exist in a single size, whatever the screen.
+|-
+| Image formats || On the two home pages, some images are still PNG files.
+|-
+| Inline scripts and styles || MediaWiki writes scripts and styles into the code of each page.
+|-
+| Dark mode || The wiki offers no dark theme.
+|-
+| Print style sheet || The tool gives a C. The wiki does provide print rules: version 2.2.0 does not recognise them when they sit in a shared style sheet. This point costs one point per page.
+|}
+
+The search results page weighs 1,431 KB, twice as much as the other pages. The INR has not yet looked for the cause.
+
+== Next steps ==
+* compress the style sheet and the SVG logos;
+* deliver the two logos at their display size;
+* reduce the font to the Latin characters in use;
+* find the cause of the weight of the search page.
+
+== Limits of this audit ==
+* The audit covers six pages, five of them on the French wiki.
+* The tool measures the loading of a page. It measures neither the servers nor the manufacturing of devices.
+* The editing screens, reserved for contributors, are outside the scope.
+
+== Tool used ==
+Institut du Numérique Responsable and contributors, ''nr-analysis-cli'', version 2.2.0, 28 December 2026. Free software under the AGPL-3.0 licence. Source code: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
+
+The tool derives from the [https://github.com/cnumr/GreenIT-Analysis GreenIT-Analysis] extension.
+
+== Run the measurement yourself ==
+Install [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], then run:
+
+<pre>nr analyse --url https://en.wiki.isit-europe.org/nr/Main_Page</pre>
+
+To report a discrepancy or suggest an improvement, write to [mailto:contact@institutnr.org contact@institutnr.org].

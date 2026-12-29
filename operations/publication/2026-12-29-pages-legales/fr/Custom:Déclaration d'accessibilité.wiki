@@ -1,0 +1,59 @@
+L'Institut du Numérique Responsable (INR) s'engage à rendre le Wiki du Numérique Responsable accessible, conformément à l'article 47 de la loi n° 2005-102 du 11 février 2005.
+
+Cette déclaration s'applique aux sites fr.wiki.isit-europe.org, en.wiki.isit-europe.org, de.wiki.isit-europe.org, nl.wiki.isit-europe.org et es.wiki.isit-europe.org.
+
+== État de conformité ==
+Le Wiki du Numérique Responsable est '''non conforme''' au référentiel général d'amélioration de l'accessibilité (RGAA) version 4.1. L'INR n'a pas encore fait réaliser d'audit de conformité complet.
+
+== Résultats des tests ==
+L'INR a mené une revue interne le 29 décembre 2026 sur huit pages, par contrôle du code et mesure des contrastes dans un navigateur. Cette revue ne couvre pas les 106 critères du RGAA et ne donne pas de taux de conformité.
+
+Elle a conduit aux corrections suivantes :
+* contrastes des textes et des liens portés au-dessus de 4,5:1 ;
+* indicateur de focus visible sur les liens, boutons et champs ;
+* menus de l'en-tête et des colonnes ouverts à la touche Tab ;
+* lien « Aller au contenu » en début de page ;
+* liens du pied de page ouverts dans l'onglet courant.
+
+== Contenus non accessibles ==
+=== Non-conformités connues ===
+* Les titres des menus précèdent le titre de la page, et la page passe d'un titre de niveau 1 à un titre de niveau 3 (critère 9.1).
+* Plusieurs liens ouvrent un nouvel onglet sans le signaler (critère 13.2).
+* Le lien « Aller au contenu » demande JavaScript (critère 12.7).
+* Quelques zones cliquables sont petites, dont l'icône de recherche.
+
+=== Points non vérifiés ===
+* la lecture avec un lecteur d'écran ;
+* l'agrandissement du texte à 200 % et l'affichage à 320 pixels de large ;
+* la pertinence des textes de remplacement des images ;
+* les tableaux de données des articles ;
+* les écrans de connexion avancée et de modification des pages.
+
+=== Contenus rédigés par les contributeurs ===
+Les contributeurs rédigent les articles. L'INR ne relit pas chaque article sous l'angle de l'accessibilité : des images sans texte de remplacement pertinent ou des tableaux sans en-têtes peuvent subsister.
+
+== Établissement de cette déclaration ==
+L'INR a établi cette déclaration le 29 décembre 2026, à partir de sa revue interne.
+
+Technologies utilisées : HTML, CSS, JavaScript, avec MediaWiki 1.43 et l'habillage Timeless.
+
+Environnement de test : Google Chrome sur macOS, scripts de contrôle du code et des contrastes.
+
+Pages vérifiées sur le wiki français, sauf mention contraire :
+* la page d'accueil ;
+* un article ;
+* une page de catégorie ;
+* les résultats de recherche ;
+* la page de connexion ;
+* la liste de toutes les pages ;
+* la politique de confidentialité ;
+* la page d'accueil du wiki anglais.
+
+== Retour d'information et contact ==
+Vous n'arrivez pas à accéder à un contenu ? Écrivez à [mailto:contact@institutnr.org contact@institutnr.org]. L'INR vous indiquera une alternative accessible ou vous transmettra le contenu sous une autre forme.
+
+== Voies de recours ==
+Vous avez signalé un défaut d'accessibilité sans obtenir de réponse satisfaisante ? Vous pouvez :
+* écrire un message au [https://formulaire.defenseurdesdroits.fr/ Défenseur des droits] ;
+* contacter le [https://www.defenseurdesdroits.fr/saisir/delegues délégué du Défenseur des droits] dans votre région ;
+* envoyer un courrier, sans timbre : Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07.

@@ -1,0 +1,59 @@
+Das Institut du Numérique Responsable (INR) verpflichtet sich, das Wiki der verantwortungsvollen Digitalisierung barrierefrei zu gestalten, gemäß Artikel 47 des französischen Gesetzes Nr. 2005-102 vom 11. Februar 2005.
+
+Diese Erklärung gilt für die Websites fr.wiki.isit-europe.org, en.wiki.isit-europe.org, de.wiki.isit-europe.org, nl.wiki.isit-europe.org und es.wiki.isit-europe.org.
+
+== Stand der Vereinbarkeit ==
+Das Wiki der verantwortungsvollen Digitalisierung ist mit dem französischen Barrierefreiheitsstandard RGAA (''référentiel général d'amélioration de l'accessibilité'') Version 4.1 '''nicht vereinbar'''. Das INR hat noch keine vollständige Konformitätsprüfung in Auftrag gegeben.
+
+== Prüfergebnisse ==
+Das INR hat am 29. Dezember 2026 acht Seiten intern geprüft: Kontrolle des Codes und Messung der Kontraste in einem Browser. Diese Prüfung deckt nicht die 106 Kriterien des RGAA ab und ergibt keine Konformitätsquote.
+
+Sie führte zu folgenden Korrekturen:
+* Kontraste von Texten und Links auf über 4,5:1 angehoben;
+* sichtbarer Fokusindikator auf Links, Schaltflächen und Feldern;
+* Menüs der Kopfzeile und der Seitenspalten öffnen sich mit der Tabulatortaste;
+* Link „Zum Inhalt springen“ am Seitenanfang;
+* Links der Fußzeile öffnen sich im aktuellen Tab.
+
+== Nicht barrierefreie Inhalte ==
+=== Bekannte Mängel ===
+* Die Überschriften der Menüs stehen vor dem Seitentitel, und die Seite springt von einer Überschrift der Ebene 1 zu einer Überschrift der Ebene 3 (Kriterium 9.1).
+* Mehrere Links öffnen einen neuen Tab, ohne darauf hinzuweisen (Kriterium 13.2).
+* Der Link „Zum Inhalt springen“ benötigt JavaScript (Kriterium 12.7).
+* Einige Klickflächen sind klein, darunter das Suchsymbol.
+
+=== Nicht geprüfte Punkte ===
+* das Lesen mit einem Screenreader;
+* die Vergrößerung des Textes auf 200 % und die Darstellung bei 320 Pixeln Breite;
+* die Aussagekraft der Alternativtexte der Bilder;
+* die Datentabellen der Artikel;
+* die Seiten für die erweiterte Anmeldung und für das Bearbeiten.
+
+=== Von Mitwirkenden verfasste Inhalte ===
+Mitwirkende schreiben die Artikel. Das INR prüft nicht jeden Artikel auf Barrierefreiheit: Bilder ohne aussagekräftigen Alternativtext oder Tabellen ohne Kopfzeilen können vorkommen.
+
+== Erstellung dieser Erklärung ==
+Das INR hat diese Erklärung am 29. Dezember 2026 auf der Grundlage seiner internen Prüfung erstellt.
+
+Verwendete Technologien: HTML, CSS, JavaScript, mit MediaWiki 1.43 und dem Skin Timeless.
+
+Testumgebung: Google Chrome unter macOS, Skripte zur Kontrolle des Codes und der Kontraste.
+
+Geprüfte Seiten des französischen Wikis, sofern nicht anders angegeben:
+* die Startseite;
+* ein Artikel;
+* eine Kategorieseite;
+* die Suchergebnisse;
+* die Anmeldeseite;
+* die Liste aller Seiten;
+* die Datenschutzerklärung;
+* die Startseite des englischen Wikis.
+
+== Rückmeldung und Kontakt ==
+Sie können einen Inhalt nicht erreichen? Schreiben Sie an [mailto:contact@institutnr.org contact@institutnr.org]. Das INR nennt Ihnen eine barrierefreie Alternative oder sendet Ihnen den Inhalt in anderer Form.
+
+== Durchsetzungsverfahren ==
+Das INR ist ein französischer Verein, daher gilt das französische Verfahren. Sie haben einen Mangel gemeldet und keine zufriedenstellende Antwort erhalten? Sie können:
+* eine Nachricht an den [https://formulaire.defenseurdesdroits.fr/ Défenseur des droits] senden, die französische Ombudsstelle für Rechte;
+* den [https://www.defenseurdesdroits.fr/saisir/delegues Beauftragten des Défenseur des droits] in Ihrer französischen Region kontaktieren;
+* einen Brief senden an: Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07, Frankreich.

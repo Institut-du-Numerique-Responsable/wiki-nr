@@ -1,0 +1,59 @@
+Het Institut du Numérique Responsable (INR) verbindt zich ertoe de Wiki van Duurzame IT toegankelijk te maken, overeenkomstig artikel 47 van de Franse wet nr. 2005-102 van 11 februari 2005.
+
+Deze verklaring geldt voor de sites fr.wiki.isit-europe.org, en.wiki.isit-europe.org, de.wiki.isit-europe.org, nl.wiki.isit-europe.org en es.wiki.isit-europe.org.
+
+== Nalevingsstatus ==
+De Wiki van Duurzame IT '''voldoet niet''' aan de Franse toegankelijkheidsnorm RGAA (''référentiel général d'amélioration de l'accessibilité'') versie 4.1. Het INR heeft nog geen volledige conformiteitsaudit laten uitvoeren.
+
+== Testresultaten ==
+Het INR heeft op 29 december 2026 acht pagina's intern beoordeeld, door de code te controleren en de contrasten in een browser te meten. Deze beoordeling dekt niet de 106 criteria van de RGAA en levert geen nalevingspercentage op.
+
+Ze leidde tot de volgende verbeteringen:
+* contrast van teksten en links verhoogd tot boven 4,5:1;
+* zichtbare focusindicator op links, knoppen en velden;
+* menu's van de kop en van de zijkolommen openen met de Tab-toets;
+* link 'Naar de inhoud' bovenaan de pagina;
+* links in de voettekst openen in het huidige tabblad.
+
+== Niet-toegankelijke inhoud ==
+=== Bekende tekortkomingen ===
+* De koppen van de menu's staan vóór de paginatitel, en de pagina springt van een kop van niveau 1 naar een kop van niveau 3 (criterium 9.1).
+* Verschillende links openen een nieuw tabblad zonder dat te melden (criterium 13.2).
+* De link 'Naar de inhoud' heeft JavaScript nodig (criterium 12.7).
+* Enkele klikbare zones zijn klein, waaronder het zoekpictogram.
+
+=== Niet-gecontroleerde punten ===
+* het lezen met een schermlezer;
+* de vergroting van de tekst tot 200 % en de weergave op 320 pixels breed;
+* de relevantie van de tekstalternatieven van afbeeldingen;
+* de gegevenstabellen in artikelen;
+* de schermen voor geavanceerd aanmelden en voor het bewerken van pagina's.
+
+=== Inhoud geschreven door bijdragers ===
+Bijdragers schrijven de artikelen. Het INR controleert niet elk artikel op toegankelijkheid: afbeeldingen zonder relevant tekstalternatief of tabellen zonder kopcellen kunnen voorkomen.
+
+== Opstelling van deze verklaring ==
+Het INR heeft deze verklaring opgesteld op 29 december 2026, op basis van zijn interne beoordeling.
+
+Gebruikte technologieën: HTML, CSS, JavaScript, met MediaWiki 1.43 en de skin Timeless.
+
+Testomgeving: Google Chrome op macOS, scripts die de code en de contrasten controleren.
+
+Gecontroleerde pagina's van de Franse wiki, tenzij anders vermeld:
+* de startpagina;
+* een artikel;
+* een categoriepagina;
+* de zoekresultaten;
+* de aanmeldpagina;
+* de lijst van alle pagina's;
+* het privacybeleid;
+* de startpagina van de Engelse wiki.
+
+== Feedback en contact ==
+Kunt u een inhoud niet bereiken? Schrijf naar [mailto:contact@institutnr.org contact@institutnr.org]. Het INR wijst u een toegankelijk alternatief aan of stuurt u de inhoud in een andere vorm.
+
+== Handhavingsprocedure ==
+Het INR is een Franse vereniging, dus geldt de Franse procedure. Hebt u een toegankelijkheidsprobleem gemeld en geen bevredigend antwoord gekregen? U kunt:
+* een bericht sturen naar de [https://formulaire.defenseurdesdroits.fr/ Défenseur des droits], de Franse ombudsman voor rechten;
+* contact opnemen met de [https://www.defenseurdesdroits.fr/saisir/delegues afgevaardigde van de Défenseur des droits] in uw Franse regio;
+* een brief sturen naar: Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07, Frankrijk.

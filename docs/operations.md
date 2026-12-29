@@ -62,6 +62,7 @@ Les lots publiés sont archivés dans `operations/publication/`. Leur mode `publ
 | `2026-12-21-accueil-compteur` | Compteur d’articles de la page d’accueil française (247) | publié |
 | `2026-12-22-ria31` | Fiche RIA31, six fiches pour les termes de son glossaire, six redirections, liens depuis IA Responsable, GR491 et Green Washing (FR) | publié |
 | `2026-12-27-liens-casses` | 30 liens vers des pages inexistantes (FR, EN, DE, ES) | publié |
+| `2026-12-29-pages-legales` | Mentions légales, déclaration d’accessibilité et page écoconception dans l’espace `Custom:` des cinq wikis, trois redirections (FR) | publié |
 
 Les lots en attente de publication sont préparés dans `drafts/`. Aucun lot n’est en attente au 27 décembre 2026.
 
@@ -76,6 +77,8 @@ python3 operations/outils/publier.py drafts/<lot> "Résumé de modification"
 Le lot contient `publication.json` (langue, titre, fichier, révision de départ, SHA-256) et les textes. `publier.py` envoie ces textes à rise. Le serveur les publie avec `/usr/local/lib/wiki-publish/publish.py`, sous le compte `www-data2`. Une page modifiée entre-temps arrête la publication avant toute écriture.
 
 Seul root peut modifier `/usr/local/lib/wiki-publish`. Ne lancez plus avec sudo un script placé dans un dossier personnel, comme le faisaient les lots jusqu’au 27 décembre 2026 : un compte compromis obtiendrait les droits root.
+
+`safe-edit.php` accepte deux espaces de noms : les articles et `Custom:`, où se trouvent les pages légales. Il refuse les autres.
 
 Après un changement dans `operations/outils/publish.py` ou `safe-edit.php`, lancez `python3 operations/outils/test_outils.py`, puis `bash operations/outils/installer.sh`.
 
@@ -219,3 +222,27 @@ Retour arrière : `sudo bash /applis/wiki/maj-1.43.15/maj-wiki.sh retour`. L'anc
 `/etc/cron.d/wiki-jobs` lance `runJobs.php` toutes les 10 minutes. Sa boucle oubliait `es_wiki` : 109 tâches attendaient sur le wiki espagnol, des rafraîchissements de cache et de liens, sans e-mail ni notification. La boucle couvre désormais les cinq wikis. Version précédente : `/root/wiki-jobs.avant-20261229`.
 
 Contrôle : `curl -s -A "Mozilla/5.0" "https://es.wiki.isit-europe.org/api.php?action=query&meta=siteinfo&siprop=statistics&format=json"` doit afficher `"jobs":0` hors période de publication.
+
+## Habillage INR, depuis le 29 décembre 2026
+
+Les cinq wikis gardent l'habillage Timeless. Une feuille de style y ajoute la police Source Sans 3, les couleurs de l'INR, le logo de l'en-tête, un drapeau devant chaque langue et un pied de page avec les logos INR, ISIT, ISIT Belgique et ISIT Suisse.
+
+| Élément | Emplacement sur rise | Source dans ce dépôt |
+| --- | --- | --- |
+| Feuille de style | `/applis/wiki/data/fs/images/inr/wiki-inr.css` | `operations/habillage/wiki-inr.css` |
+| Police et logos | `/applis/wiki/data/fs/images/inr/` | aucune : copies du dépôt des logos de l'INR |
+| Réglages du pied de page | bloc `LIENS DE PIED DE PAGE` de `LocalSettings.php` | `operations/habillage/pied-de-page.php` |
+
+Le dossier `images/inr` survit aux mises à jour de MediaWiki et figure dans les sauvegardes. Le bloc de `LocalSettings.php` charge la feuille de style, ajoute le lien « Aller au contenu », affiche les licences (contenus CC0, MediaWiki GPL, police SIL OFL) et lie les trois pages légales de chaque wiki. Il choisit ces pages selon la langue du wiki, pas selon celle de l'interface.
+
+Pour le clavier, la feuille de style garde les menus de Timeless dans l'ordre de tabulation : ils s'ouvrent dès qu'un de leurs liens reçoit le focus.
+
+Pour modifier la feuille de style, changez aussi le paramètre `?v=` dans `pied-de-page.php` et dans `LocalSettings.php` : les navigateurs gardent l'ancienne version sinon. root installe chaque changement et garde le `LocalSettings.php` précédent dans `/root/liens-traduits-wiki-20261229/LocalSettings.php.avant`.
+
+### Contrôles du 29 décembre 2026
+
+Chaque changement de `LocalSettings.php` a d'abord servi les cinq accueils depuis une copie du wiki, à travers le pool PHP. Après l'installation : cinq accueils en 200, quinze liens légaux suivis, aucun texte sous 4,5:1 de contraste sur un article, focus visible sur les 87 éléments interactifs d'un article.
+
+Une revue RGAA partielle sur huit pages laisse trois défauts : l'ordre des titres de Timeless (critère 9.1), des liens qui ouvrent un onglet sans le dire (13.2), un lien d'évitement qui demande JavaScript (12.7). Le lecteur d'écran, le zoom à 200 % et les écrans d'édition n'ont pas été testés. La déclaration d'accessibilité annonce donc « non conforme ».
+
+nr-analysis-cli 2.2.0 note le wiki B, 80 sur 100, sur six pages. Restent à faire : compresser la feuille de style et les logos SVG, livrer les logos à leur taille d'affichage, réduire la police aux caractères utilisés, trouver la cause du poids de la page de recherche (1 431 Ko).

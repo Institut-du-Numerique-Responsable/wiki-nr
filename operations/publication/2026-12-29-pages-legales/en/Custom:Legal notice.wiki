@@ -1,0 +1,44 @@
+This page identifies the publisher and the host of the Wiki for Sustainable IT, as required by article 6 of French law no. 2004-575 of 21 June 2004 on confidence in the digital economy.
+
+== Publisher ==
+'''Institut du Numérique Responsable (INR)''', the French Institute for Sustainable IT<br>
+Non-profit association under the French law of 1901<br>
+RNA: W173009044<br>
+SIREN: 848096111<br>
+Université de La Rochelle, 23 avenue Albert Einstein, BP 33060, 17031 La Rochelle, France<br>
+Website: [https://institutnr.org institutnr.org]
+
+== Publication director ==
+Vincent Courboulay, scientific director of the Institut du Numérique Responsable.
+
+== Host ==
+OVH SAS<br>
+2 rue Kellermann, 59100 Roubaix, France<br>
+[https://www.ovhcloud.com www.ovhcloud.com]
+
+The wiki's servers are in France.
+
+== Contact ==
+To suggest an article or report an error, write to [mailto:contact@institutnr.org contact@institutnr.org].
+
+== Content and licence ==
+The INR publishes the content of the wiki under the [https://creativecommons.org/publicdomain/zero/1.0/ Creative Commons Zero 1.0] licence. You may copy, modify and distribute it without asking permission, including for commercial use.
+
+The logos of the INR and of the ISIT network remain the property of their owners. The Creative Commons Zero licence does not cover them.
+
+== Software ==
+The wiki runs on [https://www.mediawiki.org/ MediaWiki], free software under the GNU GPL version 2 or later. It uses the Source Sans 3 typeface, under the SIL Open Font License 1.1.
+
+== Liability ==
+Contributors from the INR community write the articles for information purposes. The INR does not guarantee that they are complete or up to date, and asks you to check the reference texts before relying on them. The [[Custom:General disclaimer|general disclaimer]] sets out these limits.
+
+The wiki links to websites that the INR does not run. The INR is not responsible for their content.
+
+== Personal data ==
+The [[Custom:Privacy policy|privacy policy]] describes the data processed, the audience measurement and your rights. To exercise these rights, write to the data protection officer: [mailto:dpo@institutnr.org dpo@institutnr.org].
+
+== Accessibility ==
+The [[Custom:Accessibility statement|accessibility statement]] gives the compliance status of the wiki and the ways to report a difficulty.
+
+== Ecodesign ==
+The [[Custom:Ecodesign|Ecodesign]] page publishes the results of the wiki's ecodesign audit and its weak points.
