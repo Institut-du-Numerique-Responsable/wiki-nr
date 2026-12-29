@@ -1,0 +1,44 @@
+Deze pagina vermeldt de uitgever en de hostingprovider van de Wiki van Duurzame IT, overeenkomstig artikel 6 van de Franse wet nr. 2004-575 van 21 juni 2004 inzake het vertrouwen in de digitale economie.
+
+== Uitgever ==
+'''Institut du Numérique Responsable (INR)''', het Franse Instituut voor Duurzame IT<br>
+Vereniging zonder winstoogmerk naar de Franse wet van 1901<br>
+RNA: W173009044<br>
+SIREN: 848096111<br>
+Université de La Rochelle, 23 avenue Albert Einstein, BP 33060, 17031 La Rochelle, Frankrijk<br>
+Website: [https://institutnr.org institutnr.org]
+
+== Verantwoordelijke voor de publicatie ==
+Vincent Courboulay, wetenschappelijk directeur van het Institut du Numérique Responsable.
+
+== Hostingprovider ==
+OVH SAS<br>
+2 rue Kellermann, 59100 Roubaix, Frankrijk<br>
+[https://www.ovhcloud.com www.ovhcloud.com]
+
+De servers van de wiki staan in Frankrijk.
+
+== Contact ==
+Wilt u een artikel voorstellen of een fout melden? Schrijf naar [mailto:contact@institutnr.org contact@institutnr.org].
+
+== Inhoud en licentie ==
+Het INR publiceert de inhoud van de wiki onder de licentie [https://creativecommons.org/publicdomain/zero/1.0/deed.nl Creative Commons Zero 1.0]. U mag de inhoud kopiëren, wijzigen en verspreiden zonder toestemming te vragen, ook voor commercieel gebruik.
+
+De logo's van het INR en van het ISIT-netwerk blijven eigendom van hun rechthebbenden. De licentie Creative Commons Zero dekt ze niet.
+
+== Software ==
+De wiki draait op [https://www.mediawiki.org/ MediaWiki], vrije software onder de GNU GPL versie 2 of later. De wiki gebruikt het lettertype Source Sans 3, onder de SIL Open Font License 1.1.
+
+== Aansprakelijkheid ==
+Bijdragers uit de INR-gemeenschap schrijven de artikelen ter informatie. Het INR garandeert niet dat ze volledig of actueel zijn, en vraagt u de referentieteksten te controleren voordat u ze gebruikt.
+
+De wiki verwijst naar websites die het INR niet beheert. Het INR is niet verantwoordelijk voor hun inhoud.
+
+== Persoonsgegevens ==
+U leest de wiki zonder account en zonder cookies. Om uw rechten op uw persoonsgegevens uit te oefenen, schrijft u naar de functionaris voor gegevensbescherming: [mailto:dpo@institutnr.org dpo@institutnr.org].
+
+== Toegankelijkheid ==
+De [[Custom:Toegankelijkheidsverklaring|toegankelijkheidsverklaring]] geeft de nalevingsstatus van de wiki en de manieren om een probleem te melden.
+
+== Ecodesign ==
+De pagina [[Custom:Ecodesign|Ecodesign]] publiceert de resultaten van de ecodesign-audit van de wiki en de zwakke punten.

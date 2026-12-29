@@ -1,0 +1,44 @@
+Cette page présente l'éditeur et l'hébergeur du Wiki du Numérique Responsable, en application de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique.
+
+== Éditeur ==
+'''Institut du Numérique Responsable (INR)'''<br>
+Association loi 1901 à but non lucratif<br>
+RNA : W173009044<br>
+SIREN : 848096111<br>
+Université de La Rochelle, 23 avenue Albert Einstein, BP 33060, 17031 La Rochelle, France<br>
+Site : [https://institutnr.org institutnr.org]
+
+== Directeur de la publication ==
+Vincent Courboulay, directeur scientifique de l'Institut du Numérique Responsable.
+
+== Hébergeur ==
+OVH SAS<br>
+2 rue Kellermann, 59100 Roubaix, France<br>
+[https://www.ovhcloud.com www.ovhcloud.com]
+
+Les serveurs du wiki se trouvent en France.
+
+== Contact ==
+Pour proposer un article ou signaler une erreur, écrivez à [mailto:contact@institutnr.org contact@institutnr.org].
+
+== Contenus et licence ==
+L'INR publie les contenus du wiki sous licence [https://creativecommons.org/publicdomain/zero/1.0/deed.fr Creative Commons Zero 1.0]. Vous pouvez les copier, les modifier et les diffuser sans demander d'autorisation, y compris pour un usage commercial.
+
+Les logos de l'INR et du réseau ISIT restent la propriété de leurs titulaires. La licence Creative Commons Zero ne les couvre pas.
+
+== Logiciels ==
+Le wiki fonctionne avec [https://www.mediawiki.org/ MediaWiki], logiciel libre sous licence GNU GPL version 2 ou ultérieure. Il utilise la police Source Sans 3, sous licence SIL Open Font 1.1.
+
+== Responsabilité ==
+Les contributeurs de la communauté INR rédigent les articles à titre d'information. L'INR ne garantit ni leur exhaustivité ni leur mise à jour, et vous invite à vérifier les textes de référence avant de vous en servir. Les [[Custom:Avertissements généraux|avertissements généraux]] détaillent ces limites.
+
+Le wiki renvoie vers des sites que l'INR ne gère pas. L'INR ne répond pas de leur contenu.
+
+== Données personnelles ==
+La [[Custom:Politique de confidentialité|politique de confidentialité]] décrit les données traitées, la mesure d'audience et vos droits. Pour exercer ces droits, écrivez au délégué à la protection des données : [mailto:dpo@institutnr.org dpo@institutnr.org].
+
+== Accessibilité ==
+La [[Custom:Déclaration d'accessibilité|déclaration d'accessibilité]] donne l'état de conformité du wiki et les moyens de signaler une difficulté.
+
+== Écoconception ==
+La page [[Custom:Écoconception|Écoconception]] publie les résultats de l'audit d'écoconception du wiki et ses points faibles.

@@ -18,7 +18,8 @@ class WikiNrSafeEdit extends Maintenance {
         $base = $this->getOption('base');
         if (!ctype_digit((string)$base)) { $this->fatalError('Invalid base revision'); }
         $title = Title::newFromText($this->getArg(0));
-        if (!$title || $title->getNamespace() !== NS_MAIN) { $this->fatalError('Invalid article title'); }
+        // Articles et pages du projet (« Custom: » : mentions légales, confidentialité). Tout autre espace est refusé.
+        if (!$title || !in_array($title->getNamespace(), [NS_MAIN, NS_PROJECT], true)) { $this->fatalError('Invalid article title'); }
         $user = User::newSystemUser(User::MAINTENANCE_SCRIPT_USER, ['steal' => true]);
         $page = $this->getServiceContainer()->getWikiPageFactory()->newFromTitle($title);
         $updater = $page->newPageUpdater($user);

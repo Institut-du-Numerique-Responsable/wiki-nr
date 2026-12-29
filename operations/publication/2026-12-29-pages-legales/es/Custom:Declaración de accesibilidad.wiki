@@ -1,0 +1,59 @@
+El Institut du Numérique Responsable (INR) se compromete a hacer accesible el Wiki de TI Responsable, conforme al artículo 47 de la ley francesa n.º 2005-102, de 11 de febrero de 2005.
+
+Esta declaración se aplica a los sitios fr.wiki.isit-europe.org, en.wiki.isit-europe.org, de.wiki.isit-europe.org, nl.wiki.isit-europe.org y es.wiki.isit-europe.org.
+
+== Estado de conformidad ==
+El Wiki de TI Responsable '''no es conforme''' con la norma francesa de accesibilidad RGAA (''référentiel général d'amélioration de l'accessibilité'') versión 4.1. El INR aún no ha encargado una auditoría de conformidad completa.
+
+== Resultados de las pruebas ==
+El INR realizó una revisión interna el 29 de diciembre de 2026 sobre ocho páginas, mediante el control del código y la medición de los contrastes en un navegador. Esta revisión no cubre los 106 criterios del RGAA y no ofrece un porcentaje de conformidad.
+
+Dio lugar a las siguientes correcciones:
+* contrastes de textos y enlaces elevados por encima de 4,5:1;
+* indicador de foco visible en enlaces, botones y campos;
+* menús de la cabecera y de las columnas abiertos con la tecla Tab;
+* enlace «Ir al contenido» al principio de la página;
+* enlaces del pie de página abiertos en la pestaña actual.
+
+== Contenidos no accesibles ==
+=== Incumplimientos conocidos ===
+* Los títulos de los menús preceden al título de la página, y la página pasa de un título de nivel 1 a un título de nivel 3 (criterio 9.1).
+* Varios enlaces abren una pestaña nueva sin avisar (criterio 13.2).
+* El enlace «Ir al contenido» necesita JavaScript (criterio 12.7).
+* Algunas zonas pulsables son pequeñas, entre ellas el icono de búsqueda.
+
+=== Puntos no comprobados ===
+* la lectura con un lector de pantalla;
+* la ampliación del texto al 200 % y la visualización a 320 píxeles de ancho;
+* la pertinencia de los textos alternativos de las imágenes;
+* las tablas de datos de los artículos;
+* las pantallas de inicio de sesión avanzado y de edición de páginas.
+
+=== Contenidos redactados por los colaboradores ===
+Los colaboradores redactan los artículos. El INR no revisa cada artículo desde el punto de vista de la accesibilidad: pueden quedar imágenes sin texto alternativo pertinente o tablas sin encabezados.
+
+== Elaboración de esta declaración ==
+El INR elaboró esta declaración el 29 de diciembre de 2026, a partir de su revisión interna.
+
+Tecnologías utilizadas: HTML, CSS, JavaScript, con MediaWiki 1.43 y la apariencia Timeless.
+
+Entorno de prueba: Google Chrome en macOS, scripts de control del código y de los contrastes.
+
+Páginas comprobadas en el wiki francés, salvo indicación contraria:
+* la página de inicio;
+* un artículo;
+* una página de categoría;
+* los resultados de búsqueda;
+* la página de inicio de sesión;
+* la lista de todas las páginas;
+* la política de privacidad;
+* la página de inicio del wiki inglés.
+
+== Comentarios y contacto ==
+¿No consigue acceder a un contenido? Escriba a [mailto:contact@institutnr.org contact@institutnr.org]. El INR le indicará una alternativa accesible o le enviará el contenido en otro formato.
+
+== Vías de reclamación ==
+El INR es una asociación francesa, por lo que se aplica el procedimiento francés. ¿Ha señalado un defecto de accesibilidad sin obtener una respuesta satisfactoria? Puede:
+* escribir un mensaje al [https://formulaire.defenseurdesdroits.fr/ Défenseur des droits], el defensor de los derechos francés;
+* contactar con el [https://www.defenseurdesdroits.fr/saisir/delegues delegado del Défenseur des droits] de su región de Francia;
+* enviar una carta a: Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07, Francia.

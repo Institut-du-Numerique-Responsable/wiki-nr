@@ -1,0 +1,79 @@
+L'Institut du Numérique Responsable (INR) mesure l'empreinte de ce wiki avec son propre outil, [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], et publie ici les résultats, y compris les points faibles.
+
+== Résultat de l'audit du 29 décembre 2026 ==
+L'INR a audité six pages avec [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], la version publiée sur GitHub, sur ordinateur, en connexion filaire, cache désactivé. L'outil évalue 37 règles d'écoconception issues du RGESN, du GR491 et des Web Sustainability Guidelines.
+
+'''Note d'ensemble : B, 80 sur 100.'''
+
+{| class="wikitable"
+! Page !! Note !! Score !! Poids (Ko) !! Requêtes !! Éléments du DOM !! CO₂ par visite (g)
+|-
+| Accueil (français) || B || 79 || 807 || 24 || 512 || 1,55
+|-
+| Article « Numérique Responsable » || B || 82 || 719 || 23 || 421 || 1,54
+|-
+| Catégorie « Concepts » || B || 82 || 722 || 23 || 469 || 1,54
+|-
+| Résultats de recherche || B || 80 || 1 431 || 18 || 425 || 1,58
+|-
+| Politique de confidentialité || B || 80 || 719 || 23 || 377 || 1,54
+|-
+| Accueil (anglais) || B || 76 || 820 || 26 || 465 || 1,55
+|}
+
+L'outil calcule le CO₂ par visite avec le modèle Sustainable Web Design version 4. Ce chiffre est une estimation : il sert à comparer des pages entre elles.
+
+== Ce qui fonctionne ==
+* Le wiki se consulte sans compte, sans cookie et sans publicité.
+* Aucune vidéo, aucun bouton de réseau social, aucun cadre externe.
+* Les pages appellent peu de domaines et moins de 30 requêtes.
+* Les feuilles de style et les scripts sont minifiés.
+* Le wiki respecte le réglage « réduire les animations ».
+* L'hébergeur OVH passe le contrôle d'hébergement de l'outil.
+* La mesure d'audience Matomo tourne sur les serveurs de l'INR.
+
+== Points faibles relevés par l'audit ==
+{| class="wikitable"
+! Règle !! Constat
+|-
+| Compression HTTP || Le serveur envoie sans compression la feuille de style de l'habillage et les logos SVG du pied de page.
+|-
+| Police de caractères || Le wiki charge la police Source Sans 3 (29 Ko) au lieu d'une police déjà présente sur l'appareil. Le fichier contient plus de caractères que le wiki n'en utilise.
+|-
+| Images redimensionnées || Le navigateur réduit le logo du wiki et le logo MediaWiki du pied de page, livrés plus grands que leur taille d'affichage.
+|-
+| Images adaptatives || Les images n'existent qu'en une seule taille, quel que soit l'écran.
+|-
+| Formats d'image || Sur les deux pages d'accueil, des images restent en PNG.
+|-
+| Scripts et styles dans la page || MediaWiki écrit des scripts et des styles dans le code de chaque page.
+|-
+| Mode sombre || Le wiki ne propose pas de thème sombre.
+|-
+| Feuille de style d'impression || L'outil note C. Le wiki fournit pourtant des règles d'impression : la version 2.2.0 ne les reconnaît pas quand elles figurent dans une feuille de style partagée. Ce point coûte un point par page.
+|}
+
+La page de résultats de recherche pèse 1 431 Ko, le double des autres pages. L'INR n'en a pas encore cherché la cause.
+
+== Suites prévues ==
+* compresser la feuille de style et les logos SVG ;
+* livrer les deux logos à leur taille d'affichage ;
+* réduire la police aux caractères latins utilisés ;
+* trouver la cause du poids de la page de recherche.
+
+== Limites de cet audit ==
+* L'audit porte sur six pages, dont cinq du wiki français.
+* L'outil mesure le chargement d'une page. Il ne mesure ni les serveurs ni la fabrication des équipements.
+* Les écrans de modification, réservés aux contributeurs, restent hors du périmètre.
+
+== Outil utilisé ==
+Institut du Numérique Responsable et contributeurs, ''nr-analysis-cli'', version 2.2.0, 28 décembre 2026. Logiciel libre sous licence AGPL-3.0. Code source : [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
+
+L'outil dérive de l'extension [https://github.com/cnumr/GreenIT-Analysis GreenIT-Analysis].
+
+== Refaire la mesure ==
+Installez [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], puis lancez :
+
+<pre>nr analyse --url https://fr.wiki.isit-europe.org/nr/Accueil</pre>
+
+Pour signaler un écart ou proposer une amélioration, écrivez à [mailto:contact@institutnr.org contact@institutnr.org].
