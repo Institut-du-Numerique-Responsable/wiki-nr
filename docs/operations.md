@@ -201,3 +201,21 @@ Le schéma de la base ne change pas entre ces deux versions : `update.php` n'a p
 La traduction allemande a changé l'adresse de la page « À propos » : `Project:Über` remplace `Project:Über_{{SITENAME}}`. Le wiki allemand garde l'ancienne adresse grâce à la page `MediaWiki:Aboutpage`.
 
 Contrôle : 810 adresses comparées entre les deux versions avant la bascule, articles, catégories, pages spéciales et API. Seuls différaient les textes allemands et le nouveau droit `userrights-limited`.
+
+## MediaWiki 1.43.15, le 29 décembre 2026
+
+Les cinq wikis sont passés de 1.43.14 à 1.43.15, une version de maintenance. Elle met à jour guzzle (7.19.1) et relève le coût de hachage des mots de passe : la première connexion de chaque compte recalcule son empreinte, et chaque connexion demande environ sept fois plus de calcul.
+
+La méthode reprend celle du 22 décembre : archive officielle installée dans un dossier voisin, avec les fichiers `LocalSettings*.php`, les icônes, les `robots_*.txt`, les `llms_*.txt`, les sitemaps et les extensions Description2, Lockdown, Matomo et OpenGraphMeta, puis échange des dossiers avec `mv --exchange`. Le schéma de la base ne change pas : `update.php` n'a pas été lancé. Le correctif local de Description2 (4 décembre) reste en place.
+
+Avant l'installation, la signature de l'archive a été vérifiée avec les clés publiées par MediaWiki. root a copié le script dans `/applis/wiki`, contrôlé les empreintes calculées sur le poste, puis exécuté sa copie.
+
+Contrôle avant la bascule : 105 adresses, 100 articles et l'API des cinq langues, servies par les deux versions à travers le pool PHP du wiki. Le contenu des 100 articles est identique. Contrôle après la bascule : version 1.43.15 annoncée par les cinq wikis, 32 extensions chargées, `operations/seo/verify.py` sans erreur. La connexion à un compte et la modification d'une page n'ont pas été testées par le script.
+
+Retour arrière : `sudo bash /applis/wiki/maj-1.43.15/maj-wiki.sh retour`. L'ancienne version reste dans `/applis/wiki/www-1.43.14` et l'export des six bases dans `/applis/wiki/maj-1.43.15/bases.sql.gz`.
+
+## Tâches de fond du wiki espagnol, depuis le 29 décembre 2026
+
+`/etc/cron.d/wiki-jobs` lance `runJobs.php` toutes les 10 minutes. Sa boucle oubliait `es_wiki` : 109 tâches attendaient sur le wiki espagnol, des rafraîchissements de cache et de liens, sans e-mail ni notification. La boucle couvre désormais les cinq wikis. Version précédente : `/root/wiki-jobs.avant-20261229`.
+
+Contrôle : `curl -s -A "Mozilla/5.0" "https://es.wiki.isit-europe.org/api.php?action=query&meta=siteinfo&siprop=statistics&format=json"` doit afficher `"jobs":0` hors période de publication.
