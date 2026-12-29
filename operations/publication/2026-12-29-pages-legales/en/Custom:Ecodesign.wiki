@@ -1,24 +1,24 @@
 The Institut du Numérique Responsable (INR) measures the footprint of this wiki with its own tool, [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], and publishes the results here, weak points included.
 
 == Result of the audit of 29 December 2026 ==
-The INR audited six pages with [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], the version published on GitHub, on a desktop computer, on a wired connection, with the cache disabled. The tool checks 37 ecodesign rules drawn from the French RGESN, the GR491 and the Web Sustainability Guidelines.
+The INR audited six pages with [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.3.0 nr-analysis-cli 2.3.0], the version published on GitHub, on a desktop computer, on a wired connection, with the cache disabled. The tool checks 36 ecodesign rules drawn from the French RGESN, the GR491 and the Web Sustainability Guidelines.
 
-'''Overall grade: B, 88 out of 100.''' A first measurement, on the same day, gave 80: the fixes described below explain the difference.
+'''Overall grade: A, 92 out of 100.''' With version 2.2.0, the grade went from 80 to 88 on the same day: the fixes described below explain the difference. Version 2.3.0 no longer counts dark mode and recognises the wiki's print rules: it gives 92.
 
 {| class="wikitable"
 ! Page !! Grade !! Score !! Transferred weight (KB) !! Requests !! DOM elements !! CO₂ per visit (g)
 |-
-| Home page (French) || B || 85 || 292 || 24 || 512 || 1.52
+| Home page (French) || B || 89 || 292 || 24 || 512 || 1.52
 |-
-| Article "Numérique Responsable" || A || 91 || 267 || 23 || 421 || 1.52
+| Article "Numérique Responsable" || A || 95 || 267 || 23 || 421 || 1.52
 |-
-| Category "Concepts" || A || 91 || 267 || 23 || 469 || 1.52
+| Category "Concepts" || A || 95 || 267 || 23 || 469 || 1.52
 |-
-| Search results || B || 89 || 405 || 18 || 425 || 1.52
+| Search results || A || 93 || 405 || 18 || 425 || 1.52
 |-
-| Privacy policy (French) || B || 89 || 267 || 24 || 376 || 1.52
+| Privacy policy (French) || A || 93 || 267 || 24 || 377 || 1.52
 |-
-| Home page (English) || B || 83 || 293 || 26 || 471 || 1.52
+| Home page (English) || B || 87 || 293 || 26 || 471 || 1.52
 |}
 
 The tool computes CO₂ per visit with the Sustainable Web Design model, version 4. This figure is an estimate: use it to compare pages with each other.
@@ -54,10 +54,6 @@ The tool computes CO₂ per visit with the Sustainable Web Design model, version
 | Inline scripts and styles || MediaWiki writes scripts and styles into the code of each page.
 |-
 | Number of style sheets || Each page loads three style sheets, the skin's own included.
-|-
-| Dark mode || The wiki offers no dark theme.
-|-
-| Print style sheet || The tool gives a C. The wiki does provide print rules: version 2.2.0 does not recognise them when they sit in a shared style sheet. This point costs one point per page.
 |}
 
 The search results page is still the heaviest: it loads 1,442 KB of styles and scripts before compression, twice as much as an article.
@@ -72,7 +68,7 @@ The search results page is still the heaviest: it loads 1,442 KB of styles and s
 * The editing screens, reserved for contributors, are outside the scope.
 
 == Tool used ==
-Institut du Numérique Responsable and contributors, ''nr-analysis-cli'', version 2.2.0, 28 December 2026. Free software under the AGPL-3.0 licence. Source code: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
+Institut du Numérique Responsable and contributors, ''nr-analysis-cli'', version 2.3.0, 29 December 2026. Free software under the AGPL-3.0 licence. Source code: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
 
 The tool derives from the [https://github.com/cnumr/GreenIT-Analysis GreenIT-Analysis] extension.
 

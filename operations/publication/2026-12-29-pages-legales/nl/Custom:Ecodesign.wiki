@@ -1,24 +1,24 @@
 Het Institut du Numérique Responsable (INR) meet de voetafdruk van deze wiki met zijn eigen tool, [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli nr-analysis-cli], en publiceert hier de resultaten, ook de zwakke punten.
 
 == Resultaat van de audit van 29 december 2026 ==
-Het INR heeft zes pagina's geauditeerd met [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], de versie die op GitHub is gepubliceerd, op een desktopcomputer, via een bekabelde verbinding, met de cache uitgeschakeld. De tool beoordeelt 37 ecodesignregels uit de Franse RGESN, de GR491 en de Web Sustainability Guidelines.
+Het INR heeft zes pagina's geauditeerd met [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.3.0 nr-analysis-cli 2.3.0], de versie die op GitHub is gepubliceerd, op een desktopcomputer, via een bekabelde verbinding, met de cache uitgeschakeld. De tool beoordeelt 36 ecodesignregels uit de Franse RGESN, de GR491 en de Web Sustainability Guidelines.
 
-'''Totaalscore: B, 88 op 100.''' Een eerste meting, op dezelfde dag, gaf 80: de verbeteringen hieronder verklaren het verschil.
+'''Totaalscore: A, 92 op 100.''' Met versie 2.2.0 steeg de score op dezelfde dag van 80 naar 88: de verbeteringen hieronder verklaren het verschil. Versie 2.3.0 telt de donkere modus niet meer mee en herkent de afdrukregels van de wiki: ze geeft 92.
 
 {| class="wikitable"
 ! Pagina !! Cijfer !! Score !! Verzonden gewicht (kB) !! Verzoeken !! DOM-elementen !! CO₂ per bezoek (g)
 |-
-| Startpagina (Frans) || B || 85 || 292 || 24 || 512 || 1,52
+| Startpagina (Frans) || B || 89 || 292 || 24 || 512 || 1,52
 |-
-| Artikel 'Numérique Responsable' || A || 91 || 267 || 23 || 421 || 1,52
+| Artikel 'Numérique Responsable' || A || 95 || 267 || 23 || 421 || 1,52
 |-
-| Categorie 'Concepts' || A || 91 || 267 || 23 || 469 || 1,52
+| Categorie 'Concepts' || A || 95 || 267 || 23 || 469 || 1,52
 |-
-| Zoekresultaten || B || 89 || 405 || 18 || 425 || 1,52
+| Zoekresultaten || A || 93 || 405 || 18 || 425 || 1,52
 |-
-| Privacybeleid (Frans) || B || 89 || 267 || 24 || 376 || 1,52
+| Privacybeleid (Frans) || A || 93 || 267 || 24 || 377 || 1,52
 |-
-| Startpagina (Engels) || B || 83 || 293 || 26 || 471 || 1,52
+| Startpagina (Engels) || B || 87 || 293 || 26 || 471 || 1,52
 |}
 
 De tool berekent de CO₂ per bezoek met het model Sustainable Web Design, versie 4. Dit cijfer is een schatting: het dient om pagina's onderling te vergelijken.
@@ -54,10 +54,6 @@ De tool berekent de CO₂ per bezoek met het model Sustainable Web Design, versi
 | Scripts en stijlen in de pagina || MediaWiki schrijft scripts en stijlen in de code van elke pagina.
 |-
 | Aantal stylesheets || Elke pagina laadt drie stylesheets, waaronder die van de skin.
-|-
-| Donkere modus || De wiki biedt geen donker thema.
-|-
-| Stylesheet voor afdrukken || De tool geeft een C. De wiki heeft wel afdrukregels: versie 2.2.0 herkent ze niet wanneer ze in een gedeelde stylesheet staan. Dit punt kost één punt per pagina.
 |}
 
 De pagina met zoekresultaten blijft de zwaarste: ze laadt vóór compressie 1.442 kB aan stijlen en scripts, het dubbele van een artikel.
@@ -72,7 +68,7 @@ De pagina met zoekresultaten blijft de zwaarste: ze laadt vóór compressie 1.44
 * De bewerkingsschermen, voorbehouden aan bijdragers, vallen buiten het bereik.
 
 == Gebruikte tool ==
-Institut du Numérique Responsable en bijdragers, ''nr-analysis-cli'', versie 2.2.0, 28 december 2026. Vrije software onder de licentie AGPL-3.0. Broncode: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
+Institut du Numérique Responsable en bijdragers, ''nr-analysis-cli'', versie 2.3.0, 29 december 2026. Vrije software onder de licentie AGPL-3.0. Broncode: [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli github.com/Institut-du-Numerique-Responsable/nr-analysis-cli].
 
 De tool is afgeleid van de extensie [https://github.com/cnumr/GreenIT-Analysis GreenIT-Analysis].
 
