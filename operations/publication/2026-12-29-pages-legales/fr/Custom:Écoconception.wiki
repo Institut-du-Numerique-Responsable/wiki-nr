@@ -3,25 +3,31 @@ L'Institut du Numérique Responsable (INR) mesure l'empreinte de ce wiki avec so
 == Résultat de l'audit du 29 décembre 2026 ==
 L'INR a audité six pages avec [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], la version publiée sur GitHub, sur ordinateur, en connexion filaire, cache désactivé. L'outil évalue 37 règles d'écoconception issues du RGESN, du GR491 et des Web Sustainability Guidelines.
 
-'''Note d'ensemble : B, 80 sur 100.'''
+'''Note d'ensemble : B, 84 sur 100.''' Une première mesure, le même jour, donnait 80 : les corrections décrites plus bas expliquent l'écart.
 
 {| class="wikitable"
-! Page !! Note !! Score !! Poids (Ko) !! Requêtes !! Éléments du DOM !! CO₂ par visite (g)
+! Page !! Note !! Score !! Poids transféré (Ko) !! Requêtes !! Éléments du DOM !! CO₂ par visite (g)
 |-
-| Accueil (français) || B || 79 || 807 || 24 || 512 || 1,55
+| Accueil (français) || B || 81 || 405 || 23 || 512 || 1,52
 |-
-| Article « Numérique Responsable » || B || 82 || 719 || 23 || 421 || 1,54
+| Article « Numérique Responsable » || B || 87 || 380 || 22 || 421 || 1,52
 |-
-| Catégorie « Concepts » || B || 82 || 722 || 23 || 469 || 1,54
+| Catégorie « Concepts » || B || 87 || 380 || 22 || 469 || 1,52
 |-
-| Résultats de recherche || B || 80 || 1 431 || 18 || 425 || 1,58
+| Résultats de recherche || B || 85 || 518 || 17 || 425 || 1,53
 |-
-| Politique de confidentialité || B || 80 || 719 || 23 || 377 || 1,54
+| Politique de confidentialité || B || 85 || 380 || 23 || 376 || 1,52
 |-
-| Accueil (anglais) || B || 76 || 820 || 26 || 465 || 1,55
+| Accueil (anglais) || B || 79 || 406 || 26 || 471 || 1,52
 |}
 
 L'outil calcule le CO₂ par visite avec le modèle Sustainable Web Design version 4. Ce chiffre est une estimation : il sert à comparer des pages entre elles.
+
+== Corrections du 29 décembre 2026 ==
+* Le serveur compresse désormais les feuilles de style, les scripts et les images SVG. Le poids transféré d'un article passe de 719 à 380 Ko, celui de la page de recherche de 1 431 à 518 Ko.
+* La police Source Sans 3 ne garde que les caractères latins des cinq langues et les graisses 400 à 700 : 22 Ko au lieu de 29.
+* Les deux logos de licence du pied de page arrivent à leur taille d'affichage, au format WebP.
+* Le navigateur garde 30 jours les fichiers de l'habillage.
 
 == Ce qui fonctionne ==
 * Le wiki se consulte sans compte, sans cookie et sans publicité.
@@ -36,30 +42,31 @@ L'outil calcule le CO₂ par visite avec le modèle Sustainable Web Design versi
 {| class="wikitable"
 ! Règle !! Constat
 |-
-| Compression HTTP || Le serveur envoie sans compression la feuille de style de l'habillage et les logos SVG du pied de page.
+| Compression HTTP || Le script de mesure d'audience (88 Ko) part encore sans compression depuis le serveur Matomo de l'INR. Tout le reste est compressé.
 |-
-| Police de caractères || Le wiki charge la police Source Sans 3 (29 Ko) au lieu d'une police déjà présente sur l'appareil. Le fichier contient plus de caractères que le wiki n'en utilise.
+| Police de caractères || Le wiki charge la police Source Sans 3 (22 Ko) au lieu d'une police déjà présente sur l'appareil.
 |-
-| Images redimensionnées || Le navigateur réduit le logo du wiki et le logo MediaWiki du pied de page, livrés plus grands que leur taille d'affichage.
+| Images redimensionnées || Sur les deux pages d'accueil, le navigateur réduit le logo du wiki, livré plus grand que sa taille d'affichage.
 |-
-| Images adaptatives || Les images n'existent qu'en une seule taille, quel que soit l'écran.
+| Images adaptatives || Ce même logo n'existe qu'en une seule taille, quel que soit l'écran.
 |-
-| Formats d'image || Sur les deux pages d'accueil, des images restent en PNG.
+| Formats d'image || Ce même logo reste en PNG.
 |-
 | Scripts et styles dans la page || MediaWiki écrit des scripts et des styles dans le code de chaque page.
+|-
+| Nombre de feuilles de style || Chaque page charge trois feuilles de style, dont celle de l'habillage.
 |-
 | Mode sombre || Le wiki ne propose pas de thème sombre.
 |-
 | Feuille de style d'impression || L'outil note C. Le wiki fournit pourtant des règles d'impression : la version 2.2.0 ne les reconnaît pas quand elles figurent dans une feuille de style partagée. Ce point coûte un point par page.
 |}
 
-La page de résultats de recherche pèse 1 431 Ko, le double des autres pages. L'INR n'en a pas encore cherché la cause.
+La page de résultats de recherche reste la plus lourde : elle charge 1 442 Ko de styles et de scripts avant compression, deux fois plus qu'un article.
 
 == Suites prévues ==
-* compresser la feuille de style et les logos SVG ;
-* livrer les deux logos à leur taille d'affichage ;
-* réduire la police aux caractères latins utilisés ;
-* trouver la cause du poids de la page de recherche.
+* compresser le script de mesure d'audience ;
+* livrer le logo des pages d'accueil à sa taille d'affichage, dans un format récent ;
+* alléger les scripts chargés par la page de recherche.
 
 == Limites de cet audit ==
 * L'audit porte sur six pages, dont cinq du wiki français.

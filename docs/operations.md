@@ -232,6 +232,8 @@ Les cinq wikis gardent l'habillage Timeless. Une feuille de style y ajoute la po
 | Feuille de style | `/applis/wiki/data/fs/images/inr/wiki-inr.css` | `operations/habillage/wiki-inr.css` |
 | Police et logos | `/applis/wiki/data/fs/images/inr/` | aucune : copies du dépôt des logos de l'INR |
 | Réglages du pied de page | bloc `LIENS DE PIED DE PAGE` de `LocalSettings.php` | `operations/habillage/pied-de-page.php` |
+| Liens ouverts dans l'onglet courant | bloc `ACCESSIBILITE INR`, à la fin de `LocalSettings.php` | `operations/habillage/accessibilite.php` |
+| Compression et cache | `/etc/nginx/sites-available/wiki.default` | `operations/habillage/nginx-wiki.conf` |
 
 Le dossier `images/inr` survit aux mises à jour de MediaWiki et figure dans les sauvegardes. Le bloc de `LocalSettings.php` charge la feuille de style, ajoute le lien « Aller au contenu », affiche les licences (contenus CC0, MediaWiki GPL, police SIL OFL) et lie les trois pages légales de chaque wiki. Il choisit ces pages selon la langue du wiki, pas selon celle de l'interface.
 
@@ -243,6 +245,18 @@ Pour modifier la feuille de style, changez aussi le paramètre `?v=` dans `pied-
 
 Chaque changement de `LocalSettings.php` a d'abord servi les cinq accueils depuis une copie du wiki, à travers le pool PHP. Après l'installation : cinq accueils en 200, quinze liens légaux suivis, aucun texte sous 4,5:1 de contraste sur un article, focus visible sur les 87 éléments interactifs d'un article.
 
-Une revue RGAA partielle sur huit pages laisse trois défauts : l'ordre des titres de Timeless (critère 9.1), des liens qui ouvrent un onglet sans le dire (13.2), un lien d'évitement qui demande JavaScript (12.7). Le lecteur d'écran, le zoom à 200 % et les écrans d'édition n'ont pas été testés. La déclaration d'accessibilité annonce donc « non conforme ».
+Une revue RGAA partielle sur huit pages a relevé trois défauts : l'ordre des titres de Timeless (critère 9.1), des liens qui ouvraient un onglet sans le dire (13.2, corrigé le même jour), un lien d'évitement qui demande JavaScript (12.7). Le lecteur d'écran, le zoom à 200 % et les écrans d'édition n'ont pas été testés. La déclaration d'accessibilité annonce donc « non conforme ».
 
-nr-analysis-cli 2.2.0 note le wiki B, 80 sur 100, sur six pages. Restent à faire : compresser la feuille de style et les logos SVG, livrer les logos à leur taille d'affichage, réduire la police aux caractères utilisés, trouver la cause du poids de la page de recherche (1 431 Ko).
+### Écoconception et accessibilité, corrections du 29 décembre 2026
+
+nginx ne compressait que le HTML. Il compresse maintenant les feuilles de style, les scripts, le JSON et les SVG du wiki : le poids transféré d'un article passe de 719 à 380 Ko. Le dossier `/images/inr/` reçoit un cache de 30 jours.
+
+La police ne garde que les caractères latins des cinq langues et les graisses 400 à 700 : 22 Ko au lieu de 29. Son fichier s'appelle `source-sans-3-v2.woff2`, car les navigateurs gardent l'ancien 30 jours. Les logos de licence du pied de page sont des WebP à leur taille d'affichage.
+
+Plus aucun lien n'ouvre un nouvel onglet : `$wgExternalLinkTarget` vaut `false` et un hook retire l'attribut `target` des liens du menu. Les onglets de la page mesurent 24 pixels de haut.
+
+nr-analysis-cli 2.2.0 note le wiki B, 84 sur 100, sur six pages (80 avant ces corrections). Restent à faire : compresser le script Matomo (88 Ko, servi par `analytic.institutnr.org`), livrer le logo des pages d'accueil à sa taille d'affichage, alléger les scripts de la page de recherche. Le wiki n'a pas de thème sombre.
+
+Défauts RGAA restants : l'ordre des titres de Timeless (critère 9.1) et le lien d'évitement qui demande JavaScript (12.7).
+
+Retour arrière : `sudo bash /root/eco-wiki-20261229/installer6.sh retour` remet nginx, `LocalSettings.php` et la feuille de style précédents.

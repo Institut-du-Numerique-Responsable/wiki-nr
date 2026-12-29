@@ -13,14 +13,14 @@ Elle a conduit aux corrections suivantes :
 * indicateur de focus visible sur les liens, boutons et champs ;
 * menus de l'en-tête et des colonnes ouverts à la touche Tab ;
 * lien « Aller au contenu » en début de page ;
-* liens du pied de page ouverts dans l'onglet courant.
+* tous les liens ouverts dans l'onglet courant ;
+* onglets de la page portés à 24 pixels de haut.
 
 == Contenus non accessibles ==
 === Non-conformités connues ===
 * Les titres des menus précèdent le titre de la page, et la page passe d'un titre de niveau 1 à un titre de niveau 3 (critère 9.1).
-* Plusieurs liens ouvrent un nouvel onglet sans le signaler (critère 13.2).
 * Le lien « Aller au contenu » demande JavaScript (critère 12.7).
-* Quelques zones cliquables sont petites, dont l'icône de recherche.
+* La case qui masque le sommaire mesure 13 pixels de côté.
 
 === Points non vérifiés ===
 * la lecture avec un lecteur d'écran ;

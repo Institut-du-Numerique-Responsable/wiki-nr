@@ -13,14 +13,14 @@ It led to the following fixes:
 * visible focus indicator on links, buttons and fields;
 * header and sidebar menus open with the Tab key;
 * a "Skip to content" link at the top of the page;
-* footer links open in the current tab.
+* all links open in the current tab;
+* page tabs raised to 24 pixels high.
 
 == Content that is not accessible ==
 === Known failures ===
 * Menu headings come before the page title, and the page jumps from a level 1 heading to a level 3 heading (criterion 9.1).
-* Several links open a new tab without saying so (criterion 13.2).
 * The "Skip to content" link needs JavaScript (criterion 12.7).
-* A few clickable areas are small, including the search icon.
+* The checkbox that hides the table of contents is 13 pixels wide.
 
 === Points not checked ===
 * reading with a screen reader;

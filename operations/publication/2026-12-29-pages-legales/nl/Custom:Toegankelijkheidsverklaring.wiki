@@ -13,14 +13,14 @@ Ze leidde tot de volgende verbeteringen:
 * zichtbare focusindicator op links, knoppen en velden;
 * menu's van de kop en van de zijkolommen openen met de Tab-toets;
 * link 'Naar de inhoud' bovenaan de pagina;
-* links in de voettekst openen in het huidige tabblad.
+* alle links openen in het huidige tabblad;
+* tabbladen van de pagina verhoogd tot 24 pixels.
 
 == Niet-toegankelijke inhoud ==
 === Bekende tekortkomingen ===
 * De koppen van de menu's staan vóór de paginatitel, en de pagina springt van een kop van niveau 1 naar een kop van niveau 3 (criterium 9.1).
-* Verschillende links openen een nieuw tabblad zonder dat te melden (criterium 13.2).
 * De link 'Naar de inhoud' heeft JavaScript nodig (criterium 12.7).
-* Enkele klikbare zones zijn klein, waaronder het zoekpictogram.
+* Het selectievakje dat de inhoudsopgave verbergt, is 13 pixels breed.
 
 === Niet-gecontroleerde punten ===
 * het lezen met een schermlezer;

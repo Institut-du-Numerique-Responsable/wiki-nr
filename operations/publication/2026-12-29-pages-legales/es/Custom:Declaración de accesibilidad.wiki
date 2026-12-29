@@ -13,14 +13,14 @@ Dio lugar a las siguientes correcciones:
 * indicador de foco visible en enlaces, botones y campos;
 * menús de la cabecera y de las columnas abiertos con la tecla Tab;
 * enlace «Ir al contenido» al principio de la página;
-* enlaces del pie de página abiertos en la pestaña actual.
+* todos los enlaces abiertos en la pestaña actual;
+* pestañas de la página elevadas a 24 píxeles de alto.
 
 == Contenidos no accesibles ==
 === Incumplimientos conocidos ===
 * Los títulos de los menús preceden al título de la página, y la página pasa de un título de nivel 1 a un título de nivel 3 (criterio 9.1).
-* Varios enlaces abren una pestaña nueva sin avisar (criterio 13.2).
 * El enlace «Ir al contenido» necesita JavaScript (criterio 12.7).
-* Algunas zonas pulsables son pequeñas, entre ellas el icono de búsqueda.
+* La casilla que oculta la tabla de contenidos mide 13 píxeles de lado.
 
 === Puntos no comprobados ===
 * la lectura con un lector de pantalla;
