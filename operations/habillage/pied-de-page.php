@@ -42,7 +42,7 @@ $wgHooks['SkinAddFooterLinks'][] = function ( $skin, $key, &$footerLinks ) {
 # Habillage INR du 29/12/2026 : police, couleurs, drapeaux et pied de page, pour les cinq wikis.
 # Fichiers dans /applis/wiki/data/fs/images/inr/, hors du dossier remplacé à chaque mise à jour.
 $wgHooks['BeforePageDisplay'][] = static function ( $out ) {
-	$out->addStyle( '/images/inr/wiki-inr.css?v=20261229' );
+	$out->addStyle( '/images/inr/wiki-inr.css?v=20261229b' );
 	# Lien d'évitement : Timeless n'en fournit pas.
 	$t = [ 'fr' => 'Aller au contenu', 'en' => 'Skip to content', 'de' => 'Zum Inhalt springen', 'nl' => 'Naar de inhoud', 'es' => 'Ir al contenido' ];
 	$l = $t[$out->getLanguage()->getCode()] ?? $t['en'];
@@ -65,9 +65,9 @@ $nrBloc = static function ( $url, $img, $t ) {
 };
 $wgFooterIcons = [
 	'copyright' => [ 'copyright' => $nrBloc( 'https://creativecommons.org/publicdomain/zero/1.0/',
-		'<img src="/resources/assets/licenses/cc-0.png" alt="" width="88" height="31" loading="lazy">', $nrL[0] ) ],
+		'<img src="/images/inr/cc-0.webp" alt="" width="88" height="31" loading="lazy">', $nrL[0] ) ],
 	'poweredby' => [ 'mediawiki' => $nrBloc( 'https://www.mediawiki.org/',
-		'<img src="/resources/assets/mediawiki.png" alt="" width="135" height="135" loading="lazy">', $nrL[1] ) ],
+		'<img src="/images/inr/mediawiki-32.webp" srcset="/images/inr/mediawiki-64.webp 2x" alt="" width="32" height="32" loading="lazy">', $nrL[1] ) ],
 	'police' => [ 'ofl' => $nrBloc( 'https://openfontlicense.org/', '', $nrL[2] ) ],
 ];
 unset( $nrLicences, $nrL, $nrBloc );

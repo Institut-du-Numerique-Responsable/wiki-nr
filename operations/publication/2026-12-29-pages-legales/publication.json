@@ -11,14 +11,14 @@
     "title": "Custom:Déclaration d'accessibilité",
     "file": "fr/Custom:Déclaration d'accessibilité.wiki",
     "base_revision": 1138,
-    "sha256": "48cfa3886d0f196653b44f16c441fb9729ad9b75064bedaf736138c1bb6313a7"
+    "sha256": "633c6ee4e39f0acc47a675f2aa9d7f5fa980da042b300ae3ba81c1d6e7d816ed"
   },
   {
     "language": "fr",
     "title": "Custom:Écoconception",
     "file": "fr/Custom:Écoconception.wiki",
-    "base_revision": 1139,
-    "sha256": "d02850d74602d0eaf6625bb60a6840e9e15622b2b3d330563a3165bcc4e7b120"
+    "base_revision": 1143,
+    "sha256": "be43cc9ab2942b76f0e5b6c0d15e41c35311216def3be72d91da7759029db006"
   },
   {
     "language": "fr",
@@ -45,77 +45,77 @@
     "language": "en",
     "title": "Custom:Accessibility statement",
     "file": "en/Custom:Accessibility statement.wiki",
-    "base_revision": 0,
-    "sha256": "e401fbdc264885f370529b7d42a5e72fdde261c4015c6ccc9f12a424b500b91a"
+    "base_revision": 281,
+    "sha256": "67f0f658a708a6b0dddc1b627746b35cfb9fd84b55608c116a021801eaa0797e"
   },
   {
     "language": "en",
     "title": "Custom:Ecodesign",
     "file": "en/Custom:Ecodesign.wiki",
-    "base_revision": 0,
-    "sha256": "038503fb80b76a83bb17943ae429d56c8dc8401dac502c7419a6591d51773297"
+    "base_revision": 282,
+    "sha256": "36a97a27faddc26c22a963bcef8aafa9eef7b20fddcbb1c27fdc63901def6cc1"
   },
   {
     "language": "en",
     "title": "Custom:Legal notice",
     "file": "en/Custom:Legal notice.wiki",
-    "base_revision": 0,
+    "base_revision": 283,
     "sha256": "672e8b4542bba2daab9c8fa9156956b3b65072387446f78758c6674e0a2c20ee"
   },
   {
     "language": "de",
     "title": "Custom:Erklärung zur Barrierefreiheit",
     "file": "de/Custom:Erklärung zur Barrierefreiheit.wiki",
-    "base_revision": 0,
-    "sha256": "d5be83370d4e044703365d2722ecf8850796edc9c0d0b26e90dc82d662fcb758"
+    "base_revision": 201,
+    "sha256": "d9e29895e72a29e7e44af33f9bcbc917a68d185a936fac47afa0f6c0c554a998"
   },
   {
     "language": "de",
     "title": "Custom:Ökodesign",
     "file": "de/Custom:Ökodesign.wiki",
-    "base_revision": 0,
-    "sha256": "12f3e7e02158bf1fbaf6eac6286b071065c4d2523796e0fd26bd9d527bedd043"
+    "base_revision": 202,
+    "sha256": "0cc2d4c0a6cd3cf11b7f783fcff4beb18f685fbe296ab28b6c3aa87869486616"
   },
   {
     "language": "nl",
     "title": "Custom:Ecodesign",
     "file": "nl/Custom:Ecodesign.wiki",
-    "base_revision": 0,
-    "sha256": "8f6ff214054bfda8f5c06019d3852fd0a307cb84b368a5bef4725ede9ac37d20"
+    "base_revision": 120,
+    "sha256": "915cbb779874dbab122857bd1801f4adef7caa4a8442cbc6f8eb2d83c1ce216b"
   },
   {
     "language": "nl",
     "title": "Custom:Juridische kennisgeving",
     "file": "nl/Custom:Juridische kennisgeving.wiki",
-    "base_revision": 0,
+    "base_revision": 121,
     "sha256": "b843ea8dc86010dea03a5c23739224412ab0c59edb1a5ffc7f863965d8e5dde5"
   },
   {
     "language": "nl",
     "title": "Custom:Toegankelijkheidsverklaring",
     "file": "nl/Custom:Toegankelijkheidsverklaring.wiki",
-    "base_revision": 0,
-    "sha256": "a7921459ecee1f36c6692235b5cb93d06d742280ceeef9eb3fd7466c93d7c412"
+    "base_revision": 122,
+    "sha256": "c78a97736c2970a0db6ae932f8d85e7f932e6e784e74bd1002d737b291c5f4f8"
   },
   {
     "language": "es",
     "title": "Custom:Aviso legal",
     "file": "es/Custom:Aviso legal.wiki",
-    "base_revision": 0,
+    "base_revision": 199,
     "sha256": "8d52594792a984e738ba035bb8992a80f1f344e4985dc3efd46e7724334845d4"
   },
   {
     "language": "es",
     "title": "Custom:Declaración de accesibilidad",
     "file": "es/Custom:Declaración de accesibilidad.wiki",
-    "base_revision": 0,
-    "sha256": "642b9b3d8d79b57aee31911ec4f3dde99ea0350f98bae50973168f07d29534d0"
+    "base_revision": 200,
+    "sha256": "28d18e86d8500c516cfa137b864991dffeb8c6d6b2e19a3e71f1099e2470d54a"
   },
   {
     "language": "es",
     "title": "Custom:Ecodiseño",
     "file": "es/Custom:Ecodiseño.wiki",
-    "base_revision": 0,
-    "sha256": "621899fdd98341c53ff14138f563a1a79d65ce75115111052d6ca44125637ccc"
+    "base_revision": 201,
+    "sha256": "3974471ff0d1ed47c1a6c66f5c59cb2f9e22944386c024d5bff69cac1ad68aaf"
   }
 ]

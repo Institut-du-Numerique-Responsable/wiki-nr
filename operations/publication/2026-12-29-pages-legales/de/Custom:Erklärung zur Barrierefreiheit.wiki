@@ -13,14 +13,14 @@ Sie führte zu folgenden Korrekturen:
 * sichtbarer Fokusindikator auf Links, Schaltflächen und Feldern;
 * Menüs der Kopfzeile und der Seitenspalten öffnen sich mit der Tabulatortaste;
 * Link „Zum Inhalt springen“ am Seitenanfang;
-* Links der Fußzeile öffnen sich im aktuellen Tab.
+* alle Links öffnen sich im aktuellen Tab;
+* Reiter der Seite auf 24 Pixel Höhe angehoben.
 
 == Nicht barrierefreie Inhalte ==
 === Bekannte Mängel ===
 * Die Überschriften der Menüs stehen vor dem Seitentitel, und die Seite springt von einer Überschrift der Ebene 1 zu einer Überschrift der Ebene 3 (Kriterium 9.1).
-* Mehrere Links öffnen einen neuen Tab, ohne darauf hinzuweisen (Kriterium 13.2).
 * Der Link „Zum Inhalt springen“ benötigt JavaScript (Kriterium 12.7).
-* Einige Klickflächen sind klein, darunter das Suchsymbol.
+* Das Kontrollkästchen, das das Inhaltsverzeichnis ausblendet, ist 13 Pixel breit.
 
 === Nicht geprüfte Punkte ===
 * das Lesen mit einem Screenreader;

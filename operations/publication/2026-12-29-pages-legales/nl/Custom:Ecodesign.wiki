@@ -3,25 +3,31 @@ Het Institut du Numérique Responsable (INR) meet de voetafdruk van deze wiki me
 == Resultaat van de audit van 29 december 2026 ==
 Het INR heeft zes pagina's geauditeerd met [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0], de versie die op GitHub is gepubliceerd, op een desktopcomputer, via een bekabelde verbinding, met de cache uitgeschakeld. De tool beoordeelt 37 ecodesignregels uit de Franse RGESN, de GR491 en de Web Sustainability Guidelines.
 
-'''Totaalscore: B, 80 op 100.'''
+'''Totaalscore: B, 84 op 100.''' Een eerste meting, op dezelfde dag, gaf 80: de verbeteringen hieronder verklaren het verschil.
 
 {| class="wikitable"
-! Pagina !! Cijfer !! Score !! Gewicht (kB) !! Verzoeken !! DOM-elementen !! CO₂ per bezoek (g)
+! Pagina !! Cijfer !! Score !! Verzonden gewicht (kB) !! Verzoeken !! DOM-elementen !! CO₂ per bezoek (g)
 |-
-| Startpagina (Frans) || B || 79 || 807 || 24 || 512 || 1,55
+| Startpagina (Frans) || B || 81 || 405 || 23 || 512 || 1,52
 |-
-| Artikel 'Numérique Responsable' || B || 82 || 719 || 23 || 421 || 1,54
+| Artikel 'Numérique Responsable' || B || 87 || 380 || 22 || 421 || 1,52
 |-
-| Categorie 'Concepts' || B || 82 || 722 || 23 || 469 || 1,54
+| Categorie 'Concepts' || B || 87 || 380 || 22 || 469 || 1,52
 |-
-| Zoekresultaten || B || 80 || 1.431 || 18 || 425 || 1,58
+| Zoekresultaten || B || 85 || 518 || 17 || 425 || 1,53
 |-
-| Privacybeleid (Frans) || B || 80 || 719 || 23 || 377 || 1,54
+| Privacybeleid (Frans) || B || 85 || 380 || 23 || 376 || 1,52
 |-
-| Startpagina (Engels) || B || 76 || 820 || 26 || 465 || 1,55
+| Startpagina (Engels) || B || 79 || 406 || 26 || 471 || 1,52
 |}
 
 De tool berekent de CO₂ per bezoek met het model Sustainable Web Design, versie 4. Dit cijfer is een schatting: het dient om pagina's onderling te vergelijken.
+
+== Verbeteringen van 29 december 2026 ==
+* De server comprimeert nu stylesheets, scripts en SVG-afbeeldingen. Het verzonden gewicht van een artikel daalt van 719 naar 380 kB, dat van de zoekpagina van 1.431 naar 518 kB.
+* Het lettertype Source Sans 3 bevat alleen nog de Latijnse tekens van de vijf talen en de gewichten 400 tot 700: 22 kB in plaats van 29.
+* De twee licentielogo's in de voettekst komen aan op hun weergavegrootte, in WebP-formaat.
+* De browser bewaart de bestanden van de skin 30 dagen.
 
 == Wat werkt ==
 * U leest de wiki zonder account, zonder cookies en zonder reclame.
@@ -36,30 +42,31 @@ De tool berekent de CO₂ per bezoek met het model Sustainable Web Design, versi
 {| class="wikitable"
 ! Regel !! Vaststelling
 |-
-| HTTP-compressie || De server verstuurt de stylesheet van de skin en de SVG-logo's van de voettekst zonder compressie.
+| HTTP-compressie || Het script van de bezoekersmeting (88 kB) vertrekt nog zonder compressie vanaf de Matomo-server van het INR. Al het andere is gecomprimeerd.
 |-
-| Lettertype || De wiki laadt het lettertype Source Sans 3 (29 kB) in plaats van een lettertype dat al op het apparaat staat. Het bestand bevat meer tekens dan de wiki gebruikt.
+| Lettertype || De wiki laadt het lettertype Source Sans 3 (22 kB) in plaats van een lettertype dat al op het apparaat staat.
 |-
-| Verkleinde afbeeldingen || De browser verkleint het logo van de wiki en het MediaWiki-logo in de voettekst, die allebei groter worden geleverd dan hun weergavegrootte.
+| Verkleinde afbeeldingen || Op de twee startpagina's verkleint de browser het logo van de wiki, dat groter wordt geleverd dan zijn weergavegrootte.
 |-
-| Responsieve afbeeldingen || De afbeeldingen bestaan in één formaat, ongeacht het scherm.
+| Responsieve afbeeldingen || Dat logo bestaat in één formaat, ongeacht het scherm.
 |-
-| Afbeeldingsformaten || Op de twee startpagina's staan nog afbeeldingen in PNG.
+| Afbeeldingsformaten || Dat logo is nog een PNG-bestand.
 |-
 | Scripts en stijlen in de pagina || MediaWiki schrijft scripts en stijlen in de code van elke pagina.
+|-
+| Aantal stylesheets || Elke pagina laadt drie stylesheets, waaronder die van de skin.
 |-
 | Donkere modus || De wiki biedt geen donker thema.
 |-
 | Stylesheet voor afdrukken || De tool geeft een C. De wiki heeft wel afdrukregels: versie 2.2.0 herkent ze niet wanneer ze in een gedeelde stylesheet staan. Dit punt kost één punt per pagina.
 |}
 
-De pagina met zoekresultaten weegt 1.431 kB, het dubbele van de andere pagina's. Het INR heeft de oorzaak nog niet gezocht.
+De pagina met zoekresultaten blijft de zwaarste: ze laadt vóór compressie 1.442 kB aan stijlen en scripts, het dubbele van een artikel.
 
 == Volgende stappen ==
-* de stylesheet en de SVG-logo's comprimeren;
-* de twee logo's op hun weergavegrootte leveren;
-* het lettertype beperken tot de gebruikte Latijnse tekens;
-* de oorzaak van het gewicht van de zoekpagina vinden.
+* het script van de bezoekersmeting comprimeren;
+* het logo van de startpagina's op zijn weergavegrootte leveren, in een recent formaat;
+* de scripts van de zoekpagina lichter maken.
 
 == Grenzen van deze audit ==
 * De audit omvat zes pagina's, waarvan vijf van de Franse wiki.

@@ -3,25 +3,31 @@ Das Institut du Numérique Responsable (INR) misst den Fußabdruck dieses Wikis 
 == Ergebnis der Prüfung vom 29. Dezember 2026 ==
 Das INR hat sechs Seiten mit [https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli/releases/tag/v2.2.0 nr-analysis-cli 2.2.0] geprüft, der auf GitHub veröffentlichten Version: am Desktop-Rechner, über eine Kabelverbindung, mit deaktiviertem Cache. Das Werkzeug bewertet 37 Ökodesign-Regeln aus dem französischen RGESN, dem GR491 und den Web Sustainability Guidelines.
 
-'''Gesamtnote: B, 80 von 100.'''
+'''Gesamtnote: B, 84 von 100.''' Eine erste Messung am selben Tag ergab 80: Die unten beschriebenen Korrekturen erklären den Unterschied.
 
 {| class="wikitable"
-! Seite !! Note !! Punkte !! Gewicht (KB) !! Anfragen !! DOM-Elemente !! CO₂ pro Besuch (g)
+! Seite !! Note !! Punkte !! Übertragenes Gewicht (KB) !! Anfragen !! DOM-Elemente !! CO₂ pro Besuch (g)
 |-
-| Startseite (Französisch) || B || 79 || 807 || 24 || 512 || 1,55
+| Startseite (Französisch) || B || 81 || 405 || 23 || 512 || 1,52
 |-
-| Artikel „Numérique Responsable“ || B || 82 || 719 || 23 || 421 || 1,54
+| Artikel „Numérique Responsable“ || B || 87 || 380 || 22 || 421 || 1,52
 |-
-| Kategorie „Concepts“ || B || 82 || 722 || 23 || 469 || 1,54
+| Kategorie „Concepts“ || B || 87 || 380 || 22 || 469 || 1,52
 |-
-| Suchergebnisse || B || 80 || 1.431 || 18 || 425 || 1,58
+| Suchergebnisse || B || 85 || 518 || 17 || 425 || 1,53
 |-
-| Datenschutzerklärung (Französisch) || B || 80 || 719 || 23 || 377 || 1,54
+| Datenschutzerklärung (Französisch) || B || 85 || 380 || 23 || 376 || 1,52
 |-
-| Startseite (Englisch) || B || 76 || 820 || 26 || 465 || 1,55
+| Startseite (Englisch) || B || 79 || 406 || 26 || 471 || 1,52
 |}
 
 Das Werkzeug berechnet das CO₂ pro Besuch mit dem Modell Sustainable Web Design, Version 4. Dieser Wert ist eine Schätzung: Er dient dem Vergleich von Seiten untereinander.
+
+== Korrekturen vom 29. Dezember 2026 ==
+* Der Server komprimiert jetzt Stylesheets, Skripte und SVG-Bilder. Das übertragene Gewicht eines Artikels sinkt von 719 auf 380 KB, das der Suchseite von 1.431 auf 518 KB.
+* Die Schrift Source Sans 3 enthält nur noch die lateinischen Zeichen der fünf Sprachen und die Schriftstärken 400 bis 700: 22 KB statt 29.
+* Die beiden Lizenzlogos der Fußzeile werden in ihrer Anzeigegröße im WebP-Format ausgeliefert.
+* Der Browser behält die Dateien des Skins 30 Tage lang.
 
 == Was funktioniert ==
 * Sie lesen das Wiki ohne Konto, ohne Cookies und ohne Werbung.
@@ -36,30 +42,31 @@ Das Werkzeug berechnet das CO₂ pro Besuch mit dem Modell Sustainable Web Desig
 {| class="wikitable"
 ! Regel !! Befund
 |-
-| HTTP-Komprimierung || Der Server sendet das Stylesheet des Skins und die SVG-Logos der Fußzeile unkomprimiert.
+| HTTP-Komprimierung || Das Skript der Reichweitenmessung (88 KB) verlässt den Matomo-Server des INR noch unkomprimiert. Alles andere ist komprimiert.
 |-
-| Schriftart || Das Wiki lädt die Schrift Source Sans 3 (29 KB) anstelle einer Schrift, die auf dem Gerät schon vorhanden ist. Die Datei enthält mehr Zeichen, als das Wiki verwendet.
+| Schriftart || Das Wiki lädt die Schrift Source Sans 3 (22 KB) anstelle einer Schrift, die auf dem Gerät schon vorhanden ist.
 |-
-| Im Browser verkleinerte Bilder || Der Browser verkleinert das Logo des Wikis und das MediaWiki-Logo der Fußzeile, die beide größer als ihre Anzeigegröße ausgeliefert werden.
+| Im Browser verkleinerte Bilder || Auf den beiden Startseiten verkleinert der Browser das Logo des Wikis, das größer als seine Anzeigegröße ausgeliefert wird.
 |-
-| Responsive Bilder || Die Bilder liegen nur in einer Größe vor, unabhängig vom Bildschirm.
+| Responsive Bilder || Dieses Logo liegt nur in einer Größe vor, unabhängig vom Bildschirm.
 |-
-| Bildformate || Auf den beiden Startseiten liegen noch Bilder im PNG-Format vor.
+| Bildformate || Dieses Logo liegt noch im PNG-Format vor.
 |-
 | Skripte und Stile im Seitencode || MediaWiki schreibt Skripte und Stile in den Code jeder Seite.
+|-
+| Anzahl der Stylesheets || Jede Seite lädt drei Stylesheets, darunter das des Skins.
 |-
 | Dunkelmodus || Das Wiki bietet kein dunkles Design.
 |-
 | Druck-Stylesheet || Das Werkzeug vergibt die Note C. Das Wiki enthält jedoch Druckregeln: Version 2.2.0 erkennt sie nicht, wenn sie in einem gemeinsamen Stylesheet stehen. Dieser Punkt kostet einen Punkt pro Seite.
 |}
 
-Die Seite der Suchergebnisse wiegt 1.431 KB, doppelt so viel wie die anderen Seiten. Das INR hat die Ursache noch nicht gesucht.
+Die Seite der Suchergebnisse bleibt die schwerste: Sie lädt vor der Komprimierung 1.442 KB an Stilen und Skripten, doppelt so viel wie ein Artikel.
 
 == Geplante Schritte ==
-* das Stylesheet und die SVG-Logos komprimieren;
-* die beiden Logos in ihrer Anzeigegröße ausliefern;
-* die Schrift auf die verwendeten lateinischen Zeichen reduzieren;
-* die Ursache für das Gewicht der Suchseite finden.
+* das Skript der Reichweitenmessung komprimieren;
+* das Logo der Startseiten in seiner Anzeigegröße und in einem neueren Format ausliefern;
+* die von der Suchseite geladenen Skripte verschlanken.
 
 == Grenzen dieser Prüfung ==
 * Die Prüfung umfasst sechs Seiten, davon fünf des französischen Wikis.
