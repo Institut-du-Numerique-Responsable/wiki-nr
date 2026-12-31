@@ -2,6 +2,8 @@
 
 Les corrections, traductions et propositions de fiches sont les bienvenues. Le [wiki en ligne](https://fr.wiki.isit-europe.org/nr/Accueil) reste la référence éditoriale ; une modification acceptée sur GitHub n’y est pas publiée automatiquement.
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## Par où commencer ?
 
 1. **Cherchez d’abord** si le sujet existe déjà : index de la langue concernée dans le [README](README.md), puis barre de recherche des [issues](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/issues).
@@ -51,6 +53,16 @@ Le wiki existe en français, anglais, espagnol, allemand et néerlandais. Contri
 - Signaler les écarts entre source et traduction qui impliqueraient une mise à jour des autres langues (issue ou commentaire de pull request).
 
 L’usage d’un outil d’IA est possible comme brouillon, mais ne remplace pas la relecture humaine : la personne qui propose le texte vérifie chaque référence, chaque chiffre et la cohérence d’ensemble.
+
+## Usage de l’IA
+
+Vous avez utilisé un outil d’IA pour préparer une issue, une pull request ou une analyse (audit, rapport, résultat de scan) ? Indiquez dans la description :
+
+- l’outil et le modèle, avec sa version, par exemple « Claude Code, Claude Opus 5.6 » ou « Ollama, qwen3-coder 30B » ;
+- son rôle : recherche, rédaction, code, traduction ou analyse ;
+- ce que vous avez relu ou testé vous-même.
+
+Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous proposez. Citez l’outil dans la description, sans l’ajouter comme auteur ou coauteur des commits.
 
 ## Droits et échanges
 

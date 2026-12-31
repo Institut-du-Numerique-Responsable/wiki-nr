@@ -12,3 +12,11 @@
 - [ ] Je n’ai pas modifié `content/manifest.json`.
 - [ ] Les liens internes pointent vers des fiches existantes.
 - [ ] J’accepte la diffusion de mon texte original sous CC0 1.0.
+
+## Usage de l’IA
+
+<!-- Outil et modèle avec sa version, rôle, ce que vous avez relu ou testé. Sans IA, écrivez « aucune ». -->
+
+- Outil et modèle :
+- Rôle :
+- Relu ou testé par vous :
