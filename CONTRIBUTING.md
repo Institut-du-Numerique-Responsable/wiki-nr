@@ -52,6 +52,16 @@ Le wiki existe en français, anglais, espagnol, allemand et néerlandais. Contri
 
 L’usage d’un outil d’IA est possible comme brouillon, mais ne remplace pas la relecture humaine : la personne qui propose le texte vérifie chaque référence, chaque chiffre et la cohérence d’ensemble.
 
+## Usage de l’IA
+
+Vous avez utilisé un outil d’IA pour préparer une issue, une pull request ou une analyse (audit, rapport, résultat de scan) ? Indiquez dans la description :
+
+- l’outil et le modèle, avec sa version, par exemple « Claude Code, Claude Opus 5.6 » ou « Ollama, qwen3-coder 30B » ;
+- son rôle : recherche, rédaction, code, traduction ou analyse ;
+- ce que vous avez relu ou testé vous-même.
+
+Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous proposez. Citez l’outil dans la description, sans l’ajouter comme auteur ou coauteur des commits.
+
 ## Droits et échanges
 
 En proposant un contenu original destiné au wiki, vous acceptez sa diffusion sous CC0 1.0, conformément à la [licence des contenus](docs/licensing.md). Ne soumettez que des textes que vous avez le droit de diffuser ainsi. Citer un rapport ne permet pas d’en reproduire librement des passages importants, ses tableaux ou ses illustrations.
