@@ -2,6 +2,8 @@
 
 Les corrections, traductions et propositions de fiches sont les bienvenues. Le [wiki en ligne](https://fr.wiki.isit-europe.org/nr/Accueil) reste la référence éditoriale ; une modification acceptée sur GitHub n’y est pas publiée automatiquement.
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## Par où commencer ?
 
 1. **Cherchez d’abord** si le sujet existe déjà : index de la langue concernée dans le [README](README.md), puis barre de recherche des [issues](https://github.com/Institut-du-Numerique-Responsable/wiki-nr/issues).
